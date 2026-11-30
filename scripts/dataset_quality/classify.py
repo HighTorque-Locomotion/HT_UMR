@@ -13,7 +13,7 @@ for r in rows:
  status='exclude_missing_scene_asset' if explicit else 'hold_for_scene_review' if hits or cat else 'no_object_evidence'
  key=r['move_soma_uniform_path'];key=key.replace('motions_uniform/','soma_uniform/')
  if not key.startswith('soma_uniform/'):key='soma_uniform/bvh/'+r['take_date']+'/'+r['filename']+'.bvh'
- cross_text=re.sub(r'[-_]+',' ',' '.join(r[k] for k in ['filename','content_name','content_technical_description','content_short_description','content_natural_desc_1','content_body_position']).lower())
+ cross_text=re.sub(r'[-_]+',' ',' '.join(r[k] for k in ['filename','content_name','content_technical_description','content_short_description','content_natural_desc_1','content_natural_desc_2','content_natural_desc_3','content_natural_desc_4','content_body_position']).lower())
  cross=bool(re.search(r'cross\s*leg|croos\s*leg|legs?\s+cross|lotus',cross_text)) and bool(re.search(r'\bsit|\bsitting|\bseated|\bmeditat|\bdozing',cross_text))
  out.append(dict(source_key=key,crossleg_excluded=int(cross),filename=r['filename'],package=r['package'],category=r['category'],official_props=props,official_object_label=int(explicit),description_keyword_hits=';'.join(hits),taxonomy_candidate=int(cat),scene_asset_verified=0,flat_ground_mimic_include=int(status=='no_object_evidence' and not cross),decision=status,description=r['content_technical_description']))
 with (P/'motion_scene_annotations.csv').open('w') as f:
