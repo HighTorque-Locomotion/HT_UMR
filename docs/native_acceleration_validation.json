@@ -1,0 +1,131 @@
+{
+  "date": "2026-11-30",
+  "base_commit": "042e59490e91f4690912951c7757a991c27d7472",
+  "trajectory": "LAFAN1 dance1_subject2",
+  "frames": 3945,
+  "robot": "G1 (nq=36,nv=35)",
+  "hardware": "Ubuntu x86_64 / Intel i9-12900K / RTX 4060",
+  "cpu_thread_limits": 4,
+  "versions": {
+    "mujoco": "3.3.7",
+    "clarabel": "0.11.1"
+  },
+  "clean_runs": {
+    "native_clean": {
+      "backend": "native",
+      "audit_enabled": false,
+      "reset_policy": "fresh initial pose/contact state for every trajectory",
+      "rendering": false,
+      "samples": [
+        {
+          "phase": "warmup",
+          "frames": 3945,
+          "retarget_seconds": 39.333931764995214,
+          "mean_frame_ms": 9.970578394168623,
+          "reset_seconds": 0.00046393199590966105
+        },
+        {
+          "phase": "repeat1",
+          "frames": 3945,
+          "retarget_seconds": 39.510028945980594,
+          "mean_frame_ms": 10.015216462859467,
+          "reset_seconds": 0.000472113024443388
+        },
+        {
+          "phase": "repeat2",
+          "frames": 3945,
+          "retarget_seconds": 39.52079940098338,
+          "mean_frame_ms": 10.017946616218854,
+          "reset_seconds": 0.0005191140226088464
+        },
+        {
+          "phase": "repeat3",
+          "frames": 3945,
+          "retarget_seconds": 39.528040056989994,
+          "mean_frame_ms": 10.019782016980987,
+          "reset_seconds": 0.0006897689891047776
+        }
+      ],
+      "initialization_seconds": 67.49709331901977,
+      "setup_seconds": 28.163161554024555,
+      "warmup_seconds": 39.333931764995214
+    },
+    "core_clean": {
+      "backend": "cpp_core",
+      "audit_enabled": false,
+      "reset_policy": "fresh initial pose/contact state for every trajectory",
+      "rendering": false,
+      "samples": [
+        {
+          "phase": "warmup",
+          "frames": 3945,
+          "retarget_seconds": 12.42882205999922,
+          "mean_frame_ms": 3.1505252370086745,
+          "reset_seconds": 0.0004773639957420528
+        },
+        {
+          "phase": "repeat1",
+          "frames": 3945,
+          "retarget_seconds": 12.432365017011762,
+          "mean_frame_ms": 3.1514233249712955,
+          "reset_seconds": 0.0004817020380869508
+        },
+        {
+          "phase": "repeat2",
+          "frames": 3945,
+          "retarget_seconds": 12.37668698898051,
+          "mean_frame_ms": 3.1373097563955663,
+          "reset_seconds": 0.0004763950128108263
+        },
+        {
+          "phase": "repeat3",
+          "frames": 3945,
+          "retarget_seconds": 12.436784653982613,
+          "mean_frame_ms": 3.1525436385253776,
+          "reset_seconds": 0.0005151170189492404
+        }
+      ],
+      "initialization_seconds": 33.72554723598296,
+      "setup_seconds": 21.296725175983738,
+      "warmup_seconds": 12.42882205999922
+    }
+  },
+  "comparison": {
+    "qpos": {
+      "shape": [
+        3945,
+        36
+      ],
+      "cpp_core_equals_cpp": true,
+      "max_abs_vs_native": 3.725290298461914e-09
+    },
+    "frame_indices": {
+      "shape": [
+        3945
+      ],
+      "cpp_core_equals_cpp": true,
+      "max_abs_vs_native": 0.0
+    },
+    "poses": {
+      "shape": [
+        3945,
+        36
+      ],
+      "cpp_core_equals_cpp": true,
+      "max_abs_vs_native": 3.5476233062325946e-11
+    },
+    "steps": {
+      "shape": [
+        3959,
+        35
+      ],
+      "cpp_core_equals_cpp": true,
+      "max_abs_vs_native": 3.547615553509435e-11
+    }
+  },
+  "audit_counts": {
+    "qp_matrices": 3959,
+    "source_distance_frames": 3945
+  },
+  "previous_cpp_core_poses_steps_bitwise_equal": true
+}

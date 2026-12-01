@@ -1,0 +1,184 @@
+{
+  "lafan": {
+    "native": {
+      "seconds": 143.96245389600517,
+      "vs_premerge": {
+        "joint_max_deg": 0.0,
+        "joint_rms_deg": 0.0,
+        "root_max_mm": 0.0,
+        "exact": true
+      }
+    },
+    "cpp": {
+      "seconds": 60.45622199802892,
+      "vs_premerge": {
+        "joint_max_deg": 0.0,
+        "joint_rms_deg": 0.0,
+        "root_max_mm": 0.0,
+        "exact": true
+      }
+    },
+    "native_vs_cpp": {
+      "joint_max_deg": 4.4396229605082885e-05,
+      "joint_rms_deg": 4.0023655351664333e-07,
+      "root_max_mm": 2.9802322387695312e-05,
+      "exact": false
+    },
+    "speedup": 2.38126778581531,
+    "fingerprints": {
+      "dance1_subject2.npz": "5abee53b15bd34723353d67b229fdd736bbea9355eb4d68f0a9647e4dffa35b3",
+      "regions.npz": "776bcd19e9cd620cb78449b980c1b332f040e09b0af3b29295c6399666e33bfd",
+      "constrained_slots.npz": "096357e9fee842a8e7a5602492607de587da6c13bbbbe5874f1b567307670652",
+      "piplus_40v_260908_no_hyperextension.xml": "505c5e469a5cf9190dcfc305b0634d1da82c595cdd29736e0ada393faa6ef0c0"
+    },
+    "quality": {
+      "native": {
+        "flags": [
+          "self_collision_detected",
+          "self_collision_over5mm",
+          "joint_jump",
+          "moving_clip_end"
+        ],
+        "ground_max_mm": 7.562529681812688,
+        "self_max_mm": 8.887161737076367,
+        "joint_step_max_deg": 38.028037845624375,
+        "self_gate_pass": false,
+        "ground_gate_pass": true,
+        "joint_limit_violation_rad": 6.675720198856538e-08
+      },
+      "cpp": {
+        "flags": [
+          "self_collision_detected",
+          "self_collision_over5mm",
+          "joint_jump",
+          "moving_clip_end"
+        ],
+        "ground_max_mm": 7.562529681812688,
+        "self_max_mm": 8.887161737076367,
+        "joint_step_max_deg": 38.028037845624375,
+        "self_gate_pass": false,
+        "ground_gate_pass": true,
+        "joint_limit_violation_rad": 6.675720198856538e-08
+      },
+      "flags_match": true
+    }
+  },
+  "jog": {
+    "native": {
+      "seconds": 39.101886437041685,
+      "vs_premerge": {
+        "joint_max_deg": 0.07632992529583124,
+        "joint_rms_deg": 0.00774337555529946,
+        "root_max_mm": 0.024418441335670067,
+        "exact": false
+      }
+    },
+    "cpp": {
+      "seconds": 24.613460180989932,
+      "vs_premerge": {
+        "joint_max_deg": 0.07703599610128131,
+        "joint_rms_deg": 0.006810837368719684,
+        "root_max_mm": 0.013032343374017877,
+        "exact": false
+      }
+    },
+    "native_vs_cpp": {
+      "joint_max_deg": 0.04394949254468174,
+      "joint_rms_deg": 0.0036896302900931034,
+      "root_max_mm": 0.018569050572780844,
+      "exact": false
+    },
+    "speedup": 1.5886383364839458,
+    "fingerprints": {
+      "jog_sideway_left_loop_002__A022.bvh": "05a27a9e7fcf1f8e34b12adaf47f4671d15089d286bbf10328126d96f0892279",
+      "regions.npz": "775054cceef3886833fa2b84209cafd4bc1d270b6e81a9a614b8bb9841ba67c8",
+      "constrained_slots.npz": "7314ed9c51a5a9b9034c12995a95dc99adf968717ecc793313998cb11caf5768",
+      "piplus_40v_260908_no_hyperextension.xml": "0c43c37ada2e3a1ff2deb5a28895a940e22d73b7a6aae784d1c161308c023265"
+    },
+    "quality": {
+      "native": {
+        "flags": [
+          "self_collision_detected",
+          "moving_clip_end"
+        ],
+        "ground_max_mm": 4.56644166723133,
+        "self_max_mm": 2.83733352969911,
+        "joint_step_max_deg": 10.374599726574978,
+        "self_gate_pass": true,
+        "ground_gate_pass": true,
+        "joint_limit_violation_rad": 4.76837147544984e-09
+      },
+      "cpp": {
+        "flags": [
+          "self_collision_detected",
+          "moving_clip_end"
+        ],
+        "ground_max_mm": 4.566781195139632,
+        "self_max_mm": 2.8931263643004184,
+        "joint_step_max_deg": 10.368852122388413,
+        "self_gate_pass": true,
+        "ground_gate_pass": true,
+        "joint_limit_violation_rad": 4.76837147544984e-09
+      },
+      "flags_match": true
+    }
+  },
+  "dance": {
+    "native": {
+      "seconds": 73.51274869503686,
+      "vs_premerge": {
+        "joint_max_deg": 0.13915144396066978,
+        "joint_rms_deg": 0.00743917565057595,
+        "root_max_mm": 0.030551204536531394,
+        "exact": false
+      }
+    },
+    "cpp": {
+      "seconds": 39.24720712500857,
+      "vs_premerge": {
+        "joint_max_deg": 0.23161256852877865,
+        "joint_rms_deg": 0.014074131210773723,
+        "root_max_mm": 0.03638337473176314,
+        "exact": false
+      }
+    },
+    "native_vs_cpp": {
+      "joint_max_deg": 0.06434721217069013,
+      "joint_rms_deg": 0.0006067781225752681,
+      "root_max_mm": 0.01030754638058518,
+      "exact": false
+    },
+    "speedup": 1.8730695527171428,
+    "fingerprints": {
+      "dance_hiphop_hip_hop_iii_R_002__A317.bvh": "31c0a01adc4140027b9ac2c6dce472529a2c14ca325c300c892c047b7064b506",
+      "regions.npz": "775054cceef3886833fa2b84209cafd4bc1d270b6e81a9a614b8bb9841ba67c8",
+      "constrained_slots.npz": "7314ed9c51a5a9b9034c12995a95dc99adf968717ecc793313998cb11caf5768",
+      "piplus_40v_260908_no_hyperextension.xml": "0c43c37ada2e3a1ff2deb5a28895a940e22d73b7a6aae784d1c161308c023265"
+    },
+    "quality": {
+      "native": {
+        "flags": [
+          "self_collision_detected"
+        ],
+        "ground_max_mm": 4.994325764715597,
+        "self_max_mm": 1.3819131217668867,
+        "joint_step_max_deg": 12.879635637700623,
+        "self_gate_pass": true,
+        "ground_gate_pass": true,
+        "joint_limit_violation_rad": 8.583068833445395e-08
+      },
+      "cpp": {
+        "flags": [
+          "self_collision_detected"
+        ],
+        "ground_max_mm": 4.994245046013618,
+        "self_max_mm": 1.3819034635371499,
+        "joint_step_max_deg": 12.87960917071759,
+        "self_gate_pass": true,
+        "ground_gate_pass": true,
+        "joint_limit_violation_rad": 8.583068833445395e-08
+      },
+      "flags_match": true
+    }
+  }
+}

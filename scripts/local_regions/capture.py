@@ -84,7 +84,7 @@ def capture(model, args, *a, **kw):
         selected_slots=int(selected.sum()),
         groups=groups,
         source_segmentation="official SMPLX-SOMA correspondence",
-        source_joint_names=list(v["source_joint_names"]),
+        source_joint_names=(None if v["source_joint_names"] is None else list(v["source_joint_names"])),
     )
     (OUT / "mapping.json").write_text(json.dumps(report, indent=2))
     print("CAPTURED", len(points), selected.sum(), flush=True)

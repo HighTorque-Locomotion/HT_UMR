@@ -50,3 +50,11 @@ sample_data/hiphi/data/Getting_up/get_up/Getting_up-get_up_0004/*
 !sample_data/hiphi/data/Getting_up/get_up/Getting_up-get_up_0004/metadata.json
 !sample_data/hiphi/data/Getting_up/get_up/Getting_up-get_up_0004/motion_actor_smplx.npz
 sample_data/hiphi/object_meshes/
+
+# Optional locally compiled acceleration; never distribute host ABI binaries
+scripts/umr_acceleration/*.so
+scripts/umr_acceleration/*.dylib
+scripts/umr_acceleration/*.new
+scripts/umr_acceleration/build.json
+scripts/umr_acceleration/clarabel_core/target/
+scripts/umr_acceleration/clarabel_core/build.json
