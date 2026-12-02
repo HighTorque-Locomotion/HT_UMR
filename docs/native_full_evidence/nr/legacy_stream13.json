@@ -1,0 +1,8 @@
+{
+  "fields": 12,
+  "exact": true,
+  "vertices": 5997,
+  "frames": 13,
+  "chunk_frames": 5,
+  "synthetic_label_map": true
+}

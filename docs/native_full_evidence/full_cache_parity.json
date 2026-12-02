@@ -1,0 +1,206 @@
+{
+  "input_frames": 3945,
+  "arrays": 21,
+  "total_bytes": 677849020,
+  "equal": true,
+  "records": [
+    {
+      "key": "source_slots",
+      "shape": [
+        3945,
+        4096,
+        3
+      ],
+      "dtype": "<f4",
+      "nbytes": 193904640,
+      "sha256": "3b5af3e95ce842ba9f3efa7db804ebd18419b0c04ccd4df3383261b0e3ab7643"
+    },
+    {
+      "key": "source_slot_normals",
+      "shape": [
+        3945,
+        4096,
+        3
+      ],
+      "dtype": "<f4",
+      "nbytes": 193904640,
+      "sha256": "b5e73618f77d8d3a2ba7d3d60f7b5bf10676e5c21e149cb2fab0d86955b9e818"
+    },
+    {
+      "key": "joints_scaled",
+      "shape": [
+        3945,
+        127,
+        3
+      ],
+      "dtype": "<f4",
+      "nbytes": 6012180,
+      "sha256": "ca9d73d4ca7e03e54b070912148032c425c92eb9fa33fad0e9bced9e8d30949b"
+    },
+    {
+      "key": "source_face_rotations",
+      "shape": [
+        3945,
+        456,
+        3,
+        3
+      ],
+      "dtype": "<f4",
+      "nbytes": 64761120,
+      "sha256": "e802a7b83fec90a1cf107d96e6fd87452019d2218fdf44234d0927dece0ed65b"
+    },
+    {
+      "key": "version",
+      "shape": [
+        1
+      ],
+      "dtype": "<i4",
+      "nbytes": 4,
+      "sha256": "67abdd721024f0ff4e0b3f4c2fc13bc5bad42d0b7851d456d88d203d15aaa450"
+    },
+    {
+      "key": "source_data",
+      "shape": [],
+      "dtype": "<U66",
+      "nbytes": 264,
+      "sha256": "87d4e47b681c7975d225e527d02efc91ec0c0201b135351547c442dad253d5df"
+    },
+    {
+      "key": "source_sequence_key",
+      "shape": [],
+      "dtype": "<U6",
+      "nbytes": 24,
+      "sha256": "d03d702fd32edcb260ab5b0a6ae351227b95fe37b64f3bb0f3e4c65cbe599cc3"
+    },
+    {
+      "key": "template_name",
+      "shape": [],
+      "dtype": "<U30",
+      "nbytes": 120,
+      "sha256": "84295a59273d9dc971d6183662fd899b10d92883cff0325254b7399015ec0934"
+    },
+    {
+      "key": "slots_path",
+      "shape": [],
+      "dtype": "<U123",
+      "nbytes": 492,
+      "sha256": "35216ae6bf234503faba34ac71756702bc63d61bc3dc6f1da98bfc4611bc78fe"
+    },
+    {
+      "key": "frame_ids",
+      "shape": [
+        3945
+      ],
+      "dtype": "<i4",
+      "nbytes": 15780,
+      "sha256": "b2fd164349886ab435f08d2df96762ccb61849befe798938011aa0921e9703ba"
+    },
+    {
+      "key": "smpl_scale",
+      "shape": [
+        1
+      ],
+      "dtype": "<f4",
+      "nbytes": 4,
+      "sha256": "5e1bff074022dd03033faa125ebe0f27b2fca836011bccf35070ffd01bd680ed"
+    },
+    {
+      "key": "ground_z",
+      "shape": [
+        1
+      ],
+      "dtype": "<f4",
+      "nbytes": 4,
+      "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+    },
+    {
+      "key": "source_slot_part_ids",
+      "shape": [
+        4096
+      ],
+      "dtype": "<i4",
+      "nbytes": 16384,
+      "sha256": "0d3c3b37cec2e92e6f6cbf4b3051e8b0da25786d3feebca20b8ab949a2dd9c66"
+    },
+    {
+      "key": "selected_slot_ids",
+      "shape": [
+        456
+      ],
+      "dtype": "<i4",
+      "nbytes": 1824,
+      "sha256": "296a82deeb16805ccd75f61664d6a3528900a54d6d2df7a9e69323c137e89009"
+    },
+    {
+      "key": "ground",
+      "shape": [
+        3945,
+        4096
+      ],
+      "dtype": "<f4",
+      "nbytes": 64634880,
+      "sha256": "6c0a9c9745f430aec60f4e1da8339e324e8829a7b096074c36a537bf7b96fa79"
+    },
+    {
+      "key": "raw_ground",
+      "shape": [
+        3945,
+        4096
+      ],
+      "dtype": "<f4",
+      "nbytes": 64634880,
+      "sha256": "61fedaec70d81099e101b682e12003e3348e9e8580613c23a7c359562a80c425"
+    },
+    {
+      "key": "ground_weights",
+      "shape": [
+        3945,
+        4096
+      ],
+      "dtype": "<f4",
+      "nbytes": 64634880,
+      "sha256": "0e19c6325f542d94145e6646b46e67006bd14222027ee8c5b25df05c4f3a5df4"
+    },
+    {
+      "key": "self_contact_pair_ids",
+      "shape": [
+        3945,
+        401,
+        2
+      ],
+      "dtype": "<i4",
+      "nbytes": 12655560,
+      "sha256": "c51c386319625573121bc6847c636ccc4562f92ebf2d7fdca6232ca9e24478e9"
+    },
+    {
+      "key": "self_contact_distances",
+      "shape": [
+        3945,
+        401
+      ],
+      "dtype": "<f4",
+      "nbytes": 6327780,
+      "sha256": "c830a282f61d77306823e1eaf3890e1389d9c0aff27530befc397128c3ca282d"
+    },
+    {
+      "key": "self_contact_weights",
+      "shape": [
+        3945,
+        401
+      ],
+      "dtype": "<f4",
+      "nbytes": 6327780,
+      "sha256": "970f42fb0ee65208bed2dac188b142971e779a2a68cc9cee0ebf45703b929297"
+    },
+    {
+      "key": "self_contact_counts",
+      "shape": [
+        3945
+      ],
+      "dtype": "<i4",
+      "nbytes": 15780,
+      "sha256": "d6e49870af60eddb2f645b55d39dd042e1a2d575ac6ce68b1b9d4adf6a7caa5e"
+    }
+  ],
+  "scope": "native cache read/write only; not retargeting"
+}

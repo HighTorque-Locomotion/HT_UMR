@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-02",
+  "scope": "BONES-SEED preload, deferred discovery, CPU build-device override, serial preparation failure, and short ordinary batch correctness regressions",
+  "performance_evidence": false,
+  "execution": "Correctness runs overlapped with other agents after FULL READY; elapsed times are not performance conclusions.",
+  "remote_workspace": "/home/sunteng/HPXLoco_ht/native_full_20261201",
+  "frozen_reference_root": "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo",
+  "native": "/home/sunteng/HPXLoco_ht/native_full_20261201/build/umr-native",
+  "oracle_python": "/home/sunteng/HPXLoco_ht/UMR/.venv/bin/python",
+  "results": {
+    "templates.json": "10 template configuration and error-message comparisons",
+    "preload.json": "6 deferred motion-discovery cases, including limits, missing actor mapping and unreadable BVH fixtures",
+    "build.json": "Real CPU MHR build despite parent UMR_SOMA_DEVICE=cuda:99, two CUDA training epochs, and first-template serial failure without starting the second",
+    "direct1.json": "Single worker: 12 and 7 frames, 12 output fields each, unchanged reuse",
+    "npz2.json": "Two workers with NPZ preprocessing cache: 12 and 7 frames, 12 fields each, unchanged reuse and cache cleanup",
+    "npy4.json": "Four persistent workers with NPY preprocessing cache: 12, 7, 9 and 5 frames, 12 fields each, unchanged reuse and cache cleanup",
+    "prepare_only.json": "retarget-batch --prepare-source-cache-only: NPZ and NPY cache, 21 fields each, no retarget output"
+  },
+  "build_artifacts": {
+    "dataset.npz": 31,
+    "training/correspondence_slots_final.npz": 24,
+    "training/correspondence_slots_latest.npz": 24
+  },
+  "build_environment": {
+    "UMR_WARP_ROOT": "/home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/warp",
+    "UMR_WARP_SOURCES": "/home/sunteng/HPXLoco_ht/native_full_20261201/native/reference/soma_warp",
+    "UMR_WARP_CACHE": "/home/sunteng/HPXLoco_ht/native_full_20261201/batch_regression_20261202_build2/warp_cache",
+    "note": "Development binary loads Warp native library and sources here. This run is not an ELF-only isolation test."
+  },
+  "initial_attempts": [
+    "Template helper fixture lacked mandatory robot.point_cloud_center; corrected test fixture before rerun.",
+    "First real build native attempt lacked development Warp paths; supplied the documented environment and reran in a fresh directory."
+  ],
+  "modifications": "No frozen reference or existing fixture artifacts were modified; no git commit performed."
+}

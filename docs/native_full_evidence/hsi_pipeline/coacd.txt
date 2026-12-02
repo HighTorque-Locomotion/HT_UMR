@@ -1,0 +1,202 @@
+[2026-12-02 03:58:07.531] [CoACD] [info] threshold               0.03
+[2026-12-02 03:58:07.531] [CoACD] [info] max # convex hull       32
+[2026-12-02 03:58:07.531] [CoACD] [info] preprocess mode         auto
+[2026-12-02 03:58:07.531] [CoACD] [info] preprocess resolution   50
+[2026-12-02 03:58:07.531] [CoACD] [info] pca                     false
+[2026-12-02 03:58:07.531] [CoACD] [info] mcts max depth          3
+[2026-12-02 03:58:07.531] [CoACD] [info] mcts nodes              20
+[2026-12-02 03:58:07.531] [CoACD] [info] mcts iterations         200
+[2026-12-02 03:58:07.531] [CoACD] [info] merge                   true
+[2026-12-02 03:58:07.531] [CoACD] [info] decimate                false
+[2026-12-02 03:58:07.531] [CoACD] [info] max_ch_vertex           256
+[2026-12-02 03:58:07.531] [CoACD] [info] extrude                 false
+[2026-12-02 03:58:07.531] [CoACD] [info] extrude margin          0.01
+[2026-12-02 03:58:07.531] [CoACD] [info] approximate mode        ch
+[2026-12-02 03:58:07.531] [CoACD] [info] seed                    0
+[2026-12-02 03:58:07.531] [CoACD] [info]  - Manifold Check
+[2026-12-02 03:58:07.531] [CoACD] [info] [1/3] Edge check finish
+[2026-12-02 03:58:07.532] [CoACD] [info] [2/3] Self-intersection check finish
+[2026-12-02 03:58:07.532] [CoACD] [info] [3/3] Triangle orientation check finish. Reversed: false
+[2026-12-02 03:58:07.532] [CoACD] [info] Manifold Check Time: 5.1e-05s
+[2026-12-02 03:58:07.532] [CoACD] [info] Mesh Manifoldness: true
+[2026-12-02 03:58:07.532] [CoACD] [info] # Points: 8
+[2026-12-02 03:58:07.532] [CoACD] [info] # Triangles: 12
+[2026-12-02 03:58:07.532] [CoACD] [info]  - Decomposition (MCTS)
+[2026-12-02 03:58:07.532] [CoACD] [info] iter 0 ---- waiting pool: 1
+[2026-12-02 03:58:07.532] [CoACD] [info] Processing [0.0%]
+[2026-12-02 03:58:07.564] [CoACD] [info] Processing [100.0%]
+[2026-12-02 03:58:07.564] [CoACD] [info]  - Merge Convex Hulls
+[2026-12-02 03:58:07.564] [CoACD] [info] Compute Time: 0.03249884402612224s
+[2026-12-02 03:58:07.564] [CoACD] [info] # Convex Hulls: 1
+[2026-12-02 03:58:07.569] [CoACD] [info] threshold               0.03
+[2026-12-02 03:58:07.569] [CoACD] [info] max # convex hull       32
+[2026-12-02 03:58:07.569] [CoACD] [info] preprocess mode         auto
+[2026-12-02 03:58:07.569] [CoACD] [info] preprocess resolution   50
+[2026-12-02 03:58:07.569] [CoACD] [info] pca                     false
+[2026-12-02 03:58:07.569] [CoACD] [info] mcts max depth          3
+[2026-12-02 03:58:07.569] [CoACD] [info] mcts nodes              20
+[2026-12-02 03:58:07.569] [CoACD] [info] mcts iterations         200
+[2026-12-02 03:58:07.569] [CoACD] [info] merge                   true
+[2026-12-02 03:58:07.569] [CoACD] [info] decimate                false
+[2026-12-02 03:58:07.569] [CoACD] [info] max_ch_vertex           256
+[2026-12-02 03:58:07.569] [CoACD] [info] extrude                 false
+[2026-12-02 03:58:07.569] [CoACD] [info] extrude margin          0.01
+[2026-12-02 03:58:07.569] [CoACD] [info] approximate mode        ch
+[2026-12-02 03:58:07.569] [CoACD] [info] seed                    0
+[2026-12-02 03:58:07.569] [CoACD] [info]  - Manifold Check
+[2026-12-02 03:58:07.569] [CoACD] [info] [1/3] Edge check finish
+[2026-12-02 03:58:07.569] [CoACD] [info] [2/3] Self-intersection check finish
+[2026-12-02 03:58:07.569] [CoACD] [info] [3/3] Triangle orientation check finish. Reversed: false
+[2026-12-02 03:58:07.569] [CoACD] [info] Manifold Check Time: 3.4e-05s
+[2026-12-02 03:58:07.569] [CoACD] [info] Mesh Manifoldness: true
+[2026-12-02 03:58:07.569] [CoACD] [info] # Points: 8
+[2026-12-02 03:58:07.569] [CoACD] [info] # Triangles: 12
+[2026-12-02 03:58:07.569] [CoACD] [info]  - Decomposition (MCTS)
+[2026-12-02 03:58:07.569] [CoACD] [info] iter 0 ---- waiting pool: 1
+[2026-12-02 03:58:07.569] [CoACD] [info] Processing [0.0%]
+[2026-12-02 03:58:07.603] [CoACD] [info] Processing [100.0%]
+[2026-12-02 03:58:07.603] [CoACD] [info]  - Merge Convex Hulls
+[2026-12-02 03:58:07.603] [CoACD] [info] Compute Time: 0.034132714034058154s
+[2026-12-02 03:58:07.603] [CoACD] [info] # Convex Hulls: 1
+{"exact": true, "case": 0, "parts": 1}
+[2026-12-02 03:58:07.604] [CoACD] [info] threshold               0.03
+[2026-12-02 03:58:07.604] [CoACD] [info] max # convex hull       32
+[2026-12-02 03:58:07.604] [CoACD] [info] preprocess mode         auto
+[2026-12-02 03:58:07.604] [CoACD] [info] preprocess resolution   50
+[2026-12-02 03:58:07.604] [CoACD] [info] pca                     false
+[2026-12-02 03:58:07.604] [CoACD] [info] mcts max depth          3
+[2026-12-02 03:58:07.604] [CoACD] [info] mcts nodes              20
+[2026-12-02 03:58:07.604] [CoACD] [info] mcts iterations         200
+[2026-12-02 03:58:07.604] [CoACD] [info] merge                   true
+[2026-12-02 03:58:07.604] [CoACD] [info] decimate                false
+[2026-12-02 03:58:07.604] [CoACD] [info] max_ch_vertex           256
+[2026-12-02 03:58:07.604] [CoACD] [info] extrude                 false
+[2026-12-02 03:58:07.604] [CoACD] [info] extrude margin          0.01
+[2026-12-02 03:58:07.604] [CoACD] [info] approximate mode        ch
+[2026-12-02 03:58:07.604] [CoACD] [info] seed                    0
+[2026-12-02 03:58:07.604] [CoACD] [info]  - Manifold Check
+[2026-12-02 03:58:07.604] [CoACD] [info] [1/3] Edge check finish
+[2026-12-02 03:58:07.604] [CoACD] [info] [2/3] Self-intersection check finish
+[2026-12-02 03:58:07.604] [CoACD] [info] [3/3] Triangle orientation check finish. Reversed: false
+[2026-12-02 03:58:07.604] [CoACD] [info] Manifold Check Time: 9.1e-05s
+[2026-12-02 03:58:07.604] [CoACD] [info] Mesh Manifoldness: true
+[2026-12-02 03:58:07.604] [CoACD] [info] # Points: 42
+[2026-12-02 03:58:07.604] [CoACD] [info] # Triangles: 80
+[2026-12-02 03:58:07.604] [CoACD] [info]  - Decomposition (MCTS)
+[2026-12-02 03:58:07.604] [CoACD] [info] iter 0 ---- waiting pool: 1
+[2026-12-02 03:58:07.604] [CoACD] [info] Processing [0.0%]
+[2026-12-02 03:58:07.770] [CoACD] [info] Processing [100.0%]
+[2026-12-02 03:58:07.770] [CoACD] [info] iter 1 ---- waiting pool: 2
+[2026-12-02 03:58:07.770] [CoACD] [info] Processing [0.0%]
+[2026-12-02 03:58:07.777] [CoACD] [info] Processing [50.0%]
+[2026-12-02 03:58:07.946] [CoACD] [info] Processing [100.0%]
+[2026-12-02 03:58:07.946] [CoACD] [info] iter 2 ---- waiting pool: 2
+[2026-12-02 03:58:07.946] [CoACD] [info] Processing [0.0%]
+[2026-12-02 03:58:08.110] [CoACD] [info] Processing [50.0%]
+[2026-12-02 03:58:08.237] [CoACD] [info] Processing [100.0%]
+[2026-12-02 03:58:08.237] [CoACD] [info] iter 3 ---- waiting pool: 4
+[2026-12-02 03:58:08.237] [CoACD] [info] Processing [0.0%]
+[2026-12-02 03:58:08.382] [CoACD] [info] Processing [25.0%]
+[2026-12-02 03:58:08.542] [CoACD] [info] Processing [50.0%]
+[2026-12-02 03:58:08.644] [CoACD] [info] Processing [75.0%]
+[2026-12-02 03:58:08.780] [CoACD] [info] Processing [100.0%]
+[2026-12-02 03:58:08.780] [CoACD] [info] iter 4 ---- waiting pool: 8
+[2026-12-02 03:58:08.780] [CoACD] [info] Processing [0.0%]
+[2026-12-02 03:58:08.879] [CoACD] [info] Processing [12.5%]
+[2026-12-02 03:58:09.023] [CoACD] [info] Processing [25.0%]
+[2026-12-02 03:58:09.036] [CoACD] [info] Processing [37.5%]
+[2026-12-02 03:58:09.192] [CoACD] [info] Processing [50.0%]
+[2026-12-02 03:58:09.194] [CoACD] [info] Processing [62.5%]
+[2026-12-02 03:58:09.309] [CoACD] [info] Processing [75.0%]
+[2026-12-02 03:58:09.321] [CoACD] [info] Processing [87.5%]
+[2026-12-02 03:58:09.333] [CoACD] [info] Processing [100.0%]
+[2026-12-02 03:58:09.333] [CoACD] [info] iter 5 ---- waiting pool: 8
+[2026-12-02 03:58:09.333] [CoACD] [info] Processing [0.0%]
+[2026-12-02 03:58:09.436] [CoACD] [info] Processing [12.5%]
+[2026-12-02 03:58:09.438] [CoACD] [info] Processing [25.0%]
+[2026-12-02 03:58:09.440] [CoACD] [info] Processing [37.5%]
+[2026-12-02 03:58:09.595] [CoACD] [info] Processing [50.0%]
+[2026-12-02 03:58:09.602] [CoACD] [info] Processing [62.5%]
+[2026-12-02 03:58:09.629] [CoACD] [info] Processing [75.0%]
+[2026-12-02 03:58:09.631] [CoACD] [info] Processing [87.5%]
+[2026-12-02 03:58:09.633] [CoACD] [info] Processing [100.0%]
+[2026-12-02 03:58:09.633] [CoACD] [info] iter 6 ---- waiting pool: 4
+[2026-12-02 03:58:09.633] [CoACD] [info] Processing [0.0%]
+[2026-12-02 03:58:09.634] [CoACD] [info] Processing [25.0%]
+[2026-12-02 03:58:09.636] [CoACD] [info] Processing [50.0%]
+[2026-12-02 03:58:09.640] [CoACD] [info] Processing [75.0%]
+[2026-12-02 03:58:09.642] [CoACD] [info] Processing [100.0%]
+[2026-12-02 03:58:09.642] [CoACD] [info]  - Merge Convex Hulls
+[2026-12-02 03:58:10.690] [CoACD] [info] Compute Time: 3.086108487972524s
+[2026-12-02 03:58:10.690] [CoACD] [info] # Convex Hulls: 14
+[2026-12-02 03:58:10.694] [CoACD] [info] threshold               0.03
+[2026-12-02 03:58:10.694] [CoACD] [info] max # convex hull       32
+[2026-12-02 03:58:10.694] [CoACD] [info] preprocess mode         auto
+[2026-12-02 03:58:10.694] [CoACD] [info] preprocess resolution   50
+[2026-12-02 03:58:10.694] [CoACD] [info] pca                     false
+[2026-12-02 03:58:10.694] [CoACD] [info] mcts max depth          3
+[2026-12-02 03:58:10.694] [CoACD] [info] mcts nodes              20
+[2026-12-02 03:58:10.694] [CoACD] [info] mcts iterations         200
+[2026-12-02 03:58:10.694] [CoACD] [info] merge                   true
+[2026-12-02 03:58:10.694] [CoACD] [info] decimate                false
+[2026-12-02 03:58:10.694] [CoACD] [info] max_ch_vertex           256
+[2026-12-02 03:58:10.694] [CoACD] [info] extrude                 false
+[2026-12-02 03:58:10.694] [CoACD] [info] extrude margin          0.01
+[2026-12-02 03:58:10.694] [CoACD] [info] approximate mode        ch
+[2026-12-02 03:58:10.694] [CoACD] [info] seed                    0
+[2026-12-02 03:58:10.694] [CoACD] [info]  - Manifold Check
+[2026-12-02 03:58:10.694] [CoACD] [info] [1/3] Edge check finish
+[2026-12-02 03:58:10.695] [CoACD] [info] [2/3] Self-intersection check finish
+[2026-12-02 03:58:10.695] [CoACD] [info] [3/3] Triangle orientation check finish. Reversed: false
+[2026-12-02 03:58:10.695] [CoACD] [info] Manifold Check Time: 8.7e-05s
+[2026-12-02 03:58:10.695] [CoACD] [info] Mesh Manifoldness: true
+[2026-12-02 03:58:10.695] [CoACD] [info] # Points: 42
+[2026-12-02 03:58:10.695] [CoACD] [info] # Triangles: 80
+[2026-12-02 03:58:10.695] [CoACD] [info]  - Decomposition (MCTS)
+[2026-12-02 03:58:10.695] [CoACD] [info] iter 0 ---- waiting pool: 1
+[2026-12-02 03:58:10.695] [CoACD] [info] Processing [0.0%]
+[2026-12-02 03:58:10.857] [CoACD] [info] Processing [100.0%]
+[2026-12-02 03:58:10.857] [CoACD] [info] iter 1 ---- waiting pool: 2
+[2026-12-02 03:58:10.857] [CoACD] [info] Processing [0.0%]
+[2026-12-02 03:58:10.864] [CoACD] [info] Processing [50.0%]
+[2026-12-02 03:58:11.031] [CoACD] [info] Processing [100.0%]
+[2026-12-02 03:58:11.031] [CoACD] [info] iter 2 ---- waiting pool: 2
+[2026-12-02 03:58:11.031] [CoACD] [info] Processing [0.0%]
+[2026-12-02 03:58:11.193] [CoACD] [info] Processing [50.0%]
+[2026-12-02 03:58:11.319] [CoACD] [info] Processing [100.0%]
+[2026-12-02 03:58:11.319] [CoACD] [info] iter 3 ---- waiting pool: 4
+[2026-12-02 03:58:11.319] [CoACD] [info] Processing [0.0%]
+[2026-12-02 03:58:11.464] [CoACD] [info] Processing [25.0%]
+[2026-12-02 03:58:11.623] [CoACD] [info] Processing [50.0%]
+[2026-12-02 03:58:11.724] [CoACD] [info] Processing [75.0%]
+[2026-12-02 03:58:11.860] [CoACD] [info] Processing [100.0%]
+[2026-12-02 03:58:11.860] [CoACD] [info] iter 4 ---- waiting pool: 8
+[2026-12-02 03:58:11.860] [CoACD] [info] Processing [0.0%]
+[2026-12-02 03:58:11.957] [CoACD] [info] Processing [12.5%]
+[2026-12-02 03:58:12.100] [CoACD] [info] Processing [25.0%]
+[2026-12-02 03:58:12.113] [CoACD] [info] Processing [37.5%]
+[2026-12-02 03:58:12.268] [CoACD] [info] Processing [50.0%]
+[2026-12-02 03:58:12.270] [CoACD] [info] Processing [62.5%]
+[2026-12-02 03:58:12.384] [CoACD] [info] Processing [75.0%]
+[2026-12-02 03:58:12.396] [CoACD] [info] Processing [87.5%]
+[2026-12-02 03:58:12.408] [CoACD] [info] Processing [100.0%]
+[2026-12-02 03:58:12.408] [CoACD] [info] iter 5 ---- waiting pool: 8
+[2026-12-02 03:58:12.409] [CoACD] [info] Processing [0.0%]
+[2026-12-02 03:58:12.511] [CoACD] [info] Processing [12.5%]
+[2026-12-02 03:58:12.513] [CoACD] [info] Processing [25.0%]
+[2026-12-02 03:58:12.514] [CoACD] [info] Processing [37.5%]
+[2026-12-02 03:58:12.669] [CoACD] [info] Processing [50.0%]
+[2026-12-02 03:58:12.675] [CoACD] [info] Processing [62.5%]
+[2026-12-02 03:58:12.702] [CoACD] [info] Processing [75.0%]
+[2026-12-02 03:58:12.704] [CoACD] [info] Processing [87.5%]
+[2026-12-02 03:58:12.706] [CoACD] [info] Processing [100.0%]
+[2026-12-02 03:58:12.706] [CoACD] [info] iter 6 ---- waiting pool: 4
+[2026-12-02 03:58:12.706] [CoACD] [info] Processing [0.0%]
+[2026-12-02 03:58:12.708] [CoACD] [info] Processing [25.0%]
+[2026-12-02 03:58:12.709] [CoACD] [info] Processing [50.0%]
+[2026-12-02 03:58:12.714] [CoACD] [info] Processing [75.0%]
+[2026-12-02 03:58:12.715] [CoACD] [info] Processing [100.0%]
+[2026-12-02 03:58:12.715] [CoACD] [info]  - Merge Convex Hulls
+[2026-12-02 03:58:13.760] [CoACD] [info] Compute Time: 3.065806718019303s
+[2026-12-02 03:58:13.760] [CoACD] [info] # Convex Hulls: 14
+{"exact": true, "case": 1, "parts": 14}

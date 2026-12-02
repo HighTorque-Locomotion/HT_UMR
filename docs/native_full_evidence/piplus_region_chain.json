@@ -1,0 +1,9 @@
+{
+  "exact": true,
+  "arrays": 29,
+  "reports": 2,
+  "stages": [
+    "capture",
+    "prepare"
+  ]
+}

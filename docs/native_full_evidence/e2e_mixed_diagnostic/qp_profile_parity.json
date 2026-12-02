@@ -1,0 +1,117 @@
+{
+  "cases": [
+    {
+      "variables": 3,
+      "soft_slacks": 0,
+      "legacy_requested": false,
+      "exact": true,
+      "profile": {
+        "status": "ok",
+        "stages": {
+          "qp_assembly": {
+            "seconds": 3.3054e-05,
+            "calls": 1
+          },
+          "qp_solver_initialize": {
+            "seconds": 7.368e-05,
+            "calls": 1
+          },
+          "qp_solver_solve": {
+            "seconds": 6.5475e-05,
+            "calls": 1
+          },
+          "qp_step_total": {
+            "seconds": 0.000176322,
+            "calls": 1
+          }
+        },
+        "note": "Nested stages overlap; do not sum them as wall time.",
+        "call_seconds": 0.000178479
+      }
+    },
+    {
+      "variables": 3,
+      "soft_slacks": 2,
+      "legacy_requested": false,
+      "exact": true,
+      "profile": {
+        "status": "ok",
+        "stages": {
+          "qp_assembly": {
+            "seconds": 3.3317e-05,
+            "calls": 1
+          },
+          "qp_solver_initialize": {
+            "seconds": 7.5382e-05,
+            "calls": 1
+          },
+          "qp_solver_solve": {
+            "seconds": 8.1436e-05,
+            "calls": 1
+          },
+          "qp_step_total": {
+            "seconds": 0.000194386,
+            "calls": 1
+          }
+        },
+        "note": "Nested stages overlap; do not sum them as wall time.",
+        "call_seconds": 0.000196349
+      }
+    },
+    {
+      "variables": 33,
+      "soft_slacks": 2,
+      "legacy_requested": true,
+      "exact": true,
+      "profile": {
+        "status": "ok",
+        "stages": {
+          "qp_assembly": {
+            "seconds": 6.0566e-05,
+            "calls": 1
+          },
+          "qp_legacy_core": {
+            "seconds": 0.001271339,
+            "calls": 1
+          },
+          "qp_step_total": {
+            "seconds": 0.001334429,
+            "calls": 1
+          }
+        },
+        "note": "Nested stages overlap; do not sum them as wall time.",
+        "call_seconds": 0.001336858
+      }
+    },
+    {
+      "variables": 34,
+      "soft_slacks": 2,
+      "legacy_requested": true,
+      "exact": true,
+      "profile": {
+        "status": "ok",
+        "stages": {
+          "qp_assembly": {
+            "seconds": 5.3815e-05,
+            "calls": 1
+          },
+          "qp_solver_initialize": {
+            "seconds": 0.000195174,
+            "calls": 1
+          },
+          "qp_solver_solve": {
+            "seconds": 0.001266834,
+            "calls": 1
+          },
+          "qp_step_total": {
+            "seconds": 0.001520456,
+            "calls": 1
+          }
+        },
+        "note": "Nested stages overlap; do not sum them as wall time.",
+        "call_seconds": 0.001522343
+      }
+    }
+  ],
+  "scope": "Identical input and binary with profiling off/on; all11matrix/cone/dq arrays byte-identical; stage calls and nested durations checked."
+}

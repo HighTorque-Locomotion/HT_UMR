@@ -1,0 +1,85 @@
+[
+  {
+    "stage": "initial",
+    "messages": 75,
+    "exact": true
+  },
+  {
+    "stage": "camera_connect",
+    "messages": 2,
+    "exact": true
+  },
+  {
+    "stage": "Next (D)",
+    "messages": 10,
+    "exact": true
+  },
+  {
+    "stage": "Frame",
+    "messages": 8,
+    "exact": true
+  },
+  {
+    "stage": "Previous (A)",
+    "messages": 8,
+    "exact": true
+  },
+  {
+    "stage": "Reset (R)",
+    "messages": 7,
+    "exact": true
+  },
+  {
+    "stage": "+1 second (E)",
+    "messages": 10,
+    "exact": true
+  },
+  {
+    "stage": "-1 second (Q)",
+    "messages": 8,
+    "exact": true
+  },
+  {
+    "stage": "Speed",
+    "messages": 0,
+    "exact": true
+  },
+  {
+    "stage": "Loop",
+    "messages": 0,
+    "exact": true
+  },
+  {
+    "stage": "Fixed camera (F): ON",
+    "messages": 2,
+    "exact": true
+  },
+  {
+    "stage": "Next (D)",
+    "messages": 9,
+    "exact": true
+  },
+  {
+    "stage": "Fixed camera (F): ON",
+    "messages": 3,
+    "exact": true
+  },
+  {
+    "stage": "malformed",
+    "case": 0,
+    "connection_outcome": 1011,
+    "server_alive": true
+  },
+  {
+    "stage": "malformed",
+    "case": 1,
+    "connection_outcome": 1011,
+    "server_alive": true
+  },
+  {
+    "stage": "malformed",
+    "case": 2,
+    "connection_outcome": 1011,
+    "server_alive": true
+  }
+]

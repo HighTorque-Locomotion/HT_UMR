@@ -1,0 +1,14 @@
+[
+  {
+    "convert": false,
+    "frames": 78,
+    "fields": 26,
+    "exact": true
+  },
+  {
+    "convert": true,
+    "frames": 78,
+    "fields": 26,
+    "exact": true
+  }
+]

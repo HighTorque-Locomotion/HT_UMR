@@ -1,0 +1,72 @@
+[
+  {
+    "size": 0,
+    "nested": false,
+    "encoded_bytes_exact": true
+  },
+  {
+    "size": 0,
+    "nested": true,
+    "encoded_bytes_exact": true
+  },
+  {
+    "size": 1,
+    "nested": false,
+    "encoded_bytes_exact": true
+  },
+  {
+    "size": 1,
+    "nested": true,
+    "encoded_bytes_exact": true
+  },
+  {
+    "size": 255,
+    "nested": false,
+    "encoded_bytes_exact": true
+  },
+  {
+    "size": 255,
+    "nested": true,
+    "encoded_bytes_exact": true
+  },
+  {
+    "size": 256,
+    "nested": false,
+    "encoded_bytes_exact": true
+  },
+  {
+    "size": 256,
+    "nested": true,
+    "encoded_bytes_exact": true
+  },
+  {
+    "size": 65535,
+    "nested": false,
+    "encoded_bytes_exact": true
+  },
+  {
+    "size": 65535,
+    "nested": true,
+    "encoded_bytes_exact": true
+  },
+  {
+    "size": 65536,
+    "nested": false,
+    "encoded_bytes_exact": true
+  },
+  {
+    "size": 65536,
+    "nested": true,
+    "encoded_bytes_exact": true
+  },
+  {
+    "size": 1048576,
+    "nested": false,
+    "encoded_bytes_exact": true
+  },
+  {
+    "size": 1048576,
+    "nested": true,
+    "encoded_bytes_exact": true
+  }
+]

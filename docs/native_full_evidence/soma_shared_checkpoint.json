@@ -1,0 +1,134 @@
+{
+  "host": "RTX 4060 / Ubuntu / pinned native toolchain",
+  "equivalence": "Exact decoded dtype, shape and bytes; object fields semantic equality",
+  "fixtures": {
+    "soma_workflow_capture_3": {
+      "capture_exact": true,
+      "arrays": 16
+    },
+    "soma_retarget_multiframe": {
+      "exact": true,
+      "arrays": 12,
+      "frames": 37
+    },
+    "soma_retarget_wrap_multiframe": {
+      "exact": true,
+      "arrays": 12,
+      "frames": 37
+    },
+    "pipeline_soma_cold": {
+      "exact": true,
+      "files": [
+        "dataset.npz",
+        "result.npz",
+        "train/correspondence_slots_final.npz",
+        "train/checkpoint-final.pt",
+        "train/checkpoint-latest.pt",
+        "train/correspondence_slots_latest.npz"
+      ],
+      "warm_reuse_unchanged": true,
+      "scope": "256 points, 3 epochs, actual 1 source frame; repeated warm reuse unchanged"
+    },
+    "batch_soma_direct": {
+      "exact": true,
+      "kind": "direct",
+      "workers": 2,
+      "outputs": {
+        "second_unitree_g1.npz": {
+          "frames": 7,
+          "fields": 12
+        },
+        "first_unitree_g1.npz": {
+          "frames": 12,
+          "fields": 12
+        }
+      },
+      "reuse_unchanged": true,
+      "cache_clean": true,
+      "scope": "mixed 12/7 frame integration fixtures, not full trajectory speed"
+    },
+    "batch_soma_npz": {
+      "exact": true,
+      "kind": "npz",
+      "workers": 1,
+      "outputs": {
+        "second_unitree_g1.npz": {
+          "frames": 7,
+          "fields": 12
+        },
+        "first_unitree_g1.npz": {
+          "frames": 12,
+          "fields": 12
+        }
+      },
+      "reuse_unchanged": true,
+      "cache_clean": true,
+      "scope": "mixed 12/7 frame integration fixtures, not full trajectory speed"
+    },
+    "batch_soma_npy": {
+      "exact": true,
+      "kind": "npy",
+      "workers": 4,
+      "outputs": {
+        "third_unitree_g1.npz": {
+          "frames": 9,
+          "fields": 12
+        },
+        "second_unitree_g1.npz": {
+          "frames": 7,
+          "fields": 12
+        },
+        "first_unitree_g1.npz": {
+          "frames": 12,
+          "fields": 12
+        },
+        "fourth_unitree_g1.npz": {
+          "frames": 5,
+          "fields": 12
+        }
+      },
+      "reuse_unchanged": true,
+      "cache_clean": true,
+      "scope": "mixed 12/7 frame integration fixtures, not full trajectory speed"
+    },
+    "soma_uppercase_capture": {
+      "exact": true,
+      "arrays": 16,
+      "report": true
+    },
+    "shared_retarget_full": {
+      "exact": true,
+      "arrays": 12,
+      "frames": 3945
+    }
+  },
+  "scope": "SOMA fixed bind/T-pose body; 37 frame perturbed functional motion, not a real motion speed benchmark; shared SMPL-X full 3945 frames",
+  "isolated_cold_soma": {
+    "files": 6,
+    "exact": true,
+    "no_python": true,
+    "frames": 1
+  },
+  "assets": {
+    "SOMA_neutral.npz": {
+      "bytes": 27488638,
+      "sha256": "515f7d5bb74be4e370e9adf5e779760ec3581556374c0b33212a32d13ab3b53f"
+    },
+    "base_body.obj": {
+      "bytes": 700964,
+      "sha256": "f03f95e5e303c8dc070afa09387e9dde861eeb1567ccf61a70bf53a5f7fd2b70"
+    },
+    "SOMA_wrap.obj": {
+      "bytes": 2630564,
+      "sha256": "7498e3a7873d7b4d8f1d3455a8af945589b1c494fbff99b14bc905a691208b6f"
+    }
+  },
+  "remaining": [
+    "BONES-SEED MHR identity and procedural transforms",
+    "all other source/model paths",
+    "complete OBJ material/group/parser and error envelope",
+    "render/view",
+    "remaining lifecycle/error coverage",
+    "final full timing matrix"
+  ]
+}

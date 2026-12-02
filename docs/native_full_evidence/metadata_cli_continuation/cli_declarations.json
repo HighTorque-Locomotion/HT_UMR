@@ -1,0 +1,47 @@
+{
+  "kind": "static_declarations_only",
+  "entries": [
+    {
+      "source": "scripts/build_correspondence_ae_dataset.py",
+      "native_schema": "native/include/umr/dataset_argument_schema.inc",
+      "declared_options": 33,
+      "missing_flags": []
+    },
+    {
+      "source": "scripts/humanoid_retarget_pipeline_batch.py",
+      "native_schema": "native/include/umr/batch_argument_schema.inc",
+      "declared_options": 27,
+      "missing_flags": []
+    },
+    {
+      "source": "scripts/retarget_character_to_humanoid_surface_vector.py",
+      "native_schema": "native/include/umr/character_argument_schema.inc",
+      "declared_options": 42,
+      "missing_flags": []
+    },
+    {
+      "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+      "native_schema": "native/include/umr/argument_schema.inc",
+      "declared_options": 92,
+      "missing_flags": []
+    },
+    {
+      "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+      "native_schema": "native/include/umr/argument_schema.inc",
+      "declared_options": 95,
+      "missing_flags": []
+    },
+    {
+      "source": "scripts/train_correspondence_template_residual_ae.py",
+      "native_schema": "native/include/umr/training_argument_schema.inc",
+      "declared_options": 34,
+      "missing_flags": []
+    },
+    {
+      "source": "scripts/visualize_robot_retarget_result.py",
+      "native_schema": "native/include/umr/view_argument_schema.inc",
+      "declared_options": 84,
+      "missing_flags": []
+    }
+  ]
+}

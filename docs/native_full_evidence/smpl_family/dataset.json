@@ -1,0 +1,107 @@
+[
+  {
+    "case": "smpl_0",
+    "fields": 31,
+    "exact": true,
+    "names": [
+      "smpl_neutral",
+      "test_robot"
+    ]
+  },
+  {
+    "case": "smpl_1",
+    "fields": 31,
+    "exact": true,
+    "names": [
+      "smpl_neutral",
+      "test_robot"
+    ]
+  },
+  {
+    "case": "smpl_2",
+    "fields": 31,
+    "exact": true,
+    "names": [
+      "smpl_neutral",
+      "test_robot"
+    ]
+  },
+  {
+    "case": "smpl_3",
+    "fields": 31,
+    "exact": true,
+    "names": [
+      "smpl_neutral",
+      "test_robot"
+    ]
+  },
+  {
+    "case": "smplh_0",
+    "fields": 31,
+    "exact": true,
+    "names": [
+      "smplh_neutral",
+      "test_robot"
+    ]
+  },
+  {
+    "case": "smplh_1",
+    "fields": 31,
+    "exact": true,
+    "names": [
+      "smplh_neutral",
+      "test_robot"
+    ]
+  },
+  {
+    "case": "smplh_2",
+    "fields": 31,
+    "exact": true,
+    "names": [
+      "smplh_neutral",
+      "test_robot"
+    ]
+  },
+  {
+    "case": "smplh_3",
+    "error": "RuntimeError",
+    "message": "Required human template 'smplh_neutral' could not be built. Robot sampling was not started and no correspondence dataset was written. Check the configured SMPL/SMPL-X model path and template gender/betas.",
+    "exact": true
+  },
+  {
+    "case": "smplx_0",
+    "fields": 31,
+    "exact": true,
+    "names": [
+      "smplx_neutral",
+      "test_robot"
+    ]
+  },
+  {
+    "case": "smplx_1",
+    "fields": 31,
+    "exact": true,
+    "names": [
+      "smplx_neutral",
+      "test_robot"
+    ]
+  },
+  {
+    "case": "smplx_2",
+    "fields": 31,
+    "exact": true,
+    "names": [
+      "smplx_neutral",
+      "test_robot"
+    ]
+  },
+  {
+    "case": "smplx_3",
+    "fields": 31,
+    "exact": true,
+    "names": [
+      "smplx_neutral",
+      "test_robot"
+    ]
+  }
+]

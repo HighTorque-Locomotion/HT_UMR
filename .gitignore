@@ -27,17 +27,40 @@ node_modules/
 smpl/*.pkl
 smpl/*.npz
 smpl/*.zip
-smpl/smplx/
-
-# Locally generated/converted motion samples
-sample_data/lafan1_smplx/aiming1_subject1.npz
 
 # User-downloaded or locally converted third-party datasets/assets
 sample_data/bones-seed/motions_uniform/
 sample_data/bones-seed/motions_proportional/
-sample_data/bones-seed/shapes/
+sample_data/bones-seed/shapes/*
+!sample_data/bones-seed/shapes/soma_uniform_fit_mhr_params/
+sample_data/bones-seed/shapes/soma_uniform_fit_mhr_params/*
+!sample_data/bones-seed/shapes/soma_uniform_fit_mhr_params/soma_base_fit_mhr_params.npz
 sample_data/bones-seed/soma_assets/
 sample_data/omomo/train_and_test/
 sample_data/omomo/train/
 sample_data/omomo/test/
 sample_data/omomo/object_mjcf/
+sample_data/hiphi/data/*
+!sample_data/hiphi/data/Getting_up/
+sample_data/hiphi/data/Getting_up/*
+!sample_data/hiphi/data/Getting_up/get_up/
+sample_data/hiphi/data/Getting_up/get_up/*
+!sample_data/hiphi/data/Getting_up/get_up/Getting_up-get_up_0004/
+sample_data/hiphi/data/Getting_up/get_up/Getting_up-get_up_0004/*
+!sample_data/hiphi/data/Getting_up/get_up/Getting_up-get_up_0004/metadata.json
+!sample_data/hiphi/data/Getting_up/get_up/Getting_up-get_up_0004/motion_actor_smplx.npz
+sample_data/hiphi/object_meshes/
+
+# Optional locally compiled acceleration; never distribute host ABI binaries
+scripts/umr_acceleration/*.so
+scripts/umr_acceleration/*.dylib
+scripts/umr_acceleration/*.new
+scripts/umr_acceleration/build.json
+scripts/umr_acceleration/clarabel_core/target/
+scripts/umr_acceleration/clarabel_core/build.json
+
+# Isolated exact-migration experiment: build on the target host
+scripts/native_exact/*.so
+scripts/native_exact/*.dylib
+scripts/native_exact/*.new
+scripts/native_exact/build.json

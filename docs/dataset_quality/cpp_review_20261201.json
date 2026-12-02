@@ -1,0 +1,112 @@
+{
+  "seconds": {
+    "dance_base": 72.80619450396625,
+    "cpp2": 24.702453847043216,
+    "cpp_dance": 40.55329890799476,
+    "base2": 38.288119125994854,
+    "base1": 40.33935429295525,
+    "cpp1": 25.279569804959465
+  },
+  "pairs": {
+    "base1/cpp1": {
+      "input": "jog_sideway_left_loop_002__A022.bvh",
+      "source_sha256": "05a27a9e7fcf1f8e34b12adaf47f4671d15089d286bbf10328126d96f0892279",
+      "frames": 748,
+      "fps": 120.00479888916016,
+      "joint_max_deg": 0.0019662407073174205,
+      "joint_rms_deg": 0.0002019211517547224,
+      "peak_frame": 496,
+      "peak_joint": "l_ankle_roll_joint",
+      "root_max_mm": 0.0005794353462073704,
+      "root_rot_max_deg": 0.0003520033263547505,
+      "mapping_equal": {
+        "robot_geom_ids": true,
+        "robot_body_names": true,
+        "selected": true,
+        "source_part_ids": true,
+        "robot_points": true,
+        "source_points": false
+      }
+    },
+    "base2/cpp2": {
+      "input": "jog_sideway_left_loop_002__A022.bvh",
+      "source_sha256": "05a27a9e7fcf1f8e34b12adaf47f4671d15089d286bbf10328126d96f0892279",
+      "frames": 748,
+      "fps": 120.00479888916016,
+      "joint_max_deg": 0.16650379026563208,
+      "joint_rms_deg": 0.017968964863053567,
+      "peak_frame": 619,
+      "peak_joint": "r_ankle_roll_joint",
+      "root_max_mm": 0.04889759694957305,
+      "root_rot_max_deg": 0.009322729406078594,
+      "mapping_equal": {
+        "robot_geom_ids": true,
+        "robot_body_names": true,
+        "selected": true,
+        "source_part_ids": true,
+        "robot_points": true,
+        "source_points": false
+      }
+    },
+    "base1/base2": {
+      "input": "jog_sideway_left_loop_002__A022.bvh",
+      "source_sha256": "05a27a9e7fcf1f8e34b12adaf47f4671d15089d286bbf10328126d96f0892279",
+      "frames": 748,
+      "fps": 120.00479888916016,
+      "joint_max_deg": 0.15912803973566456,
+      "joint_rms_deg": 0.015205439511294295,
+      "peak_frame": 619,
+      "peak_joint": "r_ankle_roll_joint",
+      "root_max_mm": 0.051046715443837105,
+      "root_rot_max_deg": 0.008944418122044788,
+      "mapping_equal": {
+        "robot_geom_ids": true,
+        "robot_body_names": true,
+        "selected": true,
+        "source_part_ids": true,
+        "robot_points": true,
+        "source_points": false
+      }
+    },
+    "cpp1/cpp2": {
+      "input": "jog_sideway_left_loop_002__A022.bvh",
+      "source_sha256": "05a27a9e7fcf1f8e34b12adaf47f4671d15089d286bbf10328126d96f0892279",
+      "frames": 748,
+      "fps": 120.00479888916016,
+      "joint_max_deg": 0.07707612346265515,
+      "joint_rms_deg": 0.007639536855336467,
+      "peak_frame": 547,
+      "peak_joint": "r_thigh_joint",
+      "root_max_mm": 0.013444572687149048,
+      "root_rot_max_deg": 0.0034942401020320647,
+      "mapping_equal": {
+        "robot_geom_ids": true,
+        "robot_body_names": true,
+        "selected": true,
+        "source_part_ids": true,
+        "robot_points": true,
+        "source_points": false
+      }
+    },
+    "dance_base/cpp_dance": {
+      "input": "dance_hiphop_hip_hop_iii_R_002__A317.bvh",
+      "source_sha256": "31c0a01adc4140027b9ac2c6dce472529a2c14ca325c300c892c047b7064b506",
+      "frames": 1758,
+      "fps": 120.00479888916016,
+      "joint_max_deg": 0.23141876191107952,
+      "joint_rms_deg": 0.010894238165418036,
+      "peak_frame": 538,
+      "peak_joint": "head_yaw_joint",
+      "root_max_mm": 0.030945164037528214,
+      "root_rot_max_deg": 0.026261001350664084,
+      "mapping_equal": {
+        "robot_geom_ids": true,
+        "robot_body_names": true,
+        "selected": true,
+        "source_part_ids": true,
+        "robot_points": true,
+        "source_points": false
+      }
+    }
+  }
+}

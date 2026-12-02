@@ -1,0 +1,13 @@
+Warp 1.19.0 initialized:
+   CUDA Toolkit 13.4, Driver 13.0
+   Devices:
+     "cpu"      : "x86_64"
+     "cuda:0"   : "NVIDIA GeForce RTX 4060" (8 GiB, sm_89, mempool supported)
+   Kernel cache:
+     /tmp/tmpfqhdufi4/1.19.0
+Module soma.geometry.align_vectors_warp 652dec6 load on device 'cpu' took 6176.73 ms  (compiled)
+Module soma.geometry.align_vectors_warp 924fca9 load on device 'cuda:0' took 519.67 ms  (compiled)
+{
+  "alignment.cpp": "8ea2aaba067824e062d58258931799e0c93da12cd21b734273711f352c3f2530",
+  "alignment.cu": "0cef258bad1ab42f6a26cf94572680baede5b7f84860dcca5456dcabfa21dfce"
+}

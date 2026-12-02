@@ -1,0 +1,5 @@
+{
+  "mask": "bit_exact",
+  "dp": "bit_exact",
+  "selected_qpos": "bit_exact"
+}

@@ -1,0 +1,27 @@
+{
+  "scope": "Historical backend numerical compatibility checkpoint; not complete migration acceptance and not performance evidence.",
+  "acceptance": "Default native compared bit-for-bit to original unaccelerated implementation; cpp and cpp_core compared bit-for-bit only to their corresponding original historical backend. All 12 output fields checked with schema and bytes (object fields use array equality).",
+  "full_motion_cases": {
+    "g1": {
+      "frames": 3945,
+      "config": "/home/sunteng/HPXLoco_ht/native_full_20261201/timing_full_g1_2/config.json"
+    },
+    "piplus": {
+      "frames": 5771,
+      "config": "/home/sunteng/HPXLoco_ht/native_full_20261201/timing_full_piplus_1/config.json",
+      "motion": "OmniContact soccer case3_kick_right motion_actor.npz",
+      "shape": "Existing fixed dance-derived template betas; solver/config unchanged",
+      "prepared_validation": "Actual reference capture 13 mapping fields plus mapping.json and source_binding_audit.json matched successful golden; robot_points included without normalization."
+    }
+  },
+  "fix": {
+    "file": "native/src/kinematics.cpp",
+    "failure": "Legacy lazy normal Jacobian differed by 1.1102230246251565e-16 in the first kinematics fixture.",
+    "cause": "Legacy batch_jac was incorrectly applied to lazy Jacobian access; original only uses it to fill missing entries in Cache.ensure.",
+    "change": "Keep mj_jac and BLAS normal Jacobian on lazy access; ensure invokes legacy batch_jac only for missing unique IDs, preserving already cached entries.",
+    "green": "20 legacy lazy cases and 20 mixed lazy/ensure cases exact; default kinematics20 and frame64 exact."
+  },
+  "precision_boundary": "Pinned NumPy1.26.4 SSE2 einsum target reduction validated over100005 rows, with5817 rows discriminating reduction order. No tolerance introduced.",
+  "provenance_limit": "G1 initial launch hashes were not captured. PiPlus executable hashes were observed through /proc while running, not at launch; cpp_core used a later main relink. Subsequent fixture version records launch hashes, but it was not used retroactively.",
+  "cross_backend": "See legacy_cross_backend.json: original historical backends differ from original default; passing same-backend migration checks does not imply all three algorithms produce identical outputs."
+}

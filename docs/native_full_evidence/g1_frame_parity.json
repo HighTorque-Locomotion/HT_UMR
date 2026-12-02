@@ -1,0 +1,23 @@
+{
+  "cases": [
+    {
+      "frame": 0,
+      "arrays": 62,
+      "iterations": 15,
+      "exact": true
+    },
+    {
+      "frame": 1,
+      "arrays": 6,
+      "iterations": 1,
+      "exact": true
+    },
+    {
+      "frame": 2,
+      "arrays": 6,
+      "iterations": 1,
+      "exact": true
+    }
+  ],
+  "exact": true
+}

@@ -1,0 +1,14 @@
+{
+  "commit": "81e90e6935d855e00d71cb5593d5fb69f0101f51",
+  "bundle": "/home/sunteng/HPXLoco_ht/native_full_20261201/bundle9",
+  "source_check": "761 tracked native files hash matched before packaging; feature_contract.json was synchronized, no compiled source changed and no rebuild was necessary.",
+  "build_log": "umr_edge_rebuild.log records the root-agent successful build before packaging.",
+  "packaging": "Existing install_bundle.sh with pinned Warp, CoACD, OpenUSD and original imageio FFmpeg ELF; patchelf changes executable bytes, so build and installed hashes intentionally differ.",
+  "initial_packaging_attempt": "Reusing bundle8's already RPATH-patched FFmpeg caused dependency basename collision on libm.so.6. The failed directory is retained as bundle9_failed_ffmpeg_repackage. Retried successfully with the original pinned FFmpeg ELF; no packaging code was changed.",
+  "isolated_test": "pipeline --stage all --skip-view --force-build --force-train --force-retarget; 256 points, three CUDA epochs, 12 G1 frames; empty output payload mounted at prior oracle paths.",
+  "oracle": "/home/sunteng/HPXLoco_ht/native_full_20261201/bundle8_cold/payload",
+  "comparison": "All six files match: NPZ field order/dtype/shape/value bytes and Torch checkpoint nested keys/metadata/tensor bytes. See parity.json.",
+  "trace": "/home/sunteng/HPXLoco_ht/native_full_20261201/bundle9_cold/audit/runtime.trace",
+  "trace_audit": "Only successful execve is the relocated native ELF. No successful Python, CPython, .py/.pyc, venv or site-packages access; hash recorded in identity.json.",
+  "limits": "No performance test or claim. This is one final isolated cold regression, not a rerun of every earlier source, batch, viewer or arbitrary dynamic-loading branch. Models and host GPU drivers remain explicitly supplied dependencies."
+}

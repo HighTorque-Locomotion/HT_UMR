@@ -1,0 +1,14 @@
+{
+  "status": "intentionally_stopped_after_user_requested_faster_delivery",
+  "binary_source_commit": "f53b92b",
+  "single_job_single_worker": {
+    "paired_trials": 5,
+    "frames_each": 3945,
+    "reference_median_seconds": 82.98979976703413,
+    "native_median_seconds": 18.527558038942516,
+    "speedup": 4.479262706536953
+  },
+  "four_jobs_single_worker_completed_pairs": 2,
+  "remaining_clean_matrix": "Not completed; interrupted partial pair excluded. Existing observed full5pair matrix is separately versioned. Raw full-workflow clean benchmark was not started.",
+  "latest_edge_fixes": "Verified separately after timing; not included in this timed binary"
+}

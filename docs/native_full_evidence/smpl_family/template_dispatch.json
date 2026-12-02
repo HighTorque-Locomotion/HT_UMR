@@ -1,0 +1,14 @@
+[
+  {
+    "template_type": "smpl",
+    "body_model": "smplx",
+    "fields": 12,
+    "exact": true
+  },
+  {
+    "template_type": "smplh",
+    "body_model": "smplx",
+    "fields": 12,
+    "exact": true
+  }
+]

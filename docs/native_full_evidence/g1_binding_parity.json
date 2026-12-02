@@ -1,0 +1,5 @@
+{
+  "geom_ids": "bit_exact",
+  "local_pos": "bit_exact",
+  "local_normals": "bit_exact"
+}

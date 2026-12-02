@@ -1,0 +1,247 @@
+{
+  "reference": "/home/sunteng/HPXLoco_ht/native_full_20261201/training_dynamic_parity.work/reference/correspondence_slots_final.npz",
+  "native": "/home/sunteng/HPXLoco_ht/native_full_20261201/isolated_training/correspondence_slots_final.npz",
+  "exact": true,
+  "fields": {
+    "names": {
+      "exact": true,
+      "shape": [
+        3
+      ],
+      "dtype": "<U13",
+      "reference_sha256": "ad959fde9e70248b5ba843fd8b48168b4ea467954c3128a6af2390f4efaa56a8",
+      "native_sha256": "ad959fde9e70248b5ba843fd8b48168b4ea467954c3128a6af2390f4efaa56a8"
+    },
+    "target_points": {
+      "exact": true,
+      "shape": [
+        3,
+        64,
+        3
+      ],
+      "dtype": "float32",
+      "reference_sha256": "a591b654e5458d938a352dcb78ba44717a478b6831d93812ffa5c24b629cb78b",
+      "native_sha256": "a591b654e5458d938a352dcb78ba44717a478b6831d93812ffa5c24b629cb78b",
+      "max_abs": 0.0
+    },
+    "reconstructed_slots": {
+      "exact": true,
+      "shape": [
+        3,
+        64,
+        3
+      ],
+      "dtype": "float32",
+      "reference_sha256": "5a17eb595bc923b29c7f8175883d188ecad895b3b25b0aa0712c26804cb5d1d1",
+      "native_sha256": "5a17eb595bc923b29c7f8175883d188ecad895b3b25b0aa0712c26804cb5d1d1",
+      "max_abs": 0.0
+    },
+    "residual_slots": {
+      "exact": true,
+      "shape": [
+        3,
+        64,
+        3
+      ],
+      "dtype": "float32",
+      "reference_sha256": "346542190785a2051e52cfc965ffdb6f118b1ddba29986e03ea5c4637e44ad67",
+      "native_sha256": "346542190785a2051e52cfc965ffdb6f118b1ddba29986e03ea5c4637e44ad67",
+      "max_abs": 0.0
+    },
+    "root_offsets": {
+      "exact": true,
+      "shape": [
+        3,
+        3
+      ],
+      "dtype": "float32",
+      "reference_sha256": "6db65fd59fd356f6729140571b5bcd6bb3b83492a16e1bf0a3884442fc3c8a0e",
+      "native_sha256": "6db65fd59fd356f6729140571b5bcd6bb3b83492a16e1bf0a3884442fc3c8a0e",
+      "max_abs": 0.0
+    },
+    "center_modes": {
+      "exact": true,
+      "shape": [
+        3
+      ],
+      "dtype": "<U12",
+      "reference_sha256": "b813d98d1838b1053ad7835a307228e22fcc651fc9cb49ecf4f4e2b854229ec3",
+      "native_sha256": "b813d98d1838b1053ad7835a307228e22fcc651fc9cb49ecf4f4e2b854229ec3"
+    },
+    "normalized_target_points": {
+      "exact": true,
+      "shape": [
+        3,
+        64,
+        3
+      ],
+      "dtype": "float32",
+      "reference_sha256": "a591b654e5458d938a352dcb78ba44717a478b6831d93812ffa5c24b629cb78b",
+      "native_sha256": "a591b654e5458d938a352dcb78ba44717a478b6831d93812ffa5c24b629cb78b",
+      "max_abs": 0.0
+    },
+    "normalized_reconstructed_slots": {
+      "exact": true,
+      "shape": [
+        3,
+        64,
+        3
+      ],
+      "dtype": "float32",
+      "reference_sha256": "5a17eb595bc923b29c7f8175883d188ecad895b3b25b0aa0712c26804cb5d1d1",
+      "native_sha256": "5a17eb595bc923b29c7f8175883d188ecad895b3b25b0aa0712c26804cb5d1d1",
+      "max_abs": 0.0
+    },
+    "normalized_residual_slots": {
+      "exact": true,
+      "shape": [
+        3,
+        64,
+        3
+      ],
+      "dtype": "float32",
+      "reference_sha256": "346542190785a2051e52cfc965ffdb6f118b1ddba29986e03ea5c4637e44ad67",
+      "native_sha256": "346542190785a2051e52cfc965ffdb6f118b1ddba29986e03ea5c4637e44ad67",
+      "max_abs": 0.0
+    },
+    "normalization_mode": {
+      "exact": true,
+      "shape": [],
+      "dtype": "<U4",
+      "reference_sha256": "59df4a758bd5506698d3448bec4c55a9a882a80c06e6818c90f0e0224584e374",
+      "native_sha256": "59df4a758bd5506698d3448bec4c55a9a882a80c06e6818c90f0e0224584e374"
+    },
+    "normalization_centers": {
+      "exact": true,
+      "shape": [
+        3,
+        3
+      ],
+      "dtype": "float32",
+      "reference_sha256": "6db65fd59fd356f6729140571b5bcd6bb3b83492a16e1bf0a3884442fc3c8a0e",
+      "native_sha256": "6db65fd59fd356f6729140571b5bcd6bb3b83492a16e1bf0a3884442fc3c8a0e",
+      "max_abs": 0.0
+    },
+    "normalization_scales": {
+      "exact": true,
+      "shape": [
+        3
+      ],
+      "dtype": "float32",
+      "reference_sha256": "8a31a40ecac0ceb4d87b30bd156ca7a547e8e33dc071454b765fbc777d1c34a1",
+      "native_sha256": "8a31a40ecac0ceb4d87b30bd156ca7a547e8e33dc071454b765fbc777d1c34a1",
+      "max_abs": 0.0
+    },
+    "normalization_height_mode": {
+      "exact": true,
+      "shape": [],
+      "dtype": "<U17",
+      "reference_sha256": "68dcd7a5fcaa564675266d6d8dedeb06e7a7fdbba927847ff7ab320e5f6b13d9",
+      "native_sha256": "68dcd7a5fcaa564675266d6d8dedeb06e7a7fdbba927847ff7ab320e5f6b13d9"
+    },
+    "normalization_robot_height": {
+      "exact": true,
+      "shape": [
+        1
+      ],
+      "dtype": "float32",
+      "reference_sha256": "ef1eaf26cea96eb18f8fa3137abdf23f52852a855c22ae6f169d21a379dcd739",
+      "native_sha256": "ef1eaf26cea96eb18f8fa3137abdf23f52852a855c22ae6f169d21a379dcd739",
+      "max_abs": NaN
+    },
+    "template_name": {
+      "exact": true,
+      "shape": [],
+      "dtype": "<U13",
+      "reference_sha256": "b221091781900a9cd7cb397fc1f3ddf13161aaaf610357a6ed57a21b1b5a8ca0",
+      "native_sha256": "b221091781900a9cd7cb397fc1f3ddf13161aaaf610357a6ed57a21b1b5a8ca0"
+    },
+    "template_points": {
+      "exact": true,
+      "shape": [
+        64,
+        3
+      ],
+      "dtype": "float32",
+      "reference_sha256": "a0421a346380329c773d0e8b41867d5b09a7c4394c948d033050e3e94c5b107e",
+      "native_sha256": "a0421a346380329c773d0e8b41867d5b09a7c4394c948d033050e3e94c5b107e",
+      "max_abs": 0.0
+    },
+    "template_sort_index": {
+      "exact": true,
+      "shape": [
+        64
+      ],
+      "dtype": "int32",
+      "reference_sha256": "ca3b1307cd976c5eeb2f11e9c0a12f223d95e2ef32d1895e18e464a0176a7fc1",
+      "native_sha256": "ca3b1307cd976c5eeb2f11e9c0a12f223d95e2ef32d1895e18e464a0176a7fc1",
+      "max_abs": 0.0
+    },
+    "template_edge_index": {
+      "exact": true,
+      "shape": [
+        512,
+        2
+      ],
+      "dtype": "int64",
+      "reference_sha256": "92b6c727f7747d7822d266cf4d2606fc3770b1d7feb5b5eb870cfdc0731f89a5",
+      "native_sha256": "92b6c727f7747d7822d266cf4d2606fc3770b1d7feb5b5eb870cfdc0731f89a5",
+      "max_abs": 0.0
+    },
+    "template_edge_graph": {
+      "exact": true,
+      "shape": [],
+      "dtype": "<U8",
+      "reference_sha256": "8c6ce9af354f738fcd02f1208f20c7a32084b6d220f769cc2a40b39a5b28cf0b",
+      "native_sha256": "8c6ce9af354f738fcd02f1208f20c7a32084b6d220f769cc2a40b39a5b28cf0b"
+    },
+    "latents": {
+      "exact": true,
+      "shape": [
+        3,
+        32
+      ],
+      "dtype": "float32",
+      "reference_sha256": "9d0801d244d0890d65b08de7ad03df7d64943ab32106fe6084e1440e95269dd4",
+      "native_sha256": "9d0801d244d0890d65b08de7ad03df7d64943ab32106fe6084e1440e95269dd4",
+      "max_abs": 0.0
+    },
+    "slot_index": {
+      "exact": true,
+      "shape": [
+        64
+      ],
+      "dtype": "int32",
+      "reference_sha256": "fea7b32778ecbdd7adee1941e98c89cf96bbc762f5f1beb0be24e36a456fbbc5",
+      "native_sha256": "fea7b32778ecbdd7adee1941e98c89cf96bbc762f5f1beb0be24e36a456fbbc5",
+      "max_abs": 0.0
+    },
+    "training_mode": {
+      "exact": true,
+      "shape": [],
+      "dtype": "<U11",
+      "reference_sha256": "4a684a359218c1264c41e81768965ec916ddf56182a5a2f71c58a9a4c20f3071",
+      "native_sha256": "4a684a359218c1264c41e81768965ec916ddf56182a5a2f71c58a9a4c20f3071"
+    },
+    "train_sample_indices": {
+      "exact": true,
+      "shape": [
+        3
+      ],
+      "dtype": "int32",
+      "reference_sha256": "ad5dc1478de06a4c2728ea528bd9361a4b945e92a414bf4d180cedaaeaa5f4cc",
+      "native_sha256": "ad5dc1478de06a4c2728ea528bd9361a4b945e92a414bf4d180cedaaeaa5f4cc",
+      "max_abs": 0.0
+    },
+    "fixed_template_indices": {
+      "exact": true,
+      "shape": [
+        0
+      ],
+      "dtype": "int32",
+      "reference_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "native_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "max_abs": 0.0
+    }
+  }
+}

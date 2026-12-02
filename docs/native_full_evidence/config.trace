@@ -1,0 +1,20 @@
+5     execve("/bin/umr-native", ["/bin/umr-native", "inspect-config", "--root", "/output", "/output/config.json"], 0x7fff83857db8 /* 2 vars */) = 0
+5     openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+5     openat(AT_FDCWD, "/lib/x86_64-linux-gnu/glibc-hwcaps/x86-64-v3/libyaml-0.so.2", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+5     openat(AT_FDCWD, "/lib/x86_64-linux-gnu/glibc-hwcaps/x86-64-v2/libyaml-0.so.2", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+5     openat(AT_FDCWD, "/lib/x86_64-linux-gnu/tls/haswell/x86_64/libyaml-0.so.2", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+5     openat(AT_FDCWD, "/lib/x86_64-linux-gnu/tls/haswell/libyaml-0.so.2", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+5     openat(AT_FDCWD, "/lib/x86_64-linux-gnu/tls/x86_64/libyaml-0.so.2", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+5     openat(AT_FDCWD, "/lib/x86_64-linux-gnu/tls/libyaml-0.so.2", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+5     openat(AT_FDCWD, "/lib/x86_64-linux-gnu/haswell/x86_64/libyaml-0.so.2", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+5     openat(AT_FDCWD, "/lib/x86_64-linux-gnu/haswell/libyaml-0.so.2", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+5     openat(AT_FDCWD, "/lib/x86_64-linux-gnu/x86_64/libyaml-0.so.2", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+5     openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libyaml-0.so.2", O_RDONLY|O_CLOEXEC) = 3
+5     openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libminizip.so.1", O_RDONLY|O_CLOEXEC) = 3
+5     openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libstdc++.so.6", O_RDONLY|O_CLOEXEC) = 3
+5     openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libgcc_s.so.1", O_RDONLY|O_CLOEXEC) = 3
+5     openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3
+5     openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libz.so.1", O_RDONLY|O_CLOEXEC) = 3
+5     openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libm.so.6", O_RDONLY|O_CLOEXEC) = 3
+5     openat(AT_FDCWD, "/output/config.json", O_RDONLY) = 3
+5     +++ exited with 0 +++

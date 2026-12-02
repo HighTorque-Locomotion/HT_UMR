@@ -1,0 +1,56 @@
+[
+  {
+    "stage": "snapshot_success",
+    "messages": 5,
+    "exact": true
+  },
+  {
+    "stage": "snapshot_fallback",
+    "messages": 6,
+    "exact": true
+  },
+  {
+    "stage": "snapshot_failure",
+    "messages": 4,
+    "exact": true
+  },
+  {
+    "stage": "record_start",
+    "messages": 6,
+    "exact": true
+  },
+  {
+    "stage": "record_next",
+    "messages": 4,
+    "exact": true
+  },
+  {
+    "stage": "record_stop",
+    "messages": 7,
+    "exact": true
+  },
+  {
+    "stage": "concurrent_snapshot_record",
+    "outcomes": [
+      {
+        "titles": [
+          "Recording started",
+          "Snapshot ready"
+        ],
+        "requests": 2
+      },
+      {
+        "titles": [
+          "Recording started",
+          "Snapshot ready"
+        ],
+        "requests": 2
+      }
+    ],
+    "completed": true
+  },
+  {
+    "stage": "disconnect_pending_render_reconnect",
+    "servers_usable": true
+  }
+]

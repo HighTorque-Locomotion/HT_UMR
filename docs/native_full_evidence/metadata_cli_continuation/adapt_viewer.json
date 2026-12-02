@@ -1,0 +1,32 @@
+[
+  {
+    "case": 0,
+    "exact": true,
+    "artifacts": 17
+  },
+  {
+    "case": 1,
+    "exact": true,
+    "artifacts": 17
+  },
+  {
+    "case": 2,
+    "exact": true,
+    "artifacts": 17
+  },
+  {
+    "case": 3,
+    "exact": true,
+    "artifacts": 17
+  },
+  {
+    "case": 4,
+    "exact": true,
+    "artifacts": 17
+  },
+  {
+    "case": 5,
+    "exact": true,
+    "artifacts": 17
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "iterations": 3,
+  "width": 800,
+  "height": 600,
+  "pixels_exact": true,
+  "different_channels": 0,
+  "max_difference": 0,
+  "ui_state_exact": true
+}

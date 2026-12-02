@@ -1,0 +1,72 @@
+[
+  {
+    "stage": "initial",
+    "persistent_fields": 60,
+    "exact": true
+  },
+  {
+    "stage": "arrived",
+    "persistent_fields": 90,
+    "exact": true
+  },
+  {
+    "stage": "next_clip",
+    "persistent_fields": 91,
+    "exact": true
+  },
+  {
+    "stage": "next_frame",
+    "persistent_fields": 93,
+    "exact": true
+  },
+  {
+    "stage": "previous_clip",
+    "persistent_fields": 93,
+    "exact": true
+  },
+  {
+    "stage": "dropdown",
+    "persistent_fields": 93,
+    "exact": true
+  },
+  {
+    "stage": "preserve_unlocked_camera",
+    "persistent_fields": 95,
+    "exact": true
+  },
+  {
+    "stage": "active_removed",
+    "persistent_fields": 95,
+    "exact": true
+  },
+  {
+    "stage": "empty",
+    "persistent_fields": 82,
+    "exact": true
+  },
+  {
+    "stage": "new_result",
+    "persistent_fields": 95,
+    "exact": true
+  },
+  {
+    "stage": "invalid_listed",
+    "persistent_fields": 95,
+    "exact": true
+  },
+  {
+    "stage": "load_failed",
+    "persistent_fields": 82,
+    "exact": true
+  },
+  {
+    "stage": "failed_scene_remains_removed",
+    "persistent_fields": 82,
+    "exact": true
+  },
+  {
+    "stage": "recovered",
+    "persistent_fields": 95,
+    "exact": true
+  }
+]

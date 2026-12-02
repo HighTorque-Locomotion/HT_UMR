@@ -1,0 +1,6 @@
+{"exact": true, "case": 0, "parts": 1}
+{"exact": true, "case": 1, "parts": 2}
+{"exact": true, "case": 2, "parts": 1}
+{"exact": true, "case": 3, "parts": 1}
+{"exact": true, "case": 4, "parts": null}
+{"exact": true, "case": 5, "parts": 1}

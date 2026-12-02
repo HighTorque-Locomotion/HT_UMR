@@ -1,0 +1,14 @@
+{
+  "qpos": true,
+  "fps": true,
+  "frame_ids": true,
+  "robot_xml": true,
+  "robot_name": true,
+  "robot_joint_names": true,
+  "source_data": true,
+  "source_sequence_key": true,
+  "source_format": true,
+  "smpl_scale": true,
+  "ground_z": true,
+  "zero_source_finger_pose": true
+}

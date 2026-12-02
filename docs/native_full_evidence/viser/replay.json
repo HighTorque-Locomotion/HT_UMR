@@ -1,0 +1,100 @@
+[
+  {
+    "persistent": true,
+    "backlog": 0,
+    "live": 0,
+    "windows": 1,
+    "messages_and_cursors_exact": true
+  },
+  {
+    "persistent": true,
+    "backlog": 0,
+    "live": 5,
+    "windows": 2,
+    "messages_and_cursors_exact": true
+  },
+  {
+    "persistent": true,
+    "backlog": 127,
+    "live": 0,
+    "windows": 2,
+    "messages_and_cursors_exact": true
+  },
+  {
+    "persistent": true,
+    "backlog": 128,
+    "live": 0,
+    "windows": 2,
+    "messages_and_cursors_exact": true
+  },
+  {
+    "persistent": true,
+    "backlog": 129,
+    "live": 30,
+    "windows": 2,
+    "messages_and_cursors_exact": true
+  },
+  {
+    "persistent": true,
+    "backlog": 400,
+    "live": 70,
+    "windows": 4,
+    "messages_and_cursors_exact": true
+  },
+  {
+    "persistent": true,
+    "backlog": 400,
+    "live": 450,
+    "windows": 5,
+    "messages_and_cursors_exact": true
+  },
+  {
+    "persistent": false,
+    "backlog": 0,
+    "live": 0,
+    "windows": 1,
+    "messages_and_cursors_exact": true
+  },
+  {
+    "persistent": false,
+    "backlog": 0,
+    "live": 5,
+    "windows": 2,
+    "messages_and_cursors_exact": true
+  },
+  {
+    "persistent": false,
+    "backlog": 127,
+    "live": 0,
+    "windows": 2,
+    "messages_and_cursors_exact": true
+  },
+  {
+    "persistent": false,
+    "backlog": 128,
+    "live": 0,
+    "windows": 2,
+    "messages_and_cursors_exact": true
+  },
+  {
+    "persistent": false,
+    "backlog": 129,
+    "live": 30,
+    "windows": 2,
+    "messages_and_cursors_exact": true
+  },
+  {
+    "persistent": false,
+    "backlog": 400,
+    "live": 70,
+    "windows": 4,
+    "messages_and_cursors_exact": true
+  },
+  {
+    "persistent": false,
+    "backlog": 400,
+    "live": 450,
+    "windows": 5,
+    "messages_and_cursors_exact": true
+  }
+]

@@ -1,0 +1,18 @@
+{"exact": true, "case": 0, "fields": 9}
+[HSIHOI] export hsi_hoi actor test frames=13 fps=60.000 gender=neutral output_up=z objects=0
+{"export_exact": true, "case": 0, "fields": 17}
+{"exact": true, "case": 1, "fields": 9}
+[HSIHOI] export hsi_hoi actor test frames=13 fps=60.000 gender=neutral output_up=z objects=0
+{"export_exact": true, "case": 1, "fields": 17}
+{"exact": true, "case": 2, "fields": 9}
+[HSIHOI] export hsi_hoi actor test frames=13 fps=60.000 gender=neutral output_up=y objects=1
+{"export_exact": true, "case": 2, "fields": 17}
+{"exact": true, "case": 3, "fields": 9}
+[HSIHOI] export hiphi actor test frames=13 fps=120.000 gender=neutral output_up=z objects=1
+{"export_exact": true, "case": 3, "fields": 17}
+{"exact": true, "case": 4, "fields": 9}
+[HSIHOI] export grail actor test frames=13 fps=60.000 gender=neutral output_up=z objects=0
+{"export_exact": true, "case": 4, "fields": 17}
+{"exact": true, "case": 5, "fields": 9}
+[HSIHOI] export grail actor test frames=13 fps=60.000 gender=neutral output_up=z objects=0
+{"export_exact": true, "case": 5, "fields": 17}

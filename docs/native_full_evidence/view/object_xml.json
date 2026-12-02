@@ -1,0 +1,56 @@
+[
+  {
+    "case": 0,
+    "success": true,
+    "xml_structure_exact": true,
+    "error_matches": false
+  },
+  {
+    "case": 1,
+    "success": true,
+    "xml_structure_exact": true,
+    "error_matches": false
+  },
+  {
+    "case": 2,
+    "success": true,
+    "xml_structure_exact": true,
+    "error_matches": false
+  },
+  {
+    "case": 3,
+    "success": true,
+    "xml_structure_exact": true,
+    "error_matches": false
+  },
+  {
+    "case": 4,
+    "success": true,
+    "xml_structure_exact": true,
+    "error_matches": false
+  },
+  {
+    "case": 5,
+    "success": true,
+    "xml_structure_exact": true,
+    "error_matches": false
+  },
+  {
+    "case": 6,
+    "success": true,
+    "xml_structure_exact": true,
+    "error_matches": false
+  },
+  {
+    "case": 7,
+    "success": true,
+    "xml_structure_exact": true,
+    "error_matches": false
+  },
+  {
+    "case": 8,
+    "success": false,
+    "xml_structure_exact": false,
+    "error_matches": true
+  }
+]

@@ -1,0 +1,297 @@
+{
+  "audit_kind": "read_only_source_and_existing_evidence_reconciliation",
+  "date": "2026-12-02",
+  "scope": "22 entrypoints and 10 workflow paths; no new runtime tests",
+  "confirmed_missing_implementations": [],
+  "missing_implementation_claim_limit": "No absent native entrypoint established. Source presence and declarations alone do not prove arbitrary runtime branch completeness.",
+  "entries": [
+    {
+      "source": "scripts/build_adapt_correspondence_dataset.py",
+      "owner": "native/src/correspondence_dataset.cpp",
+      "options": 2,
+      "declaration": "native/src/main.cpp",
+      "reports": [
+        "docs/native_full_evidence/adapt/validation.json"
+      ]
+    },
+    {
+      "source": "scripts/build_correspondence_ae_dataset.py",
+      "owner": "native/src/correspondence_dataset.cpp",
+      "options": 33,
+      "declaration": "native/include/umr/dataset_argument_schema.inc",
+      "reports": [
+        "docs/native_full_evidence/dataset_cli/dataset_cli1.json"
+      ]
+    },
+    {
+      "source": "scripts/export_adapt_correspondence_viewer.py",
+      "owner": "native/src/adapt_viewer.cpp",
+      "options": 3,
+      "declaration": "native/src/main.cpp",
+      "reports": [
+        "docs/native_full_evidence/metadata_cli_continuation/adapt_viewer.json"
+      ]
+    },
+    {
+      "source": "scripts/humanoid_retarget_pipeline.py",
+      "owner": "native/src/pipeline.cpp",
+      "options": 8,
+      "declaration": "native/src/pipeline.cpp",
+      "reports": [
+        "docs/native_full_evidence/isolated_pipeline_cold_parity.json",
+        "docs/native_full_evidence/metadata_cli_continuation/pipeline_reuse_names.json"
+      ]
+    },
+    {
+      "source": "scripts/humanoid_retarget_pipeline_adapt.py",
+      "owner": "native/src/pipeline.cpp",
+      "options": 8,
+      "declaration": "native/src/pipeline.cpp",
+      "reports": [
+        "docs/native_full_evidence/adapt/cold_pipeline.json",
+        "docs/native_full_evidence/adapt/validation.json"
+      ]
+    },
+    {
+      "source": "scripts/humanoid_retarget_pipeline_batch.py",
+      "owner": "native/src/batch.cpp",
+      "options": 27,
+      "declaration": "native/include/umr/batch_argument_schema.inc",
+      "reports": [
+        "docs/native_full_evidence/20261202_boneseed_batch_regression/scope.json",
+        "docs/native_full_evidence/isolated_batch_4_parity.json"
+      ]
+    },
+    {
+      "source": "scripts/humanoid_retarget_pipeline_character.py",
+      "owner": "native/src/character_pipeline.cpp",
+      "options": 7,
+      "declaration": "native/src/pipeline.cpp",
+      "reports": [
+        "docs/native_full_evidence/character/character_pipeline_full1.json",
+        "docs/native_full_evidence/character/isolated_full_parity.json"
+      ]
+    },
+    {
+      "source": "scripts/humanoid_retarget_pipeline_hiphi.py",
+      "owner": "native/src/hsi_pipeline.cpp",
+      "options": 0,
+      "declaration": "native/src/hsi_pipeline.cpp",
+      "reports": [
+        "docs/native_full_evidence/hsi_pipeline/hiphi_object_pipeline37.txt"
+      ]
+    },
+    {
+      "source": "scripts/humanoid_retarget_pipeline_hiphi_batch.py",
+      "owner": "native/src/hiphi_batch.cpp",
+      "options": 25,
+      "declaration": "native/src/hiphi_batch.cpp",
+      "reports": [
+        "docs/native_full_evidence/hiphi_batch/isolated.json"
+      ]
+    },
+    {
+      "source": "scripts/humanoid_retarget_pipeline_hsi_hoi.py",
+      "owner": "native/src/hsi_pipeline.cpp",
+      "options": 17,
+      "declaration": "native/src/hsi_pipeline.cpp",
+      "reports": [
+        "docs/native_full_evidence/hsi_pipeline/isolated.json"
+      ]
+    },
+    {
+      "source": "scripts/humanoid_retarget_pipeline_nr.py",
+      "owner": "native/src/nr_pipeline.cpp",
+      "options": 15,
+      "declaration": "native/src/nr_pipeline.cpp",
+      "reports": [
+        "docs/native_full_evidence/nr/wrapper_stages.json",
+        "docs/native_full_evidence/nr/wrapper_cold.json"
+      ]
+    },
+    {
+      "source": "scripts/retarget_accelerated.py",
+      "owner": "native/src/main.cpp",
+      "options": 2,
+      "declaration": "native/src/main.cpp",
+      "reports": [
+        "docs/native_full_evidence/20261202_legacy_backend_cli/green.json"
+      ]
+    },
+    {
+      "source": "scripts/retarget_body_segment_surface.py",
+      "owner": "native/src/segments.cpp",
+      "options": 0,
+      "declaration": "native/src/segments.cpp",
+      "reports": [
+        "docs/native_full_evidence/g1_frame_parity.json"
+      ]
+    },
+    {
+      "source": "scripts/retarget_body_segment_surface_adapt.py",
+      "owner": "native/src/segments.cpp",
+      "options": 0,
+      "declaration": "native/src/segments.cpp",
+      "reports": [
+        "docs/native_full_evidence/adapt/validation.json"
+      ]
+    },
+    {
+      "source": "scripts/retarget_body_segment_surface_character.py",
+      "owner": "native/src/character_segments.cpp",
+      "options": 0,
+      "declaration": "native/src/character_segments.cpp",
+      "reports": [
+        "docs/native_full_evidence/character/character_segments1.json"
+      ]
+    },
+    {
+      "source": "scripts/retarget_body_segment_surface_hoi_hsi.py",
+      "owner": "native/src/segments.cpp",
+      "options": 0,
+      "declaration": "native/src/segments.cpp",
+      "reports": [
+        "docs/native_full_evidence/object_hsi/object_retarget37.txt"
+      ]
+    },
+    {
+      "source": "scripts/retarget_character_to_humanoid_surface_vector.py",
+      "owner": "native/src/character_retarget.cpp",
+      "options": 42,
+      "declaration": "native/include/umr/character_argument_schema.inc",
+      "reports": [
+        "docs/native_full_evidence/character/character_retarget_branches2.json"
+      ]
+    },
+    {
+      "source": "scripts/retarget_composite_racket.py",
+      "owner": "native/src/composite_racket.cpp",
+      "options": 0,
+      "declaration": "native/src/composite_racket.cpp",
+      "reports": [
+        "docs/native_full_evidence/adapt/validation.json"
+      ]
+    },
+    {
+      "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+      "owner": "native/src/retarget.cpp",
+      "options": 92,
+      "declaration": "native/include/umr/argument_schema.inc",
+      "reports": [
+        "docs/native_full_evidence/deployment/g1_full.json",
+        "docs/native_full_evidence/deployment/piplus_full.json"
+      ]
+    },
+    {
+      "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+      "owner": "native/src/retarget.cpp",
+      "options": 95,
+      "declaration": "native/include/umr/argument_schema.inc",
+      "reports": [
+        "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+        "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+      ]
+    },
+    {
+      "source": "scripts/train_correspondence_template_residual_ae.py",
+      "owner": "native/src/training_workflow.cpp",
+      "options": 34,
+      "declaration": "native/include/umr/training_argument_schema.inc",
+      "reports": [
+        "docs/native_full_evidence/training_workflow_parity.json",
+        "docs/native_full_evidence/training_production_parity.json"
+      ]
+    },
+    {
+      "source": "scripts/visualize_robot_retarget_result.py",
+      "owner": "native/src/view_workflow.cpp",
+      "options": 84,
+      "declaration": "native/include/umr/view_argument_schema.inc",
+      "reports": [
+        "docs/native_full_evidence/view/workflow.json",
+        "docs/native_full_evidence/view/isolated.json",
+        "docs/native_full_evidence/viser/viewer_capture.json"
+      ]
+    }
+  ],
+  "release_gates": [
+    {
+      "id": "soma_gpu",
+      "remaining": "Default GPU SOMA index_add/CSR self-variation remains open; CPU exact cases do not close it.",
+      "evidence": [
+        "docs/native_full_evidence/soma_mhr_native.json"
+      ]
+    },
+    {
+      "id": "nvidia_egl_self_variation",
+      "remaining": "Only NVIDIA EGL self-run lowest-bit pixel variation remains open; do not classify GLFW/Viser capture as unaccepted.",
+      "evidence": [
+        "docs/native_full_evidence/view/render.json",
+        "docs/native_view_recording.md"
+      ]
+    },
+    {
+      "id": "legacy_full",
+      "remaining": "No pending complete-trajectory test in this gate; historical backends differ from default and are compared separately",
+      "evidence": [
+        "docs/native_full_evidence/2026-12-02-legacy-backends/g1_full.json",
+        "docs/native_full_evidence/2026-12-02-legacy-backends/piplus_full.json",
+        "docs/native_full_evidence/2026-12-02-legacy-backends/legacy_cross_backend.json"
+      ],
+      "status": "verified_scoped"
+    },
+    {
+      "id": "clean_timing",
+      "remaining": "Five paired single-job/worker clean trials verified; remainder intentionally stopped after user requested faster delivery. Older full observed matrix remains separate.",
+      "evidence": [
+        "docs/native_full_evidence/batch_clean_partial/scope.json",
+        "docs/native_full_evidence/batch_warm_full_5pairs/report.json"
+      ]
+    },
+    {
+      "id": "current_bundle",
+      "remaining": "Bundle10 aligned to d23d949; isolated cold 256-point/3-CUDA-epoch/12-frame G1 fixture exact, no Python access. This is scoped acceptance, not every configuration.",
+      "evidence": [
+        "docs/native_full_evidence/deployment_optimized/identity.json"
+      ],
+      "status": "verified_scoped"
+    },
+    {
+      "id": "option_attribution",
+      "remaining": "Explicit list of options lacking individual execution mapping; not missing implementation claims",
+      "evidence": [
+        "docs/native_full_evidence/contract_continuation/option_execution_unmapped.json"
+      ]
+    }
+  ],
+  "option_count": 494,
+  "warning": "Execution fixtures remain at entrypoint scope unless separately attributed; does not infer per-option execution from schema/help.",
+  "execution_option_attribution": {
+    "attributed": 27,
+    "unmapped": 467,
+    "attributed_report": "docs/native_full_evidence/contract_continuation/option_execution_attributed.json"
+  },
+  "accepted_render_scopes": [
+    {
+      "scope": "GLFW 800x600 rendered pixels and UI state",
+      "report": "docs/native_full_evidence/view/glfw.json"
+    },
+    {
+      "scope": "GLFW 2560x1440 snapshot decoded pixels and encoded video bytes",
+      "report": "docs/native_full_evidence/view/glfw_capture.json"
+    },
+    {
+      "scope": "Viser WebSocket successful/fallback/failed capture, recording and concurrency fixture behavior",
+      "reports": [
+        "docs/native_full_evidence/viser/viewer_capture.json",
+        "docs/native_full_evidence/viser/folder_capture.json"
+      ],
+      "boundary": "Actual protocol/test render client; not arbitrary cross-GPU browser rendering equality"
+    }
+  ],
+  "view_argument_parsing": {
+    "report": "docs/native_full_evidence/view/arguments.json",
+    "cases": 14,
+    "option_declarations_explicitly_attributed": 18
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "exact": true,
+  "cases": 8,
+  "atomic_replacement": true,
+  "links_permissions_and_failed_writes": true,
+  "fixture": "scripts/benchmarks/native_workflow/check_atomic_result.py"
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "fixture": "out_no_suffix",
+    "requested_path": "foo",
+    "actual_path": "foo.npz",
+    "reference_error": null,
+    "exact": true
+  },
+  {
+    "fixture": "out_uppercase_suffix",
+    "requested_path": "foo.NPZ",
+    "actual_path": "foo.NPZ.npz",
+    "reference_error": null,
+    "exact": true
+  },
+  {
+    "fixture": "out_npz_suffix",
+    "requested_path": "foo.npz",
+    "actual_path": "foo.npz",
+    "reference_error": null,
+    "exact": true
+  },
+  {
+    "fixture": "out_space_directory",
+    "requested_path": "space directory/output file",
+    "actual_path": "space directory/output file.npz",
+    "reference_error": null,
+    "exact": true
+  }
+]

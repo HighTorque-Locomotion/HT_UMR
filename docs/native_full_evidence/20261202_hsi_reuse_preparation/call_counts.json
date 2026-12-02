@@ -1,0 +1,1 @@
+{"cases": 4, "exact": true, "build_train_calls": [[1, 1], [0, 0], [0, 0], [0, 0]], "scope": "Nonshared preparation branch and real train dispatcher; successful stubbed operations"}

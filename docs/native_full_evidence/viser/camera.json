@@ -1,0 +1,170 @@
+[
+  {
+    "case": 0,
+    "mode": "root",
+    "smooth": -0.1,
+    "events": 120,
+    "all_camera_and_world_states_exact": true
+  },
+  {
+    "case": 1,
+    "mode": "midpoint",
+    "smooth": 0,
+    "events": 120,
+    "all_camera_and_world_states_exact": true
+  },
+  {
+    "case": 2,
+    "mode": "source-midpoint",
+    "smooth": 0.3,
+    "events": 120,
+    "all_camera_and_world_states_exact": true
+  },
+  {
+    "case": 3,
+    "mode": "root",
+    "smooth": 0.95,
+    "events": 120,
+    "all_camera_and_world_states_exact": true
+  },
+  {
+    "case": 4,
+    "mode": "midpoint",
+    "smooth": 1.0,
+    "events": 120,
+    "all_camera_and_world_states_exact": true
+  },
+  {
+    "case": 5,
+    "mode": "source-midpoint",
+    "smooth": 2.0,
+    "events": 120,
+    "all_camera_and_world_states_exact": true
+  },
+  {
+    "case": 6,
+    "mode": "root",
+    "smooth": -0.1,
+    "events": 120,
+    "all_camera_and_world_states_exact": true
+  },
+  {
+    "case": 7,
+    "mode": "midpoint",
+    "smooth": 0,
+    "events": 120,
+    "all_camera_and_world_states_exact": true
+  },
+  {
+    "case": 8,
+    "mode": "source-midpoint",
+    "smooth": 0.3,
+    "events": 120,
+    "all_camera_and_world_states_exact": true
+  },
+  {
+    "case": 9,
+    "mode": "root",
+    "smooth": 0.95,
+    "events": 120,
+    "all_camera_and_world_states_exact": true
+  },
+  {
+    "case": 10,
+    "mode": "midpoint",
+    "smooth": 1.0,
+    "events": 120,
+    "all_camera_and_world_states_exact": true
+  },
+  {
+    "case": 11,
+    "mode": "source-midpoint",
+    "smooth": 2.0,
+    "events": 120,
+    "all_camera_and_world_states_exact": true
+  },
+  {
+    "case": 12,
+    "mode": "root",
+    "smooth": -0.1,
+    "events": 120,
+    "all_camera_and_world_states_exact": true
+  },
+  {
+    "case": 13,
+    "mode": "midpoint",
+    "smooth": 0,
+    "events": 120,
+    "all_camera_and_world_states_exact": true
+  },
+  {
+    "case": 14,
+    "mode": "source-midpoint",
+    "smooth": 0.3,
+    "events": 120,
+    "all_camera_and_world_states_exact": true
+  },
+  {
+    "case": 15,
+    "mode": "root",
+    "smooth": 0.95,
+    "events": 120,
+    "all_camera_and_world_states_exact": true
+  },
+  {
+    "case": 16,
+    "mode": "midpoint",
+    "smooth": 1.0,
+    "events": 120,
+    "all_camera_and_world_states_exact": true
+  },
+  {
+    "case": 17,
+    "mode": "source-midpoint",
+    "smooth": 2.0,
+    "events": 120,
+    "all_camera_and_world_states_exact": true
+  },
+  {
+    "case": 18,
+    "mode": "root",
+    "smooth": -0.1,
+    "events": 120,
+    "all_camera_and_world_states_exact": true
+  },
+  {
+    "case": 19,
+    "mode": "midpoint",
+    "smooth": 0,
+    "events": 120,
+    "all_camera_and_world_states_exact": true
+  },
+  {
+    "case": 20,
+    "mode": "source-midpoint",
+    "smooth": 0.3,
+    "events": 120,
+    "all_camera_and_world_states_exact": true
+  },
+  {
+    "case": 21,
+    "mode": "root",
+    "smooth": 0.95,
+    "events": 120,
+    "all_camera_and_world_states_exact": true
+  },
+  {
+    "case": 22,
+    "mode": "midpoint",
+    "smooth": 1.0,
+    "events": 120,
+    "all_camera_and_world_states_exact": true
+  },
+  {
+    "case": 23,
+    "mode": "source-midpoint",
+    "smooth": 2.0,
+    "events": 120,
+    "all_camera_and_world_states_exact": true
+  }
+]

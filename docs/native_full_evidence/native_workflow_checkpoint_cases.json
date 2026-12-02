@@ -1,0 +1,76 @@
+{
+  "scope": "Component and prepared-correspondence workflow checks; not full migration acceptance",
+  "motion_collection": {
+    "exact": true,
+    "cases": 23
+  },
+  "numeric_motion_dtypes": {
+    "exact": true,
+    "cases": 42
+  },
+  "object_storage": {
+    "exact": true,
+    "cases": 4
+  },
+  "result_file_permissions": {
+    "exact": true,
+    "cases": 5,
+    "includes": [
+      "umask",
+      "existing modes",
+      "symlink target",
+      "hardlink inode"
+    ]
+  },
+  "source_surface_with_full_precision_normal_transport": {
+    "exact": true,
+    "cases": 12
+  },
+  "piplus_binding": {
+    "exact": true,
+    "slots": 4096,
+    "fields": 7
+  },
+  "piplus_dance": {
+    "exact": true,
+    "completed_frames": 2080,
+    "failed_frame_zero_based": 2080,
+    "status": "PrimalInfeasible",
+    "success": false
+  },
+  "piplus_soccer": {
+    "exact": true,
+    "completed_frames": 5771,
+    "success": true
+  },
+  "ctest": {
+    "passed": 6,
+    "failed": 0
+  },
+  "training_core_initial_suite": {
+    "exact": true,
+    "cases": 10,
+    "optimizer_steps_per_case": 3,
+    "devices": [
+      "cpu",
+      "cuda"
+    ],
+    "production_shape_included": [
+      4096,
+      1024,
+      512
+    ]
+  },
+  "legacy_random": {
+    "exact": true,
+    "cases": 20
+  },
+  "training_augmentation": {
+    "exact": true,
+    "cases": 27
+  },
+  "full_source_alignment_modes": {
+    "exact": true,
+    "cases": 7
+  }
+}

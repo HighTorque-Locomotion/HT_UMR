@@ -1,0 +1,4 @@
+{"fail_fast": false, "mixed_crash_and_hang": false, "crash_accounting": true}
+{"fail_fast": true, "mixed_crash_and_hang": false, "crash_accounting": true}
+{"fail_fast": false, "mixed_crash_and_hang": true, "crash_accounting": true}
+{"fail_fast": true, "mixed_crash_and_hang": true, "crash_accounting": true}

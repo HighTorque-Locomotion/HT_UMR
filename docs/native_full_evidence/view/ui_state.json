@@ -1,0 +1,22 @@
+[
+  {
+    "case": 0,
+    "events": 84,
+    "all_states_exact": true
+  },
+  {
+    "case": 1,
+    "events": 84,
+    "all_states_exact": true
+  },
+  {
+    "case": 2,
+    "events": 84,
+    "all_states_exact": true
+  },
+  {
+    "case": 3,
+    "events": 84,
+    "all_states_exact": true
+  }
+]

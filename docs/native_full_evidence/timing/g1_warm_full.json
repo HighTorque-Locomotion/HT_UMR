@@ -1,0 +1,519 @@
+{
+  "protocol": "full warm persistent processes; five alternating pairs; no rendering",
+  "config": "/home/sunteng/HPXLoco_ht/native_full_20261201/timing_full_g1_2/config.json",
+  "initialization": {
+    "reference": {
+      "process_to_ready_seconds": 0.9736320809461176,
+      "full_warmup": {
+        "id": "warmup",
+        "code": 0,
+        "seconds": 107.7003398410161,
+        "stages": {
+          "solve_frames": 79.35756180313183,
+          "frame_calls": 7890,
+          "trajectory_solve_and_selection": 79.55494176701177
+        },
+        "request_wall_seconds": 107.70076719898498,
+        "memory_peak_kib": {
+          "Rss": 3415468,
+          "Pss": 3392011
+        },
+        "io_delta": {
+          "rchar": 459979186,
+          "wchar": 651776,
+          "read_bytes": 0,
+          "write_bytes": 573440
+        },
+        "parity": {
+          "exact": true,
+          "fields": 12,
+          "frames": 3945
+        }
+      },
+      "total_seconds": 108.6743992799311
+    },
+    "native": {
+      "process_to_ready_seconds": 0.13823367905570194,
+      "full_warmup": {
+        "id": "warmup",
+        "code": 0,
+        "seconds": 37.023023998,
+        "request_wall_seconds": 37.02332480601035,
+        "memory_peak_kib": {
+          "Rss": 4286240,
+          "Pss": 4147020
+        },
+        "io_delta": {
+          "rchar": 462256141,
+          "wchar": 568841,
+          "read_bytes": 0,
+          "write_bytes": 573440
+        },
+        "native_profile": {
+          "status": "ok",
+          "stages": {
+            "robot_binding": {
+              "seconds": 0.096656391,
+              "calls": 1
+            },
+            "source_motion_with_D2H": {
+              "seconds": 1.941864161,
+              "calls": 1
+            },
+            "solve_frames": {
+              "seconds": 16.062298586999944,
+              "calls": 7890
+            },
+            "trajectory_solve_and_selection": {
+              "seconds": 16.474624866,
+              "calls": 1
+            },
+            "trajectory_filter": {
+              "seconds": 0.007246978,
+              "calls": 1
+            },
+            "result_write": {
+              "seconds": 0.014687301,
+              "calls": 1
+            }
+          },
+          "note": "Nested stages overlap; do not sum them as wall time.",
+          "call_seconds": 37.022431436
+        },
+        "parity": {
+          "exact": true,
+          "fields": 12,
+          "frames": 3945
+        }
+      },
+      "total_seconds": 37.16155848506605
+    }
+  },
+  "trials": [
+    {
+      "pair": 0,
+      "order": [
+        "reference",
+        "native"
+      ],
+      "reference": {
+        "id": "pair_0",
+        "code": 0,
+        "seconds": 107.13690329605015,
+        "stages": {
+          "solve_frames": 80.13875476369867,
+          "frame_calls": 7890,
+          "trajectory_solve_and_selection": 80.32877621799707
+        },
+        "request_wall_seconds": 107.13739569002064,
+        "memory_peak_kib": {
+          "Rss": 3593152,
+          "Pss": 3450151
+        },
+        "io_delta": {
+          "rchar": 220970219,
+          "wchar": 652525,
+          "read_bytes": 0,
+          "write_bytes": 573440
+        },
+        "parity": {
+          "exact": true,
+          "fields": 12,
+          "frames": 3945
+        }
+      },
+      "native": {
+        "id": "pair_0",
+        "code": 0,
+        "seconds": 36.993607597,
+        "request_wall_seconds": 36.993917639018036,
+        "memory_peak_kib": {
+          "Rss": 4104232,
+          "Pss": 3964788
+        },
+        "io_delta": {
+          "rchar": 442338046,
+          "wchar": 568715,
+          "read_bytes": 0,
+          "write_bytes": 573440
+        },
+        "native_profile": {
+          "status": "ok",
+          "stages": {
+            "robot_binding": {
+              "seconds": 0.089016715,
+              "calls": 1
+            },
+            "source_motion_with_D2H": {
+              "seconds": 1.702502584,
+              "calls": 1
+            },
+            "solve_frames": {
+              "seconds": 16.59524213699998,
+              "calls": 7890
+            },
+            "trajectory_solve_and_selection": {
+              "seconds": 17.338685645,
+              "calls": 1
+            },
+            "trajectory_filter": {
+              "seconds": 0.005664882,
+              "calls": 1
+            },
+            "result_write": {
+              "seconds": 0.014597397,
+              "calls": 1
+            }
+          },
+          "note": "Nested stages overlap; do not sum them as wall time.",
+          "call_seconds": 36.993073136
+        },
+        "parity": {
+          "exact": true,
+          "fields": 12,
+          "frames": 3945
+        }
+      }
+    },
+    {
+      "pair": 1,
+      "order": [
+        "native",
+        "reference"
+      ],
+      "native": {
+        "id": "pair_1",
+        "code": 0,
+        "seconds": 36.216470129,
+        "request_wall_seconds": 36.21689178899396,
+        "memory_peak_kib": {
+          "Rss": 4135844,
+          "Pss": 3996400
+        },
+        "io_delta": {
+          "rchar": 442338046,
+          "wchar": 568714,
+          "read_bytes": 0,
+          "write_bytes": 573440
+        },
+        "native_profile": {
+          "status": "ok",
+          "stages": {
+            "robot_binding": {
+              "seconds": 0.087896311,
+              "calls": 1
+            },
+            "source_motion_with_D2H": {
+              "seconds": 1.692783989,
+              "calls": 1
+            },
+            "solve_frames": {
+              "seconds": 16.12818806099999,
+              "calls": 7890
+            },
+            "trajectory_solve_and_selection": {
+              "seconds": 16.56064543,
+              "calls": 1
+            },
+            "trajectory_filter": {
+              "seconds": 0.005341602,
+              "calls": 1
+            },
+            "result_write": {
+              "seconds": 0.014545045,
+              "calls": 1
+            }
+          },
+          "note": "Nested stages overlap; do not sum them as wall time.",
+          "call_seconds": 36.215830768
+        },
+        "parity": {
+          "exact": true,
+          "fields": 12,
+          "frames": 3945
+        }
+      },
+      "reference": {
+        "id": "pair_1",
+        "code": 0,
+        "seconds": 105.83081719395705,
+        "stages": {
+          "solve_frames": 78.85075552435592,
+          "frame_calls": 7890,
+          "trajectory_solve_and_selection": 79.04021395399468
+        },
+        "request_wall_seconds": 105.83123555901693,
+        "memory_peak_kib": {
+          "Rss": 3646616,
+          "Pss": 3503612
+        },
+        "io_delta": {
+          "rchar": 220970219,
+          "wchar": 649898,
+          "read_bytes": 0,
+          "write_bytes": 573440
+        },
+        "parity": {
+          "exact": true,
+          "fields": 12,
+          "frames": 3945
+        }
+      }
+    },
+    {
+      "pair": 2,
+      "order": [
+        "reference",
+        "native"
+      ],
+      "reference": {
+        "id": "pair_2",
+        "code": 0,
+        "seconds": 106.17185584903928,
+        "stages": {
+          "solve_frames": 79.1979884938919,
+          "frame_calls": 7890,
+          "trajectory_solve_and_selection": 79.38819422700908
+        },
+        "request_wall_seconds": 106.17230562801706,
+        "memory_peak_kib": {
+          "Rss": 3686640,
+          "Pss": 3543636
+        },
+        "io_delta": {
+          "rchar": 220970219,
+          "wchar": 650978,
+          "read_bytes": 0,
+          "write_bytes": 573440
+        },
+        "parity": {
+          "exact": true,
+          "fields": 12,
+          "frames": 3945
+        }
+      },
+      "native": {
+        "id": "pair_2",
+        "code": 0,
+        "seconds": 37.191319405,
+        "request_wall_seconds": 37.19160842499696,
+        "memory_peak_kib": {
+          "Rss": 4440124,
+          "Pss": 4300677
+        },
+        "io_delta": {
+          "rchar": 442338046,
+          "wchar": 568715,
+          "read_bytes": 0,
+          "write_bytes": 573440
+        },
+        "native_profile": {
+          "status": "ok",
+          "stages": {
+            "robot_binding": {
+              "seconds": 0.088277443,
+              "calls": 1
+            },
+            "source_motion_with_D2H": {
+              "seconds": 1.679885755,
+              "calls": 1
+            },
+            "solve_frames": {
+              "seconds": 16.776511666000054,
+              "calls": 7890
+            },
+            "trajectory_solve_and_selection": {
+              "seconds": 17.543818555,
+              "calls": 1
+            },
+            "trajectory_filter": {
+              "seconds": 0.00565565,
+              "calls": 1
+            },
+            "result_write": {
+              "seconds": 0.014833132,
+              "calls": 1
+            }
+          },
+          "note": "Nested stages overlap; do not sum them as wall time.",
+          "call_seconds": 37.190734493
+        },
+        "parity": {
+          "exact": true,
+          "fields": 12,
+          "frames": 3945
+        }
+      }
+    },
+    {
+      "pair": 3,
+      "order": [
+        "native",
+        "reference"
+      ],
+      "native": {
+        "id": "pair_3",
+        "code": 0,
+        "seconds": 36.32475043,
+        "request_wall_seconds": 36.32516041700728,
+        "memory_peak_kib": {
+          "Rss": 4393620,
+          "Pss": 4254173
+        },
+        "io_delta": {
+          "rchar": 442338046,
+          "wchar": 568714,
+          "read_bytes": 0,
+          "write_bytes": 573440
+        },
+        "native_profile": {
+          "status": "ok",
+          "stages": {
+            "robot_binding": {
+              "seconds": 0.088182657,
+              "calls": 1
+            },
+            "source_motion_with_D2H": {
+              "seconds": 1.671335584,
+              "calls": 1
+            },
+            "solve_frames": {
+              "seconds": 16.33103221199999,
+              "calls": 7890
+            },
+            "trajectory_solve_and_selection": {
+              "seconds": 16.801497316,
+              "calls": 1
+            },
+            "trajectory_filter": {
+              "seconds": 0.005410201,
+              "calls": 1
+            },
+            "result_write": {
+              "seconds": 0.014491961,
+              "calls": 1
+            }
+          },
+          "note": "Nested stages overlap; do not sum them as wall time.",
+          "call_seconds": 36.324076771
+        },
+        "parity": {
+          "exact": true,
+          "fields": 12,
+          "frames": 3945
+        }
+      },
+      "reference": {
+        "id": "pair_3",
+        "code": 0,
+        "seconds": 106.22417847299948,
+        "stages": {
+          "solve_frames": 79.28340056783054,
+          "frame_calls": 7890,
+          "trajectory_solve_and_selection": 79.47422531497432
+        },
+        "request_wall_seconds": 106.2247288650251,
+        "memory_peak_kib": {
+          "Rss": 3688804,
+          "Pss": 3545800
+        },
+        "io_delta": {
+          "rchar": 220970219,
+          "wchar": 651068,
+          "read_bytes": 0,
+          "write_bytes": 573440
+        },
+        "parity": {
+          "exact": true,
+          "fields": 12,
+          "frames": 3945
+        }
+      }
+    },
+    {
+      "pair": 4,
+      "order": [
+        "reference",
+        "native"
+      ],
+      "reference": {
+        "id": "pair_4",
+        "code": 0,
+        "seconds": 106.22702675795881,
+        "stages": {
+          "solve_frames": 79.2055170625099,
+          "frame_calls": 7890,
+          "trajectory_solve_and_selection": 79.39516990102129
+        },
+        "request_wall_seconds": 106.22763241297798,
+        "memory_peak_kib": {
+          "Rss": 3690840,
+          "Pss": 3547836
+        },
+        "io_delta": {
+          "rchar": 220970219,
+          "wchar": 650866,
+          "read_bytes": 0,
+          "write_bytes": 573440
+        },
+        "parity": {
+          "exact": true,
+          "fields": 12,
+          "frames": 3945
+        }
+      },
+      "native": {
+        "id": "pair_4",
+        "code": 0,
+        "seconds": 36.895380249,
+        "request_wall_seconds": 36.89566072495654,
+        "memory_peak_kib": {
+          "Rss": 4146236,
+          "Pss": 4006789
+        },
+        "io_delta": {
+          "rchar": 442338046,
+          "wchar": 568716,
+          "read_bytes": 0,
+          "write_bytes": 573440
+        },
+        "native_profile": {
+          "status": "ok",
+          "stages": {
+            "robot_binding": {
+              "seconds": 0.088621721,
+              "calls": 1
+            },
+            "source_motion_with_D2H": {
+              "seconds": 1.658886998,
+              "calls": 1
+            },
+            "solve_frames": {
+              "seconds": 16.678329358999978,
+              "calls": 7890
+            },
+            "trajectory_solve_and_selection": {
+              "seconds": 17.457920204,
+              "calls": 1
+            },
+            "trajectory_filter": {
+              "seconds": 0.005705654,
+              "calls": 1
+            },
+            "result_write": {
+              "seconds": 0.014570631,
+              "calls": 1
+            }
+          },
+          "note": "Nested stages overlap; do not sum them as wall time.",
+          "call_seconds": 36.894770445
+        },
+        "parity": {
+          "exact": true,
+          "fields": 12,
+          "frames": 3945
+        }
+      }
+    }
+  ]
+}

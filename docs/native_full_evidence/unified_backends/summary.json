@@ -1,0 +1,103 @@
+{
+  "protocol": {
+    "frames": 3945,
+    "worker_count": 1,
+    "threads": 1,
+    "rounds": 5,
+    "warmup": "one full trajectory per persistent process",
+    "pure_boundary": "forward solve through direction selection, LQR and finite check; excludes prep/read/save/render",
+    "source": "full source preprocessing per request before pure timer; no source cache; stream_chunk_frames=0",
+    "initialization": "process startup plus first request through end of full warmup; includes source preprocessing and preparation, excludes save; offline compilation excluded",
+    "order": "rotating backend order; only one active request at a time"
+  },
+  "backends": {
+    "python": {
+      "samples_seconds": [
+        80.05392727500293,
+        78.69880245497916,
+        78.92576753196772,
+        78.9511572070187,
+        78.93481714196969
+      ],
+      "median_seconds": 78.93481714196969,
+      "min_seconds": 78.69880245497916,
+      "max_seconds": 80.05392727500293,
+      "mean_frame_ms_from_median": 20.008825638015132,
+      "initialization_seconds_single_observation": 107.8690641860012,
+      "startup_seconds": 0.9618145410204306,
+      "warmup_pure_seconds": 79.19710195797961,
+      "differences_from_python": {},
+      "all_repeats_exact_to_own_warmup": true,
+      "speedup_vs_python": 1.0
+    },
+    "cpp": {
+      "samples_seconds": [
+        25.992234561941586,
+        25.694805058068596,
+        25.614134524948895,
+        25.67405696993228,
+        25.721547923982143
+      ],
+      "median_seconds": 25.694805058068596,
+      "min_seconds": 25.614134524948895,
+      "max_seconds": 25.992234561941586,
+      "mean_frame_ms_from_median": 6.513258569852622,
+      "initialization_seconds_single_observation": 47.44045278499834,
+      "startup_seconds": 0.9974294219864532,
+      "warmup_pure_seconds": 25.588623980991542,
+      "differences_from_python": {
+        "qpos": {
+          "different_elements": 3,
+          "max_abs": 4.656612873077393e-10
+        }
+      },
+      "all_repeats_exact_to_own_warmup": true,
+      "speedup_vs_python": 3.0720146334475826
+    },
+    "cpp_core": {
+      "samples_seconds": [
+        25.70596197003033,
+        25.320054211071692,
+        25.47605990001466,
+        25.247041251976043,
+        25.493745849933475
+      ],
+      "median_seconds": 25.47605990001466,
+      "min_seconds": 25.247041251976043,
+      "max_seconds": 25.70596197003033,
+      "mean_frame_ms_from_median": 6.457809860586733,
+      "initialization_seconds_single_observation": 47.18147421104368,
+      "startup_seconds": 0.9998159940587357,
+      "warmup_pure_seconds": 25.170916015049443,
+      "differences_from_python": {
+        "qpos": {
+          "different_elements": 3,
+          "max_abs": 4.656612873077393e-10
+        }
+      },
+      "all_repeats_exact_to_own_warmup": true,
+      "speedup_vs_python": 3.098391880524832
+    },
+    "full_native": {
+      "samples_seconds": [
+        17.3077632,
+        16.569673645,
+        17.397038668,
+        16.697993609,
+        17.444917985
+      ],
+      "median_seconds": 17.3077632,
+      "min_seconds": 16.569673645,
+      "max_seconds": 17.444917985,
+      "mean_frame_ms_from_median": 4.387265703422053,
+      "initialization_seconds_single_observation": 33.60637079703156,
+      "startup_seconds": 0.13961066701449454,
+      "warmup_pure_seconds": 16.380024771,
+      "differences_from_python": {},
+      "all_repeats_exact_to_own_warmup": true,
+      "speedup_vs_python": 4.56065964329635
+    }
+  },
+  "full_native_speedup_vs_cpp_core": 1.4719440984733754,
+  "scope": "Five complete single-thread full-motion trials per backend; initialization observed once; no rendering; full source preparation excluded from pure solve/selection/filter timer."
+}

@@ -1,0 +1,182 @@
+{
+  "fields": {
+    "source_slots": {
+      "shape": [
+        3945,
+        4096,
+        3
+      ],
+      "dtype": "float32",
+      "exact": true,
+      "max_abs": 0.0
+    },
+    "source_slot_normals": {
+      "shape": [
+        3945,
+        4096,
+        3
+      ],
+      "dtype": "float32",
+      "exact": true,
+      "max_abs": 0.0
+    },
+    "joints_scaled": {
+      "shape": [
+        3945,
+        127,
+        3
+      ],
+      "dtype": "float32",
+      "exact": true,
+      "max_abs": 0.0
+    },
+    "source_face_rotations": {
+      "shape": [
+        3945,
+        456,
+        3,
+        3
+      ],
+      "dtype": "float32",
+      "exact": true,
+      "max_abs": 0.0
+    },
+    "version": {
+      "shape": [
+        1
+      ],
+      "dtype": "int32",
+      "exact": true,
+      "max_abs": 0.0
+    },
+    "source_data": {
+      "shape": [],
+      "dtype": "<U66",
+      "exact": true,
+      "max_abs": null
+    },
+    "source_sequence_key": {
+      "shape": [],
+      "dtype": "<U6",
+      "exact": true,
+      "max_abs": null
+    },
+    "template_name": {
+      "shape": [],
+      "dtype": "<U30",
+      "exact": true,
+      "max_abs": null
+    },
+    "slots_path": {
+      "shape": [],
+      "dtype": "<U123",
+      "exact": true,
+      "max_abs": null
+    },
+    "frame_ids": {
+      "shape": [
+        3945
+      ],
+      "dtype": "int32",
+      "exact": true,
+      "max_abs": 0.0
+    },
+    "smpl_scale": {
+      "shape": [
+        1
+      ],
+      "dtype": "float32",
+      "exact": true,
+      "max_abs": 0.0
+    },
+    "ground_z": {
+      "shape": [
+        1
+      ],
+      "dtype": "float32",
+      "exact": true,
+      "max_abs": 0.0
+    },
+    "source_slot_part_ids": {
+      "shape": [
+        4096
+      ],
+      "dtype": "int32",
+      "exact": true,
+      "max_abs": 0.0
+    },
+    "selected_slot_ids": {
+      "shape": [
+        456
+      ],
+      "dtype": "int32",
+      "exact": true,
+      "max_abs": 0.0
+    },
+    "ground": {
+      "shape": [
+        3945,
+        4096
+      ],
+      "dtype": "float32",
+      "exact": true,
+      "max_abs": 0.0
+    },
+    "raw_ground": {
+      "shape": [
+        3945,
+        4096
+      ],
+      "dtype": "float32",
+      "exact": true,
+      "max_abs": 0.0
+    },
+    "ground_weights": {
+      "shape": [
+        3945,
+        4096
+      ],
+      "dtype": "float32",
+      "exact": true,
+      "max_abs": 0.0
+    },
+    "self_contact_pair_ids": {
+      "shape": [
+        3945,
+        401,
+        2
+      ],
+      "dtype": "int32",
+      "exact": true,
+      "max_abs": 0.0
+    },
+    "self_contact_distances": {
+      "shape": [
+        3945,
+        401
+      ],
+      "dtype": "float32",
+      "exact": true,
+      "max_abs": 0.0
+    },
+    "self_contact_weights": {
+      "shape": [
+        3945,
+        401
+      ],
+      "dtype": "float32",
+      "exact": true,
+      "max_abs": 0.0
+    },
+    "self_contact_counts": {
+      "shape": [
+        3945
+      ],
+      "dtype": "int32",
+      "exact": true,
+      "max_abs": 0.0
+    }
+  },
+  "scope": "Full3945 raw source pipeline and21cache fields, invariant groups reused locally",
+  "exact": true
+}

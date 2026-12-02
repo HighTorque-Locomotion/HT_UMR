@@ -1,0 +1,7 @@
+{
+  "cases": 3964,
+  "exact": true,
+  "differences": [],
+  "corpus_sha256": "325727b5379aea1c8f78107e4cfa93b90f99225683527d64096fa82c8508efd2",
+  "scope": "independent QP replay; not native trajectory state-machine acceptance"
+}

@@ -1,0 +1,102 @@
+[
+  {
+    "layout": "csr",
+    "case": "missing_shape",
+    "controlled_error": true
+  },
+  {
+    "layout": "csr",
+    "case": "missing_data",
+    "controlled_error": true
+  },
+  {
+    "layout": "csr",
+    "case": "missing_indices",
+    "controlled_error": true
+  },
+  {
+    "layout": "csr",
+    "case": "missing_indptr",
+    "controlled_error": true
+  },
+  {
+    "layout": "csr",
+    "case": "short_indptr",
+    "controlled_error": true
+  },
+  {
+    "layout": "csr",
+    "case": "negative_pointer",
+    "controlled_error": true
+  },
+  {
+    "layout": "csr",
+    "case": "reversed_pointer",
+    "controlled_error": true
+  },
+  {
+    "layout": "csr",
+    "case": "long_pointer",
+    "controlled_error": true
+  },
+  {
+    "layout": "csr",
+    "case": "negative_index",
+    "controlled_error": true
+  },
+  {
+    "layout": "csr",
+    "case": "large_index",
+    "controlled_error": true
+  },
+  {
+    "layout": "csc",
+    "case": "missing_shape",
+    "controlled_error": true
+  },
+  {
+    "layout": "csc",
+    "case": "missing_data",
+    "controlled_error": true
+  },
+  {
+    "layout": "csc",
+    "case": "missing_indices",
+    "controlled_error": true
+  },
+  {
+    "layout": "csc",
+    "case": "missing_indptr",
+    "controlled_error": true
+  },
+  {
+    "layout": "csc",
+    "case": "short_indptr",
+    "controlled_error": true
+  },
+  {
+    "layout": "csc",
+    "case": "negative_pointer",
+    "controlled_error": true
+  },
+  {
+    "layout": "csc",
+    "case": "reversed_pointer",
+    "controlled_error": true
+  },
+  {
+    "layout": "csc",
+    "case": "long_pointer",
+    "controlled_error": true
+  },
+  {
+    "layout": "csc",
+    "case": "negative_index",
+    "controlled_error": true
+  },
+  {
+    "layout": "csc",
+    "case": "large_index",
+    "controlled_error": true
+  }
+]

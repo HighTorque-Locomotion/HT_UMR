@@ -1,0 +1,2 @@
+# Only required for the optional cpp_core backend, not for cpp.
+clarabel==0.11.1

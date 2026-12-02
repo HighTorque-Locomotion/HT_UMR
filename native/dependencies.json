@@ -1,0 +1,129 @@
+{
+  "status": "pinned_host_native_bundle_verified_full_feature_acceptance_open",
+  "host": "sunteng@192.168.150.63",
+  "compiler": "GCC 11.4.0",
+  "cxx_standard": 20,
+  "flags": [
+    "-ffp-contract=off",
+    "-fno-fast-math"
+  ],
+  "components": {
+    "mujoco": {
+      "version": "3.3.7",
+      "probe": "passed native FK and hidden-venv execution",
+      "full_equivalence": "pending"
+    },
+    "aten": {
+      "baseline_torch_version": "2.15.0+cu132",
+      "cxx11_abi": 1,
+      "probe": "passed CPU/CUDA matrix and hidden-venv execution",
+      "link_requirement": "retain libtorch_cuda registration with --no-as-needed",
+      "full_model_training_equivalence": "SMPL/SMPL-H/SMPL-X CPU/CUDA 24 forward cases and 500-epoch correspondence training exact; Character cold78-frame/4096-point/500-epoch workflow exact; full GPU SOMA repeatability remains open"
+    },
+    "clarabel": {
+      "version": "0.11.1",
+      "native_abi_and_wheel_feature_equivalence": "pending",
+      "native_features": [
+        "serde",
+        "faer-sparse"
+      ],
+      "json_transport": "serde_json float_roundtrip enabled; offline replay transport only",
+      "native_replay": "3964 QPs bit-exact for x/s/z/objectives/residuals, status and iterations",
+      "production_c_abi": "implemented; 3964 replay cases exact; full feature envelope pending",
+      "wheel_features_not_reproduced": [
+        "python",
+        "sdp",
+        "pardiso",
+        "buildinfo"
+      ],
+      "caveat": "Only tested QP/SOC paths accepted; not blanket wheel feature equivalence"
+    },
+    "blas": {
+      "numpy_reference": "NumPy 1.26.4 OpenBLAS ILP64 0.3.23.dev",
+      "scipy_reference": "SciPy 1.17.1 scipy-openblas LP64 0.3.30",
+      "status": "native dispatch passed 46 matrix cases; pinned native libraries packaged and exercised in isolated full G1/PiPlus"
+    },
+    "sparse_solver": {
+      "source": "SciPy 1.17.1 bundled SuperLU 6.0.1 with SciPy patches",
+      "status": "native dgssv with native allocation hooks; 15 direct solve and 25 LQR cases exact; complete G1 final qpos exact",
+      "unimplemented": "generic singular warning/error envelope and sparse formats beyond CSC"
+    },
+    "soma_warp": {
+      "status": "Native cold build/load and CPU MHR isolated fixtures passed; see warp_soma; default GPU equivalence remains gated"
+    },
+    "config": {
+      "implementation": "native ordered Value; decimal arbitrary integers; libyaml 0.2.2; Boost multiprecision headers",
+      "status": "20 synthetic config cases and 21 repository JSON configs pass; full YAML/schema/CLI coverage pending"
+    },
+    "embree": {
+      "version": "4.4.0",
+      "baseline_binding": "embreex 4.4.0.post1 / trimesh 5.2.2",
+      "native_library_sha256": "aa4eb9d81e30237d032418832efd9caee19bead50f49939fb08347a053898c7a",
+      "release_header_archive_sha256": "cb3d4402537fc9165c76c3316b8953dcfea523cd1eaf588e2de7639864ee3c57",
+      "link": "native libembree4 only; no Python extension",
+      "status": "20 surface fixtures, G1/PiPlus full4096 dataset fields and dynamic training exact; early transient mismatch documented in plan"
+    },
+    "spatialindex": {
+      "version": "2.1.0",
+      "baseline_binding": "Rtree 1.4.1 / trimesh 5.2.2",
+      "link": "libspatialindex native C API; no Python extension",
+      "sha256": "e4eec0695dee7d3864e5d6e6ec3b3ba80a5adf8e65e7586bf0d8ed4584b91449",
+      "validation": "10 clipping/proximity cases and real PiPlus 4096-slot preparation exact; standalone ELF-only preparation passed",
+      "remaining": "large-memory chunk/fallback envelope pending"
+    },
+    "soma_fixed_body": {
+      "asset_version": "NVlabs/SOMA-X v0.1.0 da985d065b49393b0ba486e493895ea94d53c235",
+      "asset_fingerprint": "docs/native_full_evidence/soma_shared_checkpoint.json",
+      "numeric_contract": "NumPy 1.26.4 ILP64 inverse/matmul; SciPy 1.17.1 rotations; separate sin/cos calls, no compiler sincos fusion",
+      "status": "fixed body/wrap and MHR CPU mid/low/xlo fixtures exact; default GPU MHR baseline self-variation remains unaccepted"
+    },
+    "warp_soma": {
+      "warp_version": "1.19.0",
+      "soma_version": "0.3.6",
+      "runtime": "native warp.so and warp-clang.so with native headers and checked-in generated C++/CUDA sources",
+      "native_only_cold_start": "CPU MHR isolated fixture exact; GPU full body acceptance unresolved",
+      "generated_source_manifest": "reference/soma_warp/provenance.json",
+      "regeneration": "offline developer-only scripts/benchmarks/native_workflow/generate_soma_warp.py"
+    },
+    "coacd": {
+      "version": "1.0.5",
+      "reference_wrapper": "obj2mjcf 0.0.25",
+      "runtime": "native CoACD_run C ABI; no Python wrapper",
+      "selector": "UMR_COACD_LIBRARY or executable-relative ../lib/lib_coacd.so",
+      "validation": "raw decomposition, collision assets, isolated HSI entrypoint fixtures exact",
+      "full_equivalence": "wider input and deployment envelope pending"
+    },
+    "joblib_compression": {
+      "runtime": "zlib, libbz2, liblzma, liblz4 native libraries",
+      "validation": "28 protocol/compression fixtures exact; LZ4 frame generated with native library",
+      "full_equivalence": "legacy and malformed envelope pending"
+    },
+    "openusd": {
+      "version": "26.11",
+      "source_tag": "v26.11.0",
+      "source_commit": "5b3c21a1f20a77383fd6e7814ce6bde4e6c1895d",
+      "runtime": "C++ monolithic libusd_ms, PXR_ENABLE_PYTHON_SUPPORT=OFF; no Python symbols",
+      "tbb": "oneTBB 2021.12 headers, reference native libtbb-091225fa.so.12.12",
+      "build": "native/deps/build_openusd.sh; CMake 3.31.6",
+      "validation": "six USD fixtures plus failure case, four asset fixtures, 37 and 3945-frame GRAIL final 18 fields exact; ELF-only cold run; native asset CLI 1/2/4 workers",
+      "remaining": "wider USD input envelope pending; native-only runtime plugins packaged"
+    },
+    "legacy_clarabel_core": {
+      "version": "0.11.1",
+      "implementation": "Original locked historical crate linked through native C ABI; no Python adapter in runtime",
+      "build": "cargo build --release --locked; rustc 1.100.1 on pinned target",
+      "source_sha256": {
+        "Cargo.toml": "0950e37e5b862a4b6d5458caa61ae74cb7c7ba6af11a625f49909aa8ef064474",
+        "Cargo.lock": "78eac7daadd3602ad34406ff14e8bb51d33bebc401e0304a53768faead7373e3",
+        "src/lib.rs": "8ade1da29cd862b8424941d8fce145848d33789ddcaddfae8a0a7d6fc91ee442"
+      },
+      "eligibility": "Historical full QP dimension <=35 including slack and original supported cone types; remaining cases use native general solver",
+      "acceptance": "24 QP boundary cases per backend; G1 3945/PiPlus 5771 exact against each historical backend; native is separately exact against unaccelerated original",
+      "evidence": "docs/native_full_evidence/2026-12-02-legacy-backends/"
+    }
+  },
+  "fingerprints": "../docs/native_full_evidence/sha256.txt",
+  "final_native_only_rootfs": "Relocated bundle: cold build/train/retarget six artifacts, G1 3945 frames 12 fields, PiPlus 5771 frames 12 fields, raw LAFAN conversion five fields, browser capture eight cases. Not complete release acceptance.",
+  "native_config_storage_rootfs": "passed ELF-dependency-only filesystem without Python executable/libpython; full workflow still pending",
+  "native_stage_rootfs": "G1 source/retarget, dataset, GPU training, cold pipeline, GPU feeder plus four CPU workers, PiPlus, raw LAFAN and viewer checks pass without Python. Other-source package checks and remaining feature migration stay open."
+}

@@ -1,0 +1,37 @@
+{
+  "target": "4060 native build after FULL READY",
+  "checks": {
+    "python_strings": {
+      "cases": 168,
+      "exact": true,
+      "includes_all_float16_scalar_bit_patterns": 65536
+    },
+    "motion_metadata": {
+      "cases": 52,
+      "exact": true,
+      "body_model_loaded": false
+    },
+    "pipeline_reuse_names": {
+      "cases": 11,
+      "exact": true
+    },
+    "help": {
+      "cases": 32,
+      "entrypoints": 16,
+      "exit_and_option_coverage": true,
+      "identical_help_text": false
+    },
+    "adapt_viewer": {
+      "cases": 6,
+      "artifacts_per_case": 17,
+      "exact": true
+    }
+  },
+  "limits": [
+    "Not a whole-workflow acceptance",
+    "No performance measurements",
+    "No new full model or trajectory validation"
+  ],
+  "test_fix": "Ignore argparse prose tokens truncated at a trailing hyphen when checking option coverage",
+  "remote_evidence": "/home/sunteng/HPXLoco_ht/native_full_20261201/continuation_checks_metadata_1"
+}

@@ -1,0 +1,23 @@
+Warp UserWarning: Kernel cache artifacts from a previous Warp version were found in '/tmp/warp-cache'. These will be ignored. You can safely delete them.
+/home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/soma/geometry/skeleton_transfer.py:248: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/Context.cpp:916.)
+  self.sparse_rbf_matrix = torch.sparse_csr_tensor(
+/home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/soma/geometry/skeleton_transfer.py:248: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:49.)
+  self.sparse_rbf_matrix = torch.sparse_csr_tensor(
+/home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/torch/jit/_serialization.py:176: FutureWarning: `torch.jit.load` is deprecated. Please switch to `torch.export`.
+  warnings.warn(
+/home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/trimesh/visual/texture.py:295: RuntimeWarning: All-NaN slice encountered
+  result.append(np.nanmedian(masks_nan, axis=0).astype(np.int64))
+/home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/trimesh/visual/texture.py:295: RuntimeWarning: invalid value encountered in cast
+  result.append(np.nanmedian(masks_nan, axis=0).astype(np.int64))
+[W1202 03:02:32.433588207 SparseCsrTensorImpl.cpp:49] Warning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (function operator())
+[SOMA] BoneSeed SOMA layer device=cpu lod=xlo
+Warp 1.19.0 initialized:
+   CUDA Toolkit 13.4, Driver 13.0
+   Devices:
+     "cpu"      : "x86_64"
+     "cuda:0"   : "NVIDIA GeForce RTX 4060" (8 GiB, sm_89, mempool supported)
+   Kernel cache:
+     /tmp/warp-cache/1.19.0
+[SOMA] BoneSeed SOMA layer device=cpu lod=xlo
+Module soma.geometry.align_vectors_warp 652dec6 load on device 'cpu' took 0.77 ms  (cached)
+{"exact": true, "device": "cpu", "lod": "xlo", "frames": 37, "batch_size": 7, "zero_fingers": false, "fields": 6}

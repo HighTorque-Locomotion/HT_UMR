@@ -1,0 +1,1 @@
+{"exact": true, "cases": 40, "compact": [false, true], "tail_caps": [-2, 0, 1, 3, 80], "exit_codes": [0, 7], "reference_worker_modes": ["subprocess", "persistent"]}

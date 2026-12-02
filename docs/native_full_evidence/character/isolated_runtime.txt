@@ -1,0 +1,8 @@
+[CharacterPipeline] saved correspondence dataset: "/home/sunteng/HPXLoco_ht/native_full_20261201/character_pipeline_full1/output/dataset.npz"
+[TrainResidual] epoch=00001 loss=0.003530 chamfer=0.001875 repulsion=0.001655 residual=0.000000 edge=0.000000 lr=0.00099999
+[TrainResidual] epoch=00100 loss=0.001672 chamfer=0.000114 repulsion=0.001489 residual=0.000000 edge=0.000069 lr=0.00090546
+[TrainResidual] epoch=00200 loss=0.001662 chamfer=0.000113 repulsion=0.001482 residual=0.000000 edge=0.000067 lr=0.00065796
+[TrainResidual] epoch=00300 loss=0.001659 chamfer=0.000111 repulsion=0.001481 residual=0.000000 edge=0.000067 lr=0.00035204
+[TrainResidual] epoch=00400 loss=0.001657 chamfer=0.000112 repulsion=0.001477 residual=0.000000 edge=0.000068 lr=0.00010454
+[TrainResidual] epoch=00500 loss=0.001657 chamfer=0.000112 repulsion=0.001476 residual=0.000000 edge=0.000069 lr=0.00001000
+__UMR_STAGE_PROFILE__{"status":"ok","stages":{"solve_frames":{"seconds":0.6675801869999999,"calls":78},"trajectory_solve_and_selection":{"seconds":0.680540341,"calls":1},"result_write":{"seconds":0.001193945,"calls":1}},"note":"Nested stages overlap; do not sum them as wall time.","call_seconds":0.918487172}

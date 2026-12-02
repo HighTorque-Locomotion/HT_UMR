@@ -1,0 +1,19 @@
+{
+  "reference": "/home/sunteng/HPXLoco_ht/native_full_20261201/lafan_oracle_fk.npz.poses.npz",
+  "native": "/home/sunteng/HPXLoco_ht/native_full_20261201/lafan_native_fk.npz.poses.npz",
+  "exact": true,
+  "fields": {
+    "poses64": {
+      "exact": true,
+      "shape": [
+        3945,
+        22,
+        3
+      ],
+      "dtype": "float64",
+      "reference_sha256": "14b907daa217fbe969885ecce425c994adf5f1eac1997abd8344b19cd27c0d70",
+      "native_sha256": "14b907daa217fbe969885ecce425c994adf5f1eac1997abd8344b19cd27c0d70",
+      "max_abs": 0.0
+    }
+  }
+}

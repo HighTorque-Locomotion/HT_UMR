@@ -1,0 +1,29 @@
+{
+  "frames": 3945,
+  "batch_size": 300,
+  "device": "cuda",
+  "fields": {
+    "vertices": {
+      "shape": [
+        3945,
+        10475,
+        3
+      ],
+      "dtype": "float32",
+      "exact": true,
+      "reference_sha256": "6b10b97eddd5f41c1fffb535303b30bf3df570ce66ecc430283bf78ac88dcc2f",
+      "native_sha256": "6b10b97eddd5f41c1fffb535303b30bf3df570ce66ecc430283bf78ac88dcc2f"
+    },
+    "joints": {
+      "shape": [
+        3945,
+        127,
+        3
+      ],
+      "dtype": "float32",
+      "exact": true,
+      "reference_sha256": "9a47e1832f5a76beae8de8293c485b62891194ccb0e23d3b897f7b0dc75ac2f4",
+      "native_sha256": "9a47e1832f5a76beae8de8293c485b62891194ccb0e23d3b897f7b0dc75ac2f4"
+    }
+  }
+}

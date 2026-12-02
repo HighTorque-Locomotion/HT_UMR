@@ -1,0 +1,11 @@
+{
+  "mismatches": [],
+  "build_binary_sha256": "d8f6175a1470e47870536894dcce513cdd0be5a6e140c36627f191a3e5e15e4f",
+  "installed_binary_sha256": "6cffc71ef3e573c375be7941e6505a79d8584e4d4de37d0c16a2d622295c7906",
+  "bundle_manifest_sha256": "0d1d0ac19f5397ec0175317f658a9fa278b1a1ce077c0c05dbca138662658e0c",
+  "trace_sha256": "1aa248a3c8d6e0752ce7abeb4a710fa635b870793be204996cc31fac83ed8c6a",
+  "commit": "d23d94921e880248adff67adf72b8a4417bce2a5",
+  "isolated_cold": true,
+  "python_access_detected": false,
+  "scope": "256 points, 3 CUDA epochs, 12 G1 frames; six artifacts exact. Fresh output mounted at bundle8 oracle paths; no timing claim."
+}

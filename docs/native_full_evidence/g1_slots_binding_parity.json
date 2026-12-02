@@ -1,0 +1,6 @@
+{
+  "geom": "bit_exact",
+  "pos": "bit_exact",
+  "normal": "bit_exact",
+  "reference_normals": "bit_exact"
+}

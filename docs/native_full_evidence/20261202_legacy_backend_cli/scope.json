@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-02",
+  "fix": "Validate every legacy wrapper backend choice immediately when assigned, before any subsequent override or help action.",
+  "oracle": "Original scripts/retarget_accelerated.py against native retarget-accelerated",
+  "cases": 22,
+  "red_mismatches": 6,
+  "green_mismatches": 0,
+  "coverage": ["valid choices", "repeated selectors", "invalid choice followed by help", "invalid choice overwritten by valid choice", "help before invalid choice", "abbreviations", "equals syntax", "missing and empty values", "separator forwarding"],
+  "comparison": "Success versus rejection. Native diagnostic formatting and nonzero exit codes differ from argparse; no byte-identical CLI claim.",
+  "help_audit": {
+    "method": "AST inspection of direct add_argument string declarations in the 16 scripts mapped by check_help.py, plus trailing-hyphen search across scripts.",
+    "declared_options_ending_hyphen": 0,
+    "declared_options_outside_current_regex": 0,
+    "conclusion": "No current directly declared option is hidden by the trailing-hyphen filter. Whole-output regex and the wrapper exemption remain weaker than a parser-schema coverage assertion; the wrapper behavior is now covered independently."
+  },
+  "remote_red": "/home/sunteng/HPXLoco_ht/native_full_20261201/legacy_backend_cli_red",
+  "remote_green": "/home/sunteng/HPXLoco_ht/native_full_20261201/legacy_backend_cli_green",
+  "build": "Coordinated and performed by the root agent; this agent ran no build."
+}

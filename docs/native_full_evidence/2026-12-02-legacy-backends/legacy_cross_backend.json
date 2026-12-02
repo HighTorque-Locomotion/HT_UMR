@@ -1,0 +1,65 @@
+{
+  "scope": "Original backend outputs compared to original unaccelerated native. This is not the migration acceptance comparison.",
+  "robots": {
+    "g1": {
+      "cpp": {
+        "all_fields_equal": false,
+        "differing_fields": {
+          "qpos": {
+            "shape": [
+              3945,
+              36
+            ],
+            "dtype": "float32",
+            "unequal_values": 3,
+            "max_abs": 4.656612873077393e-10
+          }
+        }
+      },
+      "cpp_core": {
+        "all_fields_equal": false,
+        "differing_fields": {
+          "qpos": {
+            "shape": [
+              3945,
+              36
+            ],
+            "dtype": "float32",
+            "unequal_values": 3,
+            "max_abs": 4.656612873077393e-10
+          }
+        }
+      }
+    },
+    "piplus": {
+      "cpp": {
+        "all_fields_equal": false,
+        "differing_fields": {
+          "qpos": {
+            "shape": [
+              5771,
+              29
+            ],
+            "dtype": "float32",
+            "unequal_values": 8661,
+            "max_abs": 0.00023862719535827637
+          }
+        }
+      },
+      "cpp_core": {
+        "all_fields_equal": false,
+        "differing_fields": {
+          "qpos": {
+            "shape": [
+              5771,
+              29
+            ],
+            "dtype": "float32",
+            "unequal_values": 8661,
+            "max_abs": 0.00023862719535827637
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,162 @@
+[
+  {
+    "case": 0,
+    "messages": 25,
+    "all_fields_exact_except_random_uuid": true
+  },
+  {
+    "case": 1,
+    "messages": 26,
+    "all_fields_exact_except_random_uuid": true
+  },
+  {
+    "case": 2,
+    "messages": 26,
+    "all_fields_exact_except_random_uuid": true
+  },
+  {
+    "case": 3,
+    "messages": 27,
+    "all_fields_exact_except_random_uuid": true
+  },
+  {
+    "case": 4,
+    "messages": 26,
+    "all_fields_exact_except_random_uuid": true
+  },
+  {
+    "case": 5,
+    "messages": 27,
+    "all_fields_exact_except_random_uuid": true
+  },
+  {
+    "case": 6,
+    "messages": 27,
+    "all_fields_exact_except_random_uuid": true
+  },
+  {
+    "case": 7,
+    "messages": 28,
+    "all_fields_exact_except_random_uuid": true
+  },
+  {
+    "case": 8,
+    "messages": 24,
+    "all_fields_exact_except_random_uuid": true
+  },
+  {
+    "case": 9,
+    "messages": 24,
+    "all_fields_exact_except_random_uuid": true
+  },
+  {
+    "case": 10,
+    "messages": 24,
+    "all_fields_exact_except_random_uuid": true
+  },
+  {
+    "case": 11,
+    "messages": 24,
+    "all_fields_exact_except_random_uuid": true
+  },
+  {
+    "case": 12,
+    "messages": 24,
+    "all_fields_exact_except_random_uuid": true
+  },
+  {
+    "case": 13,
+    "messages": 24,
+    "all_fields_exact_except_random_uuid": true
+  },
+  {
+    "case": 14,
+    "messages": 24,
+    "all_fields_exact_except_random_uuid": true
+  },
+  {
+    "case": 15,
+    "messages": 24,
+    "all_fields_exact_except_random_uuid": true
+  },
+  {
+    "case": 16,
+    "messages": 25,
+    "all_fields_exact_except_random_uuid": true
+  },
+  {
+    "case": 17,
+    "messages": 26,
+    "all_fields_exact_except_random_uuid": true
+  },
+  {
+    "case": 18,
+    "messages": 26,
+    "all_fields_exact_except_random_uuid": true
+  },
+  {
+    "case": 19,
+    "messages": 27,
+    "all_fields_exact_except_random_uuid": true
+  },
+  {
+    "case": 20,
+    "messages": 26,
+    "all_fields_exact_except_random_uuid": true
+  },
+  {
+    "case": 21,
+    "messages": 27,
+    "all_fields_exact_except_random_uuid": true
+  },
+  {
+    "case": 22,
+    "messages": 27,
+    "all_fields_exact_except_random_uuid": true
+  },
+  {
+    "case": 23,
+    "messages": 28,
+    "all_fields_exact_except_random_uuid": true
+  },
+  {
+    "case": 24,
+    "messages": 24,
+    "all_fields_exact_except_random_uuid": true
+  },
+  {
+    "case": 25,
+    "messages": 24,
+    "all_fields_exact_except_random_uuid": true
+  },
+  {
+    "case": 26,
+    "messages": 24,
+    "all_fields_exact_except_random_uuid": true
+  },
+  {
+    "case": 27,
+    "messages": 24,
+    "all_fields_exact_except_random_uuid": true
+  },
+  {
+    "case": 28,
+    "messages": 24,
+    "all_fields_exact_except_random_uuid": true
+  },
+  {
+    "case": 29,
+    "messages": 24,
+    "all_fields_exact_except_random_uuid": true
+  },
+  {
+    "case": 30,
+    "messages": 24,
+    "all_fields_exact_except_random_uuid": true
+  },
+  {
+    "case": 31,
+    "messages": 24,
+    "all_fields_exact_except_random_uuid": true
+  }
+]

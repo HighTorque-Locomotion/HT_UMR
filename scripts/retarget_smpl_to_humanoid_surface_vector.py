@@ -35,6 +35,7 @@ if str(SCRIPTS) not in sys.path:
     sys.path.insert(0, str(SCRIPTS))
 
 import smpl_surface_retarget_common as common  # noqa: E402
+import shared_smplx_correspondence  # noqa: E402
 from humanoid_retarget_config import load_config, resolve_path, robot_config, section  # noqa: E402
 from mujoco_geom_surface import geom_local_mesh, surface_geom_ids  # noqa: E402
 from mujoco_point_cloud_center import point_cloud_center_frame  # noqa: E402
@@ -661,7 +662,6 @@ def bind_robot_slots(
     project_to_surface=True,
     source_model_type=None,
     template_cfg=None,
-    source_slot_part_ids=None,
 ):
     config = args.config_data
     robot = robot_config(config)
@@ -689,58 +689,8 @@ def bind_robot_slots(
     points_root = smpl_frame_to_robot_root(robot_slot_points_smpl, matrix)
     binding = common.bind_points_to_mesh(points_root, vertices, faces, nearest_vertex_k=nearest_vertex_k)
     bound_geom_ids = face_geom_ids[binding["face_ids"]]
-    points_root_bound = (binding["closest_points"] if project_to_surface else points_root).copy()
-    normals_root_bound = binding["closest_normals"].copy()
-    body_bindings = robot.get("surface_slot_body_bindings", {}) or {}
-    binding_audit = []
-    if body_bindings:
-        if not isinstance(body_bindings, dict):
-            raise ValueError("robot.surface_slot_body_bindings must map source segment names to body names")
-        if not project_to_surface:
-            raise ValueError("surface_slot_body_bindings requires project_robot_slots=true")
-        if source_slot_part_ids is None:
-            raise ValueError("surface_slot_body_bindings requires source semantic part labels")
-        part_ids = np.asarray(source_slot_part_ids, dtype=np.int32).reshape(-1)
-        if len(part_ids) != len(points_root):
-            raise ValueError("Source part labels and robot slots must have the same length")
-        # An opt-in semantic restriction: a spatially close mesh upstream of an
-        # articulation cannot observe that articulation's motion. Reproject onto
-        # the specified bodies' real surfaces and rebuild their surface normals.
-        for segment_name, names in body_bindings.items():
-            if segment_name not in SMPLX_PART_IDS:
-                raise ValueError(f"Unknown surface-binding source segment: {segment_name!r}")
-            names = [names] if isinstance(names, str) else names
-            if not isinstance(names, (list, tuple)) or not names or not all(isinstance(n, str) for n in names):
-                raise ValueError(f"Invalid surface-binding body list for {segment_name!r}: {names!r}")
-            body_ids = [mujoco.mj_name2id(model, mujoco.mjtObj.mjOBJ_BODY, n) for n in names]
-            if any(b < 0 for b in body_ids):
-                raise ValueError(f"Unknown robot body in surface binding {segment_name!r}: {names!r}")
-            allowed_geoms = geom_ids[np.isin(model.geom_bodyid[geom_ids], body_ids)]
-            if not len(allowed_geoms):
-                raise ValueError(f"No visual surface geoms for {segment_name!r}: {names!r}")
-            ids = np.flatnonzero(part_ids == SMPLX_PART_IDS[segment_name])
-            if not len(ids):
-                continue
-            part_vertices, part_faces, part_face_geoms, *_ = collect_root_mesh(
-                model, ref_data, allowed_geoms, point_cloud_center,
-            )
-            part_binding = common.bind_points_to_mesh(
-                points_root[ids], part_vertices, part_faces, nearest_vertex_k=nearest_vertex_k,
-            )
-            new_geom_ids = part_face_geoms[part_binding["face_ids"]]
-            changed = int(np.count_nonzero(bound_geom_ids[ids] != new_geom_ids))
-            displacement = np.linalg.norm(part_binding["closest_points"] - points_root_bound[ids], axis=1)
-            bound_geom_ids[ids] = new_geom_ids
-            points_root_bound[ids] = part_binding["closest_points"]
-            normals_root_bound[ids] = part_binding["closest_normals"]
-            audit = {
-                "segment": segment_name, "bodies": list(names), "slots": int(len(ids)),
-                "changed_geom_count": changed, "mean_projection_change_m": float(displacement.mean()),
-                "max_projection_change_m": float(displacement.max()),
-            }
-            binding_audit.append(audit)
-            print(f"[HumanoidRetarget][SemanticBinding] {json.dumps(audit)}")
-    normals_world = normals_root_bound @ center_rot.T
+    points_root_bound = binding["closest_points"] if project_to_surface else points_root
+    normals_world = binding["closest_normals"] @ center_rot.T
     points_world = points_root_bound @ center_rot.T + center_pos
     local_pos = np.empty_like(points_root_bound, dtype=np.float32)
     local_normals = np.empty_like(points_root_bound, dtype=np.float32)
@@ -759,7 +709,6 @@ def bind_robot_slots(
         "local_pos": local_pos.astype(np.float32),
         "local_normals": local_normals.astype(np.float32),
         "root_points": points_root_bound.astype(np.float32),
-        "semantic_binding_audit": binding_audit,
     }
 
 
@@ -1236,33 +1185,67 @@ def load_object_contact_source(args, frame_ids, source_slots, smpl_scale, ground
     )
     if not needs_object_contact and not needs_robot_object:
         return None
-    source_dir = resolve_object_contact_source_dir(args)
-    if source_dir is None:
-        print("[HumanoidRetarget][ObjectSource][WARN] no source object directory; disabling object contact/robot-object constraints.")
-        args.object_contact_map_cost = 0.0
-        args.robot_object_hard_constraint = False
-        args.robot_object_penetration_soft_cost = 0.0
-        return None
-    stems = sorted({path.stem for path in source_dir.glob("*.xml")} | {path.stem for path in source_dir.glob("*.obj")})
+    hsi = section(args.config_data, "hsi_hoi")
+    configured_objects = hsi.get("source_objects", [])
     candidates = []
-    for stem in stems:
-        source = source_dir / f"{stem}.xml" if (source_dir / f"{stem}.xml").exists() else source_dir / f"{stem}.obj"
-        try:
-            prop = resolve_prop_trajectory(source)
-        except FileNotFoundError:
-            continue
-        candidates.append((stem, source, prop))
-    if not candidates:
-        print(f"[HumanoidRetarget][ObjectSource][WARN] no object XML/OBJ with prop_*.csv found in {source_dir}; disabling.")
-        args.object_contact_map_cost = 0.0
-        args.robot_object_hard_constraint = False
-        args.robot_object_penetration_soft_cost = 0.0
-        return None
+    if configured_objects:
+        if not isinstance(configured_objects, list):
+            raise ValueError("hsi_hoi.source_objects must be a list")
+        for item in configured_objects:
+            if not isinstance(item, dict):
+                raise ValueError("Each hsi_hoi.source_objects entry must be an object")
+
+            def configured_path(key):
+                value = item.get(key)
+                if not value:
+                    return None
+                resolved = resolve_path(value, args.config_data)
+                return Path(resolved) if resolved is not None else None
+
+            xml_path = configured_path("xml")
+            obj_path = configured_path("obj")
+            prop_path = configured_path("prop")
+            if needs_robot_object and (xml_path is None or not xml_path.is_file()):
+                raise FileNotFoundError(
+                    f"Preprocessed object XML is required by robot-object penetration constraints: {xml_path}"
+                )
+            object_path = xml_path if xml_path is not None and xml_path.is_file() else obj_path
+            if object_path is None or not object_path.is_file():
+                raise FileNotFoundError(
+                    f"Configured object mesh is missing for {item.get('name', '<unnamed>')}: "
+                    f"xml={xml_path} obj={obj_path}"
+                )
+            if prop_path is None or not prop_path.is_file():
+                raise FileNotFoundError(
+                    f"Configured object trajectory is missing for {item.get('name', '<unnamed>')}: {prop_path}"
+                )
+            candidates.append((str(item.get("name") or object_path.stem), object_path, prop_path))
+    else:
+        source_dir = resolve_object_contact_source_dir(args)
+        if source_dir is None:
+            print("[HumanoidRetarget][ObjectSource][WARN] no source object directory; disabling object contact/robot-object constraints.")
+            args.object_contact_map_cost = 0.0
+            args.robot_object_hard_constraint = False
+            args.robot_object_penetration_soft_cost = 0.0
+            return None
+        stems = sorted({path.stem for path in source_dir.glob("*.xml")} | {path.stem for path in source_dir.glob("*.obj")})
+        for stem in stems:
+            source = source_dir / f"{stem}.xml" if (source_dir / f"{stem}.xml").exists() else source_dir / f"{stem}.obj"
+            try:
+                prop = resolve_prop_trajectory(source)
+            except FileNotFoundError:
+                continue
+            candidates.append((stem, source, prop))
+        if not candidates:
+            print(f"[HumanoidRetarget][ObjectSource][WARN] no object XML/OBJ with prop_*.csv found in {source_dir}; disabling.")
+            args.object_contact_map_cost = 0.0
+            args.robot_object_hard_constraint = False
+            args.robot_object_penetration_soft_cost = 0.0
+            return None
     if len(candidates) > 1:
         print(f"[HumanoidRetarget][ObjectContactMap][WARN] multiple objects found; using first: {candidates[0][0]}")
     object_name, object_path, prop_path = candidates[0]
 
-    hsi = section(args.config_data, "hsi_hoi")
     object_cfg = section(hsi, "object")
     output_up = str(object_cfg.get("output_up", hsi.get("output_up", "z")))
     convert_y_up = bool_config(object_cfg.get("convert_y_up"), True)
@@ -2214,6 +2197,20 @@ def main():
         joint_names=source_joint_names,
         source_type=source_model_type,
     )
+    transferred_smpl_slots = shared_smplx_correspondence.transfer_slots(
+        config=args.config_data,
+        slots_path=args.slots,
+        slots_field=args.slots_field,
+        slot_name=smpl_slot_name,
+        motion_template_vertices_centered=template_vertices_centered,
+        motion_template_faces=faces,
+        center_mode=center_mode,
+        source_model_type=source_model_type,
+        smplx_model_dir=args.smplx_model_dir,
+        nearest_vertex_k=args.bind_nearest_vertex_k,
+    )
+    if transferred_smpl_slots is not None:
+        smpl_slots = transferred_smpl_slots
     print(
         f"[HumanoidRetarget] source slots={smpl_slot_name} center_mode={center_mode} "
         f"template_center={template_center.tolist()}"
@@ -2565,7 +2562,6 @@ def main():
         project_to_surface=bool(args.project_robot_slots),
         source_model_type=source_model_type,
         template_cfg=template_cfg,
-        source_slot_part_ids=source_slot_part_ids,
     )
     if use_composite_racket_contact:
         candidate_racket_ids = np.asarray(composite_racket_state["racket_slot_ids"], dtype=np.int32)
@@ -2873,9 +2869,6 @@ def main():
         "ground_z": np.asarray([ground_z], dtype=np.float32),
         "zero_source_finger_pose": np.asarray([bool(args.zero_source_finger_pose)]),
     }
-    if robot_template.get("semantic_binding_audit"):
-        output_payload["semantic_binding_audit_json"] = np.asarray(json.dumps(robot_template["semantic_binding_audit"]))
-        output_payload["retarget_config_json"] = np.asarray(json.dumps(args.config_data))
     np.savez_compressed(args.out, **output_payload)
     print(
         f"[HumanoidRetarget] saved {args.out} qpos={qpos_seq.shape} "

@@ -1,0 +1,2336 @@
+{
+  "baseline_commit": "66441b7",
+  "primary_rounds": [
+    2,
+    3,
+    4
+  ],
+  "cases": [
+    {
+      "case": "cprofile_short",
+      "mode": "original",
+      "status": "ok",
+      "trace_enabled": false,
+      "events": 0,
+      "main_seconds": 6.480875657987781,
+      "constraint_metrics": {},
+      "metrics": {
+        "solver_setup_seconds": 0.07870625692885369,
+        "solver_setup_calls": 268,
+        "solver_solve_seconds": 0.14763024460989982,
+        "solver_solve_calls": 268,
+        "qp_total_seconds": 0.5534220788395032,
+        "qp_total_calls": 268,
+        "frame_total_seconds": 3.531240157550201,
+        "frame_total_calls": 240
+      },
+      "argv": [
+        "--config",
+        "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/runs/candidate_persistent_npy_4/configs/unitree_g1/clip_a_unitree_g1.json",
+        "--data",
+        "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/inputs/clip_a.npz",
+        "--seq-key",
+        "clip_a",
+        "--seq-index",
+        "0",
+        "--start",
+        "0",
+        "--end",
+        "-1",
+        "--stride",
+        "1",
+        "--max-frames",
+        "120",
+        "--slots",
+        "/home/sunteng/HPXLoco_ht/UMR/output/correspondence_unitree_g1_smplx_neutral_betas_c4eb7419e9/correspondence_slots_final.npz",
+        "--out",
+        "/home/sunteng/HPXLoco_ht/native_exact_20261201/runs/cprofile_short/result.npz",
+        "--stream-chunk-frames",
+        "300",
+        "--source-feature-cache",
+        "/home/sunteng/HPXLoco_ht/native_exact_20261201/short.npycache"
+      ],
+      "source_sha256": {
+        "audit.py": "dcc98a3ed27b81242b9dbcf16829bcab72941e2e9b6b94a0032153b6daf59655",
+        "build.py": "7fc4d42b59a035726e2f670de1ba0f47b98084aede887d9320edaf0c56c96e5f",
+        "constraints.cpp": "2799aa54fb8e08dd8a9d0e075328b6f246d1b972c1e0e74d76f48355d3d50e6f",
+        "__init__.py": "b6c16d6ea15791a774bf96c139161b9053b975ccff792873be4a2ad291a455c4",
+        "constraints.py": "f689c9d07509e4c4319d5981114a2d2dccc6c195b79ea962f7f12bbe47bfa4b0",
+        "reference.py": "1888e50f5b65b06a430ef2a2fc8ce97e052e557f65bd82a511e231e7b60f1501"
+      },
+      "process_seconds": 8.167086677975021,
+      "array_fields_exact": 12,
+      "output_frames": 120,
+      "source_matches_final": {
+        "audit.py": true,
+        "build.py": true,
+        "constraints.cpp": true,
+        "__init__.py": true,
+        "constraints.py": true,
+        "reference.py": true
+      }
+    },
+    {
+      "case": "full_cpp_trace",
+      "mode": "cpp",
+      "status": "ok",
+      "trace_enabled": true,
+      "events": 47452,
+      "main_seconds": 80.87207306397613,
+      "constraint_metrics": {
+        "constraint_pack_seconds": 0.4959883894189261,
+        "constraint_pack_calls": 7918
+      },
+      "metrics": {
+        "solver_setup_seconds": 2.2924466389231384,
+        "solver_setup_calls": 7918,
+        "solver_solve_seconds": 4.91981142089935,
+        "solver_solve_calls": 7918,
+        "qp_total_seconds": 11.43745803553611,
+        "qp_total_calls": 7918,
+        "frame_total_seconds": 76.94810116040753,
+        "frame_total_calls": 7890
+      },
+      "argv": [
+        "--config",
+        "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/runs/candidate_persistent_npy_4/configs/unitree_g1/clip_a_unitree_g1.json",
+        "--data",
+        "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/inputs/clip_a.npz",
+        "--seq-key",
+        "clip_a",
+        "--seq-index",
+        "0",
+        "--start",
+        "0",
+        "--end",
+        "-1",
+        "--stride",
+        "1",
+        "--max-frames",
+        "0",
+        "--slots",
+        "/home/sunteng/HPXLoco_ht/UMR/output/correspondence_unitree_g1_smplx_neutral_betas_c4eb7419e9/correspondence_slots_final.npz",
+        "--out",
+        "/home/sunteng/HPXLoco_ht/native_exact_20261201/runs/full_cpp_trace/result.npz",
+        "--stream-chunk-frames",
+        "300",
+        "--source-feature-cache",
+        "/home/sunteng/HPXLoco_ht/native_exact_20261201/full.npycache"
+      ],
+      "source_sha256": {
+        "audit.py": "6027e67dc3e6fbf739df04a76865229647005545d8f2b19437d7e4657540bcc9",
+        "build.py": "73694f5341478f92fc7cc7eb946fa65b3f30ef45806d0a7b0a18c656b29705df",
+        "constraints.cpp": "2799aa54fb8e08dd8a9d0e075328b6f246d1b972c1e0e74d76f48355d3d50e6f",
+        "__init__.py": "ef134cc3a154272dfd9cf0f00aa7b902b9c22a99e538c2e0858c525c7b313826",
+        "constraints.py": "af22b5487877d69880d790050247c0fa61321ab56c8ad1264dc3243824639b00",
+        "reference.py": "185ac7822fd889b3eca89e7a8f8f3392876c36ba7bed8a7aeaba988186512c33"
+      },
+      "process_seconds": 82.03792998497374,
+      "array_fields_exact": 12,
+      "output_frames": 3945,
+      "trace_events_exact": {
+        "frame_input": 7890,
+        "qp_input": 7918,
+        "solver_input": 7918,
+        "solver_output": 7918,
+        "qp_output": 7918,
+        "frame_output": 7890
+      },
+      "trace_sha256": "ef31a4a5333435be6c24921370cee34ca48656a75907f7f31146ddaa84e3714e",
+      "source_matches_final": {
+        "audit.py": false,
+        "build.py": false,
+        "constraints.cpp": true,
+        "__init__.py": false,
+        "constraints.py": false,
+        "reference.py": false
+      }
+    },
+    {
+      "case": "full_original_trace",
+      "mode": "original",
+      "status": "ok",
+      "trace_enabled": true,
+      "events": 47452,
+      "main_seconds": 83.26821304403711,
+      "constraint_metrics": {},
+      "metrics": {
+        "solver_setup_seconds": 2.2827890521730296,
+        "solver_setup_calls": 7918,
+        "solver_solve_seconds": 4.897287481813692,
+        "solver_solve_calls": 7918,
+        "qp_total_seconds": 13.738810298033059,
+        "qp_total_calls": 7918,
+        "frame_total_seconds": 79.34484432043973,
+        "frame_total_calls": 7890
+      },
+      "argv": [
+        "--config",
+        "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/runs/candidate_persistent_npy_4/configs/unitree_g1/clip_a_unitree_g1.json",
+        "--data",
+        "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/inputs/clip_a.npz",
+        "--seq-key",
+        "clip_a",
+        "--seq-index",
+        "0",
+        "--start",
+        "0",
+        "--end",
+        "-1",
+        "--stride",
+        "1",
+        "--max-frames",
+        "0",
+        "--slots",
+        "/home/sunteng/HPXLoco_ht/UMR/output/correspondence_unitree_g1_smplx_neutral_betas_c4eb7419e9/correspondence_slots_final.npz",
+        "--out",
+        "/home/sunteng/HPXLoco_ht/native_exact_20261201/runs/full_original_trace/result.npz",
+        "--stream-chunk-frames",
+        "300",
+        "--source-feature-cache",
+        "/home/sunteng/HPXLoco_ht/native_exact_20261201/full.npycache"
+      ],
+      "source_sha256": {
+        "audit.py": "6027e67dc3e6fbf739df04a76865229647005545d8f2b19437d7e4657540bcc9",
+        "build.py": "73694f5341478f92fc7cc7eb946fa65b3f30ef45806d0a7b0a18c656b29705df",
+        "constraints.cpp": "2799aa54fb8e08dd8a9d0e075328b6f246d1b972c1e0e74d76f48355d3d50e6f",
+        "__init__.py": "ef134cc3a154272dfd9cf0f00aa7b902b9c22a99e538c2e0858c525c7b313826",
+        "constraints.py": "af22b5487877d69880d790050247c0fa61321ab56c8ad1264dc3243824639b00",
+        "reference.py": "185ac7822fd889b3eca89e7a8f8f3392876c36ba7bed8a7aeaba988186512c33"
+      },
+      "process_seconds": 84.40841895301128,
+      "array_fields_exact": 12,
+      "output_frames": 3945,
+      "trace_events_exact": {
+        "frame_input": 7890,
+        "qp_input": 7918,
+        "solver_input": 7918,
+        "solver_output": 7918,
+        "qp_output": 7918,
+        "frame_output": 7890
+      },
+      "trace_sha256": "ef31a4a5333435be6c24921370cee34ca48656a75907f7f31146ddaa84e3714e",
+      "source_matches_final": {
+        "audit.py": false,
+        "build.py": false,
+        "constraints.cpp": true,
+        "__init__.py": false,
+        "constraints.py": false,
+        "reference.py": false
+      }
+    },
+    {
+      "case": "full_reference_profile",
+      "mode": "reference",
+      "status": "ok",
+      "trace_enabled": false,
+      "events": 0,
+      "main_seconds": 78.95955723896623,
+      "constraint_metrics": {
+        "constraint_pack_seconds": 2.8585193388862535,
+        "constraint_pack_calls": 7918
+      },
+      "metrics": {
+        "solver_setup_seconds": 2.2784884478896856,
+        "solver_setup_calls": 7918,
+        "solver_solve_seconds": 4.9391307247569785,
+        "solver_solve_calls": 7918,
+        "qp_total_seconds": 13.17552829865599,
+        "qp_total_calls": 7918,
+        "frame_total_seconds": 75.54445767850848,
+        "frame_total_calls": 7890
+      },
+      "argv": [
+        "--config",
+        "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/runs/candidate_persistent_npy_4/configs/unitree_g1/clip_a_unitree_g1.json",
+        "--data",
+        "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/inputs/clip_a.npz",
+        "--seq-key",
+        "clip_a",
+        "--seq-index",
+        "0",
+        "--start",
+        "0",
+        "--end",
+        "-1",
+        "--stride",
+        "1",
+        "--max-frames",
+        "0",
+        "--slots",
+        "/home/sunteng/HPXLoco_ht/UMR/output/correspondence_unitree_g1_smplx_neutral_betas_c4eb7419e9/correspondence_slots_final.npz",
+        "--out",
+        "/home/sunteng/HPXLoco_ht/native_exact_20261201/runs/full_reference_profile/result.npz",
+        "--stream-chunk-frames",
+        "300",
+        "--source-feature-cache",
+        "/home/sunteng/HPXLoco_ht/native_exact_20261201/full.npycache"
+      ],
+      "source_sha256": {
+        "audit.py": "dcc98a3ed27b81242b9dbcf16829bcab72941e2e9b6b94a0032153b6daf59655",
+        "build.py": "7fc4d42b59a035726e2f670de1ba0f47b98084aede887d9320edaf0c56c96e5f",
+        "constraints.cpp": "2799aa54fb8e08dd8a9d0e075328b6f246d1b972c1e0e74d76f48355d3d50e6f",
+        "__init__.py": "b6c16d6ea15791a774bf96c139161b9053b975ccff792873be4a2ad291a455c4",
+        "constraints.py": "f689c9d07509e4c4319d5981114a2d2dccc6c195b79ea962f7f12bbe47bfa4b0",
+        "reference.py": "1888e50f5b65b06a430ef2a2fc8ce97e052e557f65bd82a511e231e7b60f1501"
+      },
+      "process_seconds": 80.12149319099262,
+      "array_fields_exact": 12,
+      "output_frames": 3945,
+      "source_matches_final": {
+        "audit.py": true,
+        "build.py": true,
+        "constraints.cpp": true,
+        "__init__.py": true,
+        "constraints.py": true,
+        "reference.py": true
+      }
+    },
+    {
+      "case": "full_shadow_final_trace",
+      "mode": "shadow",
+      "status": "ok",
+      "trace_enabled": true,
+      "events": 47452,
+      "main_seconds": 83.33818881999468,
+      "constraint_metrics": {
+        "constraint_pack_seconds": 3.382400637085084,
+        "constraint_pack_calls": 7918
+      },
+      "metrics": {
+        "solver_setup_seconds": 2.277525401499588,
+        "solver_setup_calls": 7918,
+        "solver_solve_seconds": 4.875423472374678,
+        "solver_solve_calls": 7918,
+        "qp_total_seconds": 14.25679288234096,
+        "qp_total_calls": 7918,
+        "frame_total_seconds": 79.40495936735533,
+        "frame_total_calls": 7890
+      },
+      "argv": [
+        "--config",
+        "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/runs/candidate_persistent_npy_4/configs/unitree_g1/clip_a_unitree_g1.json",
+        "--data",
+        "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/inputs/clip_a.npz",
+        "--seq-key",
+        "clip_a",
+        "--seq-index",
+        "0",
+        "--start",
+        "0",
+        "--end",
+        "-1",
+        "--stride",
+        "1",
+        "--max-frames",
+        "0",
+        "--slots",
+        "/home/sunteng/HPXLoco_ht/UMR/output/correspondence_unitree_g1_smplx_neutral_betas_c4eb7419e9/correspondence_slots_final.npz",
+        "--out",
+        "/home/sunteng/HPXLoco_ht/native_exact_20261201/runs/full_shadow_final_trace/result.npz",
+        "--stream-chunk-frames",
+        "300",
+        "--source-feature-cache",
+        "/home/sunteng/HPXLoco_ht/native_exact_20261201/full.npycache"
+      ],
+      "source_sha256": {
+        "audit.py": "dcc98a3ed27b81242b9dbcf16829bcab72941e2e9b6b94a0032153b6daf59655",
+        "build.py": "7fc4d42b59a035726e2f670de1ba0f47b98084aede887d9320edaf0c56c96e5f",
+        "constraints.cpp": "2799aa54fb8e08dd8a9d0e075328b6f246d1b972c1e0e74d76f48355d3d50e6f",
+        "__init__.py": "b6c16d6ea15791a774bf96c139161b9053b975ccff792873be4a2ad291a455c4",
+        "constraints.py": "f689c9d07509e4c4319d5981114a2d2dccc6c195b79ea962f7f12bbe47bfa4b0",
+        "reference.py": "1888e50f5b65b06a430ef2a2fc8ce97e052e557f65bd82a511e231e7b60f1501"
+      },
+      "process_seconds": 84.50630982697476,
+      "array_fields_exact": 12,
+      "output_frames": 3945,
+      "trace_events_exact": {
+        "frame_input": 7890,
+        "qp_input": 7918,
+        "solver_input": 7918,
+        "solver_output": 7918,
+        "qp_output": 7918,
+        "frame_output": 7890
+      },
+      "trace_sha256": "ef31a4a5333435be6c24921370cee34ca48656a75907f7f31146ddaa84e3714e",
+      "source_matches_final": {
+        "audit.py": true,
+        "build.py": true,
+        "constraints.cpp": true,
+        "__init__.py": true,
+        "constraints.py": true,
+        "reference.py": true
+      }
+    },
+    {
+      "case": "full_shadow_trace",
+      "mode": "shadow",
+      "status": "ok",
+      "trace_enabled": true,
+      "events": 47452,
+      "main_seconds": 83.75945524399867,
+      "constraint_metrics": {
+        "constraint_pack_seconds": 3.3532365855644457,
+        "constraint_pack_calls": 7918
+      },
+      "metrics": {
+        "solver_setup_seconds": 2.276261783146765,
+        "solver_setup_calls": 7918,
+        "solver_solve_seconds": 4.884812144271564,
+        "solver_solve_calls": 7918,
+        "qp_total_seconds": 14.27769549493678,
+        "qp_total_calls": 7918,
+        "frame_total_seconds": 79.81405856151832,
+        "frame_total_calls": 7890
+      },
+      "argv": [
+        "--config",
+        "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/runs/candidate_persistent_npy_4/configs/unitree_g1/clip_a_unitree_g1.json",
+        "--data",
+        "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/inputs/clip_a.npz",
+        "--seq-key",
+        "clip_a",
+        "--seq-index",
+        "0",
+        "--start",
+        "0",
+        "--end",
+        "-1",
+        "--stride",
+        "1",
+        "--max-frames",
+        "0",
+        "--slots",
+        "/home/sunteng/HPXLoco_ht/UMR/output/correspondence_unitree_g1_smplx_neutral_betas_c4eb7419e9/correspondence_slots_final.npz",
+        "--out",
+        "/home/sunteng/HPXLoco_ht/native_exact_20261201/runs/full_shadow_trace/result.npz",
+        "--stream-chunk-frames",
+        "300",
+        "--source-feature-cache",
+        "/home/sunteng/HPXLoco_ht/native_exact_20261201/full.npycache"
+      ],
+      "source_sha256": {
+        "audit.py": "6027e67dc3e6fbf739df04a76865229647005545d8f2b19437d7e4657540bcc9",
+        "build.py": "73694f5341478f92fc7cc7eb946fa65b3f30ef45806d0a7b0a18c656b29705df",
+        "constraints.cpp": "2799aa54fb8e08dd8a9d0e075328b6f246d1b972c1e0e74d76f48355d3d50e6f",
+        "__init__.py": "ef134cc3a154272dfd9cf0f00aa7b902b9c22a99e538c2e0858c525c7b313826",
+        "constraints.py": "af22b5487877d69880d790050247c0fa61321ab56c8ad1264dc3243824639b00",
+        "reference.py": "185ac7822fd889b3eca89e7a8f8f3392876c36ba7bed8a7aeaba988186512c33"
+      },
+      "process_seconds": 84.93158708099509,
+      "array_fields_exact": 12,
+      "output_frames": 3945,
+      "trace_events_exact": {
+        "frame_input": 7890,
+        "qp_input": 7918,
+        "solver_input": 7918,
+        "solver_output": 7918,
+        "qp_output": 7918,
+        "frame_output": 7890
+      },
+      "trace_sha256": "ef31a4a5333435be6c24921370cee34ca48656a75907f7f31146ddaa84e3714e",
+      "source_matches_final": {
+        "audit.py": false,
+        "build.py": false,
+        "constraints.cpp": true,
+        "__init__.py": false,
+        "constraints.py": false,
+        "reference.py": false
+      }
+    },
+    {
+      "case": "perf_0_cpp",
+      "mode": "cpp",
+      "status": "ok",
+      "trace_enabled": false,
+      "events": 0,
+      "main_seconds": 76.75573203503154,
+      "constraint_metrics": {
+        "constraint_pack_seconds": 0.49520737858256325,
+        "constraint_pack_calls": 7918
+      },
+      "metrics": {
+        "solver_setup_seconds": 2.2714621143531986,
+        "solver_setup_calls": 7918,
+        "solver_solve_seconds": 4.897576585120987,
+        "solver_solve_calls": 7918,
+        "qp_total_seconds": 10.73932820482878,
+        "qp_total_calls": 7918,
+        "frame_total_seconds": 73.32710327970563,
+        "frame_total_calls": 7890
+      },
+      "argv": [
+        "--config",
+        "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/runs/candidate_persistent_npy_4/configs/unitree_g1/clip_a_unitree_g1.json",
+        "--data",
+        "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/inputs/clip_a.npz",
+        "--seq-key",
+        "clip_a",
+        "--seq-index",
+        "0",
+        "--start",
+        "0",
+        "--end",
+        "-1",
+        "--stride",
+        "1",
+        "--max-frames",
+        "0",
+        "--slots",
+        "/home/sunteng/HPXLoco_ht/UMR/output/correspondence_unitree_g1_smplx_neutral_betas_c4eb7419e9/correspondence_slots_final.npz",
+        "--out",
+        "/home/sunteng/HPXLoco_ht/native_exact_20261201/runs/perf_0_cpp/result.npz",
+        "--stream-chunk-frames",
+        "300",
+        "--source-feature-cache",
+        "/home/sunteng/HPXLoco_ht/native_exact_20261201/full.npycache"
+      ],
+      "source_sha256": {
+        "audit.py": "dcc98a3ed27b81242b9dbcf16829bcab72941e2e9b6b94a0032153b6daf59655",
+        "build.py": "7fc4d42b59a035726e2f670de1ba0f47b98084aede887d9320edaf0c56c96e5f",
+        "constraints.cpp": "2799aa54fb8e08dd8a9d0e075328b6f246d1b972c1e0e74d76f48355d3d50e6f",
+        "__init__.py": "b6c16d6ea15791a774bf96c139161b9053b975ccff792873be4a2ad291a455c4",
+        "constraints.py": "c1df1991c403c24d3090a58af81ad2131aa8a45ee080fdc2bb91996e4e396504",
+        "reference.py": "1888e50f5b65b06a430ef2a2fc8ce97e052e557f65bd82a511e231e7b60f1501"
+      },
+      "process_seconds": 77.92384237900842,
+      "array_fields_exact": 12,
+      "output_frames": 3945,
+      "source_matches_final": {
+        "audit.py": true,
+        "build.py": true,
+        "constraints.cpp": true,
+        "__init__.py": true,
+        "constraints.py": false,
+        "reference.py": true
+      }
+    },
+    {
+      "case": "perf_0_original",
+      "mode": "original",
+      "status": "ok",
+      "trace_enabled": false,
+      "events": 0,
+      "main_seconds": 79.2706850359682,
+      "constraint_metrics": {},
+      "metrics": {
+        "solver_setup_seconds": 2.2814278678852133,
+        "solver_setup_calls": 7918,
+        "solver_solve_seconds": 4.9009205212350935,
+        "solver_solve_calls": 7918,
+        "qp_total_seconds": 13.157210023549851,
+        "qp_total_calls": 7918,
+        "frame_total_seconds": 75.84189297747798,
+        "frame_total_calls": 7890
+      },
+      "argv": [
+        "--config",
+        "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/runs/candidate_persistent_npy_4/configs/unitree_g1/clip_a_unitree_g1.json",
+        "--data",
+        "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/inputs/clip_a.npz",
+        "--seq-key",
+        "clip_a",
+        "--seq-index",
+        "0",
+        "--start",
+        "0",
+        "--end",
+        "-1",
+        "--stride",
+        "1",
+        "--max-frames",
+        "0",
+        "--slots",
+        "/home/sunteng/HPXLoco_ht/UMR/output/correspondence_unitree_g1_smplx_neutral_betas_c4eb7419e9/correspondence_slots_final.npz",
+        "--out",
+        "/home/sunteng/HPXLoco_ht/native_exact_20261201/runs/perf_0_original/result.npz",
+        "--stream-chunk-frames",
+        "300",
+        "--source-feature-cache",
+        "/home/sunteng/HPXLoco_ht/native_exact_20261201/full.npycache"
+      ],
+      "source_sha256": {
+        "audit.py": "6027e67dc3e6fbf739df04a76865229647005545d8f2b19437d7e4657540bcc9",
+        "build.py": "73694f5341478f92fc7cc7eb946fa65b3f30ef45806d0a7b0a18c656b29705df",
+        "constraints.cpp": "2799aa54fb8e08dd8a9d0e075328b6f246d1b972c1e0e74d76f48355d3d50e6f",
+        "__init__.py": "ef134cc3a154272dfd9cf0f00aa7b902b9c22a99e538c2e0858c525c7b313826",
+        "constraints.py": "af22b5487877d69880d790050247c0fa61321ab56c8ad1264dc3243824639b00",
+        "reference.py": "185ac7822fd889b3eca89e7a8f8f3392876c36ba7bed8a7aeaba988186512c33"
+      },
+      "process_seconds": 80.42649003001861,
+      "array_fields_exact": 12,
+      "output_frames": 3945,
+      "source_matches_final": {
+        "audit.py": false,
+        "build.py": false,
+        "constraints.cpp": true,
+        "__init__.py": false,
+        "constraints.py": false,
+        "reference.py": false
+      }
+    },
+    {
+      "case": "perf_1_cpp",
+      "mode": "cpp",
+      "status": "ok",
+      "trace_enabled": false,
+      "events": 0,
+      "main_seconds": 76.77529238996794,
+      "constraint_metrics": {
+        "constraint_pack_seconds": 0.5471537953708321,
+        "constraint_pack_calls": 7918
+      },
+      "metrics": {
+        "solver_setup_seconds": 2.2849836637615226,
+        "solver_setup_calls": 7918,
+        "solver_solve_seconds": 4.910946665273514,
+        "solver_solve_calls": 7918,
+        "qp_total_seconds": 10.834121790307108,
+        "qp_total_calls": 7918,
+        "frame_total_seconds": 73.35919281997485,
+        "frame_total_calls": 7890
+      },
+      "argv": [
+        "--config",
+        "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/runs/candidate_persistent_npy_4/configs/unitree_g1/clip_a_unitree_g1.json",
+        "--data",
+        "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/inputs/clip_a.npz",
+        "--seq-key",
+        "clip_a",
+        "--seq-index",
+        "0",
+        "--start",
+        "0",
+        "--end",
+        "-1",
+        "--stride",
+        "1",
+        "--max-frames",
+        "0",
+        "--slots",
+        "/home/sunteng/HPXLoco_ht/UMR/output/correspondence_unitree_g1_smplx_neutral_betas_c4eb7419e9/correspondence_slots_final.npz",
+        "--out",
+        "/home/sunteng/HPXLoco_ht/native_exact_20261201/runs/perf_1_cpp/result.npz",
+        "--stream-chunk-frames",
+        "300",
+        "--source-feature-cache",
+        "/home/sunteng/HPXLoco_ht/native_exact_20261201/full.npycache"
+      ],
+      "source_sha256": {
+        "audit.py": "dcc98a3ed27b81242b9dbcf16829bcab72941e2e9b6b94a0032153b6daf59655",
+        "build.py": "7fc4d42b59a035726e2f670de1ba0f47b98084aede887d9320edaf0c56c96e5f",
+        "constraints.cpp": "2799aa54fb8e08dd8a9d0e075328b6f246d1b972c1e0e74d76f48355d3d50e6f",
+        "__init__.py": "b6c16d6ea15791a774bf96c139161b9053b975ccff792873be4a2ad291a455c4",
+        "constraints.py": "c1df1991c403c24d3090a58af81ad2131aa8a45ee080fdc2bb91996e4e396504",
+        "reference.py": "1888e50f5b65b06a430ef2a2fc8ce97e052e557f65bd82a511e231e7b60f1501"
+      },
+      "process_seconds": 77.94038083800115,
+      "array_fields_exact": 12,
+      "output_frames": 3945,
+      "source_matches_final": {
+        "audit.py": true,
+        "build.py": true,
+        "constraints.cpp": true,
+        "__init__.py": true,
+        "constraints.py": false,
+        "reference.py": true
+      }
+    },
+    {
+      "case": "perf_1_original",
+      "mode": "original",
+      "status": "ok",
+      "trace_enabled": false,
+      "events": 0,
+      "main_seconds": 78.57132286496926,
+      "constraint_metrics": {},
+      "metrics": {
+        "solver_setup_seconds": 2.2720781648531556,
+        "solver_setup_calls": 7918,
+        "solver_solve_seconds": 4.880783943401184,
+        "solver_solve_calls": 7918,
+        "qp_total_seconds": 13.036553786485456,
+        "qp_total_calls": 7918,
+        "frame_total_seconds": 75.16334874631139,
+        "frame_total_calls": 7890
+      },
+      "argv": [
+        "--config",
+        "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/runs/candidate_persistent_npy_4/configs/unitree_g1/clip_a_unitree_g1.json",
+        "--data",
+        "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/inputs/clip_a.npz",
+        "--seq-key",
+        "clip_a",
+        "--seq-index",
+        "0",
+        "--start",
+        "0",
+        "--end",
+        "-1",
+        "--stride",
+        "1",
+        "--max-frames",
+        "0",
+        "--slots",
+        "/home/sunteng/HPXLoco_ht/UMR/output/correspondence_unitree_g1_smplx_neutral_betas_c4eb7419e9/correspondence_slots_final.npz",
+        "--out",
+        "/home/sunteng/HPXLoco_ht/native_exact_20261201/runs/perf_1_original/result.npz",
+        "--stream-chunk-frames",
+        "300",
+        "--source-feature-cache",
+        "/home/sunteng/HPXLoco_ht/native_exact_20261201/full.npycache"
+      ],
+      "source_sha256": {
+        "audit.py": "dcc98a3ed27b81242b9dbcf16829bcab72941e2e9b6b94a0032153b6daf59655",
+        "build.py": "7fc4d42b59a035726e2f670de1ba0f47b98084aede887d9320edaf0c56c96e5f",
+        "constraints.cpp": "2799aa54fb8e08dd8a9d0e075328b6f246d1b972c1e0e74d76f48355d3d50e6f",
+        "__init__.py": "b6c16d6ea15791a774bf96c139161b9053b975ccff792873be4a2ad291a455c4",
+        "constraints.py": "c1df1991c403c24d3090a58af81ad2131aa8a45ee080fdc2bb91996e4e396504",
+        "reference.py": "1888e50f5b65b06a430ef2a2fc8ce97e052e557f65bd82a511e231e7b60f1501"
+      },
+      "process_seconds": 79.71666601905599,
+      "array_fields_exact": 12,
+      "output_frames": 3945,
+      "source_matches_final": {
+        "audit.py": true,
+        "build.py": true,
+        "constraints.cpp": true,
+        "__init__.py": true,
+        "constraints.py": false,
+        "reference.py": true
+      }
+    },
+    {
+      "case": "perf_2_cpp",
+      "mode": "cpp",
+      "status": "ok",
+      "trace_enabled": false,
+      "events": 0,
+      "main_seconds": 76.75085219403263,
+      "constraint_metrics": {
+        "constraint_pack_seconds": 0.5460430575767532,
+        "constraint_pack_calls": 7918
+      },
+      "metrics": {
+        "solver_setup_seconds": 2.271135884686373,
+        "solver_setup_calls": 7918,
+        "solver_solve_seconds": 4.888166361488402,
+        "solver_solve_calls": 7918,
+        "qp_total_seconds": 10.77601881645387,
+        "qp_total_calls": 7918,
+        "frame_total_seconds": 73.3289823330706,
+        "frame_total_calls": 7890
+      },
+      "argv": [
+        "--config",
+        "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/runs/candidate_persistent_npy_4/configs/unitree_g1/clip_a_unitree_g1.json",
+        "--data",
+        "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/inputs/clip_a.npz",
+        "--seq-key",
+        "clip_a",
+        "--seq-index",
+        "0",
+        "--start",
+        "0",
+        "--end",
+        "-1",
+        "--stride",
+        "1",
+        "--max-frames",
+        "0",
+        "--slots",
+        "/home/sunteng/HPXLoco_ht/UMR/output/correspondence_unitree_g1_smplx_neutral_betas_c4eb7419e9/correspondence_slots_final.npz",
+        "--out",
+        "/home/sunteng/HPXLoco_ht/native_exact_20261201/runs/perf_2_cpp/result.npz",
+        "--stream-chunk-frames",
+        "300",
+        "--source-feature-cache",
+        "/home/sunteng/HPXLoco_ht/native_exact_20261201/full.npycache"
+      ],
+      "source_sha256": {
+        "audit.py": "dcc98a3ed27b81242b9dbcf16829bcab72941e2e9b6b94a0032153b6daf59655",
+        "build.py": "7fc4d42b59a035726e2f670de1ba0f47b98084aede887d9320edaf0c56c96e5f",
+        "constraints.cpp": "2799aa54fb8e08dd8a9d0e075328b6f246d1b972c1e0e74d76f48355d3d50e6f",
+        "__init__.py": "b6c16d6ea15791a774bf96c139161b9053b975ccff792873be4a2ad291a455c4",
+        "constraints.py": "f689c9d07509e4c4319d5981114a2d2dccc6c195b79ea962f7f12bbe47bfa4b0",
+        "reference.py": "1888e50f5b65b06a430ef2a2fc8ce97e052e557f65bd82a511e231e7b60f1501"
+      },
+      "process_seconds": 77.91338344902033,
+      "array_fields_exact": 12,
+      "output_frames": 3945,
+      "source_matches_final": {
+        "audit.py": true,
+        "build.py": true,
+        "constraints.cpp": true,
+        "__init__.py": true,
+        "constraints.py": true,
+        "reference.py": true
+      }
+    },
+    {
+      "case": "perf_2_original",
+      "mode": "original",
+      "status": "ok",
+      "trace_enabled": false,
+      "events": 0,
+      "main_seconds": 79.38439171202481,
+      "constraint_metrics": {},
+      "metrics": {
+        "solver_setup_seconds": 2.2820151113555767,
+        "solver_setup_calls": 7918,
+        "solver_solve_seconds": 4.880186357535422,
+        "solver_solve_calls": 7918,
+        "qp_total_seconds": 13.078433230810333,
+        "qp_total_calls": 7918,
+        "frame_total_seconds": 75.94533015741035,
+        "frame_total_calls": 7890
+      },
+      "argv": [
+        "--config",
+        "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/runs/candidate_persistent_npy_4/configs/unitree_g1/clip_a_unitree_g1.json",
+        "--data",
+        "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/inputs/clip_a.npz",
+        "--seq-key",
+        "clip_a",
+        "--seq-index",
+        "0",
+        "--start",
+        "0",
+        "--end",
+        "-1",
+        "--stride",
+        "1",
+        "--max-frames",
+        "0",
+        "--slots",
+        "/home/sunteng/HPXLoco_ht/UMR/output/correspondence_unitree_g1_smplx_neutral_betas_c4eb7419e9/correspondence_slots_final.npz",
+        "--out",
+        "/home/sunteng/HPXLoco_ht/native_exact_20261201/runs/perf_2_original/result.npz",
+        "--stream-chunk-frames",
+        "300",
+        "--source-feature-cache",
+        "/home/sunteng/HPXLoco_ht/native_exact_20261201/full.npycache"
+      ],
+      "source_sha256": {
+        "audit.py": "dcc98a3ed27b81242b9dbcf16829bcab72941e2e9b6b94a0032153b6daf59655",
+        "build.py": "7fc4d42b59a035726e2f670de1ba0f47b98084aede887d9320edaf0c56c96e5f",
+        "constraints.cpp": "2799aa54fb8e08dd8a9d0e075328b6f246d1b972c1e0e74d76f48355d3d50e6f",
+        "__init__.py": "b6c16d6ea15791a774bf96c139161b9053b975ccff792873be4a2ad291a455c4",
+        "constraints.py": "c1df1991c403c24d3090a58af81ad2131aa8a45ee080fdc2bb91996e4e396504",
+        "reference.py": "1888e50f5b65b06a430ef2a2fc8ce97e052e557f65bd82a511e231e7b60f1501"
+      },
+      "process_seconds": 80.5253925640136,
+      "array_fields_exact": 12,
+      "output_frames": 3945,
+      "source_matches_final": {
+        "audit.py": true,
+        "build.py": true,
+        "constraints.cpp": true,
+        "__init__.py": true,
+        "constraints.py": false,
+        "reference.py": true
+      }
+    },
+    {
+      "case": "perf_3_cpp",
+      "mode": "cpp",
+      "status": "ok",
+      "trace_enabled": false,
+      "events": 0,
+      "main_seconds": 76.53563015098916,
+      "constraint_metrics": {
+        "constraint_pack_seconds": 0.5416804674314335,
+        "constraint_pack_calls": 7918
+      },
+      "metrics": {
+        "solver_setup_seconds": 2.2749206625157967,
+        "solver_setup_calls": 7918,
+        "solver_solve_seconds": 4.893692883604672,
+        "solver_solve_calls": 7918,
+        "qp_total_seconds": 10.78507225814974,
+        "qp_total_calls": 7918,
+        "frame_total_seconds": 73.12172985437792,
+        "frame_total_calls": 7890
+      },
+      "argv": [
+        "--config",
+        "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/runs/candidate_persistent_npy_4/configs/unitree_g1/clip_a_unitree_g1.json",
+        "--data",
+        "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/inputs/clip_a.npz",
+        "--seq-key",
+        "clip_a",
+        "--seq-index",
+        "0",
+        "--start",
+        "0",
+        "--end",
+        "-1",
+        "--stride",
+        "1",
+        "--max-frames",
+        "0",
+        "--slots",
+        "/home/sunteng/HPXLoco_ht/UMR/output/correspondence_unitree_g1_smplx_neutral_betas_c4eb7419e9/correspondence_slots_final.npz",
+        "--out",
+        "/home/sunteng/HPXLoco_ht/native_exact_20261201/runs/perf_3_cpp/result.npz",
+        "--stream-chunk-frames",
+        "300",
+        "--source-feature-cache",
+        "/home/sunteng/HPXLoco_ht/native_exact_20261201/full.npycache"
+      ],
+      "source_sha256": {
+        "audit.py": "dcc98a3ed27b81242b9dbcf16829bcab72941e2e9b6b94a0032153b6daf59655",
+        "build.py": "7fc4d42b59a035726e2f670de1ba0f47b98084aede887d9320edaf0c56c96e5f",
+        "constraints.cpp": "2799aa54fb8e08dd8a9d0e075328b6f246d1b972c1e0e74d76f48355d3d50e6f",
+        "__init__.py": "b6c16d6ea15791a774bf96c139161b9053b975ccff792873be4a2ad291a455c4",
+        "constraints.py": "f689c9d07509e4c4319d5981114a2d2dccc6c195b79ea962f7f12bbe47bfa4b0",
+        "reference.py": "1888e50f5b65b06a430ef2a2fc8ce97e052e557f65bd82a511e231e7b60f1501"
+      },
+      "process_seconds": 77.69846987200435,
+      "array_fields_exact": 12,
+      "output_frames": 3945,
+      "source_matches_final": {
+        "audit.py": true,
+        "build.py": true,
+        "constraints.cpp": true,
+        "__init__.py": true,
+        "constraints.py": true,
+        "reference.py": true
+      }
+    },
+    {
+      "case": "perf_3_original",
+      "mode": "original",
+      "status": "ok",
+      "trace_enabled": false,
+      "events": 0,
+      "main_seconds": 79.39338264497928,
+      "constraint_metrics": {},
+      "metrics": {
+        "solver_setup_seconds": 2.284274844278116,
+        "solver_setup_calls": 7918,
+        "solver_solve_seconds": 4.894031145668123,
+        "solver_solve_calls": 7918,
+        "qp_total_seconds": 13.10752435825998,
+        "qp_total_calls": 7918,
+        "frame_total_seconds": 75.96159822994377,
+        "frame_total_calls": 7890
+      },
+      "argv": [
+        "--config",
+        "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/runs/candidate_persistent_npy_4/configs/unitree_g1/clip_a_unitree_g1.json",
+        "--data",
+        "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/inputs/clip_a.npz",
+        "--seq-key",
+        "clip_a",
+        "--seq-index",
+        "0",
+        "--start",
+        "0",
+        "--end",
+        "-1",
+        "--stride",
+        "1",
+        "--max-frames",
+        "0",
+        "--slots",
+        "/home/sunteng/HPXLoco_ht/UMR/output/correspondence_unitree_g1_smplx_neutral_betas_c4eb7419e9/correspondence_slots_final.npz",
+        "--out",
+        "/home/sunteng/HPXLoco_ht/native_exact_20261201/runs/perf_3_original/result.npz",
+        "--stream-chunk-frames",
+        "300",
+        "--source-feature-cache",
+        "/home/sunteng/HPXLoco_ht/native_exact_20261201/full.npycache"
+      ],
+      "source_sha256": {
+        "audit.py": "dcc98a3ed27b81242b9dbcf16829bcab72941e2e9b6b94a0032153b6daf59655",
+        "build.py": "7fc4d42b59a035726e2f670de1ba0f47b98084aede887d9320edaf0c56c96e5f",
+        "constraints.cpp": "2799aa54fb8e08dd8a9d0e075328b6f246d1b972c1e0e74d76f48355d3d50e6f",
+        "__init__.py": "b6c16d6ea15791a774bf96c139161b9053b975ccff792873be4a2ad291a455c4",
+        "constraints.py": "f689c9d07509e4c4319d5981114a2d2dccc6c195b79ea962f7f12bbe47bfa4b0",
+        "reference.py": "1888e50f5b65b06a430ef2a2fc8ce97e052e557f65bd82a511e231e7b60f1501"
+      },
+      "process_seconds": 80.53287482197629,
+      "array_fields_exact": 12,
+      "output_frames": 3945,
+      "source_matches_final": {
+        "audit.py": true,
+        "build.py": true,
+        "constraints.cpp": true,
+        "__init__.py": true,
+        "constraints.py": true,
+        "reference.py": true
+      }
+    },
+    {
+      "case": "perf_4_cpp",
+      "mode": "cpp",
+      "status": "ok",
+      "trace_enabled": false,
+      "events": 0,
+      "main_seconds": 76.55526663799537,
+      "constraint_metrics": {
+        "constraint_pack_seconds": 0.5419867528253235,
+        "constraint_pack_calls": 7918
+      },
+      "metrics": {
+        "solver_setup_seconds": 2.2716286075883545,
+        "solver_setup_calls": 7918,
+        "solver_solve_seconds": 4.896425674261991,
+        "solver_solve_calls": 7918,
+        "qp_total_seconds": 10.79275099147344,
+        "qp_total_calls": 7918,
+        "frame_total_seconds": 73.14255873620277,
+        "frame_total_calls": 7890
+      },
+      "argv": [
+        "--config",
+        "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/runs/candidate_persistent_npy_4/configs/unitree_g1/clip_a_unitree_g1.json",
+        "--data",
+        "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/inputs/clip_a.npz",
+        "--seq-key",
+        "clip_a",
+        "--seq-index",
+        "0",
+        "--start",
+        "0",
+        "--end",
+        "-1",
+        "--stride",
+        "1",
+        "--max-frames",
+        "0",
+        "--slots",
+        "/home/sunteng/HPXLoco_ht/UMR/output/correspondence_unitree_g1_smplx_neutral_betas_c4eb7419e9/correspondence_slots_final.npz",
+        "--out",
+        "/home/sunteng/HPXLoco_ht/native_exact_20261201/runs/perf_4_cpp/result.npz",
+        "--stream-chunk-frames",
+        "300",
+        "--source-feature-cache",
+        "/home/sunteng/HPXLoco_ht/native_exact_20261201/full.npycache"
+      ],
+      "source_sha256": {
+        "audit.py": "dcc98a3ed27b81242b9dbcf16829bcab72941e2e9b6b94a0032153b6daf59655",
+        "build.py": "7fc4d42b59a035726e2f670de1ba0f47b98084aede887d9320edaf0c56c96e5f",
+        "constraints.cpp": "2799aa54fb8e08dd8a9d0e075328b6f246d1b972c1e0e74d76f48355d3d50e6f",
+        "__init__.py": "b6c16d6ea15791a774bf96c139161b9053b975ccff792873be4a2ad291a455c4",
+        "constraints.py": "f689c9d07509e4c4319d5981114a2d2dccc6c195b79ea962f7f12bbe47bfa4b0",
+        "reference.py": "1888e50f5b65b06a430ef2a2fc8ce97e052e557f65bd82a511e231e7b60f1501"
+      },
+      "process_seconds": 77.71968152798945,
+      "array_fields_exact": 12,
+      "output_frames": 3945,
+      "source_matches_final": {
+        "audit.py": true,
+        "build.py": true,
+        "constraints.cpp": true,
+        "__init__.py": true,
+        "constraints.py": true,
+        "reference.py": true
+      }
+    },
+    {
+      "case": "perf_4_original",
+      "mode": "original",
+      "status": "ok",
+      "trace_enabled": false,
+      "events": 0,
+      "main_seconds": 78.96756232902408,
+      "constraint_metrics": {},
+      "metrics": {
+        "solver_setup_seconds": 2.2757345389109105,
+        "solver_setup_calls": 7918,
+        "solver_solve_seconds": 4.887613791797776,
+        "solver_solve_calls": 7918,
+        "qp_total_seconds": 13.073284431826323,
+        "qp_total_calls": 7918,
+        "frame_total_seconds": 75.53664958954323,
+        "frame_total_calls": 7890
+      },
+      "argv": [
+        "--config",
+        "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/runs/candidate_persistent_npy_4/configs/unitree_g1/clip_a_unitree_g1.json",
+        "--data",
+        "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/inputs/clip_a.npz",
+        "--seq-key",
+        "clip_a",
+        "--seq-index",
+        "0",
+        "--start",
+        "0",
+        "--end",
+        "-1",
+        "--stride",
+        "1",
+        "--max-frames",
+        "0",
+        "--slots",
+        "/home/sunteng/HPXLoco_ht/UMR/output/correspondence_unitree_g1_smplx_neutral_betas_c4eb7419e9/correspondence_slots_final.npz",
+        "--out",
+        "/home/sunteng/HPXLoco_ht/native_exact_20261201/runs/perf_4_original/result.npz",
+        "--stream-chunk-frames",
+        "300",
+        "--source-feature-cache",
+        "/home/sunteng/HPXLoco_ht/native_exact_20261201/full.npycache"
+      ],
+      "source_sha256": {
+        "audit.py": "dcc98a3ed27b81242b9dbcf16829bcab72941e2e9b6b94a0032153b6daf59655",
+        "build.py": "7fc4d42b59a035726e2f670de1ba0f47b98084aede887d9320edaf0c56c96e5f",
+        "constraints.cpp": "2799aa54fb8e08dd8a9d0e075328b6f246d1b972c1e0e74d76f48355d3d50e6f",
+        "__init__.py": "b6c16d6ea15791a774bf96c139161b9053b975ccff792873be4a2ad291a455c4",
+        "constraints.py": "f689c9d07509e4c4319d5981114a2d2dccc6c195b79ea962f7f12bbe47bfa4b0",
+        "reference.py": "1888e50f5b65b06a430ef2a2fc8ce97e052e557f65bd82a511e231e7b60f1501"
+      },
+      "process_seconds": 80.10686819598777,
+      "array_fields_exact": 12,
+      "output_frames": 3945,
+      "source_matches_final": {
+        "audit.py": true,
+        "build.py": true,
+        "constraints.cpp": true,
+        "__init__.py": true,
+        "constraints.py": true,
+        "reference.py": true
+      }
+    },
+    {
+      "case": "short_cpp",
+      "mode": "cpp",
+      "status": "ok",
+      "trace_enabled": true,
+      "events": 1552,
+      "main_seconds": 5.0024062800221145,
+      "constraint_metrics": {
+        "constraint_pack_seconds": 0.01727210805984214,
+        "constraint_pack_calls": 268
+      },
+      "metrics": {
+        "solver_setup_seconds": 0.07812808698508888,
+        "solver_setup_calls": 268,
+        "solver_solve_seconds": 0.1490939892246388,
+        "solver_solve_calls": 268,
+        "qp_total_seconds": 0.3689095744630322,
+        "qp_total_calls": 268,
+        "frame_total_seconds": 2.574916109733749,
+        "frame_total_calls": 240
+      },
+      "argv": [
+        "--config",
+        "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/runs/candidate_persistent_npy_4/configs/unitree_g1/clip_a_unitree_g1.json",
+        "--data",
+        "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/inputs/clip_a.npz",
+        "--seq-key",
+        "clip_a",
+        "--seq-index",
+        "0",
+        "--start",
+        "0",
+        "--end",
+        "-1",
+        "--stride",
+        "1",
+        "--max-frames",
+        "120",
+        "--slots",
+        "/home/sunteng/HPXLoco_ht/UMR/output/correspondence_unitree_g1_smplx_neutral_betas_c4eb7419e9/correspondence_slots_final.npz",
+        "--out",
+        "/home/sunteng/HPXLoco_ht/native_exact_20261201/runs/short_cpp/result.npz",
+        "--stream-chunk-frames",
+        "300",
+        "--source-feature-cache",
+        "/home/sunteng/HPXLoco_ht/native_exact_20261201/short.npycache"
+      ],
+      "source_sha256": {
+        "audit.py": "6027e67dc3e6fbf739df04a76865229647005545d8f2b19437d7e4657540bcc9",
+        "build.py": "73694f5341478f92fc7cc7eb946fa65b3f30ef45806d0a7b0a18c656b29705df",
+        "constraints.cpp": "2799aa54fb8e08dd8a9d0e075328b6f246d1b972c1e0e74d76f48355d3d50e6f",
+        "__init__.py": "ef134cc3a154272dfd9cf0f00aa7b902b9c22a99e538c2e0858c525c7b313826",
+        "constraints.py": "af22b5487877d69880d790050247c0fa61321ab56c8ad1264dc3243824639b00",
+        "reference.py": "185ac7822fd889b3eca89e7a8f8f3392876c36ba7bed8a7aeaba988186512c33"
+      },
+      "process_seconds": 6.184620386047754,
+      "array_fields_exact": 12,
+      "output_frames": 120,
+      "trace_events_exact": {
+        "frame_input": 240,
+        "qp_input": 268,
+        "solver_input": 268,
+        "solver_output": 268,
+        "qp_output": 268,
+        "frame_output": 240
+      },
+      "trace_sha256": "4cb0c4025a937f9060bd31d9eb05fc8c36269b3368c80f0d60a69dabe464044c",
+      "source_matches_final": {
+        "audit.py": false,
+        "build.py": false,
+        "constraints.cpp": true,
+        "__init__.py": false,
+        "constraints.py": false,
+        "reference.py": false
+      }
+    },
+    {
+      "case": "short_original",
+      "mode": "original",
+      "status": "ok",
+      "trace_enabled": true,
+      "events": 1552,
+      "main_seconds": 5.072371708985884,
+      "constraint_metrics": {},
+      "metrics": {
+        "solver_setup_seconds": 0.07821965188486502,
+        "solver_setup_calls": 268,
+        "solver_solve_seconds": 0.14812577900011092,
+        "solver_solve_calls": 268,
+        "qp_total_seconds": 0.44759245915338397,
+        "qp_total_calls": 268,
+        "frame_total_seconds": 2.661714654241223,
+        "frame_total_calls": 240
+      },
+      "argv": [
+        "--config",
+        "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/runs/candidate_persistent_npy_4/configs/unitree_g1/clip_a_unitree_g1.json",
+        "--data",
+        "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/inputs/clip_a.npz",
+        "--seq-key",
+        "clip_a",
+        "--seq-index",
+        "0",
+        "--start",
+        "0",
+        "--end",
+        "-1",
+        "--stride",
+        "1",
+        "--max-frames",
+        "120",
+        "--slots",
+        "/home/sunteng/HPXLoco_ht/UMR/output/correspondence_unitree_g1_smplx_neutral_betas_c4eb7419e9/correspondence_slots_final.npz",
+        "--out",
+        "/home/sunteng/HPXLoco_ht/native_exact_20261201/runs/short_original/result.npz",
+        "--stream-chunk-frames",
+        "300",
+        "--source-feature-cache",
+        "/home/sunteng/HPXLoco_ht/native_exact_20261201/short.npycache"
+      ],
+      "source_sha256": {
+        "audit.py": "6027e67dc3e6fbf739df04a76865229647005545d8f2b19437d7e4657540bcc9",
+        "build.py": "73694f5341478f92fc7cc7eb946fa65b3f30ef45806d0a7b0a18c656b29705df",
+        "constraints.cpp": "2799aa54fb8e08dd8a9d0e075328b6f246d1b972c1e0e74d76f48355d3d50e6f",
+        "__init__.py": "ef134cc3a154272dfd9cf0f00aa7b902b9c22a99e538c2e0858c525c7b313826",
+        "constraints.py": "af22b5487877d69880d790050247c0fa61321ab56c8ad1264dc3243824639b00",
+        "reference.py": "185ac7822fd889b3eca89e7a8f8f3392876c36ba7bed8a7aeaba988186512c33"
+      },
+      "process_seconds": 6.22431677399436,
+      "array_fields_exact": 12,
+      "output_frames": 120,
+      "trace_events_exact": {
+        "frame_input": 240,
+        "qp_input": 268,
+        "solver_input": 268,
+        "solver_output": 268,
+        "qp_output": 268,
+        "frame_output": 240
+      },
+      "trace_sha256": "4cb0c4025a937f9060bd31d9eb05fc8c36269b3368c80f0d60a69dabe464044c",
+      "source_matches_final": {
+        "audit.py": false,
+        "build.py": false,
+        "constraints.cpp": true,
+        "__init__.py": false,
+        "constraints.py": false,
+        "reference.py": false
+      }
+    },
+    {
+      "case": "short_reference",
+      "mode": "reference",
+      "status": "ok",
+      "trace_enabled": true,
+      "events": 1552,
+      "main_seconds": 5.086097102961503,
+      "constraint_metrics": {
+        "constraint_pack_seconds": 0.09658029954880476,
+        "constraint_pack_calls": 268
+      },
+      "metrics": {
+        "solver_setup_seconds": 0.0783128670300357,
+        "solver_setup_calls": 268,
+        "solver_solve_seconds": 0.148376802157145,
+        "solver_solve_calls": 268,
+        "qp_total_seconds": 0.44954630627762526,
+        "qp_total_calls": 268,
+        "frame_total_seconds": 2.666668764082715,
+        "frame_total_calls": 240
+      },
+      "argv": [
+        "--config",
+        "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/runs/candidate_persistent_npy_4/configs/unitree_g1/clip_a_unitree_g1.json",
+        "--data",
+        "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/inputs/clip_a.npz",
+        "--seq-key",
+        "clip_a",
+        "--seq-index",
+        "0",
+        "--start",
+        "0",
+        "--end",
+        "-1",
+        "--stride",
+        "1",
+        "--max-frames",
+        "120",
+        "--slots",
+        "/home/sunteng/HPXLoco_ht/UMR/output/correspondence_unitree_g1_smplx_neutral_betas_c4eb7419e9/correspondence_slots_final.npz",
+        "--out",
+        "/home/sunteng/HPXLoco_ht/native_exact_20261201/runs/short_reference/result.npz",
+        "--stream-chunk-frames",
+        "300",
+        "--source-feature-cache",
+        "/home/sunteng/HPXLoco_ht/native_exact_20261201/short.npycache"
+      ],
+      "source_sha256": {
+        "audit.py": "6027e67dc3e6fbf739df04a76865229647005545d8f2b19437d7e4657540bcc9",
+        "build.py": "73694f5341478f92fc7cc7eb946fa65b3f30ef45806d0a7b0a18c656b29705df",
+        "constraints.cpp": "2799aa54fb8e08dd8a9d0e075328b6f246d1b972c1e0e74d76f48355d3d50e6f",
+        "__init__.py": "ef134cc3a154272dfd9cf0f00aa7b902b9c22a99e538c2e0858c525c7b313826",
+        "constraints.py": "af22b5487877d69880d790050247c0fa61321ab56c8ad1264dc3243824639b00",
+        "reference.py": "185ac7822fd889b3eca89e7a8f8f3392876c36ba7bed8a7aeaba988186512c33"
+      },
+      "process_seconds": 6.241726321983151,
+      "array_fields_exact": 12,
+      "output_frames": 120,
+      "trace_events_exact": {
+        "frame_input": 240,
+        "qp_input": 268,
+        "solver_input": 268,
+        "solver_output": 268,
+        "qp_output": 268,
+        "frame_output": 240
+      },
+      "trace_sha256": "4cb0c4025a937f9060bd31d9eb05fc8c36269b3368c80f0d60a69dabe464044c",
+      "source_matches_final": {
+        "audit.py": false,
+        "build.py": false,
+        "constraints.cpp": true,
+        "__init__.py": false,
+        "constraints.py": false,
+        "reference.py": false
+      }
+    },
+    {
+      "case": "short_shadow",
+      "mode": "shadow",
+      "status": "ok",
+      "trace_enabled": true,
+      "events": 1552,
+      "main_seconds": 5.0942092050099745,
+      "constraint_metrics": {
+        "constraint_pack_seconds": 0.11433058301918209,
+        "constraint_pack_calls": 268
+      },
+      "metrics": {
+        "solver_setup_seconds": 0.07843067549401894,
+        "solver_setup_calls": 268,
+        "solver_solve_seconds": 0.14834539749426767,
+        "solver_solve_calls": 268,
+        "qp_total_seconds": 0.466696236631833,
+        "qp_total_calls": 268,
+        "frame_total_seconds": 2.682947233086452,
+        "frame_total_calls": 240
+      },
+      "argv": [
+        "--config",
+        "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/runs/candidate_persistent_npy_4/configs/unitree_g1/clip_a_unitree_g1.json",
+        "--data",
+        "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/inputs/clip_a.npz",
+        "--seq-key",
+        "clip_a",
+        "--seq-index",
+        "0",
+        "--start",
+        "0",
+        "--end",
+        "-1",
+        "--stride",
+        "1",
+        "--max-frames",
+        "120",
+        "--slots",
+        "/home/sunteng/HPXLoco_ht/UMR/output/correspondence_unitree_g1_smplx_neutral_betas_c4eb7419e9/correspondence_slots_final.npz",
+        "--out",
+        "/home/sunteng/HPXLoco_ht/native_exact_20261201/runs/short_shadow/result.npz",
+        "--stream-chunk-frames",
+        "300",
+        "--source-feature-cache",
+        "/home/sunteng/HPXLoco_ht/native_exact_20261201/short.npycache"
+      ],
+      "source_sha256": {
+        "audit.py": "6027e67dc3e6fbf739df04a76865229647005545d8f2b19437d7e4657540bcc9",
+        "build.py": "73694f5341478f92fc7cc7eb946fa65b3f30ef45806d0a7b0a18c656b29705df",
+        "constraints.cpp": "2799aa54fb8e08dd8a9d0e075328b6f246d1b972c1e0e74d76f48355d3d50e6f",
+        "__init__.py": "ef134cc3a154272dfd9cf0f00aa7b902b9c22a99e538c2e0858c525c7b313826",
+        "constraints.py": "af22b5487877d69880d790050247c0fa61321ab56c8ad1264dc3243824639b00",
+        "reference.py": "185ac7822fd889b3eca89e7a8f8f3392876c36ba7bed8a7aeaba988186512c33"
+      },
+      "process_seconds": 6.25566277699545,
+      "array_fields_exact": 12,
+      "output_frames": 120,
+      "trace_events_exact": {
+        "frame_input": 240,
+        "qp_input": 268,
+        "solver_input": 268,
+        "solver_output": 268,
+        "qp_output": 268,
+        "frame_output": 240
+      },
+      "trace_sha256": "4cb0c4025a937f9060bd31d9eb05fc8c36269b3368c80f0d60a69dabe464044c",
+      "source_matches_final": {
+        "audit.py": false,
+        "build.py": false,
+        "constraints.cpp": true,
+        "__init__.py": false,
+        "constraints.py": false,
+        "reference.py": false
+      }
+    }
+  ],
+  "groups": {
+    "original": {
+      "cases": [
+        "perf_2_original",
+        "perf_3_original",
+        "perf_4_original"
+      ],
+      "main_seconds": [
+        79.38439171202481,
+        79.39338264497928,
+        78.96756232902408
+      ],
+      "median_main_seconds": 79.38439171202481,
+      "median_process_seconds": 80.5253925640136,
+      "median_metrics": {
+        "solver_setup_seconds": 2.2820151113555767,
+        "solver_setup_calls": 7918,
+        "solver_solve_seconds": 4.887613791797776,
+        "solver_solve_calls": 7918,
+        "qp_total_seconds": 13.078433230810333,
+        "qp_total_calls": 7918,
+        "frame_total_seconds": 75.94533015741035,
+        "frame_total_calls": 7890
+      },
+      "median_constraint_pack_seconds": null
+    },
+    "cpp": {
+      "cases": [
+        "perf_2_cpp",
+        "perf_3_cpp",
+        "perf_4_cpp"
+      ],
+      "main_seconds": [
+        76.75085219403263,
+        76.53563015098916,
+        76.55526663799537
+      ],
+      "median_main_seconds": 76.55526663799537,
+      "median_process_seconds": 77.71968152798945,
+      "median_metrics": {
+        "solver_setup_seconds": 2.2716286075883545,
+        "solver_setup_calls": 7918,
+        "solver_solve_seconds": 4.893692883604672,
+        "solver_solve_calls": 7918,
+        "qp_total_seconds": 10.78507225814974,
+        "qp_total_calls": 7918,
+        "frame_total_seconds": 73.14255873620277,
+        "frame_total_calls": 7890
+      },
+      "median_constraint_pack_seconds": 0.5419867528253235
+    }
+  },
+  "main_speedup": 1.0369553291141607,
+  "main_time_reduction": 0.03563830386573208,
+  "build": {
+    "command": [
+      "c++",
+      "-O3",
+      "-std=c++17",
+      "-ffp-contract=off",
+      "-fno-fast-math",
+      "-fPIC",
+      "-shared",
+      "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/scripts/native_exact/constraints.cpp",
+      "-o",
+      "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/scripts/native_exact/_constraints_native.so.new"
+    ],
+    "compiler": "c++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0",
+    "machine": "x86_64",
+    "library": "_constraints_native.so",
+    "source_sha256": "2799aa54fb8e08dd8a9d0e075328b6f246d1b972c1e0e74d76f48355d3d50e6f",
+    "binary_sha256": "2ac4c091d0e087dc250c50fd56422f9a334f2f74663133adeb9da2129d44284c"
+  },
+  "final_source_sha256": {
+    "audit.py": "dcc98a3ed27b81242b9dbcf16829bcab72941e2e9b6b94a0032153b6daf59655",
+    "build.py": "7fc4d42b59a035726e2f670de1ba0f47b98084aede887d9320edaf0c56c96e5f",
+    "constraints.cpp": "2799aa54fb8e08dd8a9d0e075328b6f246d1b972c1e0e74d76f48355d3d50e6f",
+    "__init__.py": "b6c16d6ea15791a774bf96c139161b9053b975ccff792873be4a2ad291a455c4",
+    "constraints.py": "f689c9d07509e4c4319d5981114a2d2dccc6c195b79ea962f7f12bbe47bfa4b0",
+    "reference.py": "1888e50f5b65b06a430ef2a2fc8ce97e052e557f65bd82a511e231e7b60f1501"
+  },
+  "notes": [
+    "Same complete3945-frame G1 input, forward+reverse, native original math, threads1.",
+    "Source preprocessing cached once and excluded. Main includes consumer loading/binding/retarget/filter/save; process adds startup/import.",
+    "Trace/shadow excluded from primary timing; all modes use identical timing wrappers.",
+    "Development timing rounds0/1 are retained but excluded from primary medians.",
+    "QP solver implementation/settings/reinitialization unchanged; no per-internal-iteration callback.",
+    "Not an end-to-end PiPlus validation or complete native workflow migration."
+  ],
+  "short_cprofile_functions": [
+    {
+      "file": "retarget_smpl_to_humanoid_surface_vector_batch.py",
+      "line": 1963,
+      "name": "main",
+      "calls": 2,
+      "self_seconds": 0.002096918,
+      "cumulative_seconds": 3.584891319
+    },
+    {
+      "file": "retarget_smpl_to_humanoid_surface_vector_batch.py",
+      "line": 2289,
+      "name": "solve_stream_sequence",
+      "calls": 2,
+      "self_seconds": 0.002939891,
+      "cumulative_seconds": 3.564281724
+    },
+    {
+      "file": "retarget_smpl_to_humanoid_surface_vector_batch.py",
+      "line": 981,
+      "name": "solve_frame_body_segment_qp",
+      "calls": 240,
+      "self_seconds": 0.809584312,
+      "cumulative_seconds": 3.478139391
+    },
+    {
+      "file": "smpl_surface_retarget_common.py",
+      "line": 711,
+      "name": "bind_points_to_mesh",
+      "calls": 2,
+      "self_seconds": 0.6615714970000001,
+      "cumulative_seconds": 1.901843026
+    },
+    {
+      "file": "retarget_smpl_to_humanoid_surface_vector_batch.py",
+      "line": 668,
+      "name": "bind_robot_slots",
+      "calls": 1,
+      "self_seconds": 0.009370892,
+      "cumulative_seconds": 1.214465064
+    },
+    {
+      "file": "smpl_surface_retarget_common.py",
+      "line": 893,
+      "name": "point_rotation_jacobians",
+      "calls": 265702,
+      "self_seconds": 0.23397441700000002,
+      "cumulative_seconds": 0.846592518
+    },
+    {
+      "file": "smpl_surface_retarget_common.py",
+      "line": 905,
+      "name": "point_jacobian",
+      "calls": 154214,
+      "self_seconds": 0.025438387000000003,
+      "cumulative_seconds": 0.7604491870000001
+    },
+    {
+      "file": "smpl_surface_retarget_common.py",
+      "line": 821,
+      "name": "points",
+      "calls": 26261,
+      "self_seconds": 0.160948802,
+      "cumulative_seconds": 0.558033874
+    },
+    {
+      "file": "smpl_surface_retarget_common.py",
+      "line": 1556,
+      "name": "solve_clarabel_qp_step",
+      "calls": 268,
+      "self_seconds": 0.051512696000000004,
+      "cumulative_seconds": 0.550774404
+    },
+    {
+      "file": "smpl_surface_retarget_common.py",
+      "line": 909,
+      "name": "normal_jacobian",
+      "calls": 111488,
+      "self_seconds": 0.22102391700000001,
+      "cumulative_seconds": 0.419786928
+    },
+    {
+      "file": "smpl_surface_retarget_common.py",
+      "line": 834,
+      "name": "point",
+      "calls": 147397,
+      "self_seconds": 0.032354405,
+      "cumulative_seconds": 0.41269372000000004
+    },
+    {
+      "file": "smpl_surface_retarget_common.py",
+      "line": 636,
+      "name": "source_template_vertices_joints_faces",
+      "calls": 1,
+      "self_seconds": 9.17e-06,
+      "cumulative_seconds": 0.395216913
+    },
+    {
+      "file": "smpl_surface_retarget_common.py",
+      "line": 292,
+      "name": "build_smplx_model",
+      "calls": 1,
+      "self_seconds": 1.3579000000000002e-05,
+      "cumulative_seconds": 0.390495525
+    },
+    {
+      "file": "smpl_surface_retarget_common.py",
+      "line": 782,
+      "name": "template_points_to_world",
+      "calls": 25466,
+      "self_seconds": 0.24275295700000002,
+      "cumulative_seconds": 0.339105969
+    },
+    {
+      "file": "smpl_surface_retarget_common.py",
+      "line": 794,
+      "name": "template_points_world_z",
+      "calls": 268,
+      "self_seconds": 0.12699680700000002,
+      "cumulative_seconds": 0.144875427
+    },
+    {
+      "file": "smpl_surface_retarget_common.py",
+      "line": 867,
+      "name": "normals",
+      "calls": 268,
+      "self_seconds": 0.10468546100000001,
+      "cumulative_seconds": 0.13743680900000002
+    },
+    {
+      "file": "smpl_surface_retarget_common.py",
+      "line": 762,
+      "name": "barycentric_coordinates",
+      "calls": 8192,
+      "self_seconds": 0.065117412,
+      "cumulative_seconds": 0.109844599
+    },
+    {
+      "file": "smpl_surface_retarget_common.py",
+      "line": 1279,
+      "name": "clamp_joint_ranges",
+      "calls": 389,
+      "self_seconds": 0.029700473,
+      "cumulative_seconds": 0.053924265000000006
+    },
+    {
+      "file": "smpl_surface_retarget_common.py",
+      "line": 993,
+      "name": "set_qpos",
+      "calls": 517,
+      "self_seconds": 0.0007636860000000001,
+      "cumulative_seconds": 0.026291086
+    },
+    {
+      "file": "smpl_surface_retarget_common.py",
+      "line": 1511,
+      "name": "qvel_step_bounds",
+      "calls": 268,
+      "self_seconds": 0.018661881,
+      "cumulative_seconds": 0.021624766
+    },
+    {
+      "file": "smpl_surface_retarget_common.py",
+      "line": 887,
+      "name": "normal",
+      "calls": 111488,
+      "self_seconds": 0.016842297000000003,
+      "cumulative_seconds": 0.016842297000000003
+    },
+    {
+      "file": "smpl_surface_retarget_common.py",
+      "line": 1318,
+      "name": "lqr_smooth_qpos_sequence",
+      "calls": 1,
+      "self_seconds": 0.000142134,
+      "cumulative_seconds": 0.016065726000000002
+    },
+    {
+      "file": "retarget_smpl_to_humanoid_surface_vector_batch.py",
+      "line": 852,
+      "name": "ground_contact_anchor_slots",
+      "calls": 240,
+      "self_seconds": 0.003688732,
+      "cumulative_seconds": 0.013637478000000001
+    },
+    {
+      "file": "retarget_smpl_to_humanoid_surface_vector_batch.py",
+      "line": 638,
+      "name": "collect_root_mesh",
+      "calls": 1,
+      "self_seconds": 0.006565227000000001,
+      "cumulative_seconds": 0.007308508000000001
+    },
+    {
+      "file": "retarget_smpl_to_humanoid_surface_vector_batch.py",
+      "line": 870,
+      "name": "ground_penetration_constraint_slots",
+      "calls": 268,
+      "self_seconds": 0.004413042000000001,
+      "cumulative_seconds": 0.006596867
+    },
+    {
+      "file": "smpl_surface_retarget_common.py",
+      "line": 1433,
+      "name": "local_pose_qvel_dof_ids",
+      "calls": 268,
+      "self_seconds": 0.0019194350000000002,
+      "cumulative_seconds": 0.006531819
+    },
+    {
+      "file": "smpl_surface_retarget_common.py",
+      "line": 305,
+      "name": "zero_pose_vertices_and_joints",
+      "calls": 1,
+      "self_seconds": 2.3905000000000002e-05,
+      "cumulative_seconds": 0.004693228000000001
+    },
+    {
+      "file": "retarget_smpl_to_humanoid_surface_vector_batch.py",
+      "line": 799,
+      "name": "prepare_robot_xml",
+      "calls": 1,
+      "self_seconds": 2.2062e-05,
+      "cumulative_seconds": 0.004428522000000001
+    },
+    {
+      "file": "retarget_smpl_to_humanoid_surface_vector_batch.py",
+      "line": 112,
+      "name": "parse_args",
+      "calls": 1,
+      "self_seconds": 6.2816e-05,
+      "cumulative_seconds": 0.002982471
+    },
+    {
+      "file": "retarget_smpl_to_humanoid_surface_vector_batch.py",
+      "line": 834,
+      "name": "ground_contact_active_slots",
+      "calls": 240,
+      "self_seconds": 0.002491245,
+      "cumulative_seconds": 0.0029263120000000004
+    },
+    {
+      "file": "retarget_smpl_to_humanoid_surface_vector_batch.py",
+      "line": 1817,
+      "name": "load_source_feature_cache",
+      "calls": 1,
+      "self_seconds": 3.0067000000000002e-05,
+      "cumulative_seconds": 0.002852575
+    },
+    {
+      "file": "retarget_smpl_to_humanoid_surface_vector_batch.py",
+      "line": 962,
+      "name": "update_ground_contact_anchors",
+      "calls": 240,
+      "self_seconds": 0.0013933580000000001,
+      "cumulative_seconds": 0.002755556
+    },
+    {
+      "file": "smpl_surface_retarget_common.py",
+      "line": 1421,
+      "name": "root_qvel_dof_groups",
+      "calls": 536,
+      "self_seconds": 0.002007735,
+      "cumulative_seconds": 0.0027129090000000003
+    },
+    {
+      "file": "smpl_surface_retarget_common.py",
+      "line": 699,
+      "name": "load_slot_data",
+      "calls": 3,
+      "self_seconds": 3.8503e-05,
+      "cumulative_seconds": 0.00249116
+    },
+    {
+      "file": "retarget_smpl_to_humanoid_surface_vector_batch.py",
+      "line": 773,
+      "name": "absolutize_asset_paths",
+      "calls": 1,
+      "self_seconds": 5.0666000000000006e-05,
+      "cumulative_seconds": 0.0023306940000000003
+    },
+    {
+      "file": "smpl_surface_retarget_common.py",
+      "line": 174,
+      "name": "load_motion_collection",
+      "calls": 1,
+      "self_seconds": 7.1710000000000005e-06,
+      "cumulative_seconds": 0.002214488
+    },
+    {
+      "file": "smpl_surface_retarget_common.py",
+      "line": 80,
+      "name": "load_smplx_npz_motion",
+      "calls": 1,
+      "self_seconds": 2.6384e-05,
+      "cumulative_seconds": 0.002185694
+    },
+    {
+      "file": "retarget_smpl_to_humanoid_surface_vector_batch.py",
+      "line": 2255,
+      "name": "select_bidirectional_dp",
+      "calls": 1,
+      "self_seconds": 0.0013655400000000002,
+      "cumulative_seconds": 0.0016858410000000002
+    },
+    {
+      "file": "retarget_smpl_to_humanoid_surface_vector_batch.py",
+      "line": 1580,
+      "name": "source_cache_self_contact_maps",
+      "calls": 2,
+      "self_seconds": 0.00030769200000000003,
+      "cumulative_seconds": 0.0013078500000000002
+    },
+    {
+      "file": "retarget_smpl_to_humanoid_surface_vector_batch.py",
+      "line": 103,
+      "name": "emit_batch_progress",
+      "calls": 241,
+      "self_seconds": 8.485400000000001e-05,
+      "cumulative_seconds": 0.00126387
+    },
+    {
+      "file": "retarget_smpl_to_humanoid_surface_vector_batch.py",
+      "line": 99,
+      "name": "batch_progress_enabled",
+      "calls": 242,
+      "self_seconds": 0.00022274500000000002,
+      "cumulative_seconds": 0.0011875940000000001
+    },
+    {
+      "file": "retarget_smpl_to_humanoid_surface_vector_batch.py",
+      "line": 495,
+      "name": "resolve_robot_height",
+      "calls": 1,
+      "self_seconds": 1.0259000000000001e-05,
+      "cumulative_seconds": 0.000938688
+    },
+    {
+      "file": "retarget_smpl_to_humanoid_surface_vector_batch.py",
+      "line": 348,
+      "name": "fill_args_from_config",
+      "calls": 1,
+      "self_seconds": 4.2283e-05,
+      "cumulative_seconds": 0.000794375
+    },
+    {
+      "file": "smpl_surface_retarget_common.py",
+      "line": 1400,
+      "name": "qpos_temporal_summary",
+      "calls": 2,
+      "self_seconds": 7.9764e-05,
+      "cumulative_seconds": 0.000756597
+    },
+    {
+      "file": "retarget_smpl_to_humanoid_surface_vector_batch.py",
+      "line": 757,
+      "name": "resolve_xml_asset_path",
+      "calls": 35,
+      "self_seconds": 5.9825000000000004e-05,
+      "cumulative_seconds": 0.00068331
+    },
+    {
+      "file": "retarget_smpl_to_humanoid_surface_vector_batch.py",
+      "line": 2238,
+      "name": "initial_qpos_for_frame",
+      "calls": 2,
+      "self_seconds": 1.8796e-05,
+      "cumulative_seconds": 0.0006101430000000001
+    },
+    {
+      "file": "smpl_surface_retarget_common.py",
+      "line": 1410,
+      "name": "p95",
+      "calls": 6,
+      "self_seconds": 1.0444e-05,
+      "cumulative_seconds": 0.000591178
+    },
+    {
+      "file": "smpl_surface_retarget_common.py",
+      "line": 972,
+      "name": "source_qpos_body_heading",
+      "calls": 2,
+      "self_seconds": 2.814e-06,
+      "cumulative_seconds": 0.00058502
+    },
+    {
+      "file": "smpl_surface_retarget_common.py",
+      "line": 948,
+      "name": "qpos_body_heading",
+      "calls": 2,
+      "self_seconds": 5.6357e-05,
+      "cumulative_seconds": 0.000582206
+    },
+    {
+      "file": "smpl_surface_retarget_common.py",
+      "line": 1443,
+      "name": "step_limit_flags",
+      "calls": 536,
+      "self_seconds": 0.00042900200000000005,
+      "cumulative_seconds": 0.00053667
+    },
+    {
+      "file": "smpl_surface_retarget_common.py",
+      "line": 1298,
+      "name": "_finite_difference_matrix",
+      "calls": 2,
+      "self_seconds": 7.631e-06,
+      "cumulative_seconds": 0.000502136
+    },
+    {
+      "file": "smpl_surface_retarget_common.py",
+      "line": 1715,
+      "name": "<genexpr>",
+      "calls": 1072,
+      "self_seconds": 0.00017575000000000002,
+      "cumulative_seconds": 0.00022826400000000002
+    },
+    {
+      "file": "retarget_smpl_to_humanoid_surface_vector_batch.py",
+      "line": 307,
+      "name": "smpl_template_config",
+      "calls": 1,
+      "self_seconds": 1.1821e-05,
+      "cumulative_seconds": 0.000207822
+    },
+    {
+      "file": "retarget_smpl_to_humanoid_surface_vector_batch.py",
+      "line": 634,
+      "name": "visual_geom_ids",
+      "calls": 1,
+      "self_seconds": 3.14e-06,
+      "cumulative_seconds": 0.000204686
+    },
+    {
+      "file": "retarget_smpl_to_humanoid_surface_vector_batch.py",
+      "line": 108,
+      "name": "none_default",
+      "calls": 10,
+      "self_seconds": 7.518000000000001e-06,
+      "cumulative_seconds": 0.000187602
+    },
+    {
+      "file": "smpl_surface_retarget_common.py",
+      "line": 1235,
+      "name": "build_scalar_joint_limits",
+      "calls": 1,
+      "self_seconds": 0.000122974,
+      "cumulative_seconds": 0.00017592
+    },
+    {
+      "file": "smpl_surface_retarget_common.py",
+      "line": 73,
+      "name": "_np_scalar",
+      "calls": 8,
+      "self_seconds": 8.029e-06,
+      "cumulative_seconds": 0.000167679
+    },
+    {
+      "file": "retarget_smpl_to_humanoid_surface_vector_batch.py",
+      "line": 480,
+      "name": "robot_height_from_slots",
+      "calls": 1,
+      "self_seconds": 1.0626000000000001e-05,
+      "cumulative_seconds": 0.000153918
+    },
+    {
+      "file": "smpl_surface_retarget_common.py",
+      "line": 297,
+      "name": "coerce_smpl_betas",
+      "calls": 3,
+      "self_seconds": 2.3183e-05,
+      "cumulative_seconds": 0.000145479
+    },
+    {
+      "file": "smpl_surface_retarget_common.py",
+      "line": 1219,
+      "name": "scalar_qpos_joint_addrs",
+      "calls": 1,
+      "self_seconds": 7.484100000000001e-05,
+      "cumulative_seconds": 0.000114869
+    },
+    {
+      "file": "smpl_surface_retarget_common.py",
+      "line": 811,
+      "name": "__init__",
+      "calls": 268,
+      "self_seconds": 8.9813e-05,
+      "cumulative_seconds": 8.9813e-05
+    },
+    {
+      "file": "retarget_smpl_to_humanoid_surface_vector_batch.py",
+      "line": 748,
+      "name": "ensure_freejoint_body_inertials",
+      "calls": 1,
+      "self_seconds": 2.0731000000000002e-05,
+      "cumulative_seconds": 6.4046e-05
+    },
+    {
+      "file": "smpl_surface_retarget_common.py",
+      "line": 341,
+      "name": "center_source_template",
+      "calls": 1,
+      "self_seconds": 3.3800000000000002e-06,
+      "cumulative_seconds": 5.6846000000000004e-05
+    },
+    {
+      "file": "smpl_surface_retarget_common.py",
+      "line": 319,
+      "name": "center_smplx_template",
+      "calls": 1,
+      "self_seconds": 4.6868000000000006e-05,
+      "cumulative_seconds": 5.3234000000000006e-05
+    },
+    {
+      "file": "retarget_smpl_to_humanoid_surface_vector_batch.py",
+      "line": 299,
+      "name": "smpl_template_default_name",
+      "calls": 1,
+      "self_seconds": 2.149e-06,
+      "cumulative_seconds": 4.6898000000000004e-05
+    },
+    {
+      "file": "retarget_smpl_to_humanoid_surface_vector_batch.py",
+      "line": 292,
+      "name": "smpl_template_betas_hash",
+      "calls": 1,
+      "self_seconds": 3.2070000000000004e-06,
+      "cumulative_seconds": 4.445e-05
+    },
+    {
+      "file": "smpl_surface_retarget_common.py",
+      "line": 1501,
+      "name": "apply_dof_max_dq_box",
+      "calls": 268,
+      "self_seconds": 4.2556000000000004e-05,
+      "cumulative_seconds": 4.2556000000000004e-05
+    },
+    {
+      "file": "retarget_smpl_to_humanoid_surface_vector_batch.py",
+      "line": 591,
+      "name": "apply_joint_qpos",
+      "calls": 2,
+      "self_seconds": 2.1902e-05,
+      "cumulative_seconds": 3.6536000000000004e-05
+    },
+    {
+      "file": "retarget_smpl_to_humanoid_surface_vector_batch.py",
+      "line": 560,
+      "name": "config_joint_limits",
+      "calls": 1,
+      "self_seconds": 1.4533000000000001e-05,
+      "cumulative_seconds": 3.185e-05
+    },
+    {
+      "file": "retarget_smpl_to_humanoid_surface_vector_batch.py",
+      "line": 69,
+      "name": "load_body_segment_module",
+      "calls": 2,
+      "self_seconds": 1.4147e-05,
+      "cumulative_seconds": 3.1065e-05
+    },
+    {
+      "file": "retarget_smpl_to_humanoid_surface_vector_batch.py",
+      "line": 277,
+      "name": "set_default",
+      "calls": 90,
+      "self_seconds": 1.8404000000000002e-05,
+      "cumulative_seconds": 3.1039e-05
+    },
+    {
+      "file": "smpl_surface_retarget_common.py",
+      "line": 1246,
+      "name": "<genexpr>",
+      "calls": 87,
+      "self_seconds": 2.7929000000000003e-05,
+      "cumulative_seconds": 2.7929000000000003e-05
+    },
+    {
+      "file": "retarget_smpl_to_humanoid_surface_vector_batch.py",
+      "line": 626,
+      "name": "smpl_frame_to_robot_root",
+      "calls": 1,
+      "self_seconds": 2.2502000000000002e-05,
+      "cumulative_seconds": 2.5777e-05
+    },
+    {
+      "file": "retarget_smpl_to_humanoid_surface_vector_batch.py",
+      "line": 2191,
+      "name": "apply_config_sample_pose",
+      "calls": 1,
+      "self_seconds": 3.813e-06,
+      "cumulative_seconds": 2.2091000000000002e-05
+    },
+    {
+      "file": "retarget_smpl_to_humanoid_surface_vector_batch.py",
+      "line": 549,
+      "name": "robot_sample_qpos_for_pose",
+      "calls": 2,
+      "self_seconds": 4.491e-06,
+      "cumulative_seconds": 2.0322000000000003e-05
+    },
+    {
+      "file": "retarget_smpl_to_humanoid_surface_vector_batch.py",
+      "line": 752,
+      "name": "<genexpr>",
+      "calls": 67,
+      "self_seconds": 1.3478e-05,
+      "cumulative_seconds": 1.876e-05
+    },
+    {
+      "file": "retarget_smpl_to_humanoid_surface_vector_batch.py",
+      "line": 470,
+      "name": "parse_number",
+      "calls": 24,
+      "self_seconds": 9.54e-06,
+      "cumulative_seconds": 1.2806e-05
+    },
+    {
+      "file": "retarget_smpl_to_humanoid_surface_vector_batch.py",
+      "line": 519,
+      "name": "config_joint_values",
+      "calls": 2,
+      "self_seconds": 5.454000000000001e-06,
+      "cumulative_seconds": 1.2079e-05
+    },
+    {
+      "file": "smpl_surface_retarget_common.py",
+      "line": 276,
+      "name": "resolve_torch_device",
+      "calls": 1,
+      "self_seconds": 6.912e-06,
+      "cumulative_seconds": 7.934e-06
+    },
+    {
+      "file": "retarget_smpl_to_humanoid_surface_vector_batch.py",
+      "line": 538,
+      "name": "robot_sample_pose_for_source",
+      "calls": 2,
+      "self_seconds": 3.8740000000000005e-06,
+      "cumulative_seconds": 7.809000000000001e-06
+    },
+    {
+      "file": "retarget_smpl_to_humanoid_surface_vector_batch.py",
+      "line": 2244,
+      "name": "iter_stream_chunks",
+      "calls": 4,
+      "self_seconds": 5.7730000000000005e-06,
+      "cumulative_seconds": 7.147e-06
+    },
+    {
+      "file": "smpl_surface_retarget_common.py",
+      "line": 215,
+      "name": "slice_frames",
+      "calls": 1,
+      "self_seconds": 2.796e-06,
+      "cumulative_seconds": 6.858e-06
+    },
+    {
+      "file": "retarget_smpl_to_humanoid_surface_vector_batch.py",
+      "line": 2055,
+      "name": "<genexpr>",
+      "calls": 20,
+      "self_seconds": 5.718e-06,
+      "cumulative_seconds": 6.857000000000001e-06
+    },
+    {
+      "file": "smpl_surface_retarget_common.py",
+      "line": 1350,
+      "name": "<genexpr>",
+      "calls": 30,
+      "self_seconds": 5.3620000000000005e-06,
+      "cumulative_seconds": 5.3620000000000005e-06
+    },
+    {
+      "file": "retarget_smpl_to_humanoid_surface_vector_batch.py",
+      "line": 575,
+      "name": "config_dof_max_dq_box",
+      "calls": 1,
+      "self_seconds": 1.8010000000000002e-06,
+      "cumulative_seconds": 4.938e-06
+    },
+    {
+      "file": "smpl_surface_retarget_common.py",
+      "line": 965,
+      "name": "source_root_joint_position",
+      "calls": 2,
+      "self_seconds": 1.522e-06,
+      "cumulative_seconds": 4.765e-06
+    },
+    {
+      "file": "smpl_surface_retarget_common.py",
+      "line": 1029,
+      "name": "build_robot_self_penetration_cache",
+      "calls": 1,
+      "self_seconds": 3.3990000000000004e-06,
+      "cumulative_seconds": 4.752e-06
+    },
+    {
+      "file": "smpl_surface_retarget_common.py",
+      "line": 239,
+      "name": "source_model_type",
+      "calls": 1,
+      "self_seconds": 2.1460000000000003e-06,
+      "cumulative_seconds": 4.261e-06
+    },
+    {
+      "file": "retarget_smpl_to_humanoid_surface_vector_batch.py",
+      "line": 268,
+      "name": "cfg_get",
+      "calls": 1,
+      "self_seconds": 3.221e-06,
+      "cumulative_seconds": 4.141000000000001e-06
+    },
+    {
+      "file": "smpl_surface_retarget_common.py",
+      "line": 225,
+      "name": "sequence_frame_count",
+      "calls": 1,
+      "self_seconds": 1.5470000000000002e-06,
+      "cumulative_seconds": 3.3910000000000002e-06
+    },
+    {
+      "file": "retarget_smpl_to_humanoid_surface_vector_batch.py",
+      "line": 739,
+      "name": "model_has_freejoint",
+      "calls": 1,
+      "self_seconds": 2.014e-06,
+      "cumulative_seconds": 2.5010000000000003e-06
+    },
+    {
+      "file": "smpl_surface_retarget_common.py",
+      "line": 235,
+      "name": "is_nr_sequence",
+      "calls": 2,
+      "self_seconds": 1.365e-06,
+      "cumulative_seconds": 2.092e-06
+    },
+    {
+      "file": "smpl_surface_retarget_common.py",
+      "line": 1060,
+      "name": "build_ground_penetration_collision_cache",
+      "calls": 1,
+      "self_seconds": 1.413e-06,
+      "cumulative_seconds": 1.742e-06
+    },
+    {
+      "file": "smpl_surface_retarget_common.py",
+      "line": 808,
+      "name": "TemplateSlotKinematicsCache",
+      "calls": 1,
+      "self_seconds": 1.694e-06,
+      "cumulative_seconds": 1.694e-06
+    },
+    {
+      "file": "retarget_smpl_to_humanoid_surface_vector_batch.py",
+      "line": 607,
+      "name": "apply_mimic_qpos",
+      "calls": 2,
+      "self_seconds": 1.068e-06,
+      "cumulative_seconds": 1.3270000000000002e-06
+    },
+    {
+      "file": "smpl_surface_retarget_common.py",
+      "line": 202,
+      "name": "select_sequence",
+      "calls": 1,
+      "self_seconds": 1.099e-06,
+      "cumulative_seconds": 1.28e-06
+    },
+    {
+      "file": "smpl_surface_retarget_common.py",
+      "line": 1465,
+      "name": "build_dof_max_dq_box",
+      "calls": 1,
+      "self_seconds": 8.29e-07,
+      "cumulative_seconds": 9.53e-07
+    },
+    {
+      "file": "retarget_smpl_to_humanoid_surface_vector_batch.py",
+      "line": 282,
+      "name": "bool_config",
+      "calls": 2,
+      "self_seconds": 6.790000000000001e-07,
+      "cumulative_seconds": 7.85e-07
+    },
+    {
+      "file": "smpl_surface_retarget_common.py",
+      "line": 231,
+      "name": "is_soma_sequence",
+      "calls": 1,
+      "self_seconds": 4.32e-07,
+      "cumulative_seconds": 7.08e-07
+    },
+    {
+      "file": "retarget_smpl_to_humanoid_surface_vector_batch.py",
+      "line": 1898,
+      "name": "object_contact_source_from_template",
+      "calls": 1,
+      "self_seconds": 1.55e-07,
+      "cumulative_seconds": 1.55e-07
+    }
+  ],
+  "environment": {
+    "python": "3.12.16",
+    "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "clarabel": "0.11.1",
+    "mujoco": "3.3.7",
+    "torch": "2.15.0+cu132",
+    "gpu": "NVIDIA GeForce RTX 4060, 580.178.04",
+    "config_sha256": "f38fae1e00ca1f0bf284ab048779500a349e25c9a07176407929b0084194c6f5",
+    "source_cache_sha256": {
+      "00000000.npy": "11651b3dd22bde35a7c70f3306354d3f35e4e0c28e7fcd453bb6f2918d4fd911",
+      "00000001.npy": "d37fe42cd52aeb100f27bb661c461f7d4712196d261bd01f390a822ffe9bce63",
+      "00000002.npy": "c34a08e37342224595627e848e73c0aed3974b1caaea11893ba93db5553766e8",
+      "00000003.npy": "36452f5129edb0e5387d2ae876c7e548f341f156e342ee7657f3ce02d424a3b1",
+      "00000004.npy": "56a2fb911dafb3126c2f07ada8159eab9627c6c0874b0ac818a4124af43a9396",
+      "00000005.npy": "a1346aaeac0886147488214e229a48de62db5c1c53a63e864eb30afb60987095",
+      "00000006.npy": "f93a1f1669b6a81b9ef78a92784b1a09ee2b44c9a0dc3b2d119536659377b54e",
+      "00000007.npy": "2c18246844fc9c06677c9a53d0a68d3c22e1d14ed6e26e1e80d479f7355dbb72",
+      "00000008.npy": "a6bb986c72525ee8ee21e424b91b50cbe925ec2adafceb877f7b690a1396b67c",
+      "00000009.npy": "4ec76d5857572b14c0e502f74bfe494e3a9044d180c2b9b07c1252fb070198df",
+      "00000010.npy": "37d28f885ef03f4550b96045854b3e5b55a13d4ebddc7ecac72e2f69c7803c3c",
+      "00000011.npy": "579f4fc9e240b80aade6941d3fba86534d9e959a8520066318b52ed266243e65",
+      "00000012.npy": "46d2a8892dfd4e9dd92a197d2530cb1207877a4cbc1034071746373d8e9ed2b5",
+      "00000013.npy": "0d2d4668e0956ac93397660c6bc13d334ef79297a9184e921d08f6ccf09f6421",
+      "00000014.npy": "c895b9762547150b46a523a4d139056e7b62dff1f42b4536c7b12e02f9a958fe",
+      "00000015.npy": "227c6a1d21732f88017b301a6cee2e3097b01016f53cbb3f025a1b1bcce1b0bf",
+      "00000016.npy": "f0adb94b91f75281d4249506ea1a5a798478919359810ef559cca9c2509eae12",
+      "00000017.npy": "e7c873861de65e2e2b849ab4f25608ca8c7d1ca5fc19c31458ac5196c65a8c33",
+      "00000018.npy": "2b25665ea8112a0a0d0b58daf60e7fc2c398cb956e8076b6cd3ac49a7685cf3c",
+      "00000019.npy": "adc52a100a82802cd5dd7bb27324e840f85a9097233338b785a174dca00c59bc",
+      "00000020.npy": "b31daeb61c4ed5d3f628ff05720447ab81bfda8e97c01f273cb6e8d0920d6d79",
+      "manifest.json": "250d1bb3d3aa5989e43e24c80e33033c671f3598ed41aacf1ccc218ad2e7a4f8"
+    }
+  },
+  "verification": {
+    "tests": 62,
+    "passed": 49,
+    "optional_native_skips": 13,
+    "hosts": [
+      "macOS arm64",
+      "Ubuntu x86_64"
+    ],
+    "full_trace_events_exact": 47452,
+    "full_frame_calls": 7890,
+    "full_qp_calls": 7918
+  }
+}

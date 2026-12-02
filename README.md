@@ -1,3 +1,13 @@
+> PiPlus 40V 0908 的本机验证覆盖 BONES-SEED 和 LAFAN1 完整动作。局部分界入口默认使用原版，可通过 `--backend cpp` 启用 C++。[合并前后的一致性和速度](docs/dataset_quality/CPP_REVIEW_20261201.md)。
+
+> **完整 C++/Rust 工作流（验收中）：** 本分支新增 `umr-native`，原生执行读取、对应点构建与训练、源运动预处理、逐帧 QP、后处理、批量导出和可视化。使用入口、依赖和验证边界见 [native/README.md](native/README.md)。仓库中的原 Python 实现保留作离线对照；继续运行旧 Python 命令仍会走旧工作流。
+
+> **PiPlus 状态须区分路径与输入：** 新原生精确路径已验证完整 5,771 帧 soccer 及全部 12 个输出字段；dance 在原实现第 2,080 帧的失败被保留。旧 `cpp/cpp_core` 的轨迹偏差与失败记录仍有效，不能用新路径结果替代它们的验证：[历史报告](docs/piplus_acceleration_validation.md)。完整迁移尚未通过最终发布验收。
+
+> **历史可选加速：** 原 Python 局部分界流程的 `--backend cpp/cpp_core` 构建与使用方式仍见 [旧加速说明](docs/native_acceleration_zh.md)；它与完整原生运行入口不同。
+
+> **PiPlus 22DOF / 40V 0908：** 本分支包含匹配的机器人资产和局部分界重定向方法。[直接查看使用步骤](#piplus-22dof)。
+
 <h1 align="center">
   Unified Motion Retargeting for Humanoids with Learned Point Cloud Correspondence
 </h1>
@@ -34,6 +44,7 @@
 <p align="center">
   <a href="https://hanyang9.github.io/UMR/"><img src="https://img.shields.io/badge/Project-Page-2ea44f" alt="Project Page"></a>
   <a href="https://arxiv.org/abs/2609.02134"><img src="https://img.shields.io/badge/arXiv-2609.02134-b31b1b" alt="arXiv"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="MIT License"></a>
 </p>
 
 ---
@@ -53,6 +64,13 @@ motion and humanoid robots. It has two main stages:
 A learned correspondence is reused by motions with the same source template
 and target robot.
 
+## News & Updates
+
+- **September 2026:** Added support for the
+  [HiPHI dataset](https://noitom-robotics.github.io/hiphi). Visit
+  [hiphi2smplx](https://github.com/noitom-robotics/hiphi2smplx) to convert
+  HiPHI BVH motions to SMPL-X.
+
 ## Supported Motion Sources
 
 UMR samples the moving exterior surface, so any source with surface-level motion
@@ -61,6 +79,7 @@ information can be integrated through the same formulation.
 | Motion source | Dataset | Adapter guide |
 | --- | --- | --- |
 | BONES-SEED / SOMA | [BONES-SEED](https://huggingface.co/datasets/bones-studio/seed) | [`sample_data/bones-seed/README.md`](sample_data/bones-seed/README.md) |
+| HiPHI / SMPL-X | [HiPHI](https://noitom-robotics.github.io/hiphi) | [`sample_data/hiphi/README.md`](sample_data/hiphi/README.md) |
 | GRAIL | [NVIDIA GRAIL](https://huggingface.co/datasets/nvidia/PhysicalAI-Robotics-Locomanipulation-GRAIL) | [`sample_data/grail/README.md`](sample_data/grail/README.md) |
 | OmniContact | [Paper and dataset](https://huggingface.co/papers/2606.26201) | [`sample_data/omnicontact/README.md`](sample_data/omnicontact/README.md) |
 | LAFAN1 / SMPL-X | [LAFAN1](https://github.com/ubisoft/ubisoft-laforge-animation-dataset) | [`sample_data/lafan1_smplx/README.md`](sample_data/lafan1_smplx/README.md) |
@@ -68,8 +87,6 @@ information can be integrated through the same formulation.
 | Humanoid Character | [MimicKit](https://github.com/xbpeng/MimicKit) | [`sample_data/humanoid_character/README.md`](sample_data/humanoid_character/README.md) |
 | AdaPT body+racket | [AdaPT](https://humanoidtennis.github.io/AdaPT/) | [`sample_data/adapt/README.md`](sample_data/adapt/README.md) |
 | NR FBX/BVH | FBX/BVH motion | [`sample_data/nr/README.md`](sample_data/nr/README.md) |
-
-> **OmniContact support.** An internal development version of UMR was used to produce the Unitree G1 retargeting data released by [OmniContact](https://omnicontact.github.io/). OmniContact provides the source motions as BVH, while UMR uses SMPL-X inputs. The internal BVH-to-SMPL-X converter is not included in this repository, so the current release does not directly support these BVH files.
 
 For LAFAN1, use [`lafan_to_smplx`](https://github.com/jaraujo98/lafan_to_smplx)
 to convert BVH motion to SMPL-X before retargeting. Each adapter guide documents
@@ -104,19 +121,120 @@ The GRAIL example applies its bundled G1-SMPL-X template and pose-corrective
 overlay to the user-provided neutral SMPL-X model at runtime; the derived baked
 SMPL-X weights are not distributed.
 
+<a id="piplus-22dof"></a>
+
+## PiPlus 22DOF：40V 0908 局部分界重定向
+
+**本分支重点支持我们使用的 PiPlus 40V 0908 22 自由度机器人**：腿部 12、手臂 8、头部 2，
+无腰部和夹爪自由度。MJCF 含浮动基座，因此输出 `qpos` 为 29 维（基座 7 + 关节 22），
+不是 29 个机器人关节。模型不是仓库中另一个 `PiPlusPro` 版本。
+
+完整机器人资产已随分支提交：
+[`assets/piplus_40v_0908/`](assets/piplus_40v_0908/) 包含生产 MJCF、27 个 STL 网格和资产校验清单。
+网格使用相对路径，克隆后无需原工作站的 Assets 文件夹。膝盖防反屈限位已写入 XML，
+局部分界、手臂每步变化限制和平滑参数保存在 `robot_configs/local_regions/`。
+
+### 1. 环境和人体输入
+
+先按上面的 Installation 安装 UMR 依赖。另行准备已授权的 BONES-SEED **SOMA uniform BVH**、
+`soma_assets`、SOMA USD 骨架及 SMPL-X 模型目录。统一体型参数
+[`soma_base_fit_mhr_params.npz`](sample_data/bones-seed/shapes/soma_uniform_fit_mhr_params/soma_base_fit_mhr_params.npz)
+已包含；完整人体模型、原始动作和已训练的对应关系权重仍需另行准备。以下命令均在仓库根目录、已激活的 UMR 环境中运行。
+
+```bash
+git clone --branch feat/piplus-local-region-umr \
+  https://github.com/HighTorque-Locomotion/HT_UMR.git
+cd HT_UMR
+BONES_ROOT=/path/to/bones_seed
+mkdir -p "$BONES_ROOT/shapes/soma_uniform_fit_mhr_params"
+cp -n sample_data/bones-seed/shapes/soma_uniform_fit_mhr_params/soma_base_fit_mhr_params.npz \
+  "$BONES_ROOT/shapes/soma_uniform_fit_mhr_params/"
+export OMP_NUM_THREADS=1
+export OPENBLAS_NUM_THREADS=1
+export MUJOCO_GL=egl
+export UMR_SOMA_ASSETS_PATH="$BONES_ROOT/soma_assets"
+export UMR_SOMA_SMPLX_ASSETS_PATH="$UMR_SOMA_ASSETS_PATH"
+
+python scripts/local_regions/configure.py \
+  --bvh "$BONES_ROOT/motions_uniform/bvh/230509/shadow_boxing_R_001__A359.bvh" \
+  --soma-assets "$UMR_SOMA_ASSETS_PATH" \
+  --soma-usd "$BONES_ROOT/shapes/soma_base_rig/soma_base_skel_minimal.usd" \
+  --smpl-models /path/to/smpl \
+  --out output/piplus22/boxing
+```
+
+人体数据目录应为以下结构。原始压缩包解压后的 `soma_uniform` 目录需在工作副本中改名为
+`motions_uniform`；当前上游依据此目录名识别 uniform 模板。不要仅用指向 `soma_uniform`
+的软链接代替改名，因为配置脚本会解析真实路径。
+
+```text
+bones_seed/
+  motions_uniform/bvh/<日期>/<动作>.bvh
+  shapes/soma_uniform_fit_mhr_params/soma_base_fit_mhr_params.npz
+  shapes/soma_base_rig/soma_base_skel_minimal.usd
+  soma_assets/SOMA_neutral.npz
+  soma_assets/…
+```
+
+这份约 1.9 KB 的 NPZ 是 uniform 体型拟合参数，不是完整 SOMA 模型，不适用于 proportional
+演员专属体型。它沿用 BONES-SEED 原数据的许可与访问条件。
+
+配置脚本默认选择仓库自带的 22DOF MJCF；`--robot-xml` 仅用于显式覆盖。替换 `/path/to/` 为本机路径。
+首次可额外传 `--max-frames 12` 做短片段检查；默认 0 处理整个动作。输出配置为
+`output/piplus22/boxing/config.json`，已有配置不会覆盖。
+
+### 2. 用本机器人采样 4096 点并训练对应关系
+
+```bash
+python scripts/humanoid_retarget_pipeline.py \
+  --config output/piplus22/boxing/config.json --stage build
+python scripts/humanoid_retarget_pipeline.py \
+  --config output/piplus22/boxing/config.json --stage train
+SLOTS=output/piplus22/boxing/correspondence_slots/correspondence_slots_final.npz
+```
+
+模板设置为 4096 点、500 epochs、CUDA。若已有**本 22DOF 模型与同一 SOMA uniform 模板**的生产
+训练产物，可跳过上述两步，改为 `SLOTS=/path/to/correspondence_slots_final.npz`。
+不能使用 PiPlusPro/G1 或其他机器人训练的 slots。
+
+### 3. 捕获映射并加入局部分界
+
+```bash
+python scripts/local_regions/capture.py \
+  --config output/piplus22/boxing/config.json \
+  --slots "$SLOTS" --out output/piplus22/captured
+python scripts/local_regions/prepare.py \
+  --mapping output/piplus22/captured/mapping.npz \
+  --mapping-report output/piplus22/captured/mapping.json \
+  --slots "$SLOTS" --out output/piplus22/prepared
+```
+
+这一步将学习后的覆盖点限制到匹配的机器人解剖区域，生产标定涉及 14 个区域、2411/4096 个点。
+它是本分支加入的推理阶段适配，使用官方 UMR 求解器。
+
+### 4. 重定向并查看结果
+
+```bash
+python scripts/local_regions/retarget.py \
+  --config output/piplus22/boxing/config.json \
+  --prepared output/piplus22/prepared \
+  --audit-dir output/piplus22/boxing/audit \
+  --soma-assets "$UMR_SOMA_ASSETS_PATH"
+python scripts/visualize_robot_retarget_result.py \
+  --result output/piplus22/boxing/motion.npz --play
+```
+
+`motion.npz` 保存机器人轨迹，`audit/` 保存映射和源分区标签审计。**需使用上述局部分界 retarget.py**；
+直接调用官方 pipeline 的 retarget 阶段不会启用本分支的绑定适配。
+
+处理其他 uniform 动作时，用 configure 指定新的 BVH 和独立 `--out`，然后复用同一 `prepared`，
+为每个动作指定独立 `--audit-dir`。相同模型与模板的对应关系只需训练和准备一次。
+不支持直接将这套标定套到任意 BVH、SOMA proportional 或其他 PiPlus 变体。
+
+已验证自带资产可在独立目录加载，模型参数及网格与原生产资产一致；自带模型的短动作重定向检查
+见[详细中文说明](docs/local_region_umr_zh.md)。
+
 ## Quick Start
-
-For the local PiPlus 40V adaptation, the corrected arm surface binding is now
-enabled by default in all 40V demo configs. See
-[`demo_configs/README_40V.md`](demo_configs/README_40V.md) for full-motion commands,
-the separate strong self-collision profile, and validation instructions.
-
-Before adapting another robot XML, read the
-[40V arm-binding failure analysis and new-XML checklist (中文)](docs/new_xml_surface_binding_checklist_zh.md).
-Shape correspondence alone does not guarantee correct kinematic body ownership.
-
-For copy-paste collision settings, full-motion commands, and foot collision
-checks, see [自碰撞开启与足部避碰速查 (中文)](docs/self_collision_quickstart_zh.md).
 
 Retarget the included LAFAN1-derived SMPL-X motion:
 
@@ -173,18 +291,42 @@ python scripts/humanoid_retarget_pipeline_nr.py \
 
 # AdaPT body+racket correspondence and retargeting
 python scripts/humanoid_retarget_pipeline_adapt.py
+
+# HiPHI SMPL-X motion
+python scripts/humanoid_retarget_pipeline_hiphi.py \
+  --config robot_configs/humanoid_retarget_unitree_g1_example.json \
+  --data sample_data/hiphi/data/Getting_up/get_up/Getting_up-get_up_0004
 ```
+
+See the [HiPHI adapter guide](sample_data/hiphi/README.md) for the converted
+dataset layout, shared correspondence behavior, interaction objects, and batch
+usage.
 
 ## Visualize a Result
 
-Results contain the final robot `qpos` and the metadata required by the GLFW
-MuJoCo viewer:
+Open a result with the default GLFW viewer:
 
 ```bash
 python scripts/visualize_robot_retarget_result.py \
   --result output/unitree_g1_retarget/dance1_subject2_smplx_unitree_g1.npz \
   --play
 ```
+
+For browser or headless batch visualization, point the Viser backend at a
+result folder:
+
+```bash
+python scripts/visualize_robot_retarget_result.py \
+  --result-dir output/unitree_g1_retarget \
+  --viewer-backend viser \
+  --viser-host 0.0.0.0 \
+  --viser-port 8080 \
+  --play
+```
+
+Open the clickable `Network` URL printed in the terminal.
+
+Use **Refresh** to load new results while batch retargeting is running.
 
 ## Batch Retargeting
 
@@ -204,6 +346,19 @@ python scripts/humanoid_retarget_pipeline_batch.py \
   --batch-config humanoid_retarget_defaults_batch_bones_seed.json
 ```
 
+For a complete converted HiPHI dataset, the dedicated batch runner prepares
+missing convex object assets and retargets all discovered sequences:
+
+```bash
+python scripts/humanoid_retarget_pipeline_hiphi_batch.py \
+  --config robot_configs/humanoid_retarget_unitree_g1_example.json
+```
+
+Its object preprocessing and retargeting stages default to one worker to bound
+peak memory. Increase `--object-workers` or `--workers` explicitly when the
+machine has enough memory. HiPHI batch results are saved under
+`output/batch_retarget_hiphi/<robot-name>/`.
+
 Add `--motion-folder sample_data/bones-seed/motions_proportional/bvh` for the
 actor-proportional subset. BONES-SEED associates each `Axxx` motion with its
 matching shape and reuses one correspondence per source-template/robot pair.
@@ -218,8 +373,18 @@ large-scale retargeting.
 | `--recursive` / `--pattern GLOB` | Control motion discovery. |
 | `--workers N` | Set parallel retargeting jobs. |
 | `--correspondence-workers N` | Set parallel correspondence preparation jobs. |
+| `--data-root PATH` | Select the converted HiPHI dataset root. |
+| `--object-workers N` | Set parallel HiPHI object preprocessing jobs. |
 | `--retarget-gpus` | Control GPU assignment. |
 | `--force-retarget` | Rebuild existing results. |
+
+For decoupled GPU preprocessing, optional `--source-feature-cache-format npy`
+uses read-only memory-mapped source arrays. The default remains NPZ; see
+[configuration, validation and memory limits](docs/batch_source_cache.md).
+For direct chunk production, persistent CPU workers, bounded task admission and
+measured tradeoffs, see [batch pipeline optimization](docs/batch_pipeline_optimization.md).
+An opt-in, bit-exact G1 constraint-packing migration experiment is documented in
+[native exact migration](docs/native_exact_migration.md); this does not replace the default backend.
 
 Results are saved under `output/batch_retarget/<robot-name>/`;
 `batch_summary.json` records each clip status.
@@ -237,6 +402,7 @@ task-specific settings.
 | `humanoid_retarget_defaults_humanoid_character.json` | Humanoid Character |
 | `humanoid_retarget_defaults_hsi_hoi_grail.json` | GRAIL |
 | `humanoid_retarget_defaults_hsi_hoi_standard.json` | OmniContact / OMOMO |
+| `humanoid_retarget_defaults_hiphi.json` | HiPHI |
 | `humanoid_retarget_defaults_nr.json` | NR FBX/BVH |
 | `robot_configs/humanoid_retarget_defaults_adapt.json` | AdaPT SMPL-X+racket |
 
@@ -283,3 +449,11 @@ If you find UMR useful in your research, please cite the paper:
   url={https://arxiv.org/abs/2609.02134},
 }
 ```
+
+### PiPlus 22DOF 踝部交替抖动修复
+
+PiPlus 0908 配置默认使用官方的 `surface_slots_all` 地面硬约束，从全部表面采样点中选取近地点共同加入 QP，避免脚掌单个最近点切换引发交替修正。保留局部分区、自碰撞、膝盖限位和原有平滑权重，无需重新训练对应。复用旧配置时需显式修改 `solver.ground_penetration_hard_constraint_mode`；旧数据不会自动重算。6 mm 余量针对采样表面点，不等同于碰撞几何的完整离地距离。详见[原因、同模型消融和使用说明](docs/piplus_ground_contact_jitter_zh.md)。
+
+## Dataset quality and versioned releases
+
+See [the quality and archiving standard](docs/dataset_quality/STANDARD.md), [versioning policy](docs/dataset_quality/VERSIONING.md), and [dataset quality tooling](scripts/dataset_quality/README.md). Solver success does not certify collision-free or dynamically trackable motion.

@@ -1,0 +1,44 @@
+[
+  {
+    "order": "XYZ",
+    "frames": 4,
+    "fields": 7,
+    "exact": true
+  },
+  {
+    "order": "XZY",
+    "frames": 4,
+    "fields": 7,
+    "exact": true
+  },
+  {
+    "order": "YXZ",
+    "frames": 4,
+    "fields": 7,
+    "exact": true
+  },
+  {
+    "order": "YZX",
+    "frames": 4,
+    "fields": 7,
+    "exact": true
+  },
+  {
+    "order": "ZXY",
+    "frames": 4,
+    "fields": 7,
+    "exact": true
+  },
+  {
+    "order": "ZYX",
+    "frames": 4,
+    "fields": 7,
+    "exact": true
+  },
+  {
+    "order": "ZYX",
+    "frames": 4,
+    "fields": 7,
+    "exact": true
+  }
+]

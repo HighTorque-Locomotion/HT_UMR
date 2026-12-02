@@ -1,0 +1,16 @@
+ro	/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/humanoid_retarget_defaults_bones_seed.json	/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/humanoid_retarget_defaults_bones_seed.json
+ro	/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/humanoid_retarget_defaults_hsi_hoi_standard.json	/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/humanoid_retarget_defaults_hsi_hoi_standard.json
+ro	/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/humanoid_retarget_defaults.json	/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/humanoid_retarget_defaults.json
+ro	/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/humanoid_retarget_defaults_nr.json	/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/humanoid_retarget_defaults_nr.json
+ro	/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/humanoid_retarget_defaults_hiphi.json	/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/humanoid_retarget_defaults_hiphi.json
+ro	/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/humanoid_retarget_defaults_batch_hiphi.json	/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/humanoid_retarget_defaults_batch_hiphi.json
+ro	/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/humanoid_retarget_defaults_batch.json	/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/humanoid_retarget_defaults_batch.json
+ro	/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/humanoid_retarget_defaults_batch_bones_seed.json	/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/humanoid_retarget_defaults_batch_bones_seed.json
+ro	/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/humanoid_retarget_defaults_humanoid_character.json	/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/humanoid_retarget_defaults_humanoid_character.json
+ro	/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/humanoid_retarget_defaults_hsi_hoi_grail.json	/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/humanoid_retarget_defaults_hsi_hoi_grail.json
+ro	/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/robot_configs	/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/robot_configs
+ro	/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/assets/mimickit	/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/assets/mimickit
+ro	/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/sample_data/humanoid_character/humanoid_spinkick.pkl	/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/sample_data/humanoid_character/humanoid_spinkick.pkl
+rw	/home/sunteng/HPXLoco_ht/native_full_20261201/bundle_character_full2/robot_assets	/home/sunteng/HPXLoco_ht/GMR/assets/unitree_g1
+ro	/home/sunteng/HPXLoco_ht/native_full_20261201/character_pipeline_full1/config.json	/home/sunteng/HPXLoco_ht/native_full_20261201/character_pipeline_full1/config.json
+rw	/home/sunteng/HPXLoco_ht/native_full_20261201/bundle_character_full2/payload	/home/sunteng/HPXLoco_ht/native_full_20261201/character_pipeline_full1/output

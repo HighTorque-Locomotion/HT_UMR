@@ -1,0 +1,86 @@
+/home/sunteng/HPXLoco_ht/native_full_20261201/grail_assets_texture/0/work/grail_objects/actor
+/home/sunteng/HPXLoco_ht/native_full_20261201/grail_assets_texture/0/work/grail_objects/actor
+[HSIHOI][GRAIL] prepare object USD=/home/sunteng/HPXLoco_ht/native_full_20261201/grail_assets_texture/0/object_usd/actor.usd texture=<none> -> /home/sunteng/HPXLoco_ht/native_full_20261201/grail_assets_texture/0/work/grail_objects/actor
+{"exact": true, "case": 0, "warm_reuse": true}
+[GRAILMJCF] 1/1 converted actor method=exact_convex_components parts=1
+[GRAILMJCF] complete indexed=1 failed=0 output=/home/sunteng/HPXLoco_ht/native_full_20261201/grail_assets_texture/1/object_mjcf
+/home/sunteng/HPXLoco_ht/native_full_20261201/grail_assets_texture/1/object_mjcf/actor
+/home/sunteng/HPXLoco_ht/native_full_20261201/grail_assets_texture/1/object_mjcf/actor
+[HSIHOI][GRAIL] convex MJCF missing; preparing actor before retarget
+[HSIHOI][GRAIL] /home/sunteng/HPXLoco_ht/UMR/.venv/bin/python -u /home/sunteng/HPXLoco_ht/native_exact_20261201/repo/scripts/prepare_grail_object_mjcf.py --data-root /home/sunteng/HPXLoco_ht/native_full_20261201/grail_assets_texture/1 --output-dir /home/sunteng/HPXLoco_ht/native_full_20261201/grail_assets_texture/1/object_mjcf --seq-key actor --threshold 0.03 --max-convex-hull 32 --mcts-iterations 200 --resolution 2000 --progress-every 1 --fail-fast
+{"exact": true, "case": 1, "warm_reuse": true}
+Decomposing /home/sunteng/HPXLoco_ht/native_full_20261201/grail_assets_texture/2/object_mjcf/actor/grail_object.obj
+[2026-12-02 04:34:55.772] [CoACD] [info] threshold               0.03
+[2026-12-02 04:34:55.772] [CoACD] [info] max # convex hull       32
+[2026-12-02 04:34:55.772] [CoACD] [info] preprocess mode         auto
+[2026-12-02 04:34:55.772] [CoACD] [info] preprocess resolution   50
+[2026-12-02 04:34:55.772] [CoACD] [info] pca                     false
+[2026-12-02 04:34:55.772] [CoACD] [info] mcts max depth          3
+[2026-12-02 04:34:55.772] [CoACD] [info] mcts nodes              20
+[2026-12-02 04:34:55.772] [CoACD] [info] mcts iterations         200
+[2026-12-02 04:34:55.772] [CoACD] [info] merge                   true
+[2026-12-02 04:34:55.772] [CoACD] [info] decimate                false
+[2026-12-02 04:34:55.772] [CoACD] [info] max_ch_vertex           256
+[2026-12-02 04:34:55.772] [CoACD] [info] extrude                 false
+[2026-12-02 04:34:55.772] [CoACD] [info] extrude margin          0.01
+[2026-12-02 04:34:55.772] [CoACD] [info] approximate mode        ch
+[2026-12-02 04:34:55.772] [CoACD] [info] seed                    0
+[2026-12-02 04:34:55.772] [CoACD] [info]  - Manifold Check
+[2026-12-02 04:34:55.772] [CoACD] [info] [1/3] Edge check finish
+[2026-12-02 04:34:55.772] [CoACD] [info] [2/3] Self-intersection check finish
+[2026-12-02 04:34:55.772] [CoACD] [info] [3/3] Triangle orientation check finish. Reversed: false
+[2026-12-02 04:34:55.772] [CoACD] [info] Manifold Check Time: 0.000107s
+[2026-12-02 04:34:55.772] [CoACD] [info] Mesh Manifoldness: true
+[2026-12-02 04:34:55.772] [CoACD] [info] # Points: 42
+[2026-12-02 04:34:55.772] [CoACD] [info] # Triangles: 80
+[2026-12-02 04:34:55.772] [CoACD] [info]  - Decomposition (MCTS)
+[2026-12-02 04:34:55.772] [CoACD] [info] iter 0 ---- waiting pool: 1
+[2026-12-02 04:34:55.772] [CoACD] [info] Processing [0.0%]
+[2026-12-02 04:34:55.784] [CoACD] [info] Processing [100.0%]
+[2026-12-02 04:34:55.784] [CoACD] [info]  - Merge Convex Hulls
+[2026-12-02 04:34:55.784] [CoACD] [info] Compute Time: 0.011859279009513557s
+[2026-12-02 04:34:55.784] [CoACD] [info] # Convex Hulls: 1
+[GRAILMJCF] 1/1 converted actor method=obj2mjcf_coacd parts=1
+[GRAILMJCF] complete indexed=1 failed=0 output=/home/sunteng/HPXLoco_ht/native_full_20261201/grail_assets_texture/2/object_mjcf
+[2026-12-02 04:34:56.022] [CoACD] [info] threshold               0.03
+[2026-12-02 04:34:56.022] [CoACD] [info] max # convex hull       32
+[2026-12-02 04:34:56.022] [CoACD] [info] preprocess mode         auto
+[2026-12-02 04:34:56.022] [CoACD] [info] preprocess resolution   50
+[2026-12-02 04:34:56.022] [CoACD] [info] pca                     false
+[2026-12-02 04:34:56.022] [CoACD] [info] mcts max depth          3
+[2026-12-02 04:34:56.022] [CoACD] [info] mcts nodes              20
+[2026-12-02 04:34:56.022] [CoACD] [info] mcts iterations         200
+[2026-12-02 04:34:56.022] [CoACD] [info] merge                   true
+[2026-12-02 04:34:56.022] [CoACD] [info] decimate                false
+[2026-12-02 04:34:56.022] [CoACD] [info] max_ch_vertex           256
+[2026-12-02 04:34:56.022] [CoACD] [info] extrude                 false
+[2026-12-02 04:34:56.022] [CoACD] [info] extrude margin          0.01
+[2026-12-02 04:34:56.022] [CoACD] [info] approximate mode        ch
+[2026-12-02 04:34:56.022] [CoACD] [info] seed                    0
+[2026-12-02 04:34:56.022] [CoACD] [info]  - Manifold Check
+[2026-12-02 04:34:56.022] [CoACD] [info] [1/3] Edge check finish
+[2026-12-02 04:34:56.022] [CoACD] [info] [2/3] Self-intersection check finish
+[2026-12-02 04:34:56.022] [CoACD] [info] [3/3] Triangle orientation check finish. Reversed: false
+[2026-12-02 04:34:56.022] [CoACD] [info] Manifold Check Time: 0.000101s
+[2026-12-02 04:34:56.022] [CoACD] [info] Mesh Manifoldness: true
+[2026-12-02 04:34:56.022] [CoACD] [info] # Points: 42
+[2026-12-02 04:34:56.022] [CoACD] [info] # Triangles: 80
+[2026-12-02 04:34:56.022] [CoACD] [info]  - Decomposition (MCTS)
+[2026-12-02 04:34:56.022] [CoACD] [info] iter 0 ---- waiting pool: 1
+[2026-12-02 04:34:56.022] [CoACD] [info] Processing [0.0%]
+[2026-12-02 04:34:56.033] [CoACD] [info] Processing [100.0%]
+[2026-12-02 04:34:56.034] [CoACD] [info]  - Merge Convex Hulls
+[2026-12-02 04:34:56.034] [CoACD] [info] Compute Time: 0.011715810978785157s
+[2026-12-02 04:34:56.034] [CoACD] [info] # Convex Hulls: 1
+/home/sunteng/HPXLoco_ht/native_full_20261201/grail_assets_texture/2/object_mjcf/actor
+/home/sunteng/HPXLoco_ht/native_full_20261201/grail_assets_texture/2/object_mjcf/actor
+[HSIHOI][GRAIL] convex MJCF missing; preparing actor before retarget
+[HSIHOI][GRAIL] /home/sunteng/HPXLoco_ht/UMR/.venv/bin/python -u /home/sunteng/HPXLoco_ht/native_exact_20261201/repo/scripts/prepare_grail_object_mjcf.py --data-root /home/sunteng/HPXLoco_ht/native_full_20261201/grail_assets_texture/2 --output-dir /home/sunteng/HPXLoco_ht/native_full_20261201/grail_assets_texture/2/object_mjcf --seq-key actor --threshold 0.03 --max-convex-hull 32 --mcts-iterations 200 --resolution 2000 --progress-every 1 --fail-fast
+{"exact": true, "case": 2, "warm_reuse": true}
+[GRAILMJCF] 1/1 converted actor method=exact_convex_components parts=1
+[GRAILMJCF] complete indexed=1 failed=0 output=/home/sunteng/HPXLoco_ht/native_full_20261201/grail_assets_texture/3/object_mjcf
+/home/sunteng/HPXLoco_ht/native_full_20261201/grail_assets_texture/3/object_mjcf/actor
+/home/sunteng/HPXLoco_ht/native_full_20261201/grail_assets_texture/3/object_mjcf/actor
+[HSIHOI][GRAIL] convex MJCF missing; preparing actor before retarget
+[HSIHOI][GRAIL] /home/sunteng/HPXLoco_ht/UMR/.venv/bin/python -u /home/sunteng/HPXLoco_ht/native_exact_20261201/repo/scripts/prepare_grail_object_mjcf.py --data-root /home/sunteng/HPXLoco_ht/native_full_20261201/grail_assets_texture/3 --output-dir /home/sunteng/HPXLoco_ht/native_full_20261201/grail_assets_texture/3/object_mjcf --seq-key actor --threshold 0.03 --max-convex-hull 32 --mcts-iterations 200 --resolution 2000 --progress-every 1 --fail-fast
+{"exact": true, "case": 3, "warm_reuse": true}

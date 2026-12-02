@@ -1,0 +1,24 @@
+{
+  "result": [
+    "qpos",
+    "fps",
+    "frame_ids",
+    "robot_xml",
+    "robot_name",
+    "robot_joint_names",
+    "source_data",
+    "source_sequence_key",
+    "source_format",
+    "smpl_scale",
+    "ground_z",
+    "zero_source_finger_pose"
+  ],
+  "directional": [
+    "qpos",
+    "cost"
+  ],
+  "exact": true,
+  "frames": 3945,
+  "directional_calls": 7890,
+  "protocol": "same output path; preserved original result before native write; uncached streaming in both directions"
+}

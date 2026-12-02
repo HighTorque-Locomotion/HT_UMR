@@ -1,0 +1,66 @@
+{
+  "trajectory": {
+    "qpos": {
+      "exact": true
+    },
+    "cost": {
+      "exact": true
+    },
+    "out_idx": {
+      "exact": true
+    },
+    "reverse": {
+      "exact": true
+    }
+  },
+  "mapping": {
+    "source_points": {
+      "exact": true
+    },
+    "source_joints": {
+      "exact": true
+    },
+    "source_joint_names": {
+      "exact": true
+    },
+    "source_vertices": {
+      "exact": true
+    },
+    "source_faces": {
+      "exact": true
+    },
+    "source_part_ids": {
+      "exact": true
+    },
+    "robot_points": {
+      "exact": true
+    },
+    "robot_geom_ids": {
+      "exact": true
+    },
+    "robot_body_names": {
+      "exact": true
+    },
+    "robot_qpos": {
+      "exact": true
+    },
+    "robot_xml": {
+      "exact": true
+    },
+    "selected": {
+      "exact": true
+    },
+    "source_scale": {
+      "exact": true
+    }
+  },
+  "status": {
+    "exact": true
+  },
+  "source_audit": {
+    "exact": true
+  },
+  "mapping_audit": {
+    "exact": true
+  }
+}

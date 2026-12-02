@@ -1,0 +1,53 @@
+{
+  "cases": [
+    {
+      "case": "smplh_1_False",
+      "exact": true
+    },
+    {
+      "case": "smplh_1_True",
+      "exact": true
+    },
+    {
+      "case": "smplh_3_False",
+      "exact": true
+    },
+    {
+      "case": "smplh_3_True",
+      "exact": true
+    },
+    {
+      "case": "smplx_1_False",
+      "exact": true
+    },
+    {
+      "case": "smplx_1_True",
+      "exact": true
+    },
+    {
+      "case": "smplx_3_False",
+      "exact": true
+    },
+    {
+      "case": "smplx_3_True",
+      "exact": true
+    },
+    {
+      "case": "smpl_1_False",
+      "exact": true
+    },
+    {
+      "case": "smpl_1_True",
+      "exact": true
+    },
+    {
+      "case": "smpl_3_False",
+      "exact": true
+    },
+    {
+      "case": "smpl_3_True",
+      "exact": true
+    }
+  ],
+  "exact": true
+}

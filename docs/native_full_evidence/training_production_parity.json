@@ -1,0 +1,9 @@
+[
+  {
+    "device": "cuda",
+    "batch": 2,
+    "scheduler": "cosine",
+    "normalization": "per_sample_height",
+    "exact": true
+  }
+]

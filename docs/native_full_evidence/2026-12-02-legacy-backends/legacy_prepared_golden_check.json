@@ -1,0 +1,19 @@
+{
+  "fields": {
+    "source_points": true,
+    "source_joints": true,
+    "source_joint_names": true,
+    "source_vertices": true,
+    "source_faces": true,
+    "source_part_ids": true,
+    "robot_points": true,
+    "robot_geom_ids": true,
+    "robot_body_names": true,
+    "robot_qpos": true,
+    "robot_xml": true,
+    "selected": true,
+    "source_scale": true
+  },
+  "mapping.json": true,
+  "source_binding_audit.json": true
+}

@@ -1,0 +1,2011 @@
+{
+  "baseline_commit": "92a1432",
+  "cases": [
+    {
+      "variant": "baseline_npy_1",
+      "returncode": 0,
+      "elapsed_seconds": 188.3784658299992,
+      "input": "3 independent jobs, identical full3945-frame dance data; not three distinct motions",
+      "frames": 11835,
+      "sampling_interval_s": 1,
+      "peak_tree_pss_bytes": 5381379072,
+      "peak_tree_rss_bytes": 6056603648,
+      "code_sha256": {},
+      "peak_pss_gib": 5.0117998123168945,
+      "peak_rss_gib": 5.640651702880859,
+      "max_system_swap_used_bytes": 524288,
+      "source_frames_per_second": 62.82565232631426,
+      "trajectories_per_hour": 57.33139375785332,
+      "batch_settings": {
+        "decoupled_source_preprocess": true,
+        "patterns": [
+          "*.npz"
+        ],
+        "retarget_cpu_threads": 1,
+        "retarget_gpus": [
+          "0"
+        ],
+        "robot": "unitree_g1",
+        "source_feature_cache_format": "npy",
+        "source_feature_feeders": 1,
+        "source_feature_workers_per_gpu": 1,
+        "stream_chunk_frames": 300,
+        "workers": 2
+      },
+      "task_results": [
+        {
+          "motion": "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/inputs/clip_a.npz",
+          "out": "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/runs/baseline_npy_1/results/unitree_g1/clip_a_unitree_g1.npz",
+          "status": "ok"
+        },
+        {
+          "motion": "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/inputs/clip_b.npz",
+          "out": "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/runs/baseline_npy_1/results/unitree_g1/clip_b_unitree_g1.npz",
+          "status": "ok"
+        },
+        {
+          "motion": "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/inputs/clip_c.npz",
+          "out": "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/runs/baseline_npy_1/results/unitree_g1/clip_c_unitree_g1.npz",
+          "status": "ok"
+        }
+      ],
+      "array_comparisons": [
+        {
+          "file": "clip_a_unitree_g1.npz",
+          "frames": 3945,
+          "fields_checked": 12,
+          "differing_fields": [],
+          "max_abs_qpos_difference": 0.0
+        },
+        {
+          "file": "clip_b_unitree_g1.npz",
+          "frames": 3945,
+          "fields_checked": 12,
+          "differing_fields": [],
+          "max_abs_qpos_difference": 0.0
+        },
+        {
+          "file": "clip_c_unitree_g1.npz",
+          "frames": 3945,
+          "fields_checked": 12,
+          "differing_fields": [],
+          "max_abs_qpos_difference": 0.0
+        }
+      ],
+      "all_three_outputs_exact": true
+    },
+    {
+      "workers_requested": 2,
+      "persistent_workers": false,
+      "variant": "baseline_npy_2",
+      "returncode": 0,
+      "elapsed_seconds": 188.42856881697662,
+      "input": "3 independent jobs, identical full3945-frame dance data; not three distinct motions",
+      "frames": 11835,
+      "sampling_interval_s": 1,
+      "peak_tree_pss_bytes": 5385487360,
+      "peak_tree_rss_bytes": 6062559232,
+      "code_sha256": {
+        "retarget_smpl_to_humanoid_surface_vector_batch.py": "80e0df7887c2344ac3e2fa8e6b2c480ea0117b8a5c3fd4fd2f6011662eb01902",
+        "humanoid_retarget_pipeline_batch.py": "07f9d53a6e993eaa98f8b1cb302685d4b4fe1bfece80b2c135f165ec8b16d864",
+        "source_feature_storage.py": "7ef3ae95abb821996b387c110d405f5566f702631a0e3ef6cf006d87eea52a86"
+      },
+      "peak_pss_gib": 5.015625953674316,
+      "peak_rss_gib": 5.646198272705078,
+      "max_system_swap_used_bytes": 524288,
+      "source_frames_per_second": 62.80894704186554,
+      "trajectories_per_hour": 57.31614939181646,
+      "batch_settings": {
+        "decoupled_source_preprocess": true,
+        "patterns": [
+          "*.npz"
+        ],
+        "retarget_cpu_threads": 1,
+        "retarget_gpus": [
+          "0"
+        ],
+        "robot": "unitree_g1",
+        "source_feature_cache_format": "npy",
+        "source_feature_feeders": 1,
+        "source_feature_workers_per_gpu": 1,
+        "stream_chunk_frames": 300,
+        "workers": 2
+      },
+      "task_results": [
+        {
+          "motion": "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/inputs/clip_a.npz",
+          "out": "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/runs/baseline_npy_2/results/unitree_g1/clip_a_unitree_g1.npz",
+          "status": "ok"
+        },
+        {
+          "motion": "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/inputs/clip_b.npz",
+          "out": "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/runs/baseline_npy_2/results/unitree_g1/clip_b_unitree_g1.npz",
+          "status": "ok"
+        },
+        {
+          "motion": "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/inputs/clip_c.npz",
+          "out": "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/runs/baseline_npy_2/results/unitree_g1/clip_c_unitree_g1.npz",
+          "status": "ok"
+        }
+      ],
+      "array_comparisons": [
+        {
+          "file": "clip_a_unitree_g1.npz",
+          "frames": 3945,
+          "fields_checked": 12,
+          "differing_fields": [],
+          "max_abs_qpos_difference": 0.0
+        },
+        {
+          "file": "clip_b_unitree_g1.npz",
+          "frames": 3945,
+          "fields_checked": 12,
+          "differing_fields": [],
+          "max_abs_qpos_difference": 0.0
+        },
+        {
+          "file": "clip_c_unitree_g1.npz",
+          "frames": 3945,
+          "fields_checked": 12,
+          "differing_fields": [],
+          "max_abs_qpos_difference": 0.0
+        }
+      ],
+      "all_three_outputs_exact": true
+    },
+    {
+      "workers_requested": 2,
+      "persistent_workers": false,
+      "variant": "baseline_npy_3",
+      "returncode": 0,
+      "elapsed_seconds": 189.42360784101766,
+      "input": "3 independent jobs, identical full3945-frame dance data; not three distinct motions",
+      "frames": 11835,
+      "sampling_interval_s": 1,
+      "peak_tree_pss_bytes": 5371631616,
+      "peak_tree_rss_bytes": 6048968704,
+      "code_sha256": {
+        "retarget_smpl_to_humanoid_surface_vector_batch.py": "80e0df7887c2344ac3e2fa8e6b2c480ea0117b8a5c3fd4fd2f6011662eb01902",
+        "humanoid_retarget_pipeline_batch.py": "07f9d53a6e993eaa98f8b1cb302685d4b4fe1bfece80b2c135f165ec8b16d864",
+        "source_feature_storage.py": "7ef3ae95abb821996b387c110d405f5566f702631a0e3ef6cf006d87eea52a86"
+      },
+      "peak_pss_gib": 5.002721786499023,
+      "peak_rss_gib": 5.633541107177734,
+      "max_system_swap_used_bytes": 524288,
+      "source_frames_per_second": 62.47901270011212,
+      "trajectories_per_hour": 57.01506862367646,
+      "batch_settings": {
+        "decoupled_source_preprocess": true,
+        "patterns": [
+          "*.npz"
+        ],
+        "retarget_cpu_threads": 1,
+        "retarget_gpus": [
+          "0"
+        ],
+        "robot": "unitree_g1",
+        "source_feature_cache_format": "npy",
+        "source_feature_feeders": 1,
+        "source_feature_workers_per_gpu": 1,
+        "stream_chunk_frames": 300,
+        "workers": 2
+      },
+      "task_results": [
+        {
+          "motion": "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/inputs/clip_a.npz",
+          "out": "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/runs/baseline_npy_3/results/unitree_g1/clip_a_unitree_g1.npz",
+          "status": "ok"
+        },
+        {
+          "motion": "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/inputs/clip_b.npz",
+          "out": "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/runs/baseline_npy_3/results/unitree_g1/clip_b_unitree_g1.npz",
+          "status": "ok"
+        },
+        {
+          "motion": "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/inputs/clip_c.npz",
+          "out": "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/runs/baseline_npy_3/results/unitree_g1/clip_c_unitree_g1.npz",
+          "status": "ok"
+        }
+      ],
+      "array_comparisons": [
+        {
+          "file": "clip_a_unitree_g1.npz",
+          "frames": 3945,
+          "fields_checked": 12,
+          "differing_fields": [],
+          "max_abs_qpos_difference": 0.0
+        },
+        {
+          "file": "clip_b_unitree_g1.npz",
+          "frames": 3945,
+          "fields_checked": 12,
+          "differing_fields": [],
+          "max_abs_qpos_difference": 0.0
+        },
+        {
+          "file": "clip_c_unitree_g1.npz",
+          "frames": 3945,
+          "fields_checked": 12,
+          "differing_fields": [],
+          "max_abs_qpos_difference": 0.0
+        }
+      ],
+      "all_three_outputs_exact": true
+    },
+    {
+      "variant": "baseline_npz_1",
+      "returncode": 0,
+      "elapsed_seconds": 189.03870235098293,
+      "input": "3 independent jobs, identical full3945-frame dance data; not three distinct motions",
+      "frames": 11835,
+      "sampling_interval_s": 1,
+      "peak_tree_pss_bytes": 5702863872,
+      "peak_tree_rss_bytes": 6377914368,
+      "code_sha256": {},
+      "peak_pss_gib": 5.311205863952637,
+      "peak_rss_gib": 5.9398956298828125,
+      "max_system_swap_used_bytes": 524288,
+      "source_frames_per_second": 62.60622746989811,
+      "trajectories_per_hour": 57.131158147435535,
+      "batch_settings": {
+        "decoupled_source_preprocess": true,
+        "patterns": [
+          "*.npz"
+        ],
+        "retarget_cpu_threads": 1,
+        "retarget_gpus": [
+          "0"
+        ],
+        "robot": "unitree_g1",
+        "source_feature_cache_format": "npz",
+        "source_feature_feeders": 1,
+        "source_feature_workers_per_gpu": 1,
+        "stream_chunk_frames": 300,
+        "workers": 2
+      },
+      "task_results": [
+        {
+          "motion": "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/inputs/clip_a.npz",
+          "out": "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/runs/baseline_npz_1/results/unitree_g1/clip_a_unitree_g1.npz",
+          "status": "ok"
+        },
+        {
+          "motion": "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/inputs/clip_b.npz",
+          "out": "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/runs/baseline_npz_1/results/unitree_g1/clip_b_unitree_g1.npz",
+          "status": "ok"
+        },
+        {
+          "motion": "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/inputs/clip_c.npz",
+          "out": "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/runs/baseline_npz_1/results/unitree_g1/clip_c_unitree_g1.npz",
+          "status": "ok"
+        }
+      ],
+      "array_comparisons": [
+        {
+          "file": "clip_a_unitree_g1.npz",
+          "frames": 3945,
+          "fields_checked": 12,
+          "differing_fields": [],
+          "max_abs_qpos_difference": 0.0
+        },
+        {
+          "file": "clip_b_unitree_g1.npz",
+          "frames": 3945,
+          "fields_checked": 12,
+          "differing_fields": [],
+          "max_abs_qpos_difference": 0.0
+        },
+        {
+          "file": "clip_c_unitree_g1.npz",
+          "frames": 3945,
+          "fields_checked": 12,
+          "differing_fields": [],
+          "max_abs_qpos_difference": 0.0
+        }
+      ],
+      "all_three_outputs_exact": true
+    },
+    {
+      "variant": "baseline_state_1",
+      "returncode": 0,
+      "elapsed_seconds": 23.214660233003087,
+      "input": "State isolation A(120 first frames), B(137 frames from index200), A(120 first frames), sequential CPU worker",
+      "frames": 377,
+      "sampling_interval_s": 1,
+      "peak_tree_pss_bytes": 2225129472,
+      "peak_tree_rss_bytes": 2593189888,
+      "code_sha256": {},
+      "peak_pss_gib": 2.0723133087158203,
+      "peak_rss_gib": 2.4150962829589844,
+      "max_system_swap_used_bytes": 524288,
+      "source_frames_per_second": 16.239738002455816,
+      "trajectories_per_hour": 465.22326373082973,
+      "batch_settings": {
+        "decoupled_source_preprocess": true,
+        "patterns": [
+          "*.npz"
+        ],
+        "retarget_cpu_threads": 1,
+        "retarget_gpus": [
+          "0"
+        ],
+        "robot": "unitree_g1",
+        "source_feature_cache_format": "npy",
+        "source_feature_feeders": 1,
+        "source_feature_workers_per_gpu": 1,
+        "stream_chunk_frames": 300,
+        "workers": 1
+      },
+      "task_results": [
+        {
+          "motion": "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/inputs_state/clip_a.npz",
+          "out": "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/runs/baseline_state_1/results/unitree_g1/clip_a_unitree_g1.npz",
+          "status": "ok"
+        },
+        {
+          "motion": "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/inputs_state/clip_b.npz",
+          "out": "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/runs/baseline_state_1/results/unitree_g1/clip_b_unitree_g1.npz",
+          "status": "ok"
+        },
+        {
+          "motion": "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/inputs_state/clip_c.npz",
+          "out": "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/runs/baseline_state_1/results/unitree_g1/clip_c_unitree_g1.npz",
+          "status": "ok"
+        }
+      ],
+      "array_comparisons": [
+        {
+          "file": "clip_a_unitree_g1.npz",
+          "frames": 120,
+          "fields_checked": 12,
+          "differing_fields": [],
+          "max_abs_qpos_difference": 0.0
+        },
+        {
+          "file": "clip_b_unitree_g1.npz",
+          "frames": 137,
+          "fields_checked": 12,
+          "differing_fields": [],
+          "max_abs_qpos_difference": 0.0
+        },
+        {
+          "file": "clip_c_unitree_g1.npz",
+          "frames": 120,
+          "fields_checked": 12,
+          "differing_fields": [],
+          "max_abs_qpos_difference": 0.0
+        }
+      ],
+      "all_three_outputs_exact": true
+    },
+    {
+      "variant": "baseline_w4_npy_1",
+      "returncode": 0,
+      "elapsed_seconds": 156.35209030203987,
+      "input": "3 independent jobs, identical full3945-frame dance data; not three distinct motions",
+      "frames": 11835,
+      "sampling_interval_s": 1,
+      "peak_tree_pss_bytes": 5354269696,
+      "peak_tree_rss_bytes": 6031745024,
+      "code_sha256": {},
+      "peak_pss_gib": 4.9865522384643555,
+      "peak_rss_gib": 5.617500305175781,
+      "max_system_swap_used_bytes": 524288,
+      "source_frames_per_second": 75.69454285604516,
+      "trajectories_per_hour": 69.07486800551649,
+      "batch_settings": {
+        "decoupled_source_preprocess": true,
+        "patterns": [
+          "*.npz"
+        ],
+        "retarget_cpu_threads": 1,
+        "retarget_gpus": [
+          "0"
+        ],
+        "robot": "unitree_g1",
+        "source_feature_cache_format": "npy",
+        "source_feature_feeders": 1,
+        "source_feature_workers_per_gpu": 1,
+        "stream_chunk_frames": 300,
+        "workers": 4
+      },
+      "task_results": [
+        {
+          "motion": "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/inputs/clip_a.npz",
+          "out": "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/runs/baseline_w4_npy_1/results/unitree_g1/clip_a_unitree_g1.npz",
+          "status": "ok"
+        },
+        {
+          "motion": "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/inputs/clip_b.npz",
+          "out": "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/runs/baseline_w4_npy_1/results/unitree_g1/clip_b_unitree_g1.npz",
+          "status": "ok"
+        },
+        {
+          "motion": "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/inputs/clip_c.npz",
+          "out": "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/runs/baseline_w4_npy_1/results/unitree_g1/clip_c_unitree_g1.npz",
+          "status": "ok"
+        }
+      ],
+      "array_comparisons": [
+        {
+          "file": "clip_a_unitree_g1.npz",
+          "frames": 3945,
+          "fields_checked": 12,
+          "differing_fields": [],
+          "max_abs_qpos_difference": 0.0
+        },
+        {
+          "file": "clip_b_unitree_g1.npz",
+          "frames": 3945,
+          "fields_checked": 12,
+          "differing_fields": [],
+          "max_abs_qpos_difference": 0.0
+        },
+        {
+          "file": "clip_c_unitree_g1.npz",
+          "frames": 3945,
+          "fields_checked": 12,
+          "differing_fields": [],
+          "max_abs_qpos_difference": 0.0
+        }
+      ],
+      "all_three_outputs_exact": true
+    },
+    {
+      "variant": "candidate_p1_npy_1",
+      "returncode": 0,
+      "elapsed_seconds": 189.38931442797184,
+      "input": "3 independent jobs, identical full3945-frame dance data; not three distinct motions",
+      "frames": 11835,
+      "sampling_interval_s": 1,
+      "peak_tree_pss_bytes": 4684469248,
+      "peak_tree_rss_bytes": 5359718400,
+      "code_sha256": {},
+      "peak_pss_gib": 4.3627519607543945,
+      "peak_rss_gib": 4.991626739501953,
+      "max_system_swap_used_bytes": 524288,
+      "source_frames_per_second": 62.490326002532015,
+      "trajectories_per_hour": 57.0253925498391,
+      "batch_settings": {
+        "decoupled_source_preprocess": true,
+        "patterns": [
+          "*.npz"
+        ],
+        "retarget_cpu_threads": 1,
+        "retarget_gpus": [
+          "0"
+        ],
+        "robot": "unitree_g1",
+        "source_feature_cache_format": "npy",
+        "source_feature_feeders": 1,
+        "source_feature_workers_per_gpu": 1,
+        "stream_chunk_frames": 300,
+        "workers": 2
+      },
+      "task_results": [
+        {
+          "motion": "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/inputs/clip_a.npz",
+          "out": "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/runs/candidate_p1_npy_1/results/unitree_g1/clip_a_unitree_g1.npz",
+          "profile": {
+            "call_seconds": 81.02875032200245,
+            "note": "Nested stages overlap; do not sum them as wall time.",
+            "stages": {
+              "cache_load": {
+                "calls": 1,
+                "seconds": 0.0016854300047270954
+              },
+              "result_write": {
+                "calls": 1,
+                "seconds": 0.014662216999568045
+              },
+              "robot_binding": {
+                "calls": 1,
+                "seconds": 0.925718404003419
+              },
+              "solve_frames": {
+                "calls": 7890,
+                "seconds": 77.60359145555412
+              },
+              "trajectory_filter": {
+                "calls": 1,
+                "seconds": 0.32203409902285784
+              }
+            },
+            "status": "ok"
+          },
+          "source_profile": {
+            "call_seconds": 24.10094419802772,
+            "note": "Nested stages overlap; do not sum them as wall time.",
+            "stages": {
+              "cache_chunk_write": {
+                "calls": 56,
+                "seconds": 0.1722311918856576
+              },
+              "cache_publish": {
+                "calls": 1,
+                "seconds": 0.19519157300237566
+              },
+              "source_motion_with_D2H": {
+                "calls": 14,
+                "seconds": 2.006119048106484
+              },
+              "source_prepare_total": {
+                "calls": 1,
+                "seconds": 23.18390881503001
+              }
+            },
+            "status": "ok"
+          },
+          "status": "ok",
+          "wall_seconds": 82.24647521501174
+        },
+        {
+          "motion": "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/inputs/clip_b.npz",
+          "out": "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/runs/candidate_p1_npy_1/results/unitree_g1/clip_b_unitree_g1.npz",
+          "profile": {
+            "call_seconds": 81.33971526095411,
+            "note": "Nested stages overlap; do not sum them as wall time.",
+            "stages": {
+              "cache_load": {
+                "calls": 1,
+                "seconds": 0.0017272100085392594
+              },
+              "result_write": {
+                "calls": 1,
+                "seconds": 0.01473845902364701
+              },
+              "robot_binding": {
+                "calls": 1,
+                "seconds": 0.9382154360064305
+              },
+              "solve_frames": {
+                "calls": 7890,
+                "seconds": 77.8912414725055
+              },
+              "trajectory_filter": {
+                "calls": 1,
+                "seconds": 0.31881661899387836
+              }
+            },
+            "status": "ok"
+          },
+          "source_profile": {
+            "call_seconds": 24.739820479007903,
+            "note": "Nested stages overlap; do not sum them as wall time.",
+            "stages": {
+              "cache_chunk_write": {
+                "calls": 56,
+                "seconds": 0.17802631086669862
+              },
+              "cache_publish": {
+                "calls": 1,
+                "seconds": 0.1813661179621704
+              },
+              "source_motion_with_D2H": {
+                "calls": 14,
+                "seconds": 1.9232897919719107
+              },
+              "source_prepare_total": {
+                "calls": 1,
+                "seconds": 23.786732300999574
+              }
+            },
+            "status": "ok"
+          },
+          "status": "ok",
+          "wall_seconds": 82.5703997350065
+        },
+        {
+          "motion": "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/inputs/clip_c.npz",
+          "out": "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/runs/candidate_p1_npy_1/results/unitree_g1/clip_c_unitree_g1.npz",
+          "profile": {
+            "call_seconds": 79.765006222995,
+            "note": "Nested stages overlap; do not sum them as wall time.",
+            "stages": {
+              "cache_load": {
+                "calls": 1,
+                "seconds": 0.0016592609463259578
+              },
+              "result_write": {
+                "calls": 1,
+                "seconds": 0.01414487703004852
+              },
+              "robot_binding": {
+                "calls": 1,
+                "seconds": 0.9152529189595953
+              },
+              "solve_frames": {
+                "calls": 7890,
+                "seconds": 76.3999436244485
+              },
+              "trajectory_filter": {
+                "calls": 1,
+                "seconds": 0.3109433449571952
+              }
+            },
+            "status": "ok"
+          },
+          "source_profile": {
+            "call_seconds": 24.816773394995835,
+            "note": "Nested stages overlap; do not sum them as wall time.",
+            "stages": {
+              "cache_chunk_write": {
+                "calls": 56,
+                "seconds": 0.17769677803153172
+              },
+              "cache_publish": {
+                "calls": 1,
+                "seconds": 0.18393951701000333
+              },
+              "source_motion_with_D2H": {
+                "calls": 14,
+                "seconds": 1.9462462148512714
+              },
+              "source_prepare_total": {
+                "calls": 1,
+                "seconds": 23.860847757954616
+              }
+            },
+            "status": "ok"
+          },
+          "status": "ok",
+          "wall_seconds": 80.97387811203953
+        }
+      ],
+      "cpu_task_wall_percentiles_seconds": {
+        "p50": 82.24647521501174,
+        "p95": 82.53800728300703,
+        "n": 3
+      },
+      "array_comparisons": [
+        {
+          "file": "clip_a_unitree_g1.npz",
+          "frames": 3945,
+          "fields_checked": 12,
+          "differing_fields": [],
+          "max_abs_qpos_difference": 0.0
+        },
+        {
+          "file": "clip_b_unitree_g1.npz",
+          "frames": 3945,
+          "fields_checked": 12,
+          "differing_fields": [],
+          "max_abs_qpos_difference": 0.0
+        },
+        {
+          "file": "clip_c_unitree_g1.npz",
+          "frames": 3945,
+          "fields_checked": 12,
+          "differing_fields": [],
+          "max_abs_qpos_difference": 0.0
+        }
+      ],
+      "all_three_outputs_exact": true
+    },
+    {
+      "variant": "candidate_p2_persistent_npy_1",
+      "returncode": 1,
+      "elapsed_seconds": 1.003415082988795,
+      "input": "3 independent jobs, identical full3945-frame dance data; not three distinct motions",
+      "frames": 11835,
+      "sampling_interval_s": 1,
+      "peak_tree_pss_bytes": 4059136,
+      "peak_tree_rss_bytes": 8404992,
+      "code_sha256": {},
+      "peak_pss_gib": 0.003780364990234375,
+      "peak_rss_gib": 0.0078277587890625,
+      "max_system_swap_used_bytes": 524288,
+      "source_frames_per_second": null,
+      "trajectories_per_hour": null,
+      "array_comparisons": [],
+      "all_three_outputs_exact": false
+    },
+    {
+      "variant": "candidate_p2_persistent_npy_2",
+      "returncode": 0,
+      "elapsed_seconds": 188.56212229002267,
+      "input": "3 independent jobs, identical full3945-frame dance data; not three distinct motions",
+      "frames": 11835,
+      "sampling_interval_s": 1,
+      "peak_tree_pss_bytes": 4654492672,
+      "peak_tree_rss_bytes": 5330178048,
+      "code_sha256": {},
+      "peak_pss_gib": 4.334834098815918,
+      "peak_rss_gib": 4.964115142822266,
+      "max_system_swap_used_bytes": 524288,
+      "source_frames_per_second": 62.76446115618535,
+      "trajectories_per_hour": 57.27555390678511,
+      "batch_settings": {
+        "cache_budget_bytes": 0,
+        "cache_reservation_bytes": 0,
+        "decoupled_source_preprocess": true,
+        "max_inflight_tasks": 3,
+        "patterns": [
+          "*.npz"
+        ],
+        "persistent_workers": true,
+        "retarget_cpu_threads": 1,
+        "retarget_gpus": [
+          "0"
+        ],
+        "robot": "unitree_g1",
+        "source_feature_cache_format": "npy",
+        "source_feature_feeders": 1,
+        "source_feature_workers_per_gpu": 1,
+        "stream_chunk_frames": 300,
+        "workers": 2
+      },
+      "task_results": [
+        {
+          "cache_bytes": 677852456,
+          "motion": "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/inputs/clip_a.npz",
+          "out": "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/runs/candidate_p2_persistent_npy_2/results/unitree_g1/clip_a_unitree_g1.npz",
+          "profile": {
+            "call_seconds": 81.56477488705423,
+            "note": "Nested stages overlap; do not sum them as wall time.",
+            "stages": {
+              "cache_load": {
+                "calls": 1,
+                "seconds": 0.0017687520012259483
+              },
+              "result_write": {
+                "calls": 1,
+                "seconds": 0.0147404579911381
+              },
+              "robot_binding": {
+                "calls": 1,
+                "seconds": 0.9286766549921595
+              },
+              "solve_frames": {
+                "calls": 7890,
+                "seconds": 78.13077423436334
+              },
+              "trajectory_filter": {
+                "calls": 1,
+                "seconds": 0.3190711209899746
+              }
+            },
+            "status": "ok"
+          },
+          "queue_seconds": 0.00013506499817594886,
+          "source_profile": {
+            "call_seconds": 24.044165008992422,
+            "note": "Nested stages overlap; do not sum them as wall time.",
+            "stages": {
+              "cache_chunk_write": {
+                "calls": 56,
+                "seconds": 0.17342759721213952
+              },
+              "cache_publish": {
+                "calls": 1,
+                "seconds": 0.16403871699003503
+              },
+              "source_motion_with_D2H": {
+                "calls": 14,
+                "seconds": 1.9982293479843065
+              },
+              "source_prepare_total": {
+                "calls": 1,
+                "seconds": 23.131269666948356
+              }
+            },
+            "status": "ok"
+          },
+          "status": "ok",
+          "wall_seconds": 82.60694120102562
+        },
+        {
+          "cache_bytes": 677852456,
+          "motion": "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/inputs/clip_b.npz",
+          "out": "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/runs/candidate_p2_persistent_npy_2/results/unitree_g1/clip_b_unitree_g1.npz",
+          "profile": {
+            "call_seconds": 81.98896835400956,
+            "note": "Nested stages overlap; do not sum them as wall time.",
+            "stages": {
+              "cache_load": {
+                "calls": 1,
+                "seconds": 0.001716079015750438
+              },
+              "result_write": {
+                "calls": 1,
+                "seconds": 0.014776537020225078
+              },
+              "robot_binding": {
+                "calls": 1,
+                "seconds": 0.9368024180294015
+              },
+              "solve_frames": {
+                "calls": 7890,
+                "seconds": 78.52191147831036
+              },
+              "trajectory_filter": {
+                "calls": 1,
+                "seconds": 0.3226116920122877
+              }
+            },
+            "status": "ok"
+          },
+          "queue_seconds": 0.00012104603229090571,
+          "source_profile": {
+            "call_seconds": 24.587555872974917,
+            "note": "Nested stages overlap; do not sum them as wall time.",
+            "stages": {
+              "cache_chunk_write": {
+                "calls": 56,
+                "seconds": 0.17547086894046515
+              },
+              "cache_publish": {
+                "calls": 1,
+                "seconds": 0.17437339498428628
+              },
+              "source_motion_with_D2H": {
+                "calls": 14,
+                "seconds": 1.8855076449690387
+              },
+              "source_prepare_total": {
+                "calls": 1,
+                "seconds": 23.634929724037647
+              }
+            },
+            "status": "ok"
+          },
+          "status": "ok",
+          "wall_seconds": 83.02925400302047
+        },
+        {
+          "cache_bytes": 677852456,
+          "motion": "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/inputs/clip_c.npz",
+          "out": "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/runs/candidate_p2_persistent_npy_2/results/unitree_g1/clip_c_unitree_g1.npz",
+          "profile": {
+            "call_seconds": 80.1054885360063,
+            "note": "Nested stages overlap; do not sum them as wall time.",
+            "stages": {
+              "cache_load": {
+                "calls": 1,
+                "seconds": 0.0016625509597361088
+              },
+              "result_write": {
+                "calls": 1,
+                "seconds": 0.01435895002214238
+              },
+              "robot_binding": {
+                "calls": 1,
+                "seconds": 0.8853579860297032
+              },
+              "solve_frames": {
+                "calls": 7890,
+                "seconds": 77.2148165932158
+              },
+              "trajectory_filter": {
+                "calls": 1,
+                "seconds": 0.30981946602696553
+              }
+            },
+            "status": "ok"
+          },
+          "queue_seconds": 33.12791580398334,
+          "source_profile": {
+            "call_seconds": 24.889637668034993,
+            "note": "Nested stages overlap; do not sum them as wall time.",
+            "stages": {
+              "cache_chunk_write": {
+                "calls": 56,
+                "seconds": 0.1808832479873672
+              },
+              "cache_publish": {
+                "calls": 1,
+                "seconds": 0.18385001097340137
+              },
+              "source_motion_with_D2H": {
+                "calls": 14,
+                "seconds": 1.9516021140152588
+              },
+              "source_prepare_total": {
+                "calls": 1,
+                "seconds": 23.922151014965493
+              }
+            },
+            "status": "ok"
+          },
+          "status": "ok",
+          "wall_seconds": 80.17335700499825
+        }
+      ],
+      "cpu_task_wall_percentiles_seconds": {
+        "p50": 82.60694120102562,
+        "p95": 82.98702272282098,
+        "n": 3
+      },
+      "array_comparisons": [
+        {
+          "file": "clip_a_unitree_g1.npz",
+          "frames": 3945,
+          "fields_checked": 12,
+          "differing_fields": [],
+          "max_abs_qpos_difference": 0.0
+        },
+        {
+          "file": "clip_b_unitree_g1.npz",
+          "frames": 3945,
+          "fields_checked": 12,
+          "differing_fields": [],
+          "max_abs_qpos_difference": 0.0
+        },
+        {
+          "file": "clip_c_unitree_g1.npz",
+          "frames": 3945,
+          "fields_checked": 12,
+          "differing_fields": [],
+          "max_abs_qpos_difference": 0.0
+        }
+      ],
+      "all_three_outputs_exact": true
+    },
+    {
+      "workers_requested": 2,
+      "persistent_workers": true,
+      "variant": "candidate_persistent_npy_3",
+      "returncode": 0,
+      "elapsed_seconds": 188.5944012949476,
+      "input": "3 independent jobs, identical full3945-frame dance data; not three distinct motions",
+      "frames": 11835,
+      "sampling_interval_s": 1,
+      "peak_tree_pss_bytes": 4706973696,
+      "peak_tree_rss_bytes": 5384220672,
+      "code_sha256": {
+        "batch_dispatch.py": "24f29b480409444e8e84ee8afc8a7d2a7dc69b87a0202982703b1a2cce05d880",
+        "retarget_smpl_to_humanoid_surface_vector_batch.py": "578b913fb1dec67cdd5ce00734cbfbf4858707f30520e1da09e80a53776a8a55",
+        "batch_cpu_worker.py": "970930fe41f6875307897bd74504108d07bf2afa5aa5100288f3d8ebdfabffd6",
+        "humanoid_retarget_pipeline_batch.py": "662273c8f14e5858fd4c258416854ea63d712b0479c0a0166d598c4c436d0d8d",
+        "source_feature_storage.py": "0a153074de0e56e974b0225a546313cbd880af6fc55269cd53c6bd8d6f577c6c",
+        "batch_observability.py": "aea757783a15c45d52e38de75d3738e9c9c0b2b4c2f8c219236c7b0acaf8cd2c"
+      },
+      "peak_pss_gib": 4.383710861206055,
+      "peak_rss_gib": 5.014446258544922,
+      "max_system_swap_used_bytes": 524288,
+      "source_frames_per_second": 62.75371866151499,
+      "trajectories_per_hour": 57.26575086982356,
+      "batch_settings": {
+        "cache_budget_bytes": 4294967296,
+        "cache_reservation_bytes": 1073741824,
+        "decoupled_source_preprocess": true,
+        "max_inflight_tasks": 3,
+        "patterns": [
+          "*.npz"
+        ],
+        "persistent_workers": true,
+        "retarget_cpu_threads": 1,
+        "retarget_gpus": [
+          "0"
+        ],
+        "robot": "unitree_g1",
+        "source_feature_cache_format": "npy",
+        "source_feature_feeders": 1,
+        "source_feature_workers_per_gpu": 1,
+        "stream_chunk_frames": 300,
+        "workers": 2
+      },
+      "task_results": [
+        {
+          "cache_bytes": 677852456,
+          "motion": "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/inputs/clip_a.npz",
+          "out": "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/runs/candidate_persistent_npy_3/results/unitree_g1/clip_a_unitree_g1.npz",
+          "profile": {
+            "call_seconds": 81.46083986700978,
+            "note": "Nested stages overlap; do not sum them as wall time.",
+            "stages": {
+              "cache_load": {
+                "calls": 1,
+                "seconds": 0.0016784070176072419
+              },
+              "result_write": {
+                "calls": 1,
+                "seconds": 0.014646102965343744
+              },
+              "robot_binding": {
+                "calls": 1,
+                "seconds": 0.918637678027153
+              },
+              "solve_frames": {
+                "calls": 7890,
+                "seconds": 78.03529421956046
+              },
+              "trajectory_filter": {
+                "calls": 1,
+                "seconds": 0.3193028289824724
+              }
+            },
+            "status": "ok"
+          },
+          "queue_seconds": 0.0001215590164065361,
+          "source_profile": {
+            "call_seconds": 24.076016434992198,
+            "note": "Nested stages overlap; do not sum them as wall time.",
+            "stages": {
+              "cache_chunk_write": {
+                "calls": 56,
+                "seconds": 0.17794678185600787
+              },
+              "cache_publish": {
+                "calls": 1,
+                "seconds": 0.18842995102750137
+              },
+              "source_motion_with_D2H": {
+                "calls": 14,
+                "seconds": 1.9984899460687302
+              },
+              "source_prepare_total": {
+                "calls": 1,
+                "seconds": 23.16457582102157
+              }
+            },
+            "status": "ok"
+          },
+          "status": "ok",
+          "wall_seconds": 82.49583571200492
+        },
+        {
+          "cache_bytes": 677852456,
+          "motion": "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/inputs/clip_b.npz",
+          "out": "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/runs/candidate_persistent_npy_3/results/unitree_g1/clip_b_unitree_g1.npz",
+          "profile": {
+            "call_seconds": 82.39851134701166,
+            "note": "Nested stages overlap; do not sum them as wall time.",
+            "stages": {
+              "cache_load": {
+                "calls": 1,
+                "seconds": 0.00170053297188133
+              },
+              "result_write": {
+                "calls": 1,
+                "seconds": 0.014656987972557545
+              },
+              "robot_binding": {
+                "calls": 1,
+                "seconds": 0.9363173739984632
+              },
+              "solve_frames": {
+                "calls": 7890,
+                "seconds": 78.92686457920354
+              },
+              "trajectory_filter": {
+                "calls": 1,
+                "seconds": 0.3243226649938151
+              }
+            },
+            "status": "ok"
+          },
+          "queue_seconds": 0.00011489004828035831,
+          "source_profile": {
+            "call_seconds": 24.629504217999056,
+            "note": "Nested stages overlap; do not sum them as wall time.",
+            "stages": {
+              "cache_chunk_write": {
+                "calls": 56,
+                "seconds": 0.1787183618871495
+              },
+              "cache_publish": {
+                "calls": 1,
+                "seconds": 0.17996363498969004
+              },
+              "source_motion_with_D2H": {
+                "calls": 14,
+                "seconds": 1.9065108820213936
+              },
+              "source_prepare_total": {
+                "calls": 1,
+                "seconds": 23.67205075197853
+              }
+            },
+            "status": "ok"
+          },
+          "status": "ok",
+          "wall_seconds": 83.44443300802959
+        },
+        {
+          "cache_bytes": 677852456,
+          "motion": "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/inputs/clip_c.npz",
+          "out": "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/runs/candidate_persistent_npy_3/results/unitree_g1/clip_c_unitree_g1.npz",
+          "profile": {
+            "call_seconds": 79.71262794896029,
+            "note": "Nested stages overlap; do not sum them as wall time.",
+            "stages": {
+              "cache_load": {
+                "calls": 1,
+                "seconds": 0.001748998009134084
+              },
+              "result_write": {
+                "calls": 1,
+                "seconds": 0.014234505011700094
+              },
+              "robot_binding": {
+                "calls": 1,
+                "seconds": 0.8867264629807323
+              },
+              "solve_frames": {
+                "calls": 7890,
+                "seconds": 76.80439608276356
+              },
+              "trajectory_filter": {
+                "calls": 1,
+                "seconds": 0.31299682200187817
+              }
+            },
+            "status": "ok"
+          },
+          "queue_seconds": 32.85787278105272,
+          "source_profile": {
+            "call_seconds": 25.006906708993483,
+            "note": "Nested stages overlap; do not sum them as wall time.",
+            "stages": {
+              "cache_chunk_write": {
+                "calls": 56,
+                "seconds": 0.17569861392257735
+              },
+              "cache_publish": {
+                "calls": 1,
+                "seconds": 0.18310393899446353
+              },
+              "source_motion_with_D2H": {
+                "calls": 14,
+                "seconds": 1.936701753118541
+              },
+              "source_prepare_total": {
+                "calls": 1,
+                "seconds": 24.048128471011296
+              }
+            },
+            "status": "ok"
+          },
+          "status": "ok",
+          "wall_seconds": 79.78054943901952
+        }
+      ],
+      "cpu_task_wall_percentiles_seconds": {
+        "p50": 82.49583571200492,
+        "p95": 83.34957327842713,
+        "n": 3
+      },
+      "array_comparisons": [
+        {
+          "file": "clip_a_unitree_g1.npz",
+          "frames": 3945,
+          "fields_checked": 12,
+          "differing_fields": [],
+          "max_abs_qpos_difference": 0.0
+        },
+        {
+          "file": "clip_b_unitree_g1.npz",
+          "frames": 3945,
+          "fields_checked": 12,
+          "differing_fields": [],
+          "max_abs_qpos_difference": 0.0
+        },
+        {
+          "file": "clip_c_unitree_g1.npz",
+          "frames": 3945,
+          "fields_checked": 12,
+          "differing_fields": [],
+          "max_abs_qpos_difference": 0.0
+        }
+      ],
+      "all_three_outputs_exact": true
+    },
+    {
+      "workers_requested": 2,
+      "persistent_workers": true,
+      "variant": "candidate_persistent_npy_4",
+      "returncode": 0,
+      "elapsed_seconds": 188.5872845230042,
+      "input": "3 independent jobs, identical full3945-frame dance data; not three distinct motions",
+      "frames": 11835,
+      "sampling_interval_s": 1,
+      "peak_tree_pss_bytes": 4650539008,
+      "peak_tree_rss_bytes": 5328019456,
+      "code_sha256": {
+        "batch_dispatch.py": "24f29b480409444e8e84ee8afc8a7d2a7dc69b87a0202982703b1a2cce05d880",
+        "retarget_smpl_to_humanoid_surface_vector_batch.py": "578b913fb1dec67cdd5ce00734cbfbf4858707f30520e1da09e80a53776a8a55",
+        "batch_cpu_worker.py": "970930fe41f6875307897bd74504108d07bf2afa5aa5100288f3d8ebdfabffd6",
+        "humanoid_retarget_pipeline_batch.py": "5d4fda35953961b8e10efdb49a4242433147cc917f2226c4c6a65f1c5160a194",
+        "source_feature_storage.py": "0a153074de0e56e974b0225a546313cbd880af6fc55269cd53c6bd8d6f577c6c",
+        "batch_observability.py": "aea757783a15c45d52e38de75d3738e9c9c0b2b4c2f8c219236c7b0acaf8cd2c"
+      },
+      "peak_pss_gib": 4.331151962280273,
+      "peak_rss_gib": 4.962104797363281,
+      "max_system_swap_used_bytes": 524288,
+      "source_frames_per_second": 62.75608681642768,
+      "trajectories_per_hour": 57.267911923736285,
+      "batch_settings": {
+        "cache_budget_bytes": 4294967296,
+        "cache_reservation_bytes": 1073741824,
+        "decoupled_source_preprocess": true,
+        "max_inflight_tasks": 3,
+        "patterns": [
+          "*.npz"
+        ],
+        "persistent_workers": true,
+        "retarget_cpu_threads": 1,
+        "retarget_gpus": [
+          "0"
+        ],
+        "robot": "unitree_g1",
+        "source_feature_cache_format": "npy",
+        "source_feature_feeders": 1,
+        "source_feature_workers_per_gpu": 1,
+        "stream_chunk_frames": 300,
+        "workers": 2
+      },
+      "task_results": [
+        {
+          "cache_bytes": 677852456,
+          "motion": "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/inputs/clip_a.npz",
+          "out": "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/runs/candidate_persistent_npy_4/results/unitree_g1/clip_a_unitree_g1.npz",
+          "profile": {
+            "call_seconds": 81.60791118897032,
+            "note": "Nested stages overlap; do not sum them as wall time.",
+            "stages": {
+              "cache_load": {
+                "calls": 1,
+                "seconds": 0.0017672249814495444
+              },
+              "result_write": {
+                "calls": 1,
+                "seconds": 0.01464199903421104
+              },
+              "robot_binding": {
+                "calls": 1,
+                "seconds": 0.9282143209711649
+              },
+              "solve_frames": {
+                "calls": 7890,
+                "seconds": 78.15776186157018
+              },
+              "trajectory_filter": {
+                "calls": 1,
+                "seconds": 0.320701933989767
+              }
+            },
+            "status": "ok"
+          },
+          "queue_seconds": 0.00014353898586705327,
+          "source_profile": {
+            "call_seconds": 24.00422946899198,
+            "note": "Nested stages overlap; do not sum them as wall time.",
+            "stages": {
+              "cache_chunk_write": {
+                "calls": 56,
+                "seconds": 0.17085894796764478
+              },
+              "cache_publish": {
+                "calls": 1,
+                "seconds": 0.05279044300550595
+              },
+              "source_motion_with_D2H": {
+                "calls": 14,
+                "seconds": 1.9971691949758679
+              },
+              "source_prepare_total": {
+                "calls": 1,
+                "seconds": 23.084712521987967
+              }
+            },
+            "status": "ok"
+          },
+          "status": "ok",
+          "wall_seconds": 82.64694190397859
+        },
+        {
+          "cache_bytes": 677852456,
+          "motion": "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/inputs/clip_b.npz",
+          "out": "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/runs/candidate_persistent_npy_4/results/unitree_g1/clip_b_unitree_g1.npz",
+          "profile": {
+            "call_seconds": 81.8775322510046,
+            "note": "Nested stages overlap; do not sum them as wall time.",
+            "stages": {
+              "cache_load": {
+                "calls": 1,
+                "seconds": 0.0016992519958876073
+              },
+              "result_write": {
+                "calls": 1,
+                "seconds": 0.014692943019326776
+              },
+              "robot_binding": {
+                "calls": 1,
+                "seconds": 0.9349390770075843
+              },
+              "solve_frames": {
+                "calls": 7890,
+                "seconds": 78.41588880872587
+              },
+              "trajectory_filter": {
+                "calls": 1,
+                "seconds": 0.32653056900016963
+              }
+            },
+            "status": "ok"
+          },
+          "queue_seconds": 0.00013111199950799346,
+          "source_profile": {
+            "call_seconds": 24.685991621983703,
+            "note": "Nested stages overlap; do not sum them as wall time.",
+            "stages": {
+              "cache_chunk_write": {
+                "calls": 56,
+                "seconds": 0.18520013900706545
+              },
+              "cache_publish": {
+                "calls": 1,
+                "seconds": 0.18156555201858282
+              },
+              "source_motion_with_D2H": {
+                "calls": 14,
+                "seconds": 1.87441992998356
+              },
+              "source_prepare_total": {
+                "calls": 1,
+                "seconds": 23.73407056403812
+              }
+            },
+            "status": "ok"
+          },
+          "status": "ok",
+          "wall_seconds": 82.92273068299983
+        },
+        {
+          "cache_bytes": 677852456,
+          "motion": "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/inputs/clip_c.npz",
+          "out": "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/runs/candidate_persistent_npy_4/results/unitree_g1/clip_c_unitree_g1.npz",
+          "profile": {
+            "call_seconds": 79.6729256809922,
+            "note": "Nested stages overlap; do not sum them as wall time.",
+            "stages": {
+              "cache_load": {
+                "calls": 1,
+                "seconds": 0.0016643530107103288
+              },
+              "result_write": {
+                "calls": 1,
+                "seconds": 0.01419449900276959
+              },
+              "robot_binding": {
+                "calls": 1,
+                "seconds": 0.8810292790294625
+              },
+              "solve_frames": {
+                "calls": 7890,
+                "seconds": 76.78789009124739
+              },
+              "trajectory_filter": {
+                "calls": 1,
+                "seconds": 0.31365934398490936
+              }
+            },
+            "status": "ok"
+          },
+          "queue_seconds": 33.05980244500097,
+          "source_profile": {
+            "call_seconds": 24.89891580096446,
+            "note": "Nested stages overlap; do not sum them as wall time.",
+            "stages": {
+              "cache_chunk_write": {
+                "calls": 56,
+                "seconds": 0.17729299888014793
+              },
+              "cache_publish": {
+                "calls": 1,
+                "seconds": 0.1827116349595599
+              },
+              "source_motion_with_D2H": {
+                "calls": 14,
+                "seconds": 1.9433195668971166
+              },
+              "source_prepare_total": {
+                "calls": 1,
+                "seconds": 23.947875423007645
+              }
+            },
+            "status": "ok"
+          },
+          "status": "ok",
+          "wall_seconds": 79.74073428695556
+        }
+      ],
+      "cpu_task_wall_percentiles_seconds": {
+        "p50": 82.64694190397859,
+        "p95": 82.8951518050977,
+        "n": 3
+      },
+      "array_comparisons": [
+        {
+          "file": "clip_a_unitree_g1.npz",
+          "frames": 3945,
+          "fields_checked": 12,
+          "differing_fields": [],
+          "max_abs_qpos_difference": 0.0
+        },
+        {
+          "file": "clip_b_unitree_g1.npz",
+          "frames": 3945,
+          "fields_checked": 12,
+          "differing_fields": [],
+          "max_abs_qpos_difference": 0.0
+        },
+        {
+          "file": "clip_c_unitree_g1.npz",
+          "frames": 3945,
+          "fields_checked": 12,
+          "differing_fields": [],
+          "max_abs_qpos_difference": 0.0
+        }
+      ],
+      "all_three_outputs_exact": true
+    },
+    {
+      "variant": "candidate_state_persistent_1",
+      "returncode": 0,
+      "elapsed_seconds": 19.210467231983785,
+      "input": "State isolation A(120 first frames), B(137 frames from index200), A(120 first frames), sequential CPU worker",
+      "frames": 377,
+      "sampling_interval_s": 1,
+      "peak_tree_pss_bytes": 2259182592,
+      "peak_tree_rss_bytes": 2624737280,
+      "code_sha256": {},
+      "peak_pss_gib": 2.10402774810791,
+      "peak_rss_gib": 2.444477081298828,
+      "max_system_swap_used_bytes": 524288,
+      "source_frames_per_second": 19.624717891937955,
+      "trajectories_per_hour": 562.1935099016708,
+      "batch_settings": {
+        "cache_budget_bytes": 4294967296,
+        "cache_reservation_bytes": 1073741824,
+        "decoupled_source_preprocess": true,
+        "max_inflight_tasks": 2,
+        "patterns": [
+          "*.npz"
+        ],
+        "persistent_workers": true,
+        "retarget_cpu_threads": 1,
+        "retarget_gpus": [
+          "0"
+        ],
+        "robot": "unitree_g1",
+        "source_feature_cache_format": "npy",
+        "source_feature_feeders": 1,
+        "source_feature_workers_per_gpu": 1,
+        "stream_chunk_frames": 300,
+        "workers": 1
+      },
+      "task_results": [
+        {
+          "cache_bytes": 20308820,
+          "motion": "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/inputs_state/clip_a.npz",
+          "out": "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/runs/candidate_state_persistent_1/results/unitree_g1/clip_a_unitree_g1.npz",
+          "profile": {
+            "call_seconds": 5.005775039957371,
+            "note": "Nested stages overlap; do not sum them as wall time.",
+            "stages": {
+              "cache_load": {
+                "calls": 1,
+                "seconds": 0.0017314290162175894
+              },
+              "result_write": {
+                "calls": 1,
+                "seconds": 0.000877115991897881
+              },
+              "robot_binding": {
+                "calls": 1,
+                "seconds": 0.8952456659753807
+              },
+              "solve_frames": {
+                "calls": 240,
+                "seconds": 2.53994252870325
+              },
+              "trajectory_filter": {
+                "calls": 1,
+                "seconds": 0.010418379970360547
+              }
+            },
+            "status": "ok"
+          },
+          "queue_seconds": 3.198900958523154e-05,
+          "source_profile": {
+            "call_seconds": 2.375873908982612,
+            "note": "Nested stages overlap; do not sum them as wall time.",
+            "stages": {
+              "cache_chunk_write": {
+                "calls": 4,
+                "seconds": 0.005671602964866906
+              },
+              "cache_publish": {
+                "calls": 1,
+                "seconds": 0.010355822974815965
+              },
+              "source_motion_with_D2H": {
+                "calls": 1,
+                "seconds": 0.6429001549840905
+              },
+              "source_prepare_total": {
+                "calls": 1,
+                "seconds": 1.4537264669779688
+              }
+            },
+            "status": "ok"
+          },
+          "status": "ok",
+          "wall_seconds": 6.005170633026864
+        },
+        {
+          "cache_bytes": 23561920,
+          "motion": "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/inputs_state/clip_b.npz",
+          "out": "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/runs/candidate_state_persistent_1/results/unitree_g1/clip_b_unitree_g1.npz",
+          "profile": {
+            "call_seconds": 4.936479168012738,
+            "note": "Nested stages overlap; do not sum them as wall time.",
+            "stages": {
+              "cache_load": {
+                "calls": 1,
+                "seconds": 0.0016391889657825232
+              },
+              "result_write": {
+                "calls": 1,
+                "seconds": 0.0008791220025159419
+              },
+              "robot_binding": {
+                "calls": 1,
+                "seconds": 0.8788057179772295
+              },
+              "solve_frames": {
+                "calls": 274,
+                "seconds": 2.9485571861150675
+              },
+              "trajectory_filter": {
+                "calls": 1,
+                "seconds": 0.011642005003523082
+              }
+            },
+            "status": "ok"
+          },
+          "queue_seconds": 3.6542851929552853,
+          "source_profile": {
+            "call_seconds": 2.34996385400882,
+            "note": "Nested stages overlap; do not sum them as wall time.",
+            "stages": {
+              "cache_chunk_write": {
+                "calls": 4,
+                "seconds": 0.00665587792173028
+              },
+              "cache_publish": {
+                "calls": 1,
+                "seconds": 0.011258923972491175
+              },
+              "source_motion_with_D2H": {
+                "calls": 1,
+                "seconds": 0.427735531993676
+              },
+              "source_prepare_total": {
+                "calls": 1,
+                "seconds": 1.3669040400418453
+              }
+            },
+            "status": "ok"
+          },
+          "status": "ok",
+          "wall_seconds": 4.969748530013021
+        },
+        {
+          "cache_bytes": 20308820,
+          "motion": "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/inputs_state/clip_c.npz",
+          "out": "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/runs/candidate_state_persistent_1/results/unitree_g1/clip_c_unitree_g1.npz",
+          "profile": {
+            "call_seconds": 4.433782375010196,
+            "note": "Nested stages overlap; do not sum them as wall time.",
+            "stages": {
+              "cache_load": {
+                "calls": 1,
+                "seconds": 0.001591015956364572
+              },
+              "result_write": {
+                "calls": 1,
+                "seconds": 0.0008574919775128365
+              },
+              "robot_binding": {
+                "calls": 1,
+                "seconds": 0.8524216570076533
+              },
+              "solve_frames": {
+                "calls": 240,
+                "seconds": 2.534575382946059
+              },
+              "trajectory_filter": {
+                "calls": 1,
+                "seconds": 0.010228678002022207
+              }
+            },
+            "status": "ok"
+          },
+          "queue_seconds": 3.16389020398492,
+          "source_profile": {
+            "call_seconds": 1.8001484569977038,
+            "note": "Nested stages overlap; do not sum them as wall time.",
+            "stages": {
+              "cache_chunk_write": {
+                "calls": 4,
+                "seconds": 0.005982617032714188
+              },
+              "cache_publish": {
+                "calls": 1,
+                "seconds": 0.008215696027036756
+              },
+              "source_motion_with_D2H": {
+                "calls": 1,
+                "seconds": 0.01732202502898872
+              },
+              "source_prepare_total": {
+                "calls": 1,
+                "seconds": 0.8499935369472951
+              }
+            },
+            "status": "ok"
+          },
+          "status": "ok",
+          "wall_seconds": 4.466914905002341
+        }
+      ],
+      "cpu_task_wall_percentiles_seconds": {
+        "p50": 4.969748530013021,
+        "p95": 5.90162842272548,
+        "n": 3
+      },
+      "array_comparisons": [
+        {
+          "file": "clip_a_unitree_g1.npz",
+          "frames": 120,
+          "fields_checked": 12,
+          "differing_fields": [],
+          "max_abs_qpos_difference": 0.0
+        },
+        {
+          "file": "clip_b_unitree_g1.npz",
+          "frames": 137,
+          "fields_checked": 12,
+          "differing_fields": [],
+          "max_abs_qpos_difference": 0.0
+        },
+        {
+          "file": "clip_c_unitree_g1.npz",
+          "frames": 120,
+          "fields_checked": 12,
+          "differing_fields": [],
+          "max_abs_qpos_difference": 0.0
+        }
+      ],
+      "all_three_outputs_exact": true
+    },
+    {
+      "variant": "candidate_w4_persistent_npy_1",
+      "returncode": 0,
+      "elapsed_seconds": 157.3371239649714,
+      "input": "3 independent jobs, identical full3945-frame dance data; not three distinct motions",
+      "frames": 11835,
+      "sampling_interval_s": 1,
+      "peak_tree_pss_bytes": 4772950016,
+      "peak_tree_rss_bytes": 5445001216,
+      "code_sha256": {},
+      "peak_pss_gib": 4.445156097412109,
+      "peak_rss_gib": 5.071052551269531,
+      "max_system_swap_used_bytes": 524288,
+      "source_frames_per_second": 75.2206453362836,
+      "trajectories_per_hour": 68.6424139950877,
+      "batch_settings": {
+        "cache_budget_bytes": 4294967296,
+        "cache_reservation_bytes": 1073741824,
+        "decoupled_source_preprocess": true,
+        "max_inflight_tasks": 4,
+        "patterns": [
+          "*.npz"
+        ],
+        "persistent_workers": true,
+        "retarget_cpu_threads": 1,
+        "retarget_gpus": [
+          "0"
+        ],
+        "robot": "unitree_g1",
+        "source_feature_cache_format": "npy",
+        "source_feature_feeders": 1,
+        "source_feature_workers_per_gpu": 1,
+        "stream_chunk_frames": 300,
+        "workers": 4
+      },
+      "task_results": [
+        {
+          "cache_bytes": 677852456,
+          "motion": "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/inputs/clip_a.npz",
+          "out": "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/runs/candidate_w4_persistent_npy_1/results/unitree_g1/clip_a_unitree_g1.npz",
+          "profile": {
+            "call_seconds": 81.9552932829829,
+            "note": "Nested stages overlap; do not sum them as wall time.",
+            "stages": {
+              "cache_load": {
+                "calls": 1,
+                "seconds": 0.0017055439529940486
+              },
+              "result_write": {
+                "calls": 1,
+                "seconds": 0.015072283975314349
+              },
+              "robot_binding": {
+                "calls": 1,
+                "seconds": 0.9331767149851657
+              },
+              "solve_frames": {
+                "calls": 7890,
+                "seconds": 78.48642145731719
+              },
+              "trajectory_filter": {
+                "calls": 1,
+                "seconds": 0.3266425490146503
+              }
+            },
+            "status": "ok"
+          },
+          "queue_seconds": 0.00011565600289031863,
+          "source_profile": {
+            "call_seconds": 24.05527454003459,
+            "note": "Nested stages overlap; do not sum them as wall time.",
+            "stages": {
+              "cache_chunk_write": {
+                "calls": 56,
+                "seconds": 0.17861961579183117
+              },
+              "cache_publish": {
+                "calls": 1,
+                "seconds": 0.190086106013041
+              },
+              "source_motion_with_D2H": {
+                "calls": 14,
+                "seconds": 1.994929347129073
+              },
+              "source_prepare_total": {
+                "calls": 1,
+                "seconds": 23.135543255019
+              }
+            },
+            "status": "ok"
+          },
+          "status": "ok",
+          "wall_seconds": 83.00593127100728
+        },
+        {
+          "cache_bytes": 677852456,
+          "motion": "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/inputs/clip_b.npz",
+          "out": "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/runs/candidate_w4_persistent_npy_1/results/unitree_g1/clip_b_unitree_g1.npz",
+          "profile": {
+            "call_seconds": 82.20267822901951,
+            "note": "Nested stages overlap; do not sum them as wall time.",
+            "stages": {
+              "cache_load": {
+                "calls": 1,
+                "seconds": 0.0017281349864788353
+              },
+              "result_write": {
+                "calls": 1,
+                "seconds": 0.014750164991710335
+              },
+              "robot_binding": {
+                "calls": 1,
+                "seconds": 0.9393111039535142
+              },
+              "solve_frames": {
+                "calls": 7890,
+                "seconds": 78.72022887063213
+              },
+              "trajectory_filter": {
+                "calls": 1,
+                "seconds": 0.3244591450202279
+              }
+            },
+            "status": "ok"
+          },
+          "queue_seconds": 0.00013068097177892923,
+          "source_profile": {
+            "call_seconds": 24.331930629035924,
+            "note": "Nested stages overlap; do not sum them as wall time.",
+            "stages": {
+              "cache_chunk_write": {
+                "calls": 56,
+                "seconds": 0.1775051059667021
+              },
+              "cache_publish": {
+                "calls": 1,
+                "seconds": 0.1802236189832911
+              },
+              "source_motion_with_D2H": {
+                "calls": 14,
+                "seconds": 1.924222341098357
+              },
+              "source_prepare_total": {
+                "calls": 1,
+                "seconds": 23.38085143698845
+              }
+            },
+            "status": "ok"
+          },
+          "status": "ok",
+          "wall_seconds": 83.24895351502346
+        },
+        {
+          "cache_bytes": 677852456,
+          "motion": "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/inputs/clip_c.npz",
+          "out": "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/runs/candidate_w4_persistent_npy_1/results/unitree_g1/clip_c_unitree_g1.npz",
+          "profile": {
+            "call_seconds": 81.36683613801142,
+            "note": "Nested stages overlap; do not sum them as wall time.",
+            "stages": {
+              "cache_load": {
+                "calls": 1,
+                "seconds": 0.0017100460245274007
+              },
+              "result_write": {
+                "calls": 1,
+                "seconds": 0.014240618038456887
+              },
+              "robot_binding": {
+                "calls": 1,
+                "seconds": 0.9328373780008405
+              },
+              "solve_frames": {
+                "calls": 7890,
+                "seconds": 77.93166929244762
+              },
+              "trajectory_filter": {
+                "calls": 1,
+                "seconds": 0.3165778869879432
+              }
+            },
+            "status": "ok"
+          },
+          "queue_seconds": 0.00019620999228209257,
+          "source_profile": {
+            "call_seconds": 24.857151822012383,
+            "note": "Nested stages overlap; do not sum them as wall time.",
+            "stages": {
+              "cache_chunk_write": {
+                "calls": 56,
+                "seconds": 0.17663129093125463
+              },
+              "cache_publish": {
+                "calls": 1,
+                "seconds": 0.1833091299631633
+              },
+              "source_motion_with_D2H": {
+                "calls": 14,
+                "seconds": 1.9479003920569085
+              },
+              "source_prepare_total": {
+                "calls": 1,
+                "seconds": 23.89952621900011
+              }
+            },
+            "status": "ok"
+          },
+          "status": "ok",
+          "wall_seconds": 82.44416045799153
+        }
+      ],
+      "cpu_task_wall_percentiles_seconds": {
+        "p50": 83.00593127100728,
+        "p95": 83.22465129062184,
+        "n": 3
+      },
+      "array_comparisons": [
+        {
+          "file": "clip_a_unitree_g1.npz",
+          "frames": 3945,
+          "fields_checked": 12,
+          "differing_fields": [],
+          "max_abs_qpos_difference": 0.0
+        },
+        {
+          "file": "clip_b_unitree_g1.npz",
+          "frames": 3945,
+          "fields_checked": 12,
+          "differing_fields": [],
+          "max_abs_qpos_difference": 0.0
+        },
+        {
+          "file": "clip_c_unitree_g1.npz",
+          "frames": 3945,
+          "fields_checked": 12,
+          "differing_fields": [],
+          "max_abs_qpos_difference": 0.0
+        }
+      ],
+      "all_three_outputs_exact": true
+    }
+  ],
+  "repeat_groups": {
+    "baseline_npy_workers2": {
+      "n": 3,
+      "variants": [
+        "baseline_npy_1",
+        "baseline_npy_2",
+        "baseline_npy_3"
+      ],
+      "median_seconds": 188.42856881697662,
+      "min_seconds": 188.3784658299992,
+      "max_seconds": 189.42360784101766,
+      "pss_gib": [
+        5.0117998123168945,
+        5.015625953674316,
+        5.002721786499023
+      ],
+      "all_outputs_exact": true
+    },
+    "candidate_npy_persistent_workers2": {
+      "n": 3,
+      "variants": [
+        "candidate_p2_persistent_npy_2",
+        "candidate_persistent_npy_3",
+        "candidate_persistent_npy_4"
+      ],
+      "median_seconds": 188.5872845230042,
+      "min_seconds": 188.56212229002267,
+      "max_seconds": 188.5944012949476,
+      "pss_gib": [
+        4.334834098815918,
+        4.383710861206055,
+        4.331151962280273
+      ],
+      "all_outputs_exact": true
+    }
+  },
+  "notes": [
+    "Native backend; no rendering; 3 copies of one full3945-frame motion, except A-B-A state cases.",
+    "Profiles enabled for candidates only. One-second process-tree PSS sampling; wall includes up to1s polling lag.",
+    "Full batch timing includes load/preprocess/solve/filter/save/startup/shutdown; not pure retarget kernel.",
+    "Development failure candidate_p2_persistent_npy_1 retained, not included in timing aggregates.",
+    "The first persistent repeat precedes only lifecycle/reliability fixes; later repeats record source hashes."
+  ],
+  "environment": {
+    "python": "3.12.16",
+    "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+    "numpy": "1.26.4",
+    "torch": "2.15.0+cu132",
+    "mujoco": "3.3.7",
+    "clarabel": "0.11.1",
+    "cuda_runtime": "13.2",
+    "gpu": "NVIDIA GeForce RTX 4060, 580.178.04, 8188 MiB",
+    "inputs": {
+      "input": {
+        "path": "/home/sunteng/HPXLoco_ht/UMR/sample_data/lafan1_smplx/dance1_subject2.npz",
+        "sha256": "5abee53b15bd34723353d67b229fdd736bbea9355eb4d68f0a9647e4dffa35b3"
+      },
+      "slots": {
+        "path": "/home/sunteng/HPXLoco_ht/UMR/output/correspondence_unitree_g1_smplx_neutral_betas_c4eb7419e9/correspondence_slots_final.npz",
+        "sha256": "13e4ed2add366056c71063ca74bc021129408d1a435a93ea9cce0f489a89563e"
+      },
+      "smplx_model": {
+        "path": "/home/sunteng/HPXLoco_ht/UMR/smpl/SMPLX_NEUTRAL.npz",
+        "sha256": "376021446ddc86e99acacd795182bbef903e61d33b76b9d8b359c2b0865bd992"
+      },
+      "robot_xml": {
+        "path": "/home/sunteng/HPXLoco_ht/GMR/assets/unitree_g1/clip_a_unitree_g1.floating_mjcf.xml",
+        "sha256": "e04eaa1878c1c34a702fe2bd36003cd65bdb1a996d35734d86748c31f12d5275"
+      }
+    }
+  },
+  "verification": {
+    "local_tests": {
+      "total": 54,
+      "passed": 41,
+      "skipped": 13
+    },
+    "ubuntu_tests": {
+      "total": 54,
+      "passed": 41,
+      "skipped": 13
+    },
+    "skips": "Optional native extensions absent in isolated snapshots; no C++ numerical changes in this batch work."
+  }
+}

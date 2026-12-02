@@ -1,0 +1,70 @@
+[
+  {
+    "case": 0,
+    "fields_exact": true
+  },
+  {
+    "case": 1,
+    "fields_exact": true
+  },
+  {
+    "case": 2,
+    "fields_exact": true
+  },
+  {
+    "case": 3,
+    "fields_exact": true
+  },
+  {
+    "case": 4,
+    "fields_exact": true
+  },
+  {
+    "case": 5,
+    "fields_exact": true
+  },
+  {
+    "case": 6,
+    "fields_exact": true
+  },
+  {
+    "case": 7,
+    "fields_exact": true
+  },
+  {
+    "case": 8,
+    "fields_exact": true
+  },
+  {
+    "case": 9,
+    "fields_exact": true
+  },
+  {
+    "case": 10,
+    "fields_exact": true
+  },
+  {
+    "case": 11,
+    "fields_exact": true
+  },
+  {
+    "case": 12,
+    "fields_exact": true
+  },
+  {
+    "case": 13,
+    "fields_exact": true
+  },
+  {
+    "case": "empty",
+    "missing_motion": true
+  },
+  {
+    "case": "header",
+    "missing_motion": true
+  },
+  {
+    "case": "missing",
+    "missing_motion": true
+  }
+]

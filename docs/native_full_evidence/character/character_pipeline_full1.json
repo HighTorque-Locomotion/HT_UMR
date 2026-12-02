@@ -1,0 +1,14 @@
+{
+  "exact": true,
+  "files": [
+    "dataset.npz",
+    "result.npz",
+    "train/checkpoint-final.pt",
+    "train/correspondence_slots_final.npz"
+  ],
+  "full_defaults": true,
+  "frames": 78,
+  "points": 4096,
+  "epochs": 500,
+  "warm_reuse_exact": true
+}

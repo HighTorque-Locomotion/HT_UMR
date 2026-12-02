@@ -1,0 +1,223 @@
+{
+  "status": "FAILED",
+  "source_frames": 3945,
+  "completed_frames": 2080,
+  "fps": 30,
+  "comparisons": {
+    "native_failure": {
+      "poses": {
+        "shape": [
+          2080,
+          29
+        ],
+        "finite": true,
+        "equal_to_native": true,
+        "max_abs_error": 0.0
+      },
+      "steps": {
+        "shape": [
+          6297,
+          28
+        ],
+        "finite": true,
+        "equal_to_native": true,
+        "max_abs_error": 0.0
+      },
+      "pose_error": {
+        "root_position_m": 0.0,
+        "quaternion_component": 0.0,
+        "joint_rad": 0.0
+      },
+      "failure": {
+        "backend": "native",
+        "error": "Clarabel QP failed with status=PrimalInfeasible",
+        "completed_frames": 2080,
+        "successful_qp_steps": 6297,
+        "frame_iteration": 0,
+        "cones": [
+          "NonnegativeConeT(179)",
+          "SecondOrderConeT(23)"
+        ],
+        "audit_counts": {
+          "qp_matrices": 0,
+          "source_distance_frames": 0
+        }
+      },
+      "first_frame_above_1e_minus_6_pose_error": null
+    },
+    "cpp_failure": {
+      "poses": {
+        "shape": [
+          2080,
+          29
+        ],
+        "finite": true,
+        "equal_to_native": false,
+        "max_abs_error": 0.08144954157528317
+      },
+      "steps": {
+        "shape": [
+          6297,
+          28
+        ],
+        "finite": true,
+        "equal_to_native": false,
+        "max_abs_error": 0.2095302100233647
+      },
+      "pose_error": {
+        "root_position_m": 0.002384197179056191,
+        "quaternion_component": 0.004442810242847026,
+        "joint_rad": 0.08144954157528317
+      },
+      "failure": {
+        "backend": "cpp",
+        "error": "Clarabel QP failed with status=PrimalInfeasible",
+        "completed_frames": 2080,
+        "successful_qp_steps": 6297,
+        "frame_iteration": 0,
+        "cones": [
+          "NonnegativeConeT(179)",
+          "SecondOrderConeT(23)"
+        ],
+        "audit_counts": {
+          "qp_matrices": 6298,
+          "source_distance_frames": 3945
+        }
+      },
+      "first_frame_above_1e_minus_6_pose_error": 430
+    },
+    "cpp_core_failure": {
+      "poses": {
+        "shape": [
+          2080,
+          29
+        ],
+        "finite": true,
+        "equal_to_native": false,
+        "max_abs_error": 0.08144954157528317
+      },
+      "steps": {
+        "shape": [
+          6297,
+          28
+        ],
+        "finite": true,
+        "equal_to_native": false,
+        "max_abs_error": 0.2095302100233647
+      },
+      "pose_error": {
+        "root_position_m": 0.002384197179056191,
+        "quaternion_component": 0.004442810242847026,
+        "joint_rad": 0.08144954157528317
+      },
+      "failure": {
+        "backend": "cpp_core",
+        "error": "Clarabel QP failed with status=CoreFailed",
+        "completed_frames": 2080,
+        "successful_qp_steps": 6297,
+        "frame_iteration": 0,
+        "cones": [
+          "NonnegativeConeT(179)",
+          "SecondOrderConeT(23)"
+        ],
+        "audit_counts": {
+          "qp_matrices": 6298,
+          "source_distance_frames": 3945
+        }
+      },
+      "first_frame_above_1e_minus_6_pose_error": 430
+    }
+  },
+  "core_equals_cpp": {
+    "poses": true,
+    "steps": true,
+    "qpos": true,
+    "q": true,
+    "b": true,
+    "failed_P": true,
+    "failed_A": true
+  },
+  "geometry": {
+    "native_failure_poses": {
+      "joint_limit_max_violation_rad": 0.0,
+      "quaternion_norm_max_error": 2.220446049250313e-16,
+      "surface_min_z_m": 0.005989882949033833,
+      "surface_below_ground_frames": 0,
+      "surface_below_6mm_margin_frames": 90,
+      "surface_max_margin_violation_m": 1.011705096616751e-05,
+      "collision_min_signed_distance_m": -0.015421559141615667,
+      "collision_beyond_minus_1mm_frames": 24,
+      "knees_min_rad": {
+        "l_calf_joint": 0.11013201608800799,
+        "r_calf_joint": 0.07785993652710306
+      },
+      "temporal": {
+        "step_p95": 0.15902584376395093,
+        "step_max": 0.7202257021168823,
+        "accel_p95": 0.10818019655071003,
+        "jerk_p95": 0.11891770555188273
+      }
+    },
+    "cpp_core_failure_poses": {
+      "joint_limit_max_violation_rad": 0.0,
+      "quaternion_norm_max_error": 2.220446049250313e-16,
+      "surface_min_z_m": 0.005989884023038596,
+      "surface_below_ground_frames": 0,
+      "surface_below_6mm_margin_frames": 90,
+      "surface_max_margin_violation_m": 1.0115976961403914e-05,
+      "collision_min_signed_distance_m": -0.01541993161888253,
+      "collision_beyond_minus_1mm_frames": 24,
+      "knees_min_rad": {
+        "l_calf_joint": 0.11011739940166443,
+        "r_calf_joint": 0.07820724610795048
+      },
+      "temporal": {
+        "step_p95": 0.15904644591905556,
+        "step_max": 0.7202171871285585,
+        "accel_p95": 0.10813268533636314,
+        "jerk_p95": 0.11869059074707677
+      }
+    }
+  },
+  "feasibility": {
+    "original_soc_radius": 0.4,
+    "minimum_required_joint_step_clarabel": 0.6888233073956535,
+    "minimum_step_status": "Solved",
+    "linear_violation_clarabel": -1.8578610871955448e-12,
+    "minimum_required_joint_step_slsqp": 0.6888233048980446,
+    "slsqp_success": true,
+    "slsqp_message": "Optimization terminated successfully",
+    "linear_violation_slsqp": 2.914335439641036e-16,
+    "feasibility_with_soc": {
+      "all": "PrimalInfeasible",
+      "without_ground": "InsufficientProgress",
+      "without_self": "Solved"
+    }
+  },
+  "input": "LAFAN1 dance1_subject2, existing SMPL-X conversion",
+  "base_commit": "042e59490e91f4690912951c7757a991c27d7472",
+  "acceleration_commit_tested": "862aa977b0b40a13ecb4f6d9dc125b8b3bc45553",
+  "mapping": {
+    "total_slots": 4096,
+    "epochs": 500,
+    "device": "cuda",
+    "seed": 0,
+    "selected_slots": 456,
+    "restricted_slots": 2368,
+    "max_binding_error_m": 3.802903952514175e-09,
+    "source_boundary_labels_restored": 0,
+    "all_backend_binding_arrays_equal": true
+  },
+  "largest_joint_error": {
+    "source_frame": 2009,
+    "joint": "r_calf_joint",
+    "radians": 0.08144954157528317,
+    "degrees": 4.6667149755390565
+  },
+  "notes": [
+    "Full input requested; all runs aborted at zero-based source frame2080. No frame skipped or synthesized.",
+    "No full-trajectory timing or LQR-filtered final output exists. Prefix quality metrics and video use raw float64 states.",
+    "Same-input CSC assembly audit does not imply equal QPs between backends with diverging states.",
+    "Independent minimum-norm diagnostics are not changes to the retargeting objective or constraints."
+  ]
+}

@@ -1,0 +1,77 @@
+[
+  {
+    "filename": "image.png",
+    "size": 0,
+    "all_message_bytes_exact": true
+  },
+  {
+    "filename": "image.png",
+    "size": 1,
+    "all_message_bytes_exact": true
+  },
+  {
+    "filename": "image.png",
+    "size": 1048575,
+    "all_message_bytes_exact": true
+  },
+  {
+    "filename": "image.png",
+    "size": 1048576,
+    "all_message_bytes_exact": true
+  },
+  {
+    "filename": "image.png",
+    "size": 1048577,
+    "all_message_bytes_exact": true
+  },
+  {
+    "filename": "movie.mp4",
+    "size": 0,
+    "all_message_bytes_exact": true
+  },
+  {
+    "filename": "movie.mp4",
+    "size": 1,
+    "all_message_bytes_exact": true
+  },
+  {
+    "filename": "movie.mp4",
+    "size": 1048575,
+    "all_message_bytes_exact": true
+  },
+  {
+    "filename": "movie.mp4",
+    "size": 1048576,
+    "all_message_bytes_exact": true
+  },
+  {
+    "filename": "movie.mp4",
+    "size": 1048577,
+    "all_message_bytes_exact": true
+  },
+  {
+    "filename": "payload.bin",
+    "size": 0,
+    "all_message_bytes_exact": true
+  },
+  {
+    "filename": "payload.bin",
+    "size": 1,
+    "all_message_bytes_exact": true
+  },
+  {
+    "filename": "payload.bin",
+    "size": 1048575,
+    "all_message_bytes_exact": true
+  },
+  {
+    "filename": "payload.bin",
+    "size": 1048576,
+    "all_message_bytes_exact": true
+  },
+  {
+    "filename": "payload.bin",
+    "size": 1048577,
+    "all_message_bytes_exact": true
+  }
+]

@@ -1,0 +1,111 @@
+{
+  "cases": 21,
+  "equal": true,
+  "records": [
+    {
+      "path": "humanoid_retarget_defaults.json",
+      "equal": true,
+      "expected_error": null
+    },
+    {
+      "path": "humanoid_retarget_defaults_batch.json",
+      "equal": true,
+      "expected_error": null
+    },
+    {
+      "path": "humanoid_retarget_defaults_batch_bones_seed.json",
+      "equal": true,
+      "expected_error": null
+    },
+    {
+      "path": "humanoid_retarget_defaults_batch_hiphi.json",
+      "equal": true,
+      "expected_error": null
+    },
+    {
+      "path": "humanoid_retarget_defaults_bones_seed.json",
+      "equal": true,
+      "expected_error": null
+    },
+    {
+      "path": "humanoid_retarget_defaults_hiphi.json",
+      "equal": true,
+      "expected_error": null
+    },
+    {
+      "path": "humanoid_retarget_defaults_hsi_hoi_grail.json",
+      "equal": true,
+      "expected_error": null
+    },
+    {
+      "path": "humanoid_retarget_defaults_hsi_hoi_standard.json",
+      "equal": true,
+      "expected_error": null
+    },
+    {
+      "path": "humanoid_retarget_defaults_humanoid_character.json",
+      "equal": true,
+      "expected_error": null
+    },
+    {
+      "path": "humanoid_retarget_defaults_nr.json",
+      "equal": true,
+      "expected_error": null
+    },
+    {
+      "path": "robot_configs/humanoid_retarget_booster_k1_example.json",
+      "equal": true,
+      "expected_error": null
+    },
+    {
+      "path": "robot_configs/humanoid_retarget_defaults_adapt.json",
+      "equal": true,
+      "expected_error": null
+    },
+    {
+      "path": "robot_configs/humanoid_retarget_engineai_t800_example.json",
+      "equal": true,
+      "expected_error": null
+    },
+    {
+      "path": "robot_configs/humanoid_retarget_hightorque_pipluspro_example.json",
+      "equal": true,
+      "expected_error": null
+    },
+    {
+      "path": "robot_configs/humanoid_retarget_mimickit_humanoid_example.json",
+      "equal": true,
+      "expected_error": null
+    },
+    {
+      "path": "robot_configs/humanoid_retarget_unitree_g1_example.json",
+      "equal": true,
+      "expected_error": null
+    },
+    {
+      "path": "robot_configs/humanoid_retarget_unitree_g1_hiphi_shared_correspondence.json",
+      "equal": true,
+      "expected_error": null
+    },
+    {
+      "path": "robot_configs/humanoid_retarget_unitree_g1_racket_example_adapt.json",
+      "equal": true,
+      "expected_error": null
+    },
+    {
+      "path": "robot_configs/humanoid_retarget_unitree_h2_example.json",
+      "equal": true,
+      "expected_error": null
+    },
+    {
+      "path": "robot_configs/local_regions/piplus_40v_0908.json",
+      "equal": true,
+      "expected_error": null
+    },
+    {
+      "path": "robot_configs/local_regions/piplus_40v_0908_settings.json",
+      "equal": true,
+      "expected_error": null
+    }
+  ]
+}

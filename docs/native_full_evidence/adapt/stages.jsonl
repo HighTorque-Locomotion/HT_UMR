@@ -1,0 +1,14 @@
+{"case": 0, "args": ["--stage", "all", "--dry-run", "--force-prepare", "--force-build", "--force-train", "--force-retarget"], "exact": true}
+{"case": 1, "args": ["--stage", "prepare", "--dry-run", "--force-prepare", "--force-build", "--force-train", "--force-retarget"], "exact": true}
+{"case": 2, "args": ["--stage", "build", "--dry-run", "--force-prepare", "--force-build", "--force-train", "--force-retarget"], "exact": true}
+{"case": 3, "args": ["--stage", "train", "--dry-run", "--force-prepare", "--force-build", "--force-train", "--force-retarget"], "exact": true}
+{"case": 4, "args": ["--stage", "retarget", "--dry-run", "--force-prepare", "--force-build", "--force-train", "--force-retarget"], "exact": true}
+{"case": 5, "args": ["--stage", "correspondence-viewer", "--dry-run", "--force-prepare", "--force-build", "--force-train", "--force-retarget"], "exact": true}
+{"case": 6, "args": ["--stage", "view", "--dry-run", "--force-prepare", "--force-build", "--force-train", "--force-retarget"], "exact": true}
+{"case": 7, "args": ["--stage", "all", "--skip-view"], "exact": true}
+{"case": 8, "args": ["--stage", "prepare", "--force-prepare"], "exact": true}
+{"case": 9, "args": ["--stage", "build", "--force-build"], "exact": true}
+{"case": 10, "args": ["--stage", "train", "--force-train"], "exact": true}
+{"case": 11, "args": ["--stage", "retarget", "--force-retarget"], "exact": true}
+{"case": 12, "args": ["--stage", "correspondence-viewer"], "exact": true}
+{"case": 13, "args": ["--stage", "view"], "exact": true}

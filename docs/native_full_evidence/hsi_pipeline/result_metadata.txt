@@ -1,0 +1,20 @@
+true
+[HSIHOI] export hsi_hoi actor frames=13 fps=30.000 gender=neutral output_up=z objects=0
+[HSIHOI] patched result object metadata: /tmp/tmpg7pcasio/a.npz objects=0 source=/tmp/tmpg7pcasio/source
+{"exact": true, "case": 0, "compatible": true}
+true
+[HSIHOI] patched result object metadata: /tmp/tmpg7pcasio/a.npz objects=0 source=/tmp/tmpg7pcasio/source
+[HSIHOI] rebuild retarget result: /tmp/tmpg7pcasio/b.npz: saved_frames=4, expected_frames=3
+{"exact": true, "case": 1, "compatible": false}
+true
+[HSIHOI] patched result object metadata: /tmp/tmpg7pcasio/a.npz objects=0 source=/tmp/tmpg7pcasio/source
+[HSIHOI] rebuild retarget result: /tmp/tmpg7pcasio/b.npz: result is not limited to playback/visualization fields
+{"exact": true, "case": 2, "compatible": false}
+true
+[HSIHOI] patched result object metadata: /tmp/tmpg7pcasio/a.npz objects=0 source=/tmp/tmpg7pcasio/source
+[HSIHOI] rebuild retarget result: /tmp/tmpg7pcasio/b.npz: source is newer than result: /tmp/tmpg7pcasio/source/poses.npy
+{"exact": true, "case": 3, "compatible": false}
+false
+[HSIHOI] patched result object metadata: /tmp/tmpg7pcasio/a.npz objects=0 source=/tmp/tmpg7pcasio/source
+[HSIHOI] rebuild retarget result: /tmp/tmpg7pcasio/b.npz: saved sequence=wrong, expected sequence=actor
+{"exact": true, "case": 4, "compatible": false}

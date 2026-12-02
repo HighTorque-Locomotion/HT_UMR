@@ -1,0 +1,808 @@
+{
+  "protocol": {
+    "frames": 3945,
+    "worker_count": 1,
+    "threads": 1,
+    "rounds": 5,
+    "warmup": "one full trajectory per persistent process",
+    "pure_boundary": "forward solve through direction selection, LQR and finite check; excludes prep/read/save/render",
+    "source": "full source preprocessing per request before pure timer; no source cache; stream_chunk_frames=0",
+    "initialization": "process startup plus first request through end of full warmup; includes source preprocessing and preparation, excludes save; offline compilation excluded",
+    "order": "rotating backend order; only one active request at a time"
+  },
+  "hashes": {
+    "native": "3470d172a3e319cfc1668f42f52338cafdd4e338b80d28d0a21dd00f82df18a9",
+    "worker": "df05d107d081760d063822d90ad06c5de72f1212b9231ebb4bcc54ad7942c794",
+    "config": "c77659d29c56efb7178e067dbfc663262d694588cd05a0f0b94373e70c69fccf",
+    "slots": "13e4ed2add366056c71063ca74bc021129408d1a435a93ea9cce0f489a89563e"
+  },
+  "paths": {
+    "root": "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo",
+    "native": "/home/sunteng/HPXLoco_ht/native_full_20261201/build/umr-test-unified-retarget",
+    "worker": "/home/sunteng/HPXLoco_ht/native_full_20261201/unified_reference_worker.py",
+    "python": "/home/sunteng/HPXLoco_ht/UMR/.venv/bin/python",
+    "config": "/home/sunteng/HPXLoco_ht/native_full_20261201/unified_protocol1/config.json",
+    "slots": "/home/sunteng/HPXLoco_ht/UMR/output/correspondence_unitree_g1_smplx_neutral_betas_c4eb7419e9/correspondence_slots_final.npz",
+    "out": "/home/sunteng/HPXLoco_ht/native_full_20261201/unified_four_backends3",
+    "acceleration_scripts": "/home/sunteng/HPXLoco_ht/native_full_20261201/legacy_oracle",
+    "rounds": 5
+  },
+  "initialization": {
+    "python": {
+      "process_to_ready_seconds": 0.9618145410204306,
+      "first_request": {
+        "id": "warmup",
+        "backend": "native",
+        "code": 0,
+        "seconds": 106.92923249304295,
+        "pure_seconds": 79.19710195797961,
+        "request_wall_seconds": 106.92959066201001,
+        "prepare_and_pure_wall_seconds": 106.90724964498077,
+        "mean_frame_ms": 20.075311015964413,
+        "repeat_parity": {
+          "exact": true,
+          "fields": 12,
+          "frames": 3945,
+          "differences": {}
+        },
+        "vs_python": {
+          "exact": true,
+          "fields": 12,
+          "frames": 3945,
+          "differences": {}
+        },
+        "independent_original": {
+          "exact": true,
+          "fields": 12,
+          "frames": 3945,
+          "differences": {},
+          "metadata_rule": "robot_xml path depends on output basename; generated XML file hashes must match; all other fields byte-exact"
+        }
+      },
+      "total_seconds": 107.8690641860012
+    },
+    "cpp": {
+      "process_to_ready_seconds": 0.9974294219864532,
+      "first_request": {
+        "id": "warmup",
+        "backend": "cpp",
+        "code": 0,
+        "seconds": 46.47255520289764,
+        "pure_seconds": 25.588623980991542,
+        "request_wall_seconds": 46.472971251932904,
+        "prepare_and_pure_wall_seconds": 46.44302336301189,
+        "mean_frame_ms": 6.486343214446525,
+        "repeat_parity": {
+          "exact": true,
+          "fields": 12,
+          "frames": 3945,
+          "differences": {}
+        },
+        "vs_python": {
+          "exact": false,
+          "fields": 12,
+          "frames": 3945,
+          "differences": {
+            "qpos": {
+              "different_elements": 3,
+              "max_abs": 4.656612873077393e-10
+            }
+          }
+        }
+      },
+      "total_seconds": 47.44045278499834
+    },
+    "cpp_core": {
+      "process_to_ready_seconds": 0.9998159940587357,
+      "first_request": {
+        "id": "warmup",
+        "backend": "cpp_core",
+        "code": 0,
+        "seconds": 46.21362953400239,
+        "pure_seconds": 25.170916015049443,
+        "request_wall_seconds": 46.21406522998586,
+        "prepare_and_pure_wall_seconds": 46.18165821698494,
+        "mean_frame_ms": 6.380460333345867,
+        "repeat_parity": {
+          "exact": true,
+          "fields": 12,
+          "frames": 3945,
+          "differences": {}
+        },
+        "vs_python": {
+          "exact": false,
+          "fields": 12,
+          "frames": 3945,
+          "differences": {
+            "qpos": {
+              "different_elements": 3,
+              "max_abs": 4.656612873077393e-10
+            }
+          }
+        }
+      },
+      "total_seconds": 47.18147421104368
+    },
+    "full_native": {
+      "process_to_ready_seconds": 0.13961066701449454,
+      "first_request": {
+        "id": "warmup",
+        "code": 0,
+        "seconds": 33.497462548,
+        "request_wall_seconds": 33.497734391945414,
+        "prepare_and_pure_wall_seconds": 33.466760130017065,
+        "pure_seconds": 16.380024771,
+        "mean_frame_ms": 4.152097533840304,
+        "repeat_parity": {
+          "exact": true,
+          "fields": 12,
+          "frames": 3945,
+          "differences": {}
+        },
+        "vs_python": {
+          "exact": true,
+          "fields": 12,
+          "frames": 3945,
+          "differences": {}
+        }
+      },
+      "total_seconds": 33.60637079703156
+    }
+  },
+  "trials": [
+    {
+      "round": 1,
+      "backend": "python",
+      "result": {
+        "id": "1",
+        "backend": "native",
+        "code": 0,
+        "seconds": 106.41116993303876,
+        "pure_seconds": 80.05392727500293,
+        "request_wall_seconds": 106.41151099000126,
+        "prepare_and_pure_wall_seconds": 106.38808637205511,
+        "mean_frame_ms": 20.292503745247892,
+        "repeat_parity": {
+          "exact": true,
+          "fields": 12,
+          "frames": 3945,
+          "differences": {}
+        },
+        "vs_python": {
+          "exact": true,
+          "fields": 12,
+          "frames": 3945,
+          "differences": {}
+        },
+        "independent_original": {
+          "exact": true,
+          "fields": 12,
+          "frames": 3945,
+          "differences": {},
+          "metadata_rule": "robot_xml path depends on output basename; generated XML file hashes must match; all other fields byte-exact"
+        }
+      }
+    },
+    {
+      "round": 1,
+      "backend": "cpp",
+      "result": {
+        "id": "1",
+        "backend": "cpp",
+        "code": 0,
+        "seconds": 45.205245970981196,
+        "pure_seconds": 25.992234561941586,
+        "request_wall_seconds": 45.20557503297459,
+        "prepare_and_pure_wall_seconds": 45.18264244007878,
+        "mean_frame_ms": 6.588652613926891,
+        "repeat_parity": {
+          "exact": true,
+          "fields": 12,
+          "frames": 3945,
+          "differences": {}
+        },
+        "vs_python": {
+          "exact": false,
+          "fields": 12,
+          "frames": 3945,
+          "differences": {
+            "qpos": {
+              "different_elements": 3,
+              "max_abs": 4.656612873077393e-10
+            }
+          }
+        }
+      }
+    },
+    {
+      "round": 1,
+      "backend": "cpp_core",
+      "result": {
+        "id": "1",
+        "backend": "cpp_core",
+        "code": 0,
+        "seconds": 45.0240769200027,
+        "pure_seconds": 25.70596197003033,
+        "request_wall_seconds": 45.02462092298083,
+        "prepare_and_pure_wall_seconds": 44.99918053892907,
+        "mean_frame_ms": 6.516086684418334,
+        "repeat_parity": {
+          "exact": true,
+          "fields": 12,
+          "frames": 3945,
+          "differences": {}
+        },
+        "vs_python": {
+          "exact": false,
+          "fields": 12,
+          "frames": 3945,
+          "differences": {
+            "qpos": {
+              "different_elements": 3,
+              "max_abs": 4.656612873077393e-10
+            }
+          }
+        }
+      }
+    },
+    {
+      "round": 1,
+      "backend": "full_native",
+      "result": {
+        "id": "1",
+        "code": 0,
+        "seconds": 33.564332316,
+        "request_wall_seconds": 33.56471812794916,
+        "prepare_and_pure_wall_seconds": 33.53429007995874,
+        "pure_seconds": 17.3077632,
+        "mean_frame_ms": 4.387265703422053,
+        "repeat_parity": {
+          "exact": true,
+          "fields": 12,
+          "frames": 3945,
+          "differences": {}
+        },
+        "vs_python": {
+          "exact": true,
+          "fields": 12,
+          "frames": 3945,
+          "differences": {}
+        }
+      }
+    },
+    {
+      "round": 2,
+      "backend": "cpp",
+      "result": {
+        "id": "2",
+        "backend": "cpp",
+        "code": 0,
+        "seconds": 44.93475671298802,
+        "pure_seconds": 25.694805058068596,
+        "request_wall_seconds": 44.93523376598023,
+        "prepare_and_pure_wall_seconds": 44.91163837490603,
+        "mean_frame_ms": 6.513258569852622,
+        "repeat_parity": {
+          "exact": true,
+          "fields": 12,
+          "frames": 3945,
+          "differences": {}
+        },
+        "vs_python": {
+          "exact": false,
+          "fields": 12,
+          "frames": 3945,
+          "differences": {
+            "qpos": {
+              "different_elements": 3,
+              "max_abs": 4.656612873077393e-10
+            }
+          }
+        }
+      }
+    },
+    {
+      "round": 2,
+      "backend": "cpp_core",
+      "result": {
+        "id": "2",
+        "backend": "cpp_core",
+        "code": 0,
+        "seconds": 44.61684066604357,
+        "pure_seconds": 25.320054211071692,
+        "request_wall_seconds": 44.617695998982526,
+        "prepare_and_pure_wall_seconds": 44.59393721097149,
+        "mean_frame_ms": 6.418264692286868,
+        "repeat_parity": {
+          "exact": true,
+          "fields": 12,
+          "frames": 3945,
+          "differences": {}
+        },
+        "vs_python": {
+          "exact": false,
+          "fields": 12,
+          "frames": 3945,
+          "differences": {
+            "qpos": {
+              "different_elements": 3,
+              "max_abs": 4.656612873077393e-10
+            }
+          }
+        }
+      }
+    },
+    {
+      "round": 2,
+      "backend": "full_native",
+      "result": {
+        "id": "2",
+        "code": 0,
+        "seconds": 32.792728021,
+        "request_wall_seconds": 32.79308135795873,
+        "prepare_and_pure_wall_seconds": 32.76529741694685,
+        "pure_seconds": 16.569673645,
+        "mean_frame_ms": 4.200170759188847,
+        "repeat_parity": {
+          "exact": true,
+          "fields": 12,
+          "frames": 3945,
+          "differences": {}
+        },
+        "vs_python": {
+          "exact": true,
+          "fields": 12,
+          "frames": 3945,
+          "differences": {}
+        }
+      }
+    },
+    {
+      "round": 2,
+      "backend": "python",
+      "result": {
+        "id": "2",
+        "backend": "native",
+        "code": 0,
+        "seconds": 105.04991450405214,
+        "pure_seconds": 78.69880245497916,
+        "request_wall_seconds": 105.05038096604403,
+        "prepare_and_pure_wall_seconds": 105.02697584603447,
+        "mean_frame_ms": 19.948999354874314,
+        "repeat_parity": {
+          "exact": true,
+          "fields": 12,
+          "frames": 3945,
+          "differences": {}
+        },
+        "vs_python": {
+          "exact": true,
+          "fields": 12,
+          "frames": 3945,
+          "differences": {}
+        },
+        "independent_original": {
+          "exact": true,
+          "fields": 12,
+          "frames": 3945,
+          "differences": {},
+          "metadata_rule": "robot_xml path depends on output basename; generated XML file hashes must match; all other fields byte-exact"
+        }
+      }
+    },
+    {
+      "round": 3,
+      "backend": "cpp_core",
+      "result": {
+        "id": "3",
+        "backend": "cpp_core",
+        "code": 0,
+        "seconds": 44.81051025202032,
+        "pure_seconds": 25.47605990001466,
+        "request_wall_seconds": 44.81100104399957,
+        "prepare_and_pure_wall_seconds": 44.78354333201423,
+        "mean_frame_ms": 6.457809860586733,
+        "repeat_parity": {
+          "exact": true,
+          "fields": 12,
+          "frames": 3945,
+          "differences": {}
+        },
+        "vs_python": {
+          "exact": false,
+          "fields": 12,
+          "frames": 3945,
+          "differences": {
+            "qpos": {
+              "different_elements": 3,
+              "max_abs": 4.656612873077393e-10
+            }
+          }
+        }
+      }
+    },
+    {
+      "round": 3,
+      "backend": "full_native",
+      "result": {
+        "id": "3",
+        "code": 0,
+        "seconds": 33.623251416,
+        "request_wall_seconds": 33.62356333399657,
+        "prepare_and_pure_wall_seconds": 33.59581235796213,
+        "pure_seconds": 17.397038668,
+        "mean_frame_ms": 4.409895733333334,
+        "repeat_parity": {
+          "exact": true,
+          "fields": 12,
+          "frames": 3945,
+          "differences": {}
+        },
+        "vs_python": {
+          "exact": true,
+          "fields": 12,
+          "frames": 3945,
+          "differences": {}
+        }
+      }
+    },
+    {
+      "round": 3,
+      "backend": "python",
+      "result": {
+        "id": "3",
+        "backend": "native",
+        "code": 0,
+        "seconds": 105.19578689802438,
+        "pure_seconds": 78.92576753196772,
+        "request_wall_seconds": 105.1963391850004,
+        "prepare_and_pure_wall_seconds": 105.17208103800658,
+        "mean_frame_ms": 20.006531693781426,
+        "repeat_parity": {
+          "exact": true,
+          "fields": 12,
+          "frames": 3945,
+          "differences": {}
+        },
+        "vs_python": {
+          "exact": true,
+          "fields": 12,
+          "frames": 3945,
+          "differences": {}
+        },
+        "independent_original": {
+          "exact": true,
+          "fields": 12,
+          "frames": 3945,
+          "differences": {},
+          "metadata_rule": "robot_xml path depends on output basename; generated XML file hashes must match; all other fields byte-exact"
+        }
+      }
+    },
+    {
+      "round": 3,
+      "backend": "cpp",
+      "result": {
+        "id": "3",
+        "backend": "cpp",
+        "code": 0,
+        "seconds": 44.89677472296171,
+        "pure_seconds": 25.614134524948895,
+        "request_wall_seconds": 44.897284210892394,
+        "prepare_and_pure_wall_seconds": 44.87292263598647,
+        "mean_frame_ms": 6.4928097655130275,
+        "repeat_parity": {
+          "exact": true,
+          "fields": 12,
+          "frames": 3945,
+          "differences": {}
+        },
+        "vs_python": {
+          "exact": false,
+          "fields": 12,
+          "frames": 3945,
+          "differences": {
+            "qpos": {
+              "different_elements": 3,
+              "max_abs": 4.656612873077393e-10
+            }
+          }
+        }
+      }
+    },
+    {
+      "round": 4,
+      "backend": "full_native",
+      "result": {
+        "id": "4",
+        "code": 0,
+        "seconds": 32.813660512,
+        "request_wall_seconds": 32.81402629404329,
+        "prepare_and_pure_wall_seconds": 32.783158562961034,
+        "pure_seconds": 16.697993609,
+        "mean_frame_ms": 4.232697999746515,
+        "repeat_parity": {
+          "exact": true,
+          "fields": 12,
+          "frames": 3945,
+          "differences": {}
+        },
+        "vs_python": {
+          "exact": true,
+          "fields": 12,
+          "frames": 3945,
+          "differences": {}
+        }
+      }
+    },
+    {
+      "round": 4,
+      "backend": "python",
+      "result": {
+        "id": "4",
+        "backend": "native",
+        "code": 0,
+        "seconds": 105.2937993099913,
+        "pure_seconds": 78.9511572070187,
+        "request_wall_seconds": 105.29410696099512,
+        "prepare_and_pure_wall_seconds": 105.26989925606176,
+        "mean_frame_ms": 20.012967606341874,
+        "repeat_parity": {
+          "exact": true,
+          "fields": 12,
+          "frames": 3945,
+          "differences": {}
+        },
+        "vs_python": {
+          "exact": true,
+          "fields": 12,
+          "frames": 3945,
+          "differences": {}
+        },
+        "independent_original": {
+          "exact": true,
+          "fields": 12,
+          "frames": 3945,
+          "differences": {},
+          "metadata_rule": "robot_xml path depends on output basename; generated XML file hashes must match; all other fields byte-exact"
+        }
+      }
+    },
+    {
+      "round": 4,
+      "backend": "cpp",
+      "result": {
+        "id": "4",
+        "backend": "cpp",
+        "code": 0,
+        "seconds": 44.871750516002066,
+        "pure_seconds": 25.67405696993228,
+        "request_wall_seconds": 44.87233051005751,
+        "prepare_and_pure_wall_seconds": 44.8472114210017,
+        "mean_frame_ms": 6.507999231921998,
+        "repeat_parity": {
+          "exact": true,
+          "fields": 12,
+          "frames": 3945,
+          "differences": {}
+        },
+        "vs_python": {
+          "exact": false,
+          "fields": 12,
+          "frames": 3945,
+          "differences": {
+            "qpos": {
+              "different_elements": 3,
+              "max_abs": 4.656612873077393e-10
+            }
+          }
+        }
+      }
+    },
+    {
+      "round": 4,
+      "backend": "cpp_core",
+      "result": {
+        "id": "4",
+        "backend": "cpp_core",
+        "code": 0,
+        "seconds": 44.49967429903336,
+        "pure_seconds": 25.247041251976043,
+        "request_wall_seconds": 44.50010060996283,
+        "prepare_and_pure_wall_seconds": 44.47551634395495,
+        "mean_frame_ms": 6.399756971350074,
+        "repeat_parity": {
+          "exact": true,
+          "fields": 12,
+          "frames": 3945,
+          "differences": {}
+        },
+        "vs_python": {
+          "exact": false,
+          "fields": 12,
+          "frames": 3945,
+          "differences": {
+            "qpos": {
+              "different_elements": 3,
+              "max_abs": 4.656612873077393e-10
+            }
+          }
+        }
+      }
+    },
+    {
+      "round": 5,
+      "backend": "python",
+      "result": {
+        "id": "5",
+        "backend": "native",
+        "code": 0,
+        "seconds": 105.40148008591495,
+        "pure_seconds": 78.93481714196969,
+        "request_wall_seconds": 105.40193926100619,
+        "prepare_and_pure_wall_seconds": 105.37789358303417,
+        "mean_frame_ms": 20.008825638015132,
+        "repeat_parity": {
+          "exact": true,
+          "fields": 12,
+          "frames": 3945,
+          "differences": {}
+        },
+        "vs_python": {
+          "exact": true,
+          "fields": 12,
+          "frames": 3945,
+          "differences": {}
+        },
+        "independent_original": {
+          "exact": true,
+          "fields": 12,
+          "frames": 3945,
+          "differences": {},
+          "metadata_rule": "robot_xml path depends on output basename; generated XML file hashes must match; all other fields byte-exact"
+        }
+      }
+    },
+    {
+      "round": 5,
+      "backend": "cpp",
+      "result": {
+        "id": "5",
+        "backend": "cpp",
+        "code": 0,
+        "seconds": 44.93218947190326,
+        "pure_seconds": 25.721547923982143,
+        "request_wall_seconds": 44.93270553997718,
+        "prepare_and_pure_wall_seconds": 44.90826002403628,
+        "mean_frame_ms": 6.520037496573421,
+        "repeat_parity": {
+          "exact": true,
+          "fields": 12,
+          "frames": 3945,
+          "differences": {}
+        },
+        "vs_python": {
+          "exact": false,
+          "fields": 12,
+          "frames": 3945,
+          "differences": {
+            "qpos": {
+              "different_elements": 3,
+              "max_abs": 4.656612873077393e-10
+            }
+          }
+        }
+      }
+    },
+    {
+      "round": 5,
+      "backend": "cpp_core",
+      "result": {
+        "id": "5",
+        "backend": "cpp_core",
+        "code": 0,
+        "seconds": 44.80079819704406,
+        "pure_seconds": 25.493745849933475,
+        "request_wall_seconds": 44.80127354490105,
+        "prepare_and_pure_wall_seconds": 44.774965347955,
+        "mean_frame_ms": 6.462292991111147,
+        "repeat_parity": {
+          "exact": true,
+          "fields": 12,
+          "frames": 3945,
+          "differences": {}
+        },
+        "vs_python": {
+          "exact": false,
+          "fields": 12,
+          "frames": 3945,
+          "differences": {
+            "qpos": {
+              "different_elements": 3,
+              "max_abs": 4.656612873077393e-10
+            }
+          }
+        }
+      }
+    },
+    {
+      "round": 5,
+      "backend": "full_native",
+      "result": {
+        "id": "5",
+        "code": 0,
+        "seconds": 33.543564404,
+        "request_wall_seconds": 33.54391619306989,
+        "prepare_and_pure_wall_seconds": 33.517423236044124,
+        "pure_seconds": 17.444917985,
+        "mean_frame_ms": 4.422032442332066,
+        "repeat_parity": {
+          "exact": true,
+          "fields": 12,
+          "frames": 3945,
+          "differences": {}
+        },
+        "vs_python": {
+          "exact": true,
+          "fields": 12,
+          "frames": 3945,
+          "differences": {}
+        }
+      }
+    }
+  ],
+  "summary": {
+    "python": {
+      "samples": [
+        80.05392727500293,
+        78.69880245497916,
+        78.92576753196772,
+        78.9511572070187,
+        78.93481714196969
+      ],
+      "median_seconds": 78.93481714196969,
+      "min_seconds": 78.69880245497916,
+      "max_seconds": 80.05392727500293,
+      "median_frame_ms": 20.008825638015132
+    },
+    "cpp": {
+      "samples": [
+        25.992234561941586,
+        25.694805058068596,
+        25.614134524948895,
+        25.67405696993228,
+        25.721547923982143
+      ],
+      "median_seconds": 25.694805058068596,
+      "min_seconds": 25.614134524948895,
+      "max_seconds": 25.992234561941586,
+      "median_frame_ms": 6.513258569852622
+    },
+    "cpp_core": {
+      "samples": [
+        25.70596197003033,
+        25.320054211071692,
+        25.47605990001466,
+        25.247041251976043,
+        25.493745849933475
+      ],
+      "median_seconds": 25.47605990001466,
+      "min_seconds": 25.247041251976043,
+      "max_seconds": 25.70596197003033,
+      "median_frame_ms": 6.457809860586733
+    },
+    "full_native": {
+      "samples": [
+        17.3077632,
+        16.569673645,
+        17.397038668,
+        16.697993609,
+        17.444917985
+      ],
+      "median_seconds": 17.3077632,
+      "min_seconds": 16.569673645,
+      "max_seconds": 17.444917985,
+      "median_frame_ms": 4.387265703422053
+    }
+  }
+}

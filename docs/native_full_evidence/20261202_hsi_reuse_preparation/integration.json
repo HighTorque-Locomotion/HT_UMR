@@ -1,0 +1,122 @@
+[
+  {
+    "shared": false,
+    "slots": "missing",
+    "dry_run": true,
+    "results": {
+      "reference": {
+        "success": true,
+        "reused": true
+      },
+      "native": {
+        "success": true,
+        "reused": true
+      }
+    }
+  },
+  {
+    "shared": false,
+    "slots": "missing",
+    "dry_run": false,
+    "results": {
+      "reference": {
+        "success": false,
+        "reused": false
+      },
+      "native": {
+        "success": false,
+        "reused": false
+      }
+    }
+  },
+  {
+    "shared": false,
+    "slots": "incompatible",
+    "dry_run": true,
+    "results": {
+      "reference": {
+        "success": true,
+        "reused": true
+      },
+      "native": {
+        "success": true,
+        "reused": true
+      }
+    }
+  },
+  {
+    "shared": false,
+    "slots": "incompatible",
+    "dry_run": false,
+    "results": {
+      "reference": {
+        "success": false,
+        "reused": false
+      },
+      "native": {
+        "success": false,
+        "reused": false
+      }
+    }
+  },
+  {
+    "shared": true,
+    "slots": "missing",
+    "dry_run": true,
+    "results": {
+      "reference": {
+        "success": false,
+        "reused": false
+      },
+      "native": {
+        "success": false,
+        "reused": false
+      }
+    }
+  },
+  {
+    "shared": true,
+    "slots": "missing",
+    "dry_run": false,
+    "results": {
+      "reference": {
+        "success": false,
+        "reused": false
+      },
+      "native": {
+        "success": false,
+        "reused": false
+      }
+    }
+  },
+  {
+    "shared": true,
+    "slots": "incompatible",
+    "dry_run": true,
+    "results": {
+      "reference": {
+        "success": false,
+        "reused": false
+      },
+      "native": {
+        "success": false,
+        "reused": false
+      }
+    }
+  },
+  {
+    "shared": true,
+    "slots": "incompatible",
+    "dry_run": false,
+    "results": {
+      "reference": {
+        "success": false,
+        "reused": false
+      },
+      "native": {
+        "success": false,
+        "reused": false
+      }
+    }
+  }
+]

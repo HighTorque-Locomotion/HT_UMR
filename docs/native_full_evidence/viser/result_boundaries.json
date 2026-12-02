@@ -1,0 +1,92 @@
+[
+  {
+    "kind": "prefix",
+    "input": "",
+    "result": "umr_recording",
+    "exact": true
+  },
+  {
+    "kind": "prefix",
+    "input": "___",
+    "result": "umr_recording",
+    "exact": true
+  },
+  {
+    "kind": "prefix",
+    "input": "a b/.c",
+    "result": "a_b__c",
+    "exact": true
+  },
+  {
+    "kind": "prefix",
+    "input": "--clip--",
+    "result": "--clip--",
+    "exact": true
+  },
+  {
+    "kind": "prefix",
+    "input": "中文 １２٣",
+    "result": "中文_１２٣",
+    "exact": true
+  },
+  {
+    "kind": "prefix",
+    "input": "Ⅻ²",
+    "result": "Ⅻ²",
+    "exact": true
+  },
+  {
+    "kind": "prefix",
+    "input": "é́",
+    "result": "é",
+    "exact": true
+  },
+  {
+    "kind": "prefix",
+    "input": "🤖clip",
+    "result": "clip",
+    "exact": true
+  },
+  {
+    "kind": "resolve",
+    "input": "",
+    "result": "/home/sunteng",
+    "exact": true
+  },
+  {
+    "kind": "resolve",
+    "input": ".",
+    "result": "/home/sunteng",
+    "exact": true
+  },
+  {
+    "kind": "resolve",
+    "input": "~",
+    "result": "/home/sunteng",
+    "exact": true
+  },
+  {
+    "kind": "resolve",
+    "input": "~/missing-child",
+    "result": "/home/sunteng/missing-child",
+    "exact": true
+  },
+  {
+    "kind": "resolve",
+    "input": "~sunteng/missing-child",
+    "result": "/home/sunteng/missing-child",
+    "exact": true
+  },
+  {
+    "kind": "resolve",
+    "input": "/home/sunteng/HPXLoco_ht/native_full_20261201/viser_result_scan2/results/alias.npz",
+    "result": "/home/sunteng/HPXLoco_ht/native_full_20261201/viser_result_scan2/results/B.npz",
+    "exact": true
+  },
+  {
+    "kind": "resolve",
+    "input": "/home/sunteng/HPXLoco_ht/native_full_20261201/viser_result_scan2/results/missing/../child",
+    "result": "/home/sunteng/HPXLoco_ht/native_full_20261201/viser_result_scan2/results/child",
+    "exact": true
+  }
+]

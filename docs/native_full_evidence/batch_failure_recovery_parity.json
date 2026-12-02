@@ -1,0 +1,18 @@
+{
+  "exact": true,
+  "kind": "failure",
+  "workers": 2,
+  "outputs": {
+    "third_unitree_g1.npz": {
+      "frames": 9,
+      "fields": 12
+    },
+    "first_unitree_g1.npz": {
+      "frames": 12,
+      "fields": 12
+    }
+  },
+  "reuse_unchanged": true,
+  "cache_clean": true,
+  "scope": "mixed 12/7 frame integration fixtures, not full trajectory speed"
+}
