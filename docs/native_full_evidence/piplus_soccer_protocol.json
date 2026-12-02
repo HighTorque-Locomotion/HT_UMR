@@ -1,0 +1,13 @@
+{
+  "input": "complete unmodified OmniContact soccer motion_actor.npz",
+  "frames": 5771,
+  "template": "explicit fixed dance-derived template matching existing prepared correspondence",
+  "changed_from_dance": [
+    "motion.data",
+    "motion.seq_key",
+    "retarget.out",
+    "smpl_template.source manual with unchanged template betas"
+  ],
+  "solver_changes": [],
+  "acceptance": "Only a successful complete original run qualifies as success fixture"
+}

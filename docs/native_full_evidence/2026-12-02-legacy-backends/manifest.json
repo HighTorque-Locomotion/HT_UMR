@@ -1,0 +1,12 @@
+{
+  "g1_full.json": "305b42f695501ecd35a14e23cc071dd481d2dc105974fb006f1a7aa3a0eed96c",
+  "legacy_binary_provenance_observed.json": "29370f3cc9182862b57641a35f375cb7e7c65d04b3f7226cf5d37e55fca2c37f",
+  "legacy_component_extra.json": "d93fb24b551628a3ad4fff676f214b79351bacf0b5c5e55926e563c7c75ad32a",
+  "legacy_components.json": "254b0f9e99de5b1fa17ef1045741185326f76a03351a7d96e622a49881132295",
+  "legacy_cross_backend.json": "3e616b08bb7d1a4a4fa1cf683d8587a7cc8b13cfa5b3e37d33b059d79b3a921f",
+  "legacy_green_reports.json": "ea6a8b8113a72f75f2f8fa967e6bf37b69096099da7eb26d0a275177a12d3aae",
+  "legacy_piplus_core_provenance.json": "aaf5a240be25b043e63e0f57520608c2cbeab2f35cfadf6c9c454bbe03dd039a",
+  "legacy_prepared_golden_check.json": "9e08af9f0dbaa949579148f43f541f7c5b2bd27c296212077c25b584e0a41b27",
+  "piplus_full.json": "079558e33d9c9bcc24c1fa6cf3ddb7d0ee6983f95238c009f29564a8e30d274c",
+  "validation_scope.json": "e1a8fedb30f96f67ddd83450f8cb96d624461eeb809c377a57bdbe3c973850c0"
+}

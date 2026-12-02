@@ -1,0 +1,33 @@
+{
+  "norm": {
+    "exact": true,
+    "rows": 100005,
+    "rounding_discriminating_rows": 5817,
+    "numpy": "1.26.4"
+  },
+  "core_errors": {
+    "infeasible_status": "CoreFailed",
+    "constructor_error": "Clarabel core constructor failed"
+  },
+  "frame_cpp": {
+    "exact": true,
+    "cases": 64,
+    "iterations": 3,
+    "backend": "cpp",
+    "edge": false
+  },
+  "frame_core_edge": {
+    "exact": true,
+    "cases": 64,
+    "iterations": 3,
+    "backend": "cpp_core",
+    "edge": true
+  },
+  "trajectory_cpp": {
+    "exact": true,
+    "cases": 10,
+    "iterations": 3,
+    "backend": "cpp",
+    "edge": false
+  }
+}

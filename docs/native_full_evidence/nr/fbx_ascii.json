@@ -1,0 +1,167 @@
+{
+  "input": "/home/sunteng/HPXLoco_ht/native_full_20261201/nr_actual_ascii.fbx",
+  "sha256": "2332c1e505b51e6b795160c4c7cf19e1f8cb61d44831b6d3357b5d5883272fd8",
+  "node": "v24.22.3",
+  "fields": [
+    {
+      "name": "mesh_name",
+      "shape": [],
+      "dtype": "<U11",
+      "comparison": "bytes exact"
+    },
+    {
+      "name": "positions",
+      "shape": [
+        108279,
+        3
+      ],
+      "dtype": "float32",
+      "comparison": "bytes exact"
+    },
+    {
+      "name": "faces",
+      "shape": [
+        36093,
+        3
+      ],
+      "dtype": "int32",
+      "comparison": "bytes exact"
+    },
+    {
+      "name": "skin_indices",
+      "shape": [
+        108279,
+        4
+      ],
+      "dtype": "int32",
+      "comparison": "bytes exact"
+    },
+    {
+      "name": "skin_weights",
+      "shape": [
+        108279,
+        4
+      ],
+      "dtype": "float32",
+      "comparison": "bytes exact"
+    },
+    {
+      "name": "bind_matrix",
+      "shape": [
+        4,
+        4
+      ],
+      "dtype": "float32",
+      "comparison": "bytes exact"
+    },
+    {
+      "name": "bind_matrix_inverse",
+      "shape": [
+        4,
+        4
+      ],
+      "dtype": "float32",
+      "comparison": "bytes exact"
+    },
+    {
+      "name": "mesh_matrix_world",
+      "shape": [
+        4,
+        4
+      ],
+      "dtype": "float32",
+      "comparison": "bytes exact"
+    },
+    {
+      "name": "template_vertices_world",
+      "shape": [
+        108279,
+        3
+      ],
+      "dtype": "float32",
+      "comparison": "bytes exact"
+    },
+    {
+      "name": "bone_names",
+      "shape": [
+        68
+      ],
+      "dtype": "object",
+      "comparison": "object values exact"
+    },
+    {
+      "name": "bone_match_names",
+      "shape": [
+        68
+      ],
+      "dtype": "object",
+      "comparison": "object values exact"
+    },
+    {
+      "name": "bone_parents",
+      "shape": [
+        68
+      ],
+      "dtype": "int32",
+      "comparison": "bytes exact"
+    },
+    {
+      "name": "bone_parent_world",
+      "shape": [
+        68,
+        4,
+        4
+      ],
+      "dtype": "float32",
+      "comparison": "bytes exact"
+    },
+    {
+      "name": "bone_rest_positions",
+      "shape": [
+        68,
+        3
+      ],
+      "dtype": "float32",
+      "comparison": "bytes exact"
+    },
+    {
+      "name": "bone_rest_quaternions",
+      "shape": [
+        68,
+        4
+      ],
+      "dtype": "float32",
+      "comparison": "bytes exact"
+    },
+    {
+      "name": "bone_rest_scales",
+      "shape": [
+        68,
+        3
+      ],
+      "dtype": "float32",
+      "comparison": "bytes exact"
+    },
+    {
+      "name": "bone_inverse_matrices",
+      "shape": [
+        68,
+        4,
+        4
+      ],
+      "dtype": "float32",
+      "comparison": "bytes exact"
+    },
+    {
+      "name": "bone_rest_world_matrices",
+      "shape": [
+        68,
+        4,
+        4
+      ],
+      "dtype": "float32",
+      "comparison": "bytes exact"
+    }
+  ],
+  "exact": true
+}

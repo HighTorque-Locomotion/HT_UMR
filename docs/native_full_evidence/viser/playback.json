@@ -1,0 +1,110 @@
+[
+  {
+    "case": 0,
+    "count": 1,
+    "fps": 3.5,
+    "rate_limit": false,
+    "loop": false,
+    "iterations": 200,
+    "states_timing_and_decisions_exact": true
+  },
+  {
+    "case": 1,
+    "count": 1,
+    "fps": 3.5,
+    "rate_limit": false,
+    "loop": true,
+    "iterations": 200,
+    "states_timing_and_decisions_exact": true
+  },
+  {
+    "case": 2,
+    "count": 1,
+    "fps": 3.5,
+    "rate_limit": true,
+    "loop": false,
+    "iterations": 200,
+    "states_timing_and_decisions_exact": true
+  },
+  {
+    "case": 3,
+    "count": 1,
+    "fps": 3.5,
+    "rate_limit": true,
+    "loop": true,
+    "iterations": 200,
+    "states_timing_and_decisions_exact": true
+  },
+  {
+    "case": 4,
+    "count": 7,
+    "fps": 29.97,
+    "rate_limit": false,
+    "loop": false,
+    "iterations": 200,
+    "states_timing_and_decisions_exact": true
+  },
+  {
+    "case": 5,
+    "count": 7,
+    "fps": 29.97,
+    "rate_limit": false,
+    "loop": true,
+    "iterations": 200,
+    "states_timing_and_decisions_exact": true
+  },
+  {
+    "case": 6,
+    "count": 7,
+    "fps": 29.97,
+    "rate_limit": true,
+    "loop": false,
+    "iterations": 200,
+    "states_timing_and_decisions_exact": true
+  },
+  {
+    "case": 7,
+    "count": 7,
+    "fps": 29.97,
+    "rate_limit": true,
+    "loop": true,
+    "iterations": 200,
+    "states_timing_and_decisions_exact": true
+  },
+  {
+    "case": 8,
+    "count": 120,
+    "fps": 120.0,
+    "rate_limit": false,
+    "loop": false,
+    "iterations": 200,
+    "states_timing_and_decisions_exact": true
+  },
+  {
+    "case": 9,
+    "count": 120,
+    "fps": 120.0,
+    "rate_limit": false,
+    "loop": true,
+    "iterations": 200,
+    "states_timing_and_decisions_exact": true
+  },
+  {
+    "case": 10,
+    "count": 120,
+    "fps": 120.0,
+    "rate_limit": true,
+    "loop": false,
+    "iterations": 200,
+    "states_timing_and_decisions_exact": true
+  },
+  {
+    "case": 11,
+    "count": 120,
+    "fps": 120.0,
+    "rate_limit": true,
+    "loop": true,
+    "iterations": 200,
+    "states_timing_and_decisions_exact": true
+  }
+]

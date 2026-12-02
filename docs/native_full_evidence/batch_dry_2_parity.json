@@ -1,0 +1,9 @@
+{
+  "exact": true,
+  "kind": "dry",
+  "workers": 2,
+  "outputs": {},
+  "reuse_unchanged": true,
+  "cache_clean": true,
+  "scope": "mixed 12/7 frame integration fixtures, not full trajectory speed"
+}

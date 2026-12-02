@@ -1,0 +1,14 @@
+[
+  {
+    "initial_visible": false,
+    "update_frames": 6,
+    "replay": true,
+    "all_message_fields_and_bytes_exact": true
+  },
+  {
+    "initial_visible": true,
+    "update_frames": 6,
+    "replay": true,
+    "all_message_fields_and_bytes_exact": true
+  }
+]

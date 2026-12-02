@@ -1,0 +1,13 @@
+{
+  "backends": [
+    "glfw-ui",
+    "passive"
+  ],
+  "iterations_each": 3,
+  "display": "Xvfb :199",
+  "runtime": "ELF-only bubblewrap filesystem",
+  "python_access": false,
+  "successful": true,
+  "evidence_remote": "/home/sunteng/HPXLoco_ht/native_full_20261201/isolated_{glfw1,passive1}/view.trace",
+  "scope": "Window startup/playback; no full capture failure or hung encoder coverage"
+}

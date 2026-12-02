@@ -1,0 +1,65 @@
+{
+  "exact": true,
+  "scope": "Reference stage names/calls/status/note exact; only whitelisted native diagnostics allowed",
+  "native_extra_whitelist": [
+    "qp_assembly",
+    "qp_legacy_core",
+    "qp_solver_initialize",
+    "qp_solver_solve",
+    "qp_step_total",
+    "source_self_contacts",
+    "source_surface_binding_and_rotations",
+    "trajectory_solve_and_selection"
+  ],
+  "stage_calls": {
+    "prepare_npz": {
+      "source_motion_with_D2H": 3,
+      "source_surface_binding_and_rotations": 3,
+      "source_self_contacts": 1,
+      "cache_write_total": 1,
+      "source_prepare_total": 1
+    },
+    "prepare_npy": {
+      "source_motion_with_D2H": 3,
+      "source_surface_binding_and_rotations": 3,
+      "cache_chunk_write": 12,
+      "source_self_contacts": 1,
+      "cache_publish": 1,
+      "source_prepare_total": 1
+    },
+    "cached": {
+      "cache_load": 1,
+      "robot_binding": 1,
+      "qp_assembly": 52,
+      "qp_solver_initialize": 52,
+      "qp_solver_solve": 52,
+      "qp_step_total": 52,
+      "solve_frames": 24,
+      "trajectory_solve_and_selection": 1,
+      "trajectory_filter": 1,
+      "result_write": 1
+    },
+    "stream": {
+      "robot_binding": 1,
+      "source_motion_with_D2H": 6,
+      "source_self_contacts": 6,
+      "qp_assembly": 52,
+      "qp_solver_initialize": 52,
+      "qp_solver_solve": 52,
+      "qp_step_total": 52,
+      "solve_frames": 24,
+      "trajectory_solve_and_selection": 1,
+      "trajectory_filter": 1,
+      "result_write": 1
+    },
+    "invalid": {}
+  },
+  "red": {
+    "exit_code": 1,
+    "mode": "prepare_npz",
+    "reason": "Old ec==ac rejects source_surface_binding_and_rotations and source_self_contacts",
+    "log": "/tmp/profile_schema_red.log"
+  },
+  "fixture": "/home/sunteng/HPXLoco_ht/native_full_20261201/pipeline_g1_small",
+  "green_exit_code": 0
+}

@@ -1,0 +1,81 @@
+[
+  {
+    "case": 0,
+    "members": [
+      "points.npy",
+      "README.txt"
+    ],
+    "exact": true
+  },
+  {
+    "case": 1,
+    "members": [
+      "points",
+      "empty"
+    ],
+    "exact": true
+  },
+  {
+    "case": 2,
+    "members": [
+      "metadata.npy"
+    ],
+    "exact": true
+  },
+  {
+    "case": 3,
+    "members": [
+      "qpos.npy",
+      "qpos.npy"
+    ],
+    "exact": true
+  },
+  {
+    "case": 4,
+    "members": [
+      "a.npy",
+      "a.npy"
+    ],
+    "exact": true
+  },
+  {
+    "case": 5,
+    "members": [
+      "a.npy",
+      "a"
+    ],
+    "exact": true
+  },
+  {
+    "case": 6,
+    "members": [
+      "a",
+      "a.npy"
+    ],
+    "exact": true
+  },
+  {
+    "case": 7,
+    "members": [
+      "a.npy.npy",
+      "a.npy"
+    ],
+    "exact": true
+  },
+  {
+    "case": 8,
+    "members": [
+      "folder/",
+      "folder/a.npy"
+    ],
+    "exact": true
+  },
+  {
+    "case": 9,
+    "members": [
+      "binary",
+      "zeros"
+    ],
+    "exact": true
+  }
+]

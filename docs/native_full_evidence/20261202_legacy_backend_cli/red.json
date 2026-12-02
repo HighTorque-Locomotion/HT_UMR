@@ -1,0 +1,260 @@
+[
+  {
+    "argv": [
+      "--help"
+    ],
+    "codes": {
+      "reference": 0,
+      "native": 0
+    },
+    "success_matches": true
+  },
+  {
+    "argv": [
+      "-h"
+    ],
+    "codes": {
+      "reference": 0,
+      "native": 0
+    },
+    "success_matches": true
+  },
+  {
+    "argv": [
+      "--hel"
+    ],
+    "codes": {
+      "reference": 0,
+      "native": 0
+    },
+    "success_matches": true
+  },
+  {
+    "argv": [
+      "--backend",
+      "native",
+      "--help"
+    ],
+    "codes": {
+      "reference": 0,
+      "native": 0
+    },
+    "success_matches": true
+  },
+  {
+    "argv": [
+      "--backend=cpp",
+      "--help"
+    ],
+    "codes": {
+      "reference": 0,
+      "native": 0
+    },
+    "success_matches": true
+  },
+  {
+    "argv": [
+      "--backend=cpp_core",
+      "--help"
+    ],
+    "codes": {
+      "reference": 0,
+      "native": 0
+    },
+    "success_matches": true
+  },
+  {
+    "argv": [
+      "--backend",
+      "native",
+      "--backend",
+      "cpp",
+      "--help"
+    ],
+    "codes": {
+      "reference": 0,
+      "native": 0
+    },
+    "success_matches": true
+  },
+  {
+    "argv": [
+      "--backend",
+      "invalid",
+      "--help"
+    ],
+    "codes": {
+      "reference": 2,
+      "native": 0
+    },
+    "success_matches": false
+  },
+  {
+    "argv": [
+      "--backend=invalid",
+      "--help"
+    ],
+    "codes": {
+      "reference": 2,
+      "native": 0
+    },
+    "success_matches": false
+  },
+  {
+    "argv": [
+      "--backend",
+      "invalid",
+      "--backend",
+      "cpp",
+      "--help"
+    ],
+    "codes": {
+      "reference": 2,
+      "native": 0
+    },
+    "success_matches": false
+  },
+  {
+    "argv": [
+      "--backend=invalid",
+      "--backend=cpp",
+      "--help"
+    ],
+    "codes": {
+      "reference": 2,
+      "native": 0
+    },
+    "success_matches": false
+  },
+  {
+    "argv": [
+      "--backend",
+      "cpp",
+      "--backend",
+      "invalid",
+      "--help"
+    ],
+    "codes": {
+      "reference": 2,
+      "native": 0
+    },
+    "success_matches": false
+  },
+  {
+    "argv": [
+      "--help",
+      "--backend",
+      "invalid"
+    ],
+    "codes": {
+      "reference": 0,
+      "native": 0
+    },
+    "success_matches": true
+  },
+  {
+    "argv": [
+      "--b",
+      "cpp",
+      "--help"
+    ],
+    "codes": {
+      "reference": 0,
+      "native": 0
+    },
+    "success_matches": true
+  },
+  {
+    "argv": [
+      "--back=cpp_core",
+      "--help"
+    ],
+    "codes": {
+      "reference": 0,
+      "native": 0
+    },
+    "success_matches": true
+  },
+  {
+    "argv": [
+      "--b=invalid",
+      "--help"
+    ],
+    "codes": {
+      "reference": 2,
+      "native": 0
+    },
+    "success_matches": false
+  },
+  {
+    "argv": [
+      "--backend"
+    ],
+    "codes": {
+      "reference": 2,
+      "native": 2
+    },
+    "success_matches": true
+  },
+  {
+    "argv": [
+      "--backend="
+    ],
+    "codes": {
+      "reference": 2,
+      "native": 2
+    },
+    "success_matches": true
+  },
+  {
+    "argv": [
+      "--backend",
+      "--help"
+    ],
+    "codes": {
+      "reference": 2,
+      "native": 2
+    },
+    "success_matches": true
+  },
+  {
+    "argv": [
+      "--backend",
+      "native",
+      "--",
+      "--help"
+    ],
+    "codes": {
+      "reference": 0,
+      "native": 0
+    },
+    "success_matches": true
+  },
+  {
+    "argv": [
+      "--backend",
+      "native",
+      "--",
+      "--backend",
+      "invalid"
+    ],
+    "codes": {
+      "reference": 2,
+      "native": 2
+    },
+    "success_matches": true
+  },
+  {
+    "argv": [
+      "--backend",
+      "invalid",
+      "--",
+      "--help"
+    ],
+    "codes": {
+      "reference": 2,
+      "native": 2
+    },
+    "success_matches": true
+  }
+]

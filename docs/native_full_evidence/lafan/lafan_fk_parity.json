@@ -1,0 +1,76 @@
+{
+  "reference": "/home/sunteng/HPXLoco_ht/native_full_20261201/lafan_oracle_fk.npz",
+  "native": "/home/sunteng/HPXLoco_ht/native_full_20261201/lafan_native_fk.npz",
+  "exact": true,
+  "fields": {
+    "offsets": {
+      "exact": true,
+      "shape": [
+        22,
+        3
+      ],
+      "dtype": "float64",
+      "reference_sha256": "3174eedeaae4a101196f4c142f80720ea0f7bd6ae7ef160b03c4e02ea296983c",
+      "native_sha256": "3174eedeaae4a101196f4c142f80720ea0f7bd6ae7ef160b03c4e02ea296983c",
+      "max_abs": 0.0
+    },
+    "parents": {
+      "exact": true,
+      "shape": [
+        22
+      ],
+      "dtype": "int64",
+      "reference_sha256": "e253db44bbe7c30f5964cf6e6939c033f47ff0cf11092fd618ee92132badc665",
+      "native_sha256": "e253db44bbe7c30f5964cf6e6939c033f47ff0cf11092fd618ee92132badc665",
+      "max_abs": 0.0
+    },
+    "quats": {
+      "exact": true,
+      "shape": [
+        3945,
+        22,
+        4
+      ],
+      "dtype": "float64",
+      "reference_sha256": "a6ad0e7c3fc85ada753e11bd83624c9c06aa9f7059e630ea74bdb94a63a8db68",
+      "native_sha256": "a6ad0e7c3fc85ada753e11bd83624c9c06aa9f7059e630ea74bdb94a63a8db68",
+      "max_abs": 0.0
+    },
+    "pos": {
+      "exact": true,
+      "shape": [
+        3945,
+        22,
+        3
+      ],
+      "dtype": "float64",
+      "reference_sha256": "e04cb44efd31b350823ddb1f267f1d02fe2fd5f3b3dc37d13c6061f29ebf5497",
+      "native_sha256": "e04cb44efd31b350823ddb1f267f1d02fe2fd5f3b3dc37d13c6061f29ebf5497",
+      "max_abs": 0.0
+    },
+    "global_pos": {
+      "exact": true,
+      "shape": [
+        3945,
+        22,
+        3
+      ],
+      "dtype": "float64",
+      "reference_sha256": "dffecb14aa0e619384392a29ec8f7ac9cab412f6e1a30736e1c6d41ecf95b129",
+      "native_sha256": "dffecb14aa0e619384392a29ec8f7ac9cab412f6e1a30736e1c6d41ecf95b129",
+      "max_abs": 0.0
+    },
+    "global_quat": {
+      "exact": true,
+      "shape": [
+        3945,
+        22,
+        4
+      ],
+      "dtype": "float64",
+      "reference_sha256": "eb3c8247600a202fa1d33d89547385454582e3c8877963f72cc3bf0aeb950bef",
+      "native_sha256": "eb3c8247600a202fa1d33d89547385454582e3c8877963f72cc3bf0aeb950bef",
+      "max_abs": 0.0
+    }
+  }
+}

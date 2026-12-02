@@ -1,0 +1,42 @@
+[
+  {
+    "case": 0,
+    "slots": 217,
+    "exact": true
+  },
+  {
+    "case": 1,
+    "slots": 217,
+    "exact": true
+  },
+  {
+    "case": 2,
+    "slots": 217,
+    "exact": true
+  },
+  {
+    "case": 3,
+    "slots": 217,
+    "exact": true
+  },
+  {
+    "case": 4,
+    "slots": 217,
+    "exact": true
+  },
+  {
+    "case": 5,
+    "slots": 217,
+    "exact": true
+  },
+  {
+    "case": 6,
+    "slots": 0,
+    "exact": true
+  },
+  {
+    "case": 7,
+    "slots": 1,
+    "exact": true
+  }
+]

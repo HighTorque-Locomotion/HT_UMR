@@ -1,0 +1,50 @@
+[
+  {
+    "input": "/home/sunteng/HPXLoco_ht/native_full_20261201/viser_result_scan2/results",
+    "paths": [
+      "/home/sunteng/HPXLoco_ht/native_full_20261201/viser_result_scan2/results/A.npz",
+      "/home/sunteng/HPXLoco_ht/native_full_20261201/viser_result_scan2/results/a.npz",
+      "/home/sunteng/HPXLoco_ht/native_full_20261201/viser_result_scan2/results/alias.npz",
+      "/home/sunteng/HPXLoco_ht/native_full_20261201/viser_result_scan2/results/B.npz",
+      "/home/sunteng/HPXLoco_ht/native_full_20261201/viser_result_scan2/results/i̇.npz",
+      "/home/sunteng/HPXLoco_ht/native_full_20261201/viser_result_scan2/results/İ.npz",
+      "/home/sunteng/HPXLoco_ht/native_full_20261201/viser_result_scan2/results/sub/clip.npz",
+      "/home/sunteng/HPXLoco_ht/native_full_20261201/viser_result_scan2/results/Ä.npz",
+      "/home/sunteng/HPXLoco_ht/native_full_20261201/viser_result_scan2/results/ä.npz",
+      "/home/sunteng/HPXLoco_ht/native_full_20261201/viser_result_scan2/results/Ο'Σ.npz",
+      "/home/sunteng/HPXLoco_ht/native_full_20261201/viser_result_scan2/results/ΟΣ.npz",
+      "/home/sunteng/HPXLoco_ht/native_full_20261201/viser_result_scan2/results/οσ.npz",
+      "/home/sunteng/HPXLoco_ht/native_full_20261201/viser_result_scan2/results/ΟΣΑ.npz",
+      "/home/sunteng/HPXLoco_ht/native_full_20261201/viser_result_scan2/results/中文.npz"
+    ],
+    "labels": [
+      "A.npz",
+      "a.npz",
+      "alias.npz",
+      "B.npz",
+      "i̇.npz",
+      "İ.npz",
+      "sub/clip.npz",
+      "Ä.npz",
+      "ä.npz",
+      "Ο'Σ.npz",
+      "ΟΣ.npz",
+      "οσ.npz",
+      "ΟΣΑ.npz",
+      "中文.npz"
+    ],
+    "exact": true
+  },
+  {
+    "input": "/home/sunteng/HPXLoco_ht/native_full_20261201/viser_result_scan2/results/missing",
+    "paths": [],
+    "labels": [],
+    "exact": true
+  },
+  {
+    "input": "/home/sunteng/HPXLoco_ht/native_full_20261201/viser_result_scan2/results/bad.npz",
+    "paths": [],
+    "labels": [],
+    "exact": true
+  }
+]

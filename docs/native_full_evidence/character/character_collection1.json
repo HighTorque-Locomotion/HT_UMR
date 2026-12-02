@@ -1,0 +1,97 @@
+[
+  {
+    "input": "humanoid_spinkick.pkl",
+    "error": null,
+    "exact": true
+  },
+  {
+    "input": "float64.pkl",
+    "error": null,
+    "exact": true
+  },
+  {
+    "input": "lists.pkl",
+    "error": null,
+    "exact": true
+  },
+  {
+    "input": "default_loop.pkl",
+    "error": null,
+    "exact": true
+  },
+  {
+    "input": "missing_fps.pkl",
+    "error": "KeyError",
+    "exact": true
+  },
+  {
+    "input": "missing_frames.pkl",
+    "error": "KeyError",
+    "exact": true
+  },
+  {
+    "input": "redirect.yaml",
+    "error": null,
+    "exact": true
+  },
+  {
+    "input": "nested.yaml",
+    "error": null,
+    "exact": true
+  },
+  {
+    "input": "missing_redirect.yaml",
+    "error": "KeyError",
+    "exact": true
+  },
+  {
+    "input": "bad_redirect.yaml",
+    "error": "TypeError",
+    "exact": true
+  },
+  {
+    "input": "dataset_original_bug.yaml",
+    "error": "NameError",
+    "exact": true
+  },
+  {
+    "input": "empty.yaml",
+    "error": null,
+    "exact": true
+  },
+  {
+    "input": "dict_motions.yaml",
+    "error": null,
+    "exact": true
+  },
+  {
+    "input": "str_motions.yaml",
+    "error": null,
+    "exact": true
+  },
+  {
+    "input": "skip.yaml",
+    "error": null,
+    "exact": true
+  },
+  {
+    "input": "null_motions.yaml",
+    "error": "TypeError",
+    "exact": true
+  },
+  {
+    "input": "int_motions.yaml",
+    "error": "TypeError",
+    "exact": true
+  },
+  {
+    "input": "unknown.yaml",
+    "error": "ValueError",
+    "exact": true
+  },
+  {
+    "input": "null.yaml",
+    "error": "ValueError",
+    "exact": true
+  }
+]

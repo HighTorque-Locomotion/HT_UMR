@@ -1,0 +1,15 @@
+{
+  "status": "passed_scoped",
+  "frames": 4,
+  "input_total_frames": 13,
+  "width": 320,
+  "height": 240,
+  "fps": 30,
+  "isolation": "bubblewrap ELF whitelist; no Python interpreter, packages, or libpython",
+  "executed_programs": ["/bin/umr-native", "/bin/ffmpeg"],
+  "successful_python_file_accesses": 0,
+  "trace": "/home/sunteng/HPXLoco_ht/native_full_20261201/isolated_view1/view.trace",
+  "output": "/home/sunteng/HPXLoco_ht/native_full_20261201/isolated_view1/native.mp4",
+  "pixel_equivalence_accepted": false,
+  "whole_viewer_complete": false
+}

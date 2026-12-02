@@ -1,0 +1,20 @@
+[
+  {
+    "exact": true,
+    "files": [
+      "dataset.npz",
+      "result.npz",
+      "train/checkpoint-final.pt",
+      "train/checkpoint-latest.pt",
+      "train/correspondence_slots_final.npz",
+      "train/correspondence_slots_latest.npz"
+    ]
+  },
+  {
+    "exact": true,
+    "cold": true,
+    "reuse": true,
+    "dataset": "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/data/correspondence_unitree_g1_nr_xuzeyan_seat09_nr_v3_nr_wrapper_cold1.npz",
+    "train": "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/output/correspondence_unitree_g1_nr_xuzeyan_seat09_nr_v3_nr_wrapper_cold1"
+  }
+]

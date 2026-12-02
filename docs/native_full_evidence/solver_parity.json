@@ -1,0 +1,6 @@
+{
+  "cases": 5,
+  "exact": true,
+  "differences": [],
+  "scope": "diagnostic QP cases; not whole-trajectory acceptance"
+}

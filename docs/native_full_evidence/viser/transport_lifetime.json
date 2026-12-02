@@ -1,0 +1,236 @@
+[
+  {
+    "case": 0,
+    "destroy_in_callback": false,
+    "idle_http_peer": true,
+    "live_websocket_peer": true,
+    "clean_exit": true,
+    "racing_connections": 0,
+    "elapsed": 0.015674252004828304
+  },
+  {
+    "case": 1,
+    "destroy_in_callback": false,
+    "idle_http_peer": true,
+    "live_websocket_peer": true,
+    "clean_exit": true,
+    "racing_connections": 0,
+    "elapsed": 0.003766721987631172
+  },
+  {
+    "case": 2,
+    "destroy_in_callback": false,
+    "idle_http_peer": true,
+    "live_websocket_peer": true,
+    "clean_exit": true,
+    "racing_connections": 0,
+    "elapsed": 0.0035727089853025973
+  },
+  {
+    "case": 3,
+    "destroy_in_callback": true,
+    "idle_http_peer": true,
+    "live_websocket_peer": true,
+    "clean_exit": true,
+    "racing_connections": 0,
+    "elapsed": 0.11484614299843088
+  },
+  {
+    "case": 4,
+    "destroy_in_callback": true,
+    "idle_http_peer": true,
+    "live_websocket_peer": true,
+    "clean_exit": true,
+    "racing_connections": 0,
+    "elapsed": 0.11536091397283599
+  },
+  {
+    "case": 5,
+    "destroy_in_callback": true,
+    "idle_http_peer": true,
+    "live_websocket_peer": true,
+    "clean_exit": true,
+    "racing_connections": 0,
+    "elapsed": 0.11572839197469875
+  },
+  {
+    "case": 6,
+    "destroy_in_callback": false,
+    "idle_http_peer": true,
+    "live_websocket_peer": true,
+    "clean_exit": true,
+    "racing_connections": 122,
+    "elapsed": 0.04446294199442491
+  },
+  {
+    "case": 7,
+    "destroy_in_callback": false,
+    "idle_http_peer": true,
+    "live_websocket_peer": true,
+    "clean_exit": true,
+    "racing_connections": 134,
+    "elapsed": 0.017154023982584476
+  },
+  {
+    "case": 8,
+    "destroy_in_callback": false,
+    "idle_http_peer": true,
+    "live_websocket_peer": true,
+    "clean_exit": true,
+    "racing_connections": 250,
+    "elapsed": 0.018164478009566665
+  },
+  {
+    "case": 9,
+    "destroy_in_callback": false,
+    "idle_http_peer": true,
+    "live_websocket_peer": true,
+    "clean_exit": true,
+    "racing_connections": 350,
+    "elapsed": 0.034847118018660694
+  },
+  {
+    "case": 10,
+    "destroy_in_callback": false,
+    "idle_http_peer": true,
+    "live_websocket_peer": true,
+    "clean_exit": true,
+    "racing_connections": 506,
+    "elapsed": 0.035702291992492974
+  },
+  {
+    "case": 11,
+    "destroy_in_callback": false,
+    "idle_http_peer": true,
+    "live_websocket_peer": true,
+    "clean_exit": true,
+    "racing_connections": 228,
+    "elapsed": 0.017833440972026438
+  },
+  {
+    "case": 12,
+    "destroy_in_callback": false,
+    "idle_http_peer": true,
+    "live_websocket_peer": true,
+    "clean_exit": true,
+    "racing_connections": 208,
+    "elapsed": 0.01794234395492822
+  },
+  {
+    "case": 13,
+    "destroy_in_callback": false,
+    "idle_http_peer": true,
+    "live_websocket_peer": true,
+    "clean_exit": true,
+    "racing_connections": 585,
+    "elapsed": 0.03587240498745814
+  },
+  {
+    "case": 14,
+    "destroy_in_callback": false,
+    "idle_http_peer": true,
+    "live_websocket_peer": true,
+    "clean_exit": true,
+    "racing_connections": 544,
+    "elapsed": 0.019699528987985104
+  },
+  {
+    "case": 15,
+    "destroy_in_callback": false,
+    "idle_http_peer": true,
+    "live_websocket_peer": true,
+    "clean_exit": true,
+    "racing_connections": 464,
+    "elapsed": 0.03588398400461301
+  },
+  {
+    "case": 16,
+    "destroy_in_callback": false,
+    "idle_http_peer": true,
+    "live_websocket_peer": true,
+    "clean_exit": true,
+    "racing_connections": 461,
+    "elapsed": 0.03534908499568701
+  },
+  {
+    "case": 17,
+    "destroy_in_callback": false,
+    "idle_http_peer": true,
+    "live_websocket_peer": true,
+    "clean_exit": true,
+    "racing_connections": 821,
+    "elapsed": 0.01793463504873216
+  },
+  {
+    "case": 18,
+    "destroy_in_callback": false,
+    "idle_http_peer": true,
+    "live_websocket_peer": true,
+    "clean_exit": true,
+    "racing_connections": 200,
+    "elapsed": 0.018047887017019093
+  },
+  {
+    "case": 19,
+    "destroy_in_callback": false,
+    "idle_http_peer": true,
+    "live_websocket_peer": true,
+    "clean_exit": true,
+    "racing_connections": 1018,
+    "elapsed": 0.03680089599220082
+  },
+  {
+    "case": 20,
+    "destroy_in_callback": false,
+    "idle_http_peer": true,
+    "live_websocket_peer": true,
+    "clean_exit": true,
+    "racing_connections": 691,
+    "elapsed": 0.036512766033411026
+  },
+  {
+    "case": 21,
+    "destroy_in_callback": false,
+    "idle_http_peer": true,
+    "live_websocket_peer": true,
+    "clean_exit": true,
+    "racing_connections": 203,
+    "elapsed": 0.01775722805177793
+  },
+  {
+    "case": 22,
+    "destroy_in_callback": false,
+    "idle_http_peer": true,
+    "live_websocket_peer": true,
+    "clean_exit": true,
+    "racing_connections": 205,
+    "elapsed": 0.01781325601041317
+  },
+  {
+    "case": 23,
+    "destroy_in_callback": false,
+    "idle_http_peer": true,
+    "live_websocket_peer": true,
+    "clean_exit": true,
+    "racing_connections": 653,
+    "elapsed": 0.019112846988718957
+  },
+  {
+    "case": 24,
+    "destroy_in_callback": false,
+    "idle_http_peer": true,
+    "live_websocket_peer": true,
+    "clean_exit": true,
+    "racing_connections": 129,
+    "elapsed": 0.017308096052147448
+  },
+  {
+    "case": 25,
+    "destroy_in_callback": false,
+    "idle_http_peer": true,
+    "live_websocket_peer": true,
+    "clean_exit": true,
+    "racing_connections": 605,
+    "elapsed": 0.03391403902787715
+  }
+]

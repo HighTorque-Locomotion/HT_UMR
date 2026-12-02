@@ -1,0 +1,29 @@
+Test project /home/sunteng/HPXLoco_ht/native_full_20261201/build
+      Start  1: mujoco_native_fk
+ 1/12 Test  #1: mujoco_native_fk ......................   Passed    0.00 sec
+      Start  2: aten_native_cpu_cuda
+ 2/12 Test  #2: aten_native_cpu_cuda ..................   Passed    0.35 sec
+      Start  3: deployment_trace_filter
+ 3/12 Test  #3: deployment_trace_filter ...............   Passed    0.01 sec
+      Start  4: solver_abi
+ 4/12 Test  #4: solver_abi ............................   Passed    0.00 sec
+      Start  5: legacy_core_errors
+ 5/12 Test  #5: legacy_core_errors ....................   Passed    0.00 sec
+      Start  6: sparse_input_validation
+ 6/12 Test  #6: sparse_input_validation ...............   Passed    0.00 sec
+      Start  7: local_region_calibration_boundaries
+ 7/12 Test  #7: local_region_calibration_boundaries ...   Passed    0.19 sec
+      Start  8: native-process
+ 8/12 Test  #8: native-process ........................   Passed    1.47 sec
+      Start  9: native-soma-invalid-shapes
+ 9/12 Test  #9: native-soma-invalid-shapes ............   Passed    0.19 sec
+      Start 10: viser-buffer-invariants
+10/12 Test #10: viser-buffer-invariants ...............   Passed    0.00 sec
+      Start 11: viser-render-requests
+11/12 Test #11: viser-render-requests .................   Passed    0.00 sec
+      Start 12: viser-tasks
+12/12 Test #12: viser-tasks ...........................   Passed    0.00 sec
+
+100% tests passed, 0 tests failed out of 12
+
+Total Test time (real) =   2.23 sec

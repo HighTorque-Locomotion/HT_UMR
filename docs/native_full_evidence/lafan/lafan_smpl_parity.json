@@ -1,0 +1,55 @@
+{
+  "reference": "/home/sunteng/HPXLoco_ht/native_full_20261201/lafan_original_smpl_cpu.npz",
+  "native": "/home/sunteng/HPXLoco_ht/native_full_20261201/lafan_native_smpl_cpu.npz",
+  "exact": true,
+  "fields": {
+    "trans": {
+      "exact": true,
+      "shape": [
+        3945,
+        3
+      ],
+      "dtype": "float32",
+      "reference_sha256": "55b250456e1c0ba76a62fa635f2761529cb295d841e3bd3240cbf1f144b99a3e",
+      "native_sha256": "55b250456e1c0ba76a62fa635f2761529cb295d841e3bd3240cbf1f144b99a3e",
+      "max_abs": 0.0
+    },
+    "gender": {
+      "exact": true,
+      "shape": [],
+      "dtype": "<U7",
+      "reference_sha256": "957b6847e8aeaaa21d367f3c04ef49ddaabcfa26ba05621a755ec7955d553301",
+      "native_sha256": "957b6847e8aeaaa21d367f3c04ef49ddaabcfa26ba05621a755ec7955d553301"
+    },
+    "mocap_frame_rate": {
+      "exact": true,
+      "shape": [],
+      "dtype": "int64",
+      "reference_sha256": "74b4dda3624aed85d808e91d84b08aad88563b02fe290e0d327865c33d2bafbd",
+      "native_sha256": "74b4dda3624aed85d808e91d84b08aad88563b02fe290e0d327865c33d2bafbd",
+      "max_abs": 0.0
+    },
+    "betas": {
+      "exact": true,
+      "shape": [
+        10
+      ],
+      "dtype": "float32",
+      "reference_sha256": "e80dc320d9f332c046777bd1dc35228b2d2a2b995403047a9fc0628af249d237",
+      "native_sha256": "e80dc320d9f332c046777bd1dc35228b2d2a2b995403047a9fc0628af249d237",
+      "max_abs": 0.0
+    },
+    "poses": {
+      "exact": true,
+      "shape": [
+        3945,
+        24,
+        3
+      ],
+      "dtype": "float32",
+      "reference_sha256": "2ab021d3a4abd6ff852fecb15a72c0772350a209ddc8c617bd79d46767225816",
+      "native_sha256": "2ab021d3a4abd6ff852fecb15a72c0772350a209ddc8c617bd79d46767225816",
+      "max_abs": 0.0
+    }
+  }
+}

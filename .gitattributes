@@ -11,3 +11,7 @@
 *.npy binary
 *.pkl binary
 *.bin binary
+
+# Preserve byte-identical upstream Warp-generated sources and their hashes.
+native/reference/soma_warp/alignment.cpp -whitespace
+native/reference/soma_warp/alignment.cu -whitespace

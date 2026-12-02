@@ -1,0 +1,22 @@
+Internal ctest changing into directory: /home/sunteng/HPXLoco_ht/native_full_20261201/build
+Test project /home/sunteng/HPXLoco_ht/native_full_20261201/build
+    Start 1: mujoco_native_fk
+1/8 Test #1: mujoco_native_fk ......................   Passed    0.00 sec
+    Start 2: aten_native_cpu_cuda
+2/8 Test #2: aten_native_cpu_cuda ..................   Passed    0.40 sec
+    Start 3: deployment_trace_filter
+3/8 Test #3: deployment_trace_filter ...............   Passed    0.01 sec
+    Start 4: solver_abi
+4/8 Test #4: solver_abi ............................   Passed    0.00 sec
+    Start 5: sparse_input_validation
+5/8 Test #5: sparse_input_validation ...............   Passed    0.00 sec
+    Start 6: local_region_calibration_boundaries
+6/8 Test #6: local_region_calibration_boundaries ...   Passed    0.21 sec
+    Start 7: native-process
+7/8 Test #7: native-process ........................   Passed    1.66 sec
+    Start 8: native-soma-invalid-shapes
+8/8 Test #8: native-soma-invalid-shapes ............   Passed    0.19 sec
+
+100% tests passed, 0 tests failed out of 8
+
+Total Test time (real) =   2.48 sec

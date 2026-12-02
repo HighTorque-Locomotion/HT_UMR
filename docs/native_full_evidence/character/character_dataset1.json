@@ -1,0 +1,117 @@
+[
+  {
+    "fixture": 0,
+    "convert": false,
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "reference_error": null,
+    "exact": true
+  },
+  {
+    "fixture": 1,
+    "convert": true,
+    "matrix": [
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0
+      ]
+    ],
+    "reference_error": null,
+    "exact": true
+  },
+  {
+    "fixture": 2,
+    "convert": false,
+    "matrix": [
+      [
+        0.91,
+        0.23,
+        -0.17
+      ],
+      [
+        0.05,
+        1.2,
+        0.43
+      ],
+      [
+        0.31,
+        -0.27,
+        0.83
+      ]
+    ],
+    "reference_error": null,
+    "exact": true
+  },
+  {
+    "fixture": 3,
+    "convert": false,
+    "matrix": [
+      [
+        1.000002,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.000002,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.000002
+      ]
+    ],
+    "reference_error": null,
+    "exact": true
+  },
+  {
+    "fixture": 4,
+    "convert": false,
+    "matrix": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "reference_error": "LinAlgError",
+    "both_rejected": true
+  }
+]

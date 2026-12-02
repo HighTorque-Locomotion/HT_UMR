@@ -1,0 +1,19 @@
+{
+  "cpp_vs_cpp_core": {
+    "exact": true,
+    "fields": 12
+  },
+  "files": {
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/unified_four_backends3/full_native_golden.npz": "6d40f4b7d0924ee280c9225aa3737f464cab0b9de53fa384e2734b7f693d1352",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/unified_four_backends3/cpp_core_golden.npz": "0c0f004653c915caedb38d5d69aff27ea04556107a194919b89e0dead062da30",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/unified_four_backends3/cpp_golden.npz": "0c0f004653c915caedb38d5d69aff27ea04556107a194919b89e0dead062da30",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/unified_four_backends3/python_golden.npz": "c14c6c78ba225e6092fae1e39e3779bc106889442951e64b3917802edb35ae48",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/unified_protocol1/uninstrumented_golden.npz": "b23101f5017bc2898cb9eda2e85420ff7ca44d9f3593413028d0b0593dd9fcf4",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/native/src/retarget.cpp": "f5b7c8e5d32047917c972f8656b9ca5a95c463c29a1384f7dee5660c54f149e7",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/build/unified_retarget.cpp": "f7ca8ffe8260a51010e1037e9c31386d46d182dc905807bb04fe9de1ac7a06f1",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/build/umr-test-unified-retarget": "3470d172a3e319cfc1668f42f52338cafdd4e338b80d28d0a21dd00f82df18a9",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/build/umr-native": "d8f6175a1470e47870536894dcce513cdd0be5a6e140c36627f191a3e5e15e4f"
+  },
+  "build_type": "Release",
+  "release_flags": "-O3 -DNDEBUG"
+}

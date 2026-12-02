@@ -1,0 +1,44 @@
+{
+  "kinematics_--legacy": {
+    "result": {
+      "exact": true,
+      "cases": 20,
+      "backend": "cpp"
+    },
+    "binary_sha256": "d234ddc17b21344eb96c93cfcce8a73b959d153997d4cf5aeaf2ba8c4b6bed22"
+  },
+  "kinematics_--legacy_--ensure": {
+    "result": {
+      "exact": true,
+      "cases": 20,
+      "backend": "cpp"
+    },
+    "binary_sha256": "d234ddc17b21344eb96c93cfcce8a73b959d153997d4cf5aeaf2ba8c4b6bed22"
+  },
+  "source_contacts_--legacy": {
+    "result": {
+      "exact": true,
+      "cases": 15,
+      "backend": "cpp"
+    },
+    "binary_sha256": "3ed65eee071b193bbbe300c96ac7ebfd17643baa6ffd00841846c14c2ad051ba"
+  },
+  "qp_step_cpp": {
+    "result": {
+      "exact": true,
+      "cases": 24,
+      "backend": "cpp",
+      "scope": "complete QP step, including matrices/cones and clipped dq"
+    },
+    "binary_sha256": "4899a1a47cffce7f320bfba6c5cb6d522d24d685c92a47e4a4d627237a1e05f8"
+  },
+  "qp_step_cpp_core": {
+    "result": {
+      "exact": true,
+      "cases": 24,
+      "backend": "cpp_core",
+      "scope": "complete QP step, including matrices/cones and clipped dq"
+    },
+    "binary_sha256": "4899a1a47cffce7f320bfba6c5cb6d522d24d685c92a47e4a4d627237a1e05f8"
+  }
+}

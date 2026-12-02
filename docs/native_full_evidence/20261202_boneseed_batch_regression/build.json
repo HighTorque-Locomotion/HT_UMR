@@ -1,0 +1,12 @@
+[
+  {
+    "case": "build_device_override",
+    "passed": true,
+    "scope": "real CPU MHR dataset and two-epoch CUDA correspondence despite invalid parent SOMA device; all NPZ artifacts exact"
+  },
+  {
+    "case": "serial_failure",
+    "passed": true,
+    "scope": "first template fails; second not started"
+  }
+]

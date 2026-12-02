@@ -1,0 +1,50 @@
+[
+  {
+    "fixture": "all_joints",
+    "frames": 67,
+    "reference_error": null,
+    "exact": true
+  },
+  {
+    "fixture": "explicit_types",
+    "frames": 67,
+    "reference_error": null,
+    "exact": true
+  },
+  {
+    "fixture": "zero_axis",
+    "frames": 67,
+    "reference_error": null,
+    "exact": true
+  },
+  {
+    "fixture": "zero_quat",
+    "frames": 67,
+    "reference_error": null,
+    "exact": true
+  },
+  {
+    "fixture": "joint_offset",
+    "frames": 67,
+    "reference_error": "AssertionError",
+    "both_rejected": true
+  },
+  {
+    "fixture": "unsupported_slide",
+    "frames": 67,
+    "reference_error": "AssertionError",
+    "both_rejected": true
+  },
+  {
+    "fixture": "two_joints",
+    "frames": 67,
+    "reference_error": "AssertionError",
+    "both_rejected": true
+  },
+  {
+    "fixture": "wrong_default",
+    "frames": 67,
+    "reference_error": "AssertionError",
+    "both_rejected": true
+  }
+]

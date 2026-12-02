@@ -1,0 +1,62 @@
+[
+  {
+    "case": 0,
+    "frames": 4,
+    "width": 320,
+    "height": 240,
+    "defined_scene_fields_exact": true,
+    "undefined_decor_fields": [
+      "objtype",
+      "objid",
+      "segid"
+    ],
+    "pixels_exact": false,
+    "pixel_channels_different": 11,
+    "reference_self_different": 13
+  },
+  {
+    "case": 1,
+    "frames": 4,
+    "width": 320,
+    "height": 240,
+    "defined_scene_fields_exact": true,
+    "undefined_decor_fields": [
+      "objtype",
+      "objid",
+      "segid"
+    ],
+    "pixels_exact": false,
+    "pixel_channels_different": 3,
+    "reference_self_different": 6
+  },
+  {
+    "case": 2,
+    "frames": 4,
+    "width": 320,
+    "height": 240,
+    "defined_scene_fields_exact": true,
+    "undefined_decor_fields": [
+      "objtype",
+      "objid",
+      "segid"
+    ],
+    "pixels_exact": false,
+    "pixel_channels_different": 7,
+    "reference_self_different": 3
+  },
+  {
+    "case": 3,
+    "frames": 4,
+    "width": 320,
+    "height": 240,
+    "defined_scene_fields_exact": true,
+    "undefined_decor_fields": [
+      "objtype",
+      "objid",
+      "segid"
+    ],
+    "pixels_exact": false,
+    "pixel_channels_different": 14,
+    "reference_self_different": 7
+  }
+]

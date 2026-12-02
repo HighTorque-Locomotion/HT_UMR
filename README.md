@@ -1,6 +1,10 @@
 > PiPlus 40V 0908 的本机验证覆盖 BONES-SEED 和 LAFAN1 完整动作。局部分界入口默认使用原版，可通过 `--backend cpp` 启用 C++。[合并前后的一致性和速度](docs/dataset_quality/CPP_REVIEW_20261201.md)。
 
-> **可选 C++ 加速：** 局部分界流程新增 `--backend cpp/cpp_core`，默认仍使用原实现。[构建、使用和验证范围](docs/native_acceleration_zh.md)。
+> **完整 C++/Rust 工作流（验收中）：** 本分支新增 `umr-native`，原生执行读取、对应点构建与训练、源运动预处理、逐帧 QP、后处理、批量导出和可视化。使用入口、依赖和验证边界见 [native/README.md](native/README.md)。仓库中的原 Python 实现保留作离线对照；继续运行旧 Python 命令仍会走旧工作流。
+
+> **PiPlus 状态须区分路径与输入：** 新原生精确路径已验证完整 5,771 帧 soccer 及全部 12 个输出字段；dance 在原实现第 2,080 帧的失败被保留。旧 `cpp/cpp_core` 的轨迹偏差与失败记录仍有效，不能用新路径结果替代它们的验证：[历史报告](docs/piplus_acceleration_validation.md)。完整迁移尚未通过最终发布验收。
+
+> **历史可选加速：** 原 Python 局部分界流程的 `--backend cpp/cpp_core` 构建与使用方式仍见 [旧加速说明](docs/native_acceleration_zh.md)；它与完整原生运行入口不同。
 
 > **PiPlus 22DOF / 40V 0908：** 本分支包含匹配的机器人资产和局部分界重定向方法。[直接查看使用步骤](#piplus-22dof)。
 
@@ -373,6 +377,14 @@ large-scale retargeting.
 | `--object-workers N` | Set parallel HiPHI object preprocessing jobs. |
 | `--retarget-gpus` | Control GPU assignment. |
 | `--force-retarget` | Rebuild existing results. |
+
+For decoupled GPU preprocessing, optional `--source-feature-cache-format npy`
+uses read-only memory-mapped source arrays. The default remains NPZ; see
+[configuration, validation and memory limits](docs/batch_source_cache.md).
+For direct chunk production, persistent CPU workers, bounded task admission and
+measured tradeoffs, see [batch pipeline optimization](docs/batch_pipeline_optimization.md).
+An opt-in, bit-exact G1 constraint-packing migration experiment is documented in
+[native exact migration](docs/native_exact_migration.md); this does not replace the default backend.
 
 Results are saved under `output/batch_retarget/<robot-name>/`;
 `batch_summary.json` records each clip status.

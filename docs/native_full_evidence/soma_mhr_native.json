@@ -1,0 +1,144 @@
+{
+  "status": "partial_validation_not_full_workflow_acceptance",
+  "host": "192.168.150.63",
+  "packages": {
+    "torch": "2.15.0+cu132",
+    "py-soma-x": "0.3.6",
+    "warp-lang": "1.19.0"
+  },
+  "accepted_scoped_cases": [
+    {
+      "name": "native Warp cold compilation and kernel execution",
+      "devices": [
+        "cpu",
+        "cuda:0"
+      ],
+      "fields": [
+        "covariance",
+        "rotation",
+        "rodrigues",
+        "aligned"
+      ],
+      "warm_cache_reuses": 2,
+      "log": "/tmp/umr_warp_cache_test.log"
+    },
+    {
+      "name": "SOMA procedural modes and original tensor strides",
+      "cases": 6,
+      "fields_per_case": 33,
+      "log": "/tmp/umr_procedural_stride_test.log"
+    },
+    {
+      "name": "SOMA skinning batch broadcasting",
+      "cases": 8,
+      "fields_per_case": 11,
+      "log": "/tmp/umr_skinning_test.log"
+    },
+    {
+      "name": "BONES-SEED complete source wrapper",
+      "device": "cpu",
+      "cases": [
+        {
+          "lod": "low",
+          "frames": 37,
+          "chunk": 7,
+          "zero_fingers": false
+        },
+        {
+          "lod": "mid",
+          "frames": 37,
+          "chunk": 16,
+          "zero_fingers": true
+        }
+      ],
+      "fields_per_case": 6,
+      "fixture": "synthetic functional SOMA BVH; not a motion quality or speed benchmark"
+    },
+    {
+      "name": "BONES-SEED G1 full source and retarget",
+      "frames": 37,
+      "fields": 12,
+      "warm_start": "bidirectional",
+      "filter": "lqr",
+      "source_device": "cpu",
+      "artifact": "boneseed_retarget_37/parity.json"
+    },
+    {
+      "name": "isolated CPU MHR cold native-only start",
+      "fields": 10,
+      "python_visible": false,
+      "artifact": "isolated_mhr_cpu/runtime.trace"
+    },
+    {
+      "name": "Ctest after integration",
+      "passed": 7,
+      "total": 7
+    },
+    {
+      "name": "XLO full BONES-SEED source wrapper",
+      "device": "cpu",
+      "frames": 37,
+      "chunk": 7,
+      "fields": 6,
+      "log": "/tmp/umr_mhr_source_xlo2.log"
+    },
+    {
+      "name": "BONES-SEED correspondence dataset",
+      "fields": 31,
+      "points_per_sample": 256,
+      "artifact": "dataset_boneseed_motion/parity.json"
+    },
+    {
+      "name": "shape-only explicit/HOME/tilde asset discovery",
+      "cases": 3,
+      "fields": 31,
+      "points_per_sample": 32,
+      "log": "/tmp/umr_dataset_boneseed_shape2.log"
+    },
+    {
+      "name": "isolated full raw BONES-SEED to G1",
+      "fields": 12,
+      "frames": 37,
+      "cold_native_warp_compile": true,
+      "python_visible": false,
+      "artifact": "isolated_boneseed2/parity.json"
+    },
+    {
+      "name": "nullable/string template selection capture",
+      "cases": [
+        "null",
+        "false",
+        "off"
+      ],
+      "mapping_fields": 16,
+      "report_equal": true,
+      "log": "soma_mhr/umr_boneseed_template_selection.txt"
+    },
+    {
+      "name": "CTest including malformed quaternion/Rodrigues shape guards",
+      "passed": 8,
+      "total": 8
+    }
+  ],
+  "unresolved_default_gpu_gates": [
+    {
+      "operation": "vendor MHR TorchScript index_add",
+      "unchanged_baseline_self_difference_max_cm": 3.0517578125e-05,
+      "diagnostic_only": "deterministic algorithms resolves this stage; not enabled in production"
+    },
+    {
+      "operation": "sparse CSR joint regressor torch.mm",
+      "unchanged_baseline_self_difference_max_rig_cm": 3.0517578125e-05,
+      "diagnostic_only": "deterministic algorithms does not resolve; shared inputs isolate downstream tests"
+    },
+    {
+      "operation": "public skinning weight index_add",
+      "unchanged_baseline_self_difference_max": 5.960464477539063e-08,
+      "baseline_repeats": 30,
+      "log": "/tmp/umr_fold_repeat.json"
+    }
+  ],
+  "acceptance_rule": "Exact bytes, shapes, dtypes, ordering; no tolerance relaxation or diagnostic injection in production",
+  "speedup_claim": null,
+  "full_workflow_acceptance": false
+}

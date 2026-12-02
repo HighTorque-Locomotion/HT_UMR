@@ -1,0 +1,26 @@
+[
+  {
+    "case": "points_columns",
+    "category": "ValueError"
+  },
+  {
+    "case": "short_geoms",
+    "category": "IndexError"
+  },
+  {
+    "case": "short_parts",
+    "category": "ValueError"
+  },
+  {
+    "case": "positive_oob",
+    "category": "IndexError"
+  },
+  {
+    "case": "negative_oob",
+    "category": "IndexError"
+  },
+  {
+    "case": "negative_valid",
+    "category": "ValueError"
+  }
+]

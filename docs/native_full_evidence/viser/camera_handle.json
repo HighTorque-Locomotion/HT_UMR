@@ -1,0 +1,5 @@
+{
+  "events": 1000,
+  "state_quaternion_bytes_and_messages_exact": true,
+  "rollback_errors": 12
+}

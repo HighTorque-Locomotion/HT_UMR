@@ -1,0 +1,7 @@
+{
+  "exact": true,
+  "injected_thread_failures": 3,
+  "no_abort": true,
+  "no_deadlock": true,
+  "fixture": "scripts/benchmarks/native_workflow/check_thread_start_failure.py"
+}

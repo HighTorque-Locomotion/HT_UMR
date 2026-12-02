@@ -1,0 +1,110 @@
+[
+  {
+    "fixture": "<f4",
+    "exact": true
+  },
+  {
+    "fixture": ">f4",
+    "exact": true
+  },
+  {
+    "fixture": "<f8",
+    "exact": true
+  },
+  {
+    "fixture": ">f8",
+    "exact": true
+  },
+  {
+    "fixture": "<f2",
+    "exact": true
+  },
+  {
+    "fixture": ">f2",
+    "exact": true
+  },
+  {
+    "fixture": "i1",
+    "exact": true
+  },
+  {
+    "fixture": "u1",
+    "exact": true
+  },
+  {
+    "fixture": "<i2",
+    "exact": true
+  },
+  {
+    "fixture": ">i2",
+    "exact": true
+  },
+  {
+    "fixture": "<u2",
+    "exact": true
+  },
+  {
+    "fixture": "<i4",
+    "exact": true
+  },
+  {
+    "fixture": ">i4",
+    "exact": true
+  },
+  {
+    "fixture": "<u4",
+    "exact": true
+  },
+  {
+    "fixture": "<i8",
+    "exact": true
+  },
+  {
+    "fixture": ">i8",
+    "exact": true
+  },
+  {
+    "fixture": "<u8",
+    "exact": true
+  },
+  {
+    "fixture": "?",
+    "exact": true
+  },
+  {
+    "fixture": "<c8",
+    "exact": true
+  },
+  {
+    "fixture": ">c8",
+    "exact": true
+  },
+  {
+    "fixture": "<c16",
+    "exact": true
+  },
+  {
+    "fixture": "S8",
+    "exact": true
+  },
+  {
+    "fixture": "U8",
+    "exact": true
+  },
+  {
+    "fixture": "names_object",
+    "exact": true
+  },
+  {
+    "fixture": "names_i8",
+    "exact": true
+  },
+  {
+    "fixture": "names_?",
+    "exact": true
+  },
+  {
+    "fixture": "names_f8",
+    "exact": true
+  }
+]

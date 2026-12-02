@@ -1,0 +1,26 @@
+[
+  {
+    "case": 0,
+    "geoms": 9,
+    "messages": 30,
+    "binary_buffers": 6,
+    "messages_and_binary_exact": true,
+    "frame_updates_exact": 6
+  },
+  {
+    "case": 1,
+    "geoms": 72,
+    "messages": 460,
+    "binary_buffers": 118,
+    "messages_and_binary_exact": true,
+    "frame_updates_exact": 6
+  },
+  {
+    "case": 2,
+    "geoms": 66,
+    "messages": 387,
+    "binary_buffers": 60,
+    "messages_and_binary_exact": true,
+    "frame_updates_exact": 6
+  }
+]

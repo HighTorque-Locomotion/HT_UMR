@@ -1,0 +1,47 @@
+[
+  {
+    "paths": [
+      "scene"
+    ],
+    "exact": true
+  },
+  {
+    "paths": [
+      "missing",
+      "scene"
+    ],
+    "exact": true
+  },
+  {
+    "paths": [
+      "scene",
+      "direct"
+    ],
+    "exact": true
+  },
+  {
+    "paths": [
+      "direct",
+      "scene"
+    ],
+    "exact": true
+  },
+  {
+    "paths": [
+      "missing"
+    ],
+    "exact": true
+  },
+  {
+    "paths": [
+      ""
+    ],
+    "exact": true
+  },
+  {
+    "paths": [
+      "/media/old/Elements/UMR/scene"
+    ],
+    "exact": true
+  }
+]

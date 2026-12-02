@@ -1,0 +1,125 @@
+{
+  "cases": [
+    {
+      "case": 0,
+      "input": "normal",
+      "args": [
+        "--dry-run"
+      ],
+      "statuses": [
+        0,
+        0
+      ]
+    },
+    {
+      "case": 1,
+      "input": "normal",
+      "args": [
+        "--dry-run",
+        "--start",
+        "2",
+        "--end",
+        "6"
+      ],
+      "statuses": [
+        0,
+        0
+      ]
+    },
+    {
+      "case": 2,
+      "input": "wide",
+      "args": [
+        "--dry-run"
+      ],
+      "statuses": [
+        0,
+        0
+      ]
+    },
+    {
+      "case": 3,
+      "input": "narrow",
+      "args": [
+        "--dry-run"
+      ],
+      "statuses": [
+        1,
+        1
+      ]
+    },
+    {
+      "case": 4,
+      "input": "vector",
+      "args": [
+        "--dry-run"
+      ],
+      "statuses": [
+        1,
+        1
+      ]
+    },
+    {
+      "case": 5,
+      "input": "normal",
+      "args": [
+        "--dry-run",
+        "--start",
+        "99999"
+      ],
+      "statuses": [
+        1,
+        1
+      ]
+    },
+    {
+      "case": 6,
+      "input": "absent",
+      "args": [
+        "--dry-run"
+      ],
+      "statuses": [
+        1,
+        1
+      ]
+    },
+    {
+      "case": 7,
+      "input": "normal",
+      "args": [
+        "--record-video",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/view_workflow_folder_regression2/clip.mp4",
+        "--record-width",
+        "320",
+        "--record-height",
+        "240",
+        "--start",
+        "2",
+        "--end",
+        "6",
+        "--record-fps",
+        "24"
+      ],
+      "statuses": [
+        0,
+        0
+      ]
+    },
+    {
+      "case": 8,
+      "input": "normal",
+      "args": [
+        "--record-video",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/view_workflow_folder_regression2/bad.mp4",
+        "--record-width",
+        "0"
+      ],
+      "statuses": [
+        1,
+        1
+      ]
+    }
+  ],
+  "pipeline_view_dry_run": true,
+  "pixel_equality_claim": false
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "case": 0,
+    "vertices": 1,
+    "text_exact": true,
+    "bounds_exact": true
+  },
+  {
+    "case": 1,
+    "vertices": 3,
+    "text_exact": true,
+    "bounds_exact": true
+  },
+  {
+    "case": 2,
+    "vertices": 300,
+    "text_exact": true,
+    "bounds_exact": true
+  },
+  {
+    "case": 3,
+    "vertices": 73,
+    "text_exact": true,
+    "bounds_exact": true
+  },
+  {
+    "case": 4,
+    "vertices": 5,
+    "text_exact": true,
+    "bounds_exact": true
+  },
+  {
+    "case": 5,
+    "vertices": 2,
+    "text_exact": true,
+    "bounds_exact": true
+  }
+]

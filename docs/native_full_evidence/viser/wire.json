@@ -1,0 +1,40 @@
+[
+  {
+    "metadata_cases": 67,
+    "encoded_bytes_exact": true,
+    "roundtrip_exact": true
+  },
+  {
+    "window": 0,
+    "metadata_bytes_exact": true,
+    "binary_buffers_and_alignment_exact": true
+  },
+  {
+    "window": 1,
+    "metadata_bytes_exact": true,
+    "binary_buffers_and_alignment_exact": true
+  },
+  {
+    "window": 2,
+    "metadata_bytes_exact": true,
+    "binary_buffers_and_alignment_exact": true
+  },
+  {
+    "window": 3,
+    "metadata_bytes_exact": true,
+    "binary_buffers_and_alignment_exact": true
+  },
+  {
+    "window": 4,
+    "metadata_bytes_exact": true,
+    "binary_buffers_and_alignment_exact": true
+  },
+  {
+    "incoming_binary_cases": 3,
+    "exact": true
+  },
+  {
+    "malformed_cases": 11,
+    "rejected": true
+  }
+]

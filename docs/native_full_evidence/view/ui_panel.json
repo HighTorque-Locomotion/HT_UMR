@@ -1,0 +1,146 @@
+[
+  {
+    "case": 0,
+    "draw_commands": 24,
+    "controls": 12,
+    "all_fields_exact": true
+  },
+  {
+    "case": 1,
+    "draw_commands": 24,
+    "controls": 12,
+    "all_fields_exact": true
+  },
+  {
+    "case": 2,
+    "draw_commands": 24,
+    "controls": 12,
+    "all_fields_exact": true
+  },
+  {
+    "case": 3,
+    "draw_commands": 24,
+    "controls": 12,
+    "all_fields_exact": true
+  },
+  {
+    "case": 4,
+    "draw_commands": 24,
+    "controls": 12,
+    "all_fields_exact": true
+  },
+  {
+    "case": 5,
+    "draw_commands": 24,
+    "controls": 12,
+    "all_fields_exact": true
+  },
+  {
+    "case": 6,
+    "draw_commands": 24,
+    "controls": 12,
+    "all_fields_exact": true
+  },
+  {
+    "case": 7,
+    "draw_commands": 24,
+    "controls": 12,
+    "all_fields_exact": true
+  },
+  {
+    "case": 8,
+    "draw_commands": 24,
+    "controls": 12,
+    "all_fields_exact": true
+  },
+  {
+    "case": 9,
+    "draw_commands": 24,
+    "controls": 12,
+    "all_fields_exact": true
+  },
+  {
+    "case": 10,
+    "draw_commands": 24,
+    "controls": 12,
+    "all_fields_exact": true
+  },
+  {
+    "case": 11,
+    "draw_commands": 24,
+    "controls": 12,
+    "all_fields_exact": true
+  },
+  {
+    "case": 12,
+    "draw_commands": 24,
+    "controls": 12,
+    "all_fields_exact": true
+  },
+  {
+    "case": 13,
+    "draw_commands": 24,
+    "controls": 12,
+    "all_fields_exact": true
+  },
+  {
+    "case": 14,
+    "draw_commands": 24,
+    "controls": 12,
+    "all_fields_exact": true
+  },
+  {
+    "case": 15,
+    "draw_commands": 24,
+    "controls": 12,
+    "all_fields_exact": true
+  },
+  {
+    "case": 16,
+    "draw_commands": 24,
+    "controls": 12,
+    "all_fields_exact": true
+  },
+  {
+    "case": 17,
+    "draw_commands": 24,
+    "controls": 12,
+    "all_fields_exact": true
+  },
+  {
+    "case": 18,
+    "draw_commands": 24,
+    "controls": 12,
+    "all_fields_exact": true
+  },
+  {
+    "case": 19,
+    "draw_commands": 24,
+    "controls": 12,
+    "all_fields_exact": true
+  },
+  {
+    "case": 20,
+    "draw_commands": 24,
+    "controls": 12,
+    "all_fields_exact": true
+  },
+  {
+    "case": 21,
+    "draw_commands": 24,
+    "controls": 12,
+    "all_fields_exact": true
+  },
+  {
+    "case": 22,
+    "draw_commands": 24,
+    "controls": 12,
+    "all_fields_exact": true
+  },
+  {
+    "case": 23,
+    "draw_commands": 24,
+    "controls": 12,
+    "all_fields_exact": true
+  }
+]

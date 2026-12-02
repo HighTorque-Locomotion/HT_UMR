@@ -1,0 +1,18 @@
+{
+  "forward_qpos": {
+    "exact": true,
+    "max_abs": 0.0
+  },
+  "forward_costs": {
+    "exact": true,
+    "max_abs": 0.0
+  },
+  "backward_qpos": {
+    "exact": true,
+    "max_abs": 0.0
+  },
+  "backward_costs": {
+    "exact": true,
+    "max_abs": 0.0
+  }
+}

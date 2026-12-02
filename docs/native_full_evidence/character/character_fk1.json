@@ -1,0 +1,10 @@
+{
+  "frames": 78,
+  "fields": [
+    "body_names",
+    "body_pos",
+    "body_rot_xyzw",
+    "body_matrix"
+  ],
+  "exact": true
+}

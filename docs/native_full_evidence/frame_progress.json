@@ -1,0 +1,29 @@
+{
+  "status": "in_progress_not_full_workflow",
+  "matmul_exact_cases": 46,
+  "sort_partition_exact_cases": 209,
+  "kinematics_bounds_collision_exact_cases": 20,
+  "synthetic_frame_exact_cases": 64,
+  "synthetic_iterations_per_case": 3,
+  "real_g1_frames": 3945,
+  "real_g1_iterations": [
+    15,
+    1,
+    1
+  ],
+  "compared_frame_boundaries": [
+    "J",
+    "residual",
+    "dq",
+    "integrated_clamped_qpos",
+    "final_cost"
+  ],
+  "full_trajectory_accepted": false,
+  "native_workflow_groups_completed": 0,
+  "real_g1_directional_frame_calls": 7890,
+  "real_g1_directional_float64_states_and_costs": "bit_exact",
+  "real_g1_dp": "bit_exact",
+  "real_g1_post_lqr_float32_qpos": "bit_exact",
+  "trajectory_scope": "cached source + captured setup; not complete raw-to-output acceptance",
+  "native_g1_slots_binding": "bit_exact from original slots NPZ and robot config"
+}

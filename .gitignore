@@ -58,3 +58,9 @@ scripts/umr_acceleration/*.new
 scripts/umr_acceleration/build.json
 scripts/umr_acceleration/clarabel_core/target/
 scripts/umr_acceleration/clarabel_core/build.json
+
+# Isolated exact-migration experiment: build on the target host
+scripts/native_exact/*.so
+scripts/native_exact/*.dylib
+scripts/native_exact/*.new
+scripts/native_exact/build.json

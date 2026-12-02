@@ -32,6 +32,8 @@ if str(SCRIPTS) not in sys.path:
 import smpl_surface_retarget_common as common  # noqa: E402
 import retarget_smpl_to_humanoid_surface_vector as full_retarget  # noqa: E402
 import shared_smplx_correspondence  # noqa: E402
+from batch_observability import profile_run, timed, call as profile_call, write_result  # noqa: E402
+from source_feature_storage import save_cache, load_cache, ChunkStore, chunk_view  # noqa: E402
 from humanoid_retarget_config import load_config, resolve_path, robot_config, section  # noqa: E402
 from mujoco_geom_surface import geom_local_mesh, surface_geom_ids  # noqa: E402
 from mujoco_point_cloud_center import point_cloud_center_frame  # noqa: E402
@@ -663,6 +665,7 @@ def collect_root_mesh(model, data, geom_ids, point_cloud_center_name):
     )
 
 
+@timed("robot_binding")
 def bind_robot_slots(
     model,
     args,
@@ -975,6 +978,7 @@ def update_ground_contact_anchors(model, data, qpos, robot_template, active_slot
         anchor_state[int(slot_id)] = target
 
 
+@timed("solve_frames")
 def solve_frame_body_segment_qp(
     model,
     data,
@@ -1505,7 +1509,7 @@ def estimate_ground_z_stream(sequence, frame_ids, args, source_joint_names=None,
         ]
     for start in range(0, len(frame_ids), chunk_size):
         chunk_ids = frame_ids[start : start + chunk_size]
-        _vertices, joints, _faces = common.source_motion_vertices_joints(
+        _vertices, joints, _faces = profile_call("source_motion_with_D2H", common.source_motion_vertices_joints,
             sequence,
             chunk_ids,
             args.smplx_model_dir,
@@ -1591,7 +1595,17 @@ def source_cache_self_contact_maps(cache, frame_indices):
     return maps
 
 
-def save_source_feature_cache(
+@timed("source_prepare_total")
+def save_source_feature_cache(cache_path, **kwargs):
+    if Path(cache_path).suffix == ".npycache":
+        with ChunkStore(cache_path, len(kwargs["frame_ids"])) as store:
+            return _save_source_feature_cache_impl(
+                cache_path, chunk_store=store, **kwargs
+            )
+    return _save_source_feature_cache_impl(cache_path, **kwargs)
+
+
+def _save_source_feature_cache_impl(
     cache_path,
     *,
     args,
@@ -1608,6 +1622,7 @@ def save_source_feature_cache(
     source_binding,
     source_slot_part_ids,
     selected_slot_ids,
+    chunk_store=None,
 ):
     chunk_size = max(1, min(int(args.stream_chunk_frames or len(frame_ids)), 10800))
     slot_chunks = []
@@ -1622,13 +1637,15 @@ def save_source_feature_cache(
 
         toe_ids = [
             soma_source.soma_joint_index(source_joint_names, "LeftToeBase", "LeftFoot"),
-            soma_source.soma_joint_index(source_joint_names, "RightToeBase", "RightFoot"),
+            soma_source.soma_joint_index(
+                source_joint_names, "RightToeBase", "RightFoot"
+            ),
         ]
 
     for start in range(0, len(frame_ids), chunk_size):
         end = min(start + chunk_size, len(frame_ids))
         chunk_ids = frame_ids[start:end]
-        vertices_world, joints_world, _faces = common.source_motion_vertices_joints(
+        vertices_world, joints_world, _faces = profile_call("source_motion_with_D2H", common.source_motion_vertices_joints,
             sequence,
             chunk_ids,
             args.smplx_model_dir,
@@ -1641,8 +1658,12 @@ def save_source_feature_cache(
             smplx_batch_size_safety_factor=args.smplx_batch_size_safety_factor,
         )
         source_up = sequence.get("output_up", "z")
-        vertices_world = common.source_points_to_retarget_frame(vertices_world, source_model_type, source_up)
-        joints_world = common.source_points_to_retarget_frame(joints_world, source_model_type, source_up)
+        vertices_world = common.source_points_to_retarget_frame(
+            vertices_world, source_model_type, source_up
+        )
+        joints_world = common.source_points_to_retarget_frame(
+            joints_world, source_model_type, source_up
+        )
         if str(args.source_ground_align) != "none":
             min_toe_z = min(min_toe_z, float(joints_world[:, toe_ids, 2].min()))
         vertices_scaled = vertices_world * float(smpl_scale)
@@ -1652,19 +1673,38 @@ def save_source_feature_cache(
             faces,
             source_binding,
         )
-        slot_chunks.append(source_slots.astype(np.float32))
-        normal_chunks.append(source_slot_normals.astype(np.float32))
-        joint_chunks.append(joints_scaled.astype(np.float32))
-        if str(args.surface_normal_cost_mode) == "tpose_offset":
-            rotation_chunks.append(
-                source_face_rotations_for_vertices(
-                    vertices_scaled,
-                    template_vertices_centered,
-                    faces,
-                    source_binding,
-                    selected_slot_ids,
-                )
+        if chunk_store is None:
+            slot_chunks.append(source_slots.astype(np.float32))
+            normal_chunks.append(source_slot_normals.astype(np.float32))
+            joint_chunks.append(joints_scaled.astype(np.float32))
+        else:
+            chunk_store.write(
+                "source_slots", start, end, source_slots.astype(np.float32, copy=False)
             )
+            chunk_store.write(
+                "source_slot_normals",
+                start,
+                end,
+                source_slot_normals.astype(np.float32, copy=False),
+            )
+            chunk_store.write(
+                "joints_scaled",
+                start,
+                end,
+                joints_scaled.astype(np.float32, copy=False),
+            )
+        if str(args.surface_normal_cost_mode) == "tpose_offset":
+            rotation = source_face_rotations_for_vertices(
+                vertices_scaled,
+                template_vertices_centered,
+                faces,
+                source_binding,
+                selected_slot_ids,
+            )
+            if chunk_store is None:
+                rotation_chunks.append(rotation)
+            else:
+                chunk_store.write("source_face_rotations", start, end, rotation)
         print(
             f"[SourceFeatureFeeder] frames={end}/{len(frame_ids)} chunk={end - start} "
             f"device={args.smplx_device}",
@@ -1674,19 +1714,37 @@ def save_source_feature_cache(
     ground_z = 0.0 if str(args.source_ground_align) == "none" else float(min_toe_z)
     if ground_z >= float(args.mat_height):
         ground_z -= float(args.mat_height)
-    source_slots = np.concatenate(slot_chunks, axis=0)
-    source_slot_normals = np.concatenate(normal_chunks, axis=0)
-    joints_scaled = np.concatenate(joint_chunks, axis=0)
+    source_slots = (
+        np.concatenate(slot_chunks, axis=0)
+        if chunk_store is None
+        else chunk_store.array("source_slots")
+    )
+    source_slot_normals = (
+        np.concatenate(normal_chunks, axis=0)
+        if chunk_store is None
+        else chunk_store.array("source_slot_normals")
+    )
+    joints_scaled = (
+        np.concatenate(joint_chunks, axis=0)
+        if chunk_store is None
+        else chunk_store.array("joints_scaled")
+    )
     ground_shift_scaled = float(ground_z) * float(smpl_scale)
     source_slots[:, :, 2] -= ground_shift_scaled
     joints_scaled[:, :, 2] -= ground_shift_scaled
-    source_face_rotations = (
-        np.concatenate(rotation_chunks, axis=0)
-        if rotation_chunks
-        else np.zeros((len(frame_ids), 0, 3, 3), dtype=np.float32)
-    )
+    if chunk_store is not None and "source_face_rotations" in chunk_store.arrays:
+        source_face_rotations = chunk_store.array("source_face_rotations")
+    else:
+        source_face_rotations = (
+            np.concatenate(rotation_chunks, axis=0)
+            if rotation_chunks
+            else np.zeros((len(frame_ids), 0, 3, 3), dtype=np.float32)
+        )
 
-    if float(args.ground_contact_map_cost) > 0.0 or float(args.ground_contact_anchor_cost) > 0.0:
+    if (
+        float(args.ground_contact_map_cost) > 0.0
+        or float(args.ground_contact_anchor_cost) > 0.0
+    ):
         ground, raw_ground, ground_weights = common.compute_source_slot_ground_contact(
             source_slots,
             snap_threshold=float(args.ground_contact_map_snap_threshold),
@@ -1709,7 +1767,9 @@ def save_source_feature_cache(
             body_topk=body_topk,
             log_prefix="SourceFeatureFeeder",
         )
-        source_self_maps = merge_self_contact_maps([maps_by_mode[mode] for mode in modes])
+        source_self_maps = merge_self_contact_maps(
+            [maps_by_mode[mode] for mode in modes]
+        )
         pair_ids, pair_distances, pair_counts = pack_self_contact_maps(source_self_maps)
         pair_weights = pack_self_contact_map_weights(source_self_maps)
     else:
@@ -1720,33 +1780,33 @@ def save_source_feature_cache(
 
     cache_path = Path(cache_path)
     cache_path.parent.mkdir(parents=True, exist_ok=True)
-    temporary = cache_path.with_name(f".{cache_path.name}.tmp.{os.getpid()}")
-    with temporary.open("wb") as handle:
-        np.savez(
-            handle,
-            version=np.asarray([SOURCE_FEATURE_CACHE_VERSION], dtype=np.int32),
-            source_data=np.asarray(str(Path(args.data).resolve())),
-            source_sequence_key=np.asarray(str(seq_key)),
-            template_name=np.asarray(str(template_cfg["name"])),
-            slots_path=np.asarray(str(Path(args.slots).resolve())),
-            frame_ids=np.asarray(frame_ids, dtype=np.int32),
-            smpl_scale=np.asarray([float(smpl_scale)], dtype=np.float32),
-            ground_z=np.asarray([float(ground_z)], dtype=np.float32),
-            source_slots=source_slots.astype(np.float32),
-            source_slot_normals=source_slot_normals.astype(np.float32),
-            source_face_rotations=source_face_rotations.astype(np.float32),
-            joints_scaled=joints_scaled.astype(np.float32),
-            source_slot_part_ids=np.asarray(source_slot_part_ids, dtype=np.int32),
-            selected_slot_ids=np.asarray(selected_slot_ids, dtype=np.int32),
-            ground=ground.astype(np.float32),
-            raw_ground=raw_ground.astype(np.float32),
-            ground_weights=ground_weights.astype(np.float32),
-            self_contact_pair_ids=pair_ids.astype(np.int32),
-            self_contact_distances=pair_distances.astype(np.float32),
-            self_contact_weights=pair_weights.astype(np.float32),
-            self_contact_counts=pair_counts.astype(np.int32),
-        )
-    os.replace(temporary, cache_path)
+    payload = dict(
+        version=np.asarray([SOURCE_FEATURE_CACHE_VERSION], dtype=np.int32),
+        source_data=np.asarray(str(Path(args.data).resolve())),
+        source_sequence_key=np.asarray(str(seq_key)),
+        template_name=np.asarray(str(template_cfg["name"])),
+        slots_path=np.asarray(str(Path(args.slots).resolve())),
+        frame_ids=np.asarray(frame_ids, dtype=np.int32),
+        smpl_scale=np.asarray([float(smpl_scale)], dtype=np.float32),
+        ground_z=np.asarray([float(ground_z)], dtype=np.float32),
+        source_slots=source_slots.astype(np.float32, copy=False),
+        source_slot_normals=source_slot_normals.astype(np.float32, copy=False),
+        source_face_rotations=source_face_rotations.astype(np.float32, copy=False),
+        joints_scaled=joints_scaled.astype(np.float32, copy=False),
+        source_slot_part_ids=np.asarray(source_slot_part_ids, dtype=np.int32),
+        selected_slot_ids=np.asarray(selected_slot_ids, dtype=np.int32),
+        ground=ground.astype(np.float32, copy=False),
+        raw_ground=raw_ground.astype(np.float32, copy=False),
+        ground_weights=ground_weights.astype(np.float32, copy=False),
+        self_contact_pair_ids=pair_ids.astype(np.int32, copy=False),
+        self_contact_distances=pair_distances.astype(np.float32, copy=False),
+        self_contact_weights=pair_weights.astype(np.float32, copy=False),
+        self_contact_counts=pair_counts.astype(np.int32, copy=False),
+    )
+    if chunk_store is None:
+        save_cache(cache_path, payload)
+    else:
+        chunk_store.finish(payload)
     print(
         f"[SourceFeatureFeeder] saved {cache_path} frames={len(frame_ids)} "
         f"slots={source_slots.shape[1]} ground_z={ground_z:.6f}",
@@ -1754,23 +1814,62 @@ def save_source_feature_cache(
     )
 
 
-def load_source_feature_cache(cache_path, *, args, seq_key, frame_ids, template_cfg, smpl_scale, source_slot_part_ids, selected_slot_ids):
+@timed("cache_load")
+def load_source_feature_cache(
+    cache_path,
+    *,
+    args,
+    seq_key,
+    frame_ids,
+    template_cfg,
+    smpl_scale,
+    source_slot_part_ids,
+    selected_slot_ids,
+):
     path = Path(cache_path)
     if not path.exists():
         raise FileNotFoundError(f"Source feature cache not found: {path}")
-    with np.load(path, allow_pickle=False) as payload:
-        cache = {key: np.asarray(payload[key]) for key in payload.files}
+    cache = load_cache(path)
     if int(cache["version"].reshape(-1)[0]) != SOURCE_FEATURE_CACHE_VERSION:
         raise ValueError(f"Unsupported source feature cache version in {path}")
     checks = (
-        (str(cache["source_data"].reshape(-1)[0]) == str(Path(args.data).resolve()), "source_data"),
+        (
+            str(cache["source_data"].reshape(-1)[0]) == str(Path(args.data).resolve()),
+            "source_data",
+        ),
         (str(cache["source_sequence_key"].reshape(-1)[0]) == str(seq_key), "sequence"),
-        (str(cache["template_name"].reshape(-1)[0]) == str(template_cfg["name"]), "template"),
-        (str(cache["slots_path"].reshape(-1)[0]) == str(Path(args.slots).resolve()), "slots"),
-        (np.array_equal(cache["frame_ids"], np.asarray(frame_ids, dtype=np.int32)), "frame_ids"),
-        (np.isclose(float(cache["smpl_scale"].reshape(-1)[0]), float(smpl_scale), rtol=1e-5), "smpl_scale"),
-        (np.array_equal(cache["source_slot_part_ids"], np.asarray(source_slot_part_ids, dtype=np.int32)), "slot_parts"),
-        (np.array_equal(cache["selected_slot_ids"], np.asarray(selected_slot_ids, dtype=np.int32)), "selected_slots"),
+        (
+            str(cache["template_name"].reshape(-1)[0]) == str(template_cfg["name"]),
+            "template",
+        ),
+        (
+            str(cache["slots_path"].reshape(-1)[0]) == str(Path(args.slots).resolve()),
+            "slots",
+        ),
+        (
+            np.array_equal(cache["frame_ids"], np.asarray(frame_ids, dtype=np.int32)),
+            "frame_ids",
+        ),
+        (
+            np.isclose(
+                float(cache["smpl_scale"].reshape(-1)[0]), float(smpl_scale), rtol=1e-5
+            ),
+            "smpl_scale",
+        ),
+        (
+            np.array_equal(
+                cache["source_slot_part_ids"],
+                np.asarray(source_slot_part_ids, dtype=np.int32),
+            ),
+            "slot_parts",
+        ),
+        (
+            np.array_equal(
+                cache["selected_slot_ids"],
+                np.asarray(selected_slot_ids, dtype=np.int32),
+            ),
+            "selected_slots",
+        ),
     )
     failed = [label for ok, label in checks if not ok]
     if failed:
@@ -1861,6 +1960,7 @@ def object_contact_source_from_template(args, template, frame_ids, source_slots,
         "motion_quats_wxyz": object_motion["quats_wxyz"].astype(np.float32),
     }
 
+@profile_run
 def main(argv=None):
     args = parse_args(argv)
     if not Path(args.data).exists():
@@ -2199,13 +2299,13 @@ def main(argv=None):
         for chunk_indices in iter_stream_chunks(reverse):
             cache_indices = np.asarray(chunk_indices, dtype=np.int32)
             if source_feature_cache is not None:
-                source_slots = source_feature_cache["source_slots"][cache_indices]
-                source_slot_normals = source_feature_cache["source_slot_normals"][cache_indices]
-                joints_scaled = source_feature_cache["joints_scaled"][cache_indices]
+                source_slots = chunk_view(source_feature_cache["source_slots"], cache_indices)
+                source_slot_normals = chunk_view(source_feature_cache["source_slot_normals"], cache_indices)
+                joints_scaled = chunk_view(source_feature_cache["joints_scaled"], cache_indices)
                 if source_feature_cache["ground"].size > 0:
-                    source_ground_contact_distances = source_feature_cache["ground"][cache_indices]
-                    raw_source_ground_contact_distances = source_feature_cache["raw_ground"][cache_indices]
-                    source_ground_contact_weight_distances = source_feature_cache["ground_weights"][cache_indices]
+                    source_ground_contact_distances = chunk_view(source_feature_cache["ground"], cache_indices)
+                    raw_source_ground_contact_distances = chunk_view(source_feature_cache["raw_ground"], cache_indices)
+                    source_ground_contact_weight_distances = chunk_view(source_feature_cache["ground_weights"], cache_indices)
                 else:
                     source_ground_contact_distances = None
                     raw_source_ground_contact_distances = None
@@ -2216,7 +2316,7 @@ def main(argv=None):
                     else None
                 )
                 if surface_normal_cost_mode == "tpose_offset":
-                    rotations = source_feature_cache["source_face_rotations"][cache_indices]
+                    rotations = chunk_view(source_feature_cache["source_face_rotations"], cache_indices)
                     selected_normal_targets = normalize_vectors(
                         np.einsum(
                             "fsij,sj->fsi",
@@ -2230,7 +2330,7 @@ def main(argv=None):
                     surface_normal_targets = None
             else:
                 chunk_ids = frame_ids[cache_indices]
-                vertices_world, joints_world, _faces = common.source_motion_vertices_joints(
+                vertices_world, joints_world, _faces = profile_call("source_motion_with_D2H", common.source_motion_vertices_joints,
                     sequence,
                     chunk_ids,
                     args.smplx_model_dir,
@@ -2447,7 +2547,7 @@ def main(argv=None):
     if str(args.trajectory_filter_mode).lower() == "lqr":
         unfiltered_qpos_seq = qpos_seq.copy()
         raw_summary = common.qpos_temporal_summary(unfiltered_qpos_seq, joint_qpos_addrs)
-        qpos_seq = common.lqr_smooth_qpos_sequence(
+        qpos_seq = profile_call("trajectory_filter", common.lqr_smooth_qpos_sequence,
             model,
             unfiltered_qpos_seq,
             joint_qpos_addrs,
@@ -2509,7 +2609,7 @@ def main(argv=None):
         "ground_z": np.asarray([ground_z], dtype=np.float32),
         "zero_source_finger_pose": np.asarray([bool(args.zero_source_finger_pose)]),
     }
-    np.savez_compressed(args.out, **output_payload)
+    write_result(args.out, output_payload, str(args.config_data.get("retarget", {}).get("output_compression", "compressed")))
     print(
         f"[HumanoidRetarget] saved {args.out} qpos={qpos_seq.shape} "
         f"cost mean={float(costs.mean()):.6f} max={float(costs.max()):.6f}"

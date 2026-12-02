@@ -1,0 +1,50 @@
+[
+  {
+    "fixture": 0,
+    "variant": "uniform",
+    "motions": 2,
+    "shapes": 1,
+    "limit": 0,
+    "exact": true
+  },
+  {
+    "fixture": 1,
+    "variant": "proportional",
+    "motions": 2,
+    "shapes": 3,
+    "limit": 0,
+    "exact": true
+  },
+  {
+    "fixture": 2,
+    "variant": "proportional",
+    "motions": 2,
+    "shapes": 2,
+    "limit": 1,
+    "exact": true
+  },
+  {
+    "fixture": 3,
+    "variant": "proportional",
+    "motions": 1,
+    "shapes": 1,
+    "limit": 0,
+    "both_rejected": true
+  },
+  {
+    "fixture": 4,
+    "variant": "proportional",
+    "motions": 1,
+    "shapes": 1,
+    "limit": 0,
+    "both_rejected": true
+  },
+  {
+    "fixture": 5,
+    "variant": "uniform",
+    "motions": 0,
+    "shapes": 1,
+    "limit": 0,
+    "both_rejected": true
+  }
+]

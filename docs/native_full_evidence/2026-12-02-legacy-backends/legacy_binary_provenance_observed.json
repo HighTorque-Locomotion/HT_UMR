@@ -1,0 +1,18 @@
+{
+  "active": [
+    {
+      "pid": 410759,
+      "command": "/home/sunteng/HPXLoco_ht/native_full_20261201/build/umr-native retarget-accelerated --root /home/sunteng/HPXLoco_ht/native_exact_20261201/repo --backend native -- --config /home/sunteng/HPXLoco_ht/native_full_20261201/legacy_full_piplus_1/config.json --out /home/sunteng/HPXLoco_ht/native_full_20261201/legacy_full_piplus_1/result.npz --local-region-prepared /home/sunteng/HPXLoco_ht/HT_UMR_cpp_integration/output/piplus_validation/prepared --local-region-audit-dir /home/sunteng/HPXLoco_ht/native_full_20261201/legacy_full_piplus_1/audit_native_native ",
+      "exe_sha256": "9489d43c6df52bef80fd6c8e1715986c845722e33935877b7b7b8a2d82f265ef"
+    },
+    {
+      "pid": 412074,
+      "robot": "piplus",
+      "backend": "cpp",
+      "exe_sha256": "9489d43c6df52bef80fd6c8e1715986c845722e33935877b7b7b8a2d82f265ef",
+      "observation": "Read /proc/412074/exe during native cpp run; not launch-time hash."
+    }
+  ],
+  "current_binary_sha256": "9489d43c6df52bef80fd6c8e1715986c845722e33935877b7b7b8a2d82f265ef",
+  "note": "Observed during run, not an initial-launch hash; earlier completed native run hash unavailable."
+}

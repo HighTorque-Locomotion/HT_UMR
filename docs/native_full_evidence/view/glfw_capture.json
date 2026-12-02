@@ -1,0 +1,16 @@
+{
+  "snapshot_pixels_exact": true,
+  "snapshot_shape": [
+    1440,
+    2560,
+    3
+  ],
+  "different_channels": 0,
+  "video_bytes_exact": true,
+  "final_state_exact_except_wallclock_pulse": true,
+  "original_writer": {
+    "submitted": 2,
+    "written": 2,
+    "dropped": 0
+  }
+}

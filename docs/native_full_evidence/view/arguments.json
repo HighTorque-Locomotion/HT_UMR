@@ -1,0 +1,137 @@
+[
+  {
+    "args": [],
+    "accepted": true,
+    "match": true
+  },
+  {
+    "args": [
+      "--result",
+      "output/pipluspro_retarget/smpl_motion_pipluspro.npz"
+    ],
+    "accepted": true,
+    "match": true
+  },
+  {
+    "args": [
+      "--source-slot-offset",
+      "-1",
+      "0.2",
+      "3"
+    ],
+    "accepted": true,
+    "match": true
+  },
+  {
+    "args": [
+      "--robot-object-offset",
+      "1",
+      "2",
+      "3",
+      "--play",
+      "--no-loop"
+    ],
+    "accepted": true,
+    "match": true
+  },
+  {
+    "args": [
+      "--record-video",
+      "/tmp/a.mp4",
+      "--record-fps",
+      "29.97",
+      "--start",
+      "3",
+      "--end",
+      "80"
+    ],
+    "accepted": true,
+    "match": true
+  },
+  {
+    "args": [
+      "--camera-mode",
+      "fixed-robot-smpl-midpoint",
+      "--no-lock-camera",
+      "--show-source-slots"
+    ],
+    "accepted": true,
+    "match": true
+  },
+  {
+    "args": [
+      "--viewer-backend",
+      "viser",
+      "--viser-port",
+      "8081",
+      "--ghost-trail"
+    ],
+    "accepted": true,
+    "match": true
+  },
+  {
+    "args": [
+      "--all-smpl-point-offset",
+      "1",
+      "2",
+      "3",
+      "--source-object-offset",
+      "4",
+      "5",
+      "6"
+    ],
+    "accepted": true,
+    "match": true
+  },
+  {
+    "args": [
+      "--source-slot-offset",
+      "1",
+      "2"
+    ],
+    "accepted": false,
+    "match": true
+  },
+  {
+    "args": [
+      "--source-slot-offset=1",
+      "2",
+      "3"
+    ],
+    "accepted": false,
+    "match": true
+  },
+  {
+    "args": [
+      "--camera-mode",
+      "wrong"
+    ],
+    "accepted": false,
+    "match": true
+  },
+  {
+    "args": [
+      "--record-width",
+      "bad"
+    ],
+    "accepted": false,
+    "match": true
+  },
+  {
+    "args": [
+      "--unknown"
+    ],
+    "accepted": false,
+    "match": true
+  },
+  {
+    "args": [
+      "--source-slot-offset",
+      "-1e-3",
+      "0",
+      "0"
+    ],
+    "accepted": true,
+    "match": true
+  }
+]

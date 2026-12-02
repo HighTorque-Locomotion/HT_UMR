@@ -1,0 +1,325 @@
+[
+  {
+    "argv": [],
+    "exact": true
+  },
+  {
+    "argv": [
+      "--data",
+      "/tmp/character-test"
+    ],
+    "exact": true
+  },
+  {
+    "argv": [
+      "--seq-key",
+      "fixture"
+    ],
+    "exact": true
+  },
+  {
+    "argv": [
+      "--seq-index",
+      "3"
+    ],
+    "exact": true
+  },
+  {
+    "argv": [
+      "--source-xml",
+      "/tmp/character-test"
+    ],
+    "exact": true
+  },
+  {
+    "argv": [
+      "--source-name",
+      "fixture"
+    ],
+    "exact": true
+  },
+  {
+    "argv": [
+      "--robot-xml",
+      "/tmp/character-test"
+    ],
+    "exact": true
+  },
+  {
+    "argv": [
+      "--slots",
+      "/tmp/character-test"
+    ],
+    "exact": true
+  },
+  {
+    "argv": [
+      "--slots-field",
+      "fixture"
+    ],
+    "exact": true
+  },
+  {
+    "argv": [
+      "--robot-name",
+      "fixture"
+    ],
+    "exact": true
+  },
+  {
+    "argv": [
+      "--out",
+      "/tmp/character-test"
+    ],
+    "exact": true
+  },
+  {
+    "argv": [
+      "--start",
+      "3"
+    ],
+    "exact": true
+  },
+  {
+    "argv": [
+      "--end",
+      "3"
+    ],
+    "exact": true
+  },
+  {
+    "argv": [
+      "--stride",
+      "3"
+    ],
+    "exact": true
+  },
+  {
+    "argv": [
+      "--max-frames",
+      "3"
+    ],
+    "exact": true
+  },
+  {
+    "argv": [
+      "--robot-height",
+      "0.37"
+    ],
+    "exact": true
+  },
+  {
+    "argv": [
+      "--source-height",
+      "0.37"
+    ],
+    "exact": true
+  },
+  {
+    "argv": [
+      "--source-height-axis",
+      "auto"
+    ],
+    "exact": true
+  },
+  {
+    "argv": [
+      "--robot-height-axis",
+      "auto"
+    ],
+    "exact": true
+  },
+  {
+    "argv": [
+      "--mat-height",
+      "0.37"
+    ],
+    "exact": true
+  },
+  {
+    "argv": [
+      "--source-ground-align",
+      "ground_min"
+    ],
+    "exact": true
+  },
+  {
+    "argv": [
+      "--ground-contact-map-cost",
+      "0.37"
+    ],
+    "exact": true
+  },
+  {
+    "argv": [
+      "--ground-contact-anchor-cost",
+      "0.37"
+    ],
+    "exact": true
+  },
+  {
+    "argv": [
+      "--ground-contact-map-threshold",
+      "0.37"
+    ],
+    "exact": true
+  },
+  {
+    "argv": [
+      "--ground-contact-map-snap-threshold",
+      "0.37"
+    ],
+    "exact": true
+  },
+  {
+    "argv": [
+      "--ground-contact-map-max-points",
+      "3"
+    ],
+    "exact": true
+  },
+  {
+    "argv": [
+      "--self-contact-map-cost",
+      "0.37"
+    ],
+    "exact": true
+  },
+  {
+    "argv": [
+      "--self-contact-map-threshold",
+      "0.37"
+    ],
+    "exact": true
+  },
+  {
+    "argv": [
+      "--self-contact-map-max-pairs",
+      "3"
+    ],
+    "exact": true
+  },
+  {
+    "argv": [
+      "--joint-map-cost",
+      "0.37"
+    ],
+    "exact": true
+  },
+  {
+    "argv": [
+      "--surface-normal-cost-mode",
+      "tpose_offset"
+    ],
+    "exact": true
+  },
+  {
+    "argv": [
+      "--smooth-cost",
+      "0.37"
+    ],
+    "exact": true
+  },
+  {
+    "argv": [
+      "--temporal-smooth-cost",
+      "0.37"
+    ],
+    "exact": true
+  },
+  {
+    "argv": [
+      "--damping",
+      "0.37"
+    ],
+    "exact": true
+  },
+  {
+    "argv": [
+      "--collision-threshold",
+      "0.37"
+    ],
+    "exact": true
+  },
+  {
+    "argv": [
+      "--robot-self-penetration-cost",
+      "0.37"
+    ],
+    "exact": true
+  },
+  {
+    "argv": [
+      "--robot-self-penetration-tolerance",
+      "0.37"
+    ],
+    "exact": true
+  },
+  {
+    "argv": [
+      "--iters",
+      "3"
+    ],
+    "exact": true
+  },
+  {
+    "argv": [
+      "--pose-init-iters",
+      "3"
+    ],
+    "exact": true
+  },
+  {
+    "argv": [
+      "--max-dq",
+      "0.37"
+    ],
+    "exact": true
+  },
+  {
+    "argv": [
+      "--seed",
+      "3"
+    ],
+    "exact": true
+  },
+  {
+    "argv": [
+      "--batch-size",
+      "3"
+    ],
+    "exact": true
+  },
+  {
+    "argv": [
+      "--stream-chunk-frames",
+      "3"
+    ],
+    "exact": true
+  },
+  {
+    "argv": [
+      "--bind-nearest-vertex-k",
+      "3"
+    ],
+    "exact": true
+  },
+  {
+    "argv": [
+      "--project-robot-slots"
+    ],
+    "exact": true
+  },
+  {
+    "argv": [
+      "--no-project-robot-slots"
+    ],
+    "exact": true
+  },
+  {
+    "argv": [
+      "--force-no-floating-root"
+    ],
+    "exact": true
+  }
+]

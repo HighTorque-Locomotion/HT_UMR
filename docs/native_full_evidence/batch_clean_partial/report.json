@@ -1,0 +1,302 @@
+{
+  "measurement_mode": "clean_wall_only",
+  "protocol": "full warm persistent CPU consumer matrix; immutable precomputed source cache; initialization and golden runs excluded; no rendering",
+  "manifest": {
+    "motions": "Four separately published copies of the same complete 3945-frame G1 input; not four diverse trajectories",
+    "source_cache": "immutable native cache already checked against original; CPU consumer timing excludes source preprocessing",
+    "jobs": [
+      {
+        "argv": [
+          "--config",
+          "/home/sunteng/HPXLoco_ht/native_full_20261201/timing_full_g1_2/config.json",
+          "--slots",
+          "/home/sunteng/HPXLoco_ht/UMR/output/correspondence_unitree_g1_smplx_neutral_betas_c4eb7419e9/correspondence_slots_final.npz",
+          "--source-feature-cache",
+          "/home/sunteng/HPXLoco_ht/native_full_20261201/batch_warm_inputs1/reference_features.npycache",
+          "--out",
+          "/home/sunteng/HPXLoco_ht/native_full_20261201/batch_warm_inputs1/copy_0.npz"
+        ],
+        "out": "/home/sunteng/HPXLoco_ht/native_full_20261201/batch_warm_inputs1/copy_0.npz",
+        "frames": 3945
+      },
+      {
+        "argv": [
+          "--config",
+          "/home/sunteng/HPXLoco_ht/native_full_20261201/timing_full_g1_2/config.json",
+          "--slots",
+          "/home/sunteng/HPXLoco_ht/UMR/output/correspondence_unitree_g1_smplx_neutral_betas_c4eb7419e9/correspondence_slots_final.npz",
+          "--source-feature-cache",
+          "/home/sunteng/HPXLoco_ht/native_full_20261201/batch_warm_inputs1/reference_features.npycache",
+          "--out",
+          "/home/sunteng/HPXLoco_ht/native_full_20261201/batch_warm_inputs1/copy_1.npz"
+        ],
+        "out": "/home/sunteng/HPXLoco_ht/native_full_20261201/batch_warm_inputs1/copy_1.npz",
+        "frames": 3945
+      },
+      {
+        "argv": [
+          "--config",
+          "/home/sunteng/HPXLoco_ht/native_full_20261201/timing_full_g1_2/config.json",
+          "--slots",
+          "/home/sunteng/HPXLoco_ht/UMR/output/correspondence_unitree_g1_smplx_neutral_betas_c4eb7419e9/correspondence_slots_final.npz",
+          "--source-feature-cache",
+          "/home/sunteng/HPXLoco_ht/native_full_20261201/batch_warm_inputs1/reference_features.npycache",
+          "--out",
+          "/home/sunteng/HPXLoco_ht/native_full_20261201/batch_warm_inputs1/copy_2.npz"
+        ],
+        "out": "/home/sunteng/HPXLoco_ht/native_full_20261201/batch_warm_inputs1/copy_2.npz",
+        "frames": 3945
+      },
+      {
+        "argv": [
+          "--config",
+          "/home/sunteng/HPXLoco_ht/native_full_20261201/timing_full_g1_2/config.json",
+          "--slots",
+          "/home/sunteng/HPXLoco_ht/UMR/output/correspondence_unitree_g1_smplx_neutral_betas_c4eb7419e9/correspondence_slots_final.npz",
+          "--source-feature-cache",
+          "/home/sunteng/HPXLoco_ht/native_full_20261201/batch_warm_inputs1/reference_features.npycache",
+          "--out",
+          "/home/sunteng/HPXLoco_ht/native_full_20261201/batch_warm_inputs1/copy_3.npz"
+        ],
+        "out": "/home/sunteng/HPXLoco_ht/native_full_20261201/batch_warm_inputs1/copy_3.npz",
+        "frames": 3945
+      }
+    ]
+  },
+  "cases": [
+    {
+      "jobs": 1,
+      "requested_workers": 1,
+      "active_workers": 1,
+      "initialization": {
+        "reference": {
+          "startup_and_complete_warmups_seconds": 83.664771982003,
+          "jobs": [
+            {
+              "worker": 0,
+              "job": 0,
+              "request_wall_seconds": 83.66340551199391,
+              "parity": {
+                "exact": true,
+                "fields": 12,
+                "frames": 3945
+              }
+            }
+          ]
+        },
+        "native": {
+          "startup_and_complete_warmups_seconds": 18.3424780779751,
+          "jobs": [
+            {
+              "worker": 0,
+              "job": 0,
+              "request_wall_seconds": 18.341546354000457,
+              "parity": {
+                "exact": true,
+                "fields": 12,
+                "frames": 3945
+              }
+            }
+          ]
+        }
+      },
+      "trials": [
+        {
+          "pair": 0,
+          "order": [
+            "reference",
+            "native"
+          ],
+          "reference": {
+            "wall_seconds": 83.0769786509918,
+            "frames": 3945,
+            "jobs": [
+              {
+                "worker": 0,
+                "job": 0,
+                "request_wall_seconds": 83.07655426405836,
+                "parity": {
+                  "exact": true,
+                  "fields": 12,
+                  "frames": 3945
+                }
+              }
+            ]
+          },
+          "native": {
+            "wall_seconds": 18.527558038942516,
+            "frames": 3945,
+            "jobs": [
+              {
+                "worker": 0,
+                "job": 0,
+                "request_wall_seconds": 18.527228135964833,
+                "parity": {
+                  "exact": true,
+                  "fields": 12,
+                  "frames": 3945
+                }
+              }
+            ]
+          }
+        },
+        {
+          "pair": 1,
+          "order": [
+            "native",
+            "reference"
+          ],
+          "native": {
+            "wall_seconds": 17.735798873007298,
+            "frames": 3945,
+            "jobs": [
+              {
+                "worker": 0,
+                "job": 0,
+                "request_wall_seconds": 17.735490911989473,
+                "parity": {
+                  "exact": true,
+                  "fields": 12,
+                  "frames": 3945
+                }
+              }
+            ]
+          },
+          "reference": {
+            "wall_seconds": 82.11867439409252,
+            "frames": 3945,
+            "jobs": [
+              {
+                "worker": 0,
+                "job": 0,
+                "request_wall_seconds": 82.11827963998076,
+                "parity": {
+                  "exact": true,
+                  "fields": 12,
+                  "frames": 3945
+                }
+              }
+            ]
+          }
+        },
+        {
+          "pair": 2,
+          "order": [
+            "reference",
+            "native"
+          ],
+          "reference": {
+            "wall_seconds": 83.3566028859932,
+            "frames": 3945,
+            "jobs": [
+              {
+                "worker": 0,
+                "job": 0,
+                "request_wall_seconds": 83.35634160402697,
+                "parity": {
+                  "exact": true,
+                  "fields": 12,
+                  "frames": 3945
+                }
+              }
+            ]
+          },
+          "native": {
+            "wall_seconds": 18.53067565197125,
+            "frames": 3945,
+            "jobs": [
+              {
+                "worker": 0,
+                "job": 0,
+                "request_wall_seconds": 18.530199465923943,
+                "parity": {
+                  "exact": true,
+                  "fields": 12,
+                  "frames": 3945
+                }
+              }
+            ]
+          }
+        },
+        {
+          "pair": 3,
+          "order": [
+            "native",
+            "reference"
+          ],
+          "native": {
+            "wall_seconds": 17.940571490093134,
+            "frames": 3945,
+            "jobs": [
+              {
+                "worker": 0,
+                "job": 0,
+                "request_wall_seconds": 17.940146853099577,
+                "parity": {
+                  "exact": true,
+                  "fields": 12,
+                  "frames": 3945
+                }
+              }
+            ]
+          },
+          "reference": {
+            "wall_seconds": 82.11285828298423,
+            "frames": 3945,
+            "jobs": [
+              {
+                "worker": 0,
+                "job": 0,
+                "request_wall_seconds": 82.11244626203552,
+                "parity": {
+                  "exact": true,
+                  "fields": 12,
+                  "frames": 3945
+                }
+              }
+            ]
+          }
+        },
+        {
+          "pair": 4,
+          "order": [
+            "reference",
+            "native"
+          ],
+          "reference": {
+            "wall_seconds": 82.98979976703413,
+            "frames": 3945,
+            "jobs": [
+              {
+                "worker": 0,
+                "job": 0,
+                "request_wall_seconds": 82.98937417403795,
+                "parity": {
+                  "exact": true,
+                  "fields": 12,
+                  "frames": 3945
+                }
+              }
+            ]
+          },
+          "native": {
+            "wall_seconds": 18.629679930047132,
+            "frames": 3945,
+            "jobs": [
+              {
+                "worker": 0,
+                "job": 0,
+                "request_wall_seconds": 18.62924647703767,
+                "parity": {
+                  "exact": true,
+                  "fields": 12,
+                  "frames": 3945
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

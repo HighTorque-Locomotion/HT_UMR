@@ -1,0 +1,97 @@
+[
+  {
+    "fixture": "default",
+    "argv": [],
+    "exact": true,
+    "frames": 78
+  },
+  {
+    "fixture": "chunk1",
+    "argv": [
+      "--stream-chunk-frames",
+      "1"
+    ],
+    "exact": true,
+    "frames": 78
+  },
+  {
+    "fixture": "chunk17",
+    "argv": [
+      "--stream-chunk-frames",
+      "17"
+    ],
+    "exact": true,
+    "frames": 78
+  },
+  {
+    "fixture": "direct_normals",
+    "argv": [
+      "--surface-normal-cost-mode",
+      "direct"
+    ],
+    "exact": true,
+    "frames": 78
+  },
+  {
+    "fixture": "no_ground",
+    "argv": [
+      "--source-ground-align",
+      "none"
+    ],
+    "exact": true,
+    "frames": 78
+  },
+  {
+    "fixture": "contacts",
+    "argv": [
+      "--ground-contact-anchor-cost",
+      "2",
+      "--self-contact-map-cost",
+      "1",
+      "--self-contact-map-threshold",
+      ".12"
+    ],
+    "exact": true,
+    "frames": 78
+  },
+  {
+    "fixture": "no_projection",
+    "argv": [
+      "--no-project-robot-slots"
+    ],
+    "exact": true,
+    "frames": 78
+  },
+  {
+    "fixture": "explicit_heights",
+    "argv": [
+      "--source-height",
+      "1.7",
+      "--robot-height",
+      "1.3"
+    ],
+    "exact": true,
+    "frames": 78
+  },
+  {
+    "fixture": "slice",
+    "argv": [
+      "--start",
+      "3",
+      "--end",
+      "73",
+      "--stride",
+      "2"
+    ],
+    "exact": true,
+    "frames": 35
+  },
+  {
+    "fixture": "floating_disabled",
+    "argv": [
+      "--force-no-floating-root"
+    ],
+    "exact": true,
+    "frames": 78
+  }
+]

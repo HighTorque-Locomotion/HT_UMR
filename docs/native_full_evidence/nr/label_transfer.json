@@ -1,0 +1,115 @@
+{
+  "cases": [
+    {
+      "format": "csr",
+      "kind": "random",
+      "exact": true
+    },
+    {
+      "format": "csr",
+      "kind": "ties",
+      "exact": true
+    },
+    {
+      "format": "csr",
+      "kind": "signed",
+      "exact": true
+    },
+    {
+      "format": "csr",
+      "kind": "nan",
+      "exact": true
+    },
+    {
+      "format": "csc",
+      "kind": "random",
+      "exact": true
+    },
+    {
+      "format": "csc",
+      "kind": "ties",
+      "exact": true
+    },
+    {
+      "format": "csc",
+      "kind": "signed",
+      "exact": true
+    },
+    {
+      "format": "csc",
+      "kind": "nan",
+      "exact": true
+    },
+    {
+      "format": "coo",
+      "kind": "random",
+      "exact": true
+    },
+    {
+      "format": "coo",
+      "kind": "ties",
+      "exact": true
+    },
+    {
+      "format": "coo",
+      "kind": "signed",
+      "exact": true
+    },
+    {
+      "format": "coo",
+      "kind": "nan",
+      "exact": true
+    },
+    {
+      "format": "csr",
+      "dtype": "float32",
+      "duplicates": true,
+      "exact": true
+    },
+    {
+      "format": "csr",
+      "dtype": "float64",
+      "duplicates": true,
+      "exact": true
+    },
+    {
+      "format": "csc",
+      "dtype": "float32",
+      "duplicates": true,
+      "exact": true
+    },
+    {
+      "format": "csc",
+      "dtype": "float64",
+      "duplicates": true,
+      "exact": true
+    },
+    {
+      "format": "coo",
+      "dtype": "float32",
+      "duplicates": true,
+      "exact": true
+    },
+    {
+      "format": "coo",
+      "dtype": "float64",
+      "duplicates": true,
+      "exact": true
+    },
+    {
+      "zip": 0,
+      "exact": true,
+      "rows": 6890
+    },
+    {
+      "zip": 8,
+      "exact": true,
+      "rows": 6890
+    },
+    {
+      "coo_cancellation": true,
+      "exact": true
+    }
+  ],
+  "exact": true
+}

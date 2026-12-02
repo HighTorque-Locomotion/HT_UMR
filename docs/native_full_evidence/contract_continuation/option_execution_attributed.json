@@ -1,0 +1,377 @@
+[
+  {
+    "source": "scripts/humanoid_retarget_pipeline_nr.py",
+    "flags": [
+      "--stage"
+    ],
+    "report": "docs/native_full_evidence/nr/wrapper_stages.json",
+    "case_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "scope": "behavior_matches",
+    "all_values_or_combinations_accepted": false
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_nr.py",
+    "flags": [
+      "--data"
+    ],
+    "report": "docs/native_full_evidence/nr/wrapper_stages.json",
+    "case_indices": [
+      16
+    ],
+    "scope": "behavior_matches",
+    "all_values_or_combinations_accepted": false
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_nr.py",
+    "flags": [
+      "--seq-key"
+    ],
+    "report": "docs/native_full_evidence/nr/wrapper_stages.json",
+    "case_indices": [
+      15
+    ],
+    "scope": "behavior_matches",
+    "all_values_or_combinations_accepted": false
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_nr.py",
+    "flags": [
+      "--force-build"
+    ],
+    "report": "docs/native_full_evidence/nr/wrapper_stages.json",
+    "case_indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "scope": "behavior_matches",
+    "all_values_or_combinations_accepted": false
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_nr.py",
+    "flags": [
+      "--force-train"
+    ],
+    "report": "docs/native_full_evidence/nr/wrapper_stages.json",
+    "case_indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      13
+    ],
+    "scope": "behavior_matches",
+    "all_values_or_combinations_accepted": false
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_nr.py",
+    "flags": [
+      "--force-retarget"
+    ],
+    "report": "docs/native_full_evidence/nr/wrapper_stages.json",
+    "case_indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      14
+    ],
+    "scope": "behavior_matches",
+    "all_values_or_combinations_accepted": false
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_nr.py",
+    "flags": [
+      "--dry-run"
+    ],
+    "report": "docs/native_full_evidence/nr/wrapper_stages.json",
+    "case_indices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "scope": "behavior_matches",
+    "all_values_or_combinations_accepted": false
+  },
+  {
+    "source": "scripts/retarget_character_to_humanoid_surface_vector.py",
+    "flags": [
+      "--start"
+    ],
+    "report": "docs/native_full_evidence/character/character_retarget_branches2.json",
+    "case_indices": [
+      8
+    ],
+    "scope": "exact_fields_and_frames",
+    "all_values_or_combinations_accepted": false
+  },
+  {
+    "source": "scripts/retarget_character_to_humanoid_surface_vector.py",
+    "flags": [
+      "--end"
+    ],
+    "report": "docs/native_full_evidence/character/character_retarget_branches2.json",
+    "case_indices": [
+      8
+    ],
+    "scope": "exact_fields_and_frames",
+    "all_values_or_combinations_accepted": false
+  },
+  {
+    "source": "scripts/retarget_character_to_humanoid_surface_vector.py",
+    "flags": [
+      "--stride"
+    ],
+    "report": "docs/native_full_evidence/character/character_retarget_branches2.json",
+    "case_indices": [
+      8
+    ],
+    "scope": "exact_fields_and_frames",
+    "all_values_or_combinations_accepted": false
+  },
+  {
+    "source": "scripts/retarget_character_to_humanoid_surface_vector.py",
+    "flags": [
+      "--robot-height"
+    ],
+    "report": "docs/native_full_evidence/character/character_retarget_branches2.json",
+    "case_indices": [
+      7
+    ],
+    "scope": "exact_fields_and_frames",
+    "all_values_or_combinations_accepted": false
+  },
+  {
+    "source": "scripts/retarget_character_to_humanoid_surface_vector.py",
+    "flags": [
+      "--source-height"
+    ],
+    "report": "docs/native_full_evidence/character/character_retarget_branches2.json",
+    "case_indices": [
+      7
+    ],
+    "scope": "exact_fields_and_frames",
+    "all_values_or_combinations_accepted": false
+  },
+  {
+    "source": "scripts/retarget_character_to_humanoid_surface_vector.py",
+    "flags": [
+      "--source-ground-align"
+    ],
+    "report": "docs/native_full_evidence/character/character_retarget_branches2.json",
+    "case_indices": [
+      4
+    ],
+    "scope": "exact_fields_and_frames",
+    "all_values_or_combinations_accepted": false
+  },
+  {
+    "source": "scripts/retarget_character_to_humanoid_surface_vector.py",
+    "flags": [
+      "--ground-contact-anchor-cost"
+    ],
+    "report": "docs/native_full_evidence/character/character_retarget_branches2.json",
+    "case_indices": [
+      5
+    ],
+    "scope": "exact_fields_and_frames",
+    "all_values_or_combinations_accepted": false
+  },
+  {
+    "source": "scripts/retarget_character_to_humanoid_surface_vector.py",
+    "flags": [
+      "--self-contact-map-cost"
+    ],
+    "report": "docs/native_full_evidence/character/character_retarget_branches2.json",
+    "case_indices": [
+      5
+    ],
+    "scope": "exact_fields_and_frames",
+    "all_values_or_combinations_accepted": false
+  },
+  {
+    "source": "scripts/retarget_character_to_humanoid_surface_vector.py",
+    "flags": [
+      "--self-contact-map-threshold"
+    ],
+    "report": "docs/native_full_evidence/character/character_retarget_branches2.json",
+    "case_indices": [
+      5
+    ],
+    "scope": "exact_fields_and_frames",
+    "all_values_or_combinations_accepted": false
+  },
+  {
+    "source": "scripts/retarget_character_to_humanoid_surface_vector.py",
+    "flags": [
+      "--surface-normal-cost-mode"
+    ],
+    "report": "docs/native_full_evidence/character/character_retarget_branches2.json",
+    "case_indices": [
+      3
+    ],
+    "scope": "exact_fields_and_frames",
+    "all_values_or_combinations_accepted": false
+  },
+  {
+    "source": "scripts/retarget_character_to_humanoid_surface_vector.py",
+    "flags": [
+      "--stream-chunk-frames"
+    ],
+    "report": "docs/native_full_evidence/character/character_retarget_branches2.json",
+    "case_indices": [
+      1,
+      2
+    ],
+    "scope": "exact_fields_and_frames",
+    "all_values_or_combinations_accepted": false
+  },
+  {
+    "source": "scripts/retarget_character_to_humanoid_surface_vector.py",
+    "flags": [
+      "--no-project-robot-slots"
+    ],
+    "report": "docs/native_full_evidence/character/character_retarget_branches2.json",
+    "case_indices": [
+      6
+    ],
+    "scope": "exact_fields_and_frames",
+    "all_values_or_combinations_accepted": false
+  },
+  {
+    "source": "scripts/retarget_character_to_humanoid_surface_vector.py",
+    "flags": [
+      "--force-no-floating-root"
+    ],
+    "report": "docs/native_full_evidence/character/character_retarget_branches2.json",
+    "case_indices": [
+      9
+    ],
+    "scope": "exact_fields_and_frames",
+    "all_values_or_combinations_accepted": false
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--start"
+    ],
+    "report": "docs/native_full_evidence/view/workflow.json",
+    "case_indices": [
+      1,
+      5,
+      7
+    ],
+    "scope": "exit_status_pair_only",
+    "all_values_or_combinations_accepted": false
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--end"
+    ],
+    "report": "docs/native_full_evidence/view/workflow.json",
+    "case_indices": [
+      1,
+      7
+    ],
+    "scope": "exit_status_pair_only",
+    "all_values_or_combinations_accepted": false
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--dry-run"
+    ],
+    "report": "docs/native_full_evidence/view/workflow.json",
+    "case_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "scope": "exit_status_pair_only",
+    "all_values_or_combinations_accepted": false
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--record-video"
+    ],
+    "report": "docs/native_full_evidence/view/workflow.json",
+    "case_indices": [
+      7,
+      8
+    ],
+    "scope": "exit_status_pair_only",
+    "all_values_or_combinations_accepted": false
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--record-width"
+    ],
+    "report": "docs/native_full_evidence/view/workflow.json",
+    "case_indices": [
+      7,
+      8
+    ],
+    "scope": "exit_status_pair_only",
+    "all_values_or_combinations_accepted": false
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--record-height"
+    ],
+    "report": "docs/native_full_evidence/view/workflow.json",
+    "case_indices": [
+      7
+    ],
+    "scope": "exit_status_pair_only",
+    "all_values_or_combinations_accepted": false
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--record-fps"
+    ],
+    "report": "docs/native_full_evidence/view/workflow.json",
+    "case_indices": [
+      7
+    ],
+    "scope": "exit_status_pair_only",
+    "all_values_or_combinations_accepted": false
+  }
+]

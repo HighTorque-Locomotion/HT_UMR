@@ -1,0 +1,4 @@
+{"mode": "object-only", "compatible": true}
+{"mode": "correspondence-only", "compatible": true}
+{"mode": "missing-object", "compatible": true}
+{"mode": "dry-run", "compatible": true}

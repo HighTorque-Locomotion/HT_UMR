@@ -1,0 +1,23 @@
+{
+  "review": "Independent subagent source and packaging audit; no new all-entrypoint trace implied",
+  "runtime_python_found": false,
+  "processes": [
+    "same native executable via /proc/self/exe",
+    "ffmpeg",
+    "nvidia-smi for automatic GPU discovery"
+  ],
+  "dynamic_loads": [
+    "native CoACD",
+    "native Warp",
+    "X11"
+  ],
+  "warp_cold_compile": "Direct wp_compile_cpp/wp_cuda_compile_program on shipped C++/CUDA source and headers, no Python subprocess",
+  "legacy": "Direct C++/Rust ABI; external Python legacy package is offline oracle only",
+  "storage": "Native pickle/joblib/NPZ/model decode, no prerequisite Python conversion",
+  "packaging": "Rejects Python payload/CPython extension dependencies; native ATen, USD, Warp, CoACD, FFmpeg closure",
+  "limits": [
+    "Arbitrary user executable/library overrides are outside audited closure",
+    "Native dependencies require separate filesystem-isolated runtime proof",
+    "Model/input/config and host driver assets remain external"
+  ]
+}

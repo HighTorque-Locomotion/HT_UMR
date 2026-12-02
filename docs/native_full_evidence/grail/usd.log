@@ -1,0 +1,9 @@
+{"exact": true, "case": 0, "binary_usd": false}
+{"exact": true, "case": 1, "binary_usd": true}
+[HSIHOI][GRAIL] repaired outward winding for 6 faces: /tmp/tmpxvh3v_a5/object.obj
+{"exact": true, "case": 2, "binary_usd": false}
+[HSIHOI][GRAIL] repaired outward winding for 6 faces: /tmp/tmpxvh3v_a5/object.obj
+{"exact": true, "case": 3, "binary_usd": true}
+{"exact": true, "case": 4, "binary_usd": false}
+{"exact": true, "case": 5, "binary_usd": true}
+{"missing_st_rejected": true}

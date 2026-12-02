@@ -1,0 +1,17 @@
+[
+  {
+    "case": "zero_frames",
+    "reference_error": "UnboundLocalError",
+    "native_rejected": true
+  },
+  {
+    "case": "unequal_widths",
+    "reference_error": "ValueError",
+    "native_rejected": true
+  },
+  {
+    "case": "nan_rotation",
+    "reference_error": "ValueError",
+    "native_rejected": true
+  }
+]

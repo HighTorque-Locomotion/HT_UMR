@@ -1,0 +1,7 @@
+{
+  "exact": true,
+  "frames": 3945,
+  "nq": 36,
+  "comparison": "final float32 qpos after native LQR and clamp",
+  "scope": "captured model binding + existing source cache; upstream raw input and training not yet native"
+}

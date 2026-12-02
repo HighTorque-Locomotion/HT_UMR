@@ -1,0 +1,16 @@
+[
+  {
+    "case": 0,
+    "selected_backend": "passive",
+    "actual_backend": "passive",
+    "iterations": 12,
+    "states_and_camera_exact": true
+  },
+  {
+    "case": 1,
+    "selected_backend": "glfw-ui",
+    "actual_backend": "passive",
+    "iterations": 12,
+    "states_and_camera_exact": true
+  }
+]

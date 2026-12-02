@@ -1,0 +1,71 @@
+[
+  {
+    "fixture": 0,
+    "variant": "uniform",
+    "error": null,
+    "exact": true
+  },
+  {
+    "fixture": 1,
+    "variant": "proportional",
+    "error": null,
+    "exact": true
+  },
+  {
+    "fixture": 2,
+    "variant": "motions",
+    "error": null,
+    "exact": true
+  },
+  {
+    "fixture": 3,
+    "variant": "plain",
+    "error": null,
+    "exact": true
+  },
+  {
+    "fixture": 4,
+    "variant": "uniform",
+    "error": null,
+    "exact": true
+  },
+  {
+    "fixture": 5,
+    "variant": "uniform",
+    "error": null,
+    "exact": true
+  },
+  {
+    "fixture": 6,
+    "variant": "proportional",
+    "error": {
+      "error": "FileNotFoundError",
+      "message": "No BONES-SEED proportional shape files (A*.npz) found in /home/sunteng/HPXLoco_ht/native_full_20261201/batch_regression_20261202_templates2/6/shapes/soma_proportion_fit_mhr_params"
+    },
+    "exact": true
+  },
+  {
+    "fixture": 7,
+    "variant": "uniform",
+    "error": {
+      "error": "FileNotFoundError",
+      "message": "No BONES-SEED uniform shape files (soma_base_fit_mhr_params.npz) found in /home/sunteng/HPXLoco_ht/native_full_20261201/batch_regression_20261202_templates2/7/shapes/soma_uniform_fit_mhr_params"
+    },
+    "exact": true
+  },
+  {
+    "fixture": 8,
+    "variant": "uniform",
+    "error": {
+      "error": "FileNotFoundError",
+      "message": "BONES-SEED SOMA asset directory not found: /home/sunteng/HPXLoco_ht/native_full_20261201/batch_regression_20261202_templates2/8/soma_assets. See sample_data/bones-seed/README.md."
+    },
+    "exact": true
+  },
+  {
+    "fixture": 9,
+    "variant": "custom",
+    "error": null,
+    "exact": true
+  }
+]

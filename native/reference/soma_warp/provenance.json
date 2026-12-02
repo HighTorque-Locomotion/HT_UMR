@@ -1,0 +1,11 @@
+{
+  "upstream_package": "py-soma-x",
+  "upstream_version": "0.3.6",
+  "module": "soma.geometry.align_vectors_warp",
+  "generator": "warp-lang",
+  "generator_version": "1.19.0",
+  "sha256": {
+    "alignment.cu": "0cef258bad1ab42f6a26cf94572680baede5b7f84860dcca5456dcabfa21dfce",
+    "alignment.cpp": "8ea2aaba067824e062d58258931799e0c93da12cd21b734273711f352c3f2530"
+  }
+}

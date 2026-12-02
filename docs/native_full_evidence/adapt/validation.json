@@ -1,0 +1,35 @@
+{
+  "host": "i9-12900K RTX4060 Ubuntu22.04",
+  "baseline": "frozen native_exact_20261201/repo",
+  "preparation": {
+    "valid_exact": 9,
+    "invalid_rejected": 1,
+    "reuse_dry_run": true
+  },
+  "dataset": {
+    "cases": 3,
+    "exact_fields": 35
+  },
+  "composite": {
+    "cases": 2,
+    "exact_fields": 21
+  },
+  "viewer": {
+    "cases": 3,
+    "exact_artifacts": 17,
+    "json": "semantic equality"
+  },
+  "isolated_cold_all": {
+    "python_inaccessible": true,
+    "exact_artifacts": 25,
+    "fixture": "native_full_20261201/isolated_adapt13",
+    "runtime_audit": "strace execve/openat, ELF-only dependency closure"
+  },
+  "full_trajectory": {
+    "frames": 3945,
+    "exact_fields": 12,
+    "synthetic_racket": true
+  },
+  "speed_claim": false,
+  "full_workflow_accepted": false
+}

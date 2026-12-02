@@ -1,0 +1,66 @@
+[
+  {
+    "case": 0,
+    "history_messages": 400,
+    "replay_before_live": true,
+    "burst_updates": 10000,
+    "delivered_animation_updates": 1,
+    "private_reply": true
+  },
+  {
+    "case": 1,
+    "history_messages": 400,
+    "replay_before_live": true,
+    "burst_updates": 10000,
+    "delivered_animation_updates": 1,
+    "private_reply": true
+  },
+  {
+    "case": 2,
+    "history_messages": 400,
+    "replay_before_live": true,
+    "burst_updates": 10000,
+    "delivered_animation_updates": 1,
+    "private_reply": true
+  },
+  {
+    "case": 3,
+    "history_messages": 400,
+    "replay_before_live": true,
+    "burst_updates": 10000,
+    "delivered_animation_updates": 1,
+    "private_reply": true
+  },
+  {
+    "case": 4,
+    "history_messages": 400,
+    "replay_before_live": true,
+    "burst_updates": 10000,
+    "delivered_animation_updates": 1,
+    "private_reply": true
+  },
+  {
+    "case": 5,
+    "history_messages": 400,
+    "replay_before_live": true,
+    "burst_updates": 10000,
+    "delivered_animation_updates": 1,
+    "private_reply": true
+  },
+  {
+    "case": 6,
+    "history_messages": 400,
+    "replay_before_live": true,
+    "burst_updates": 10000,
+    "delivered_animation_updates": 1,
+    "private_reply": true
+  },
+  {
+    "case": 7,
+    "history_messages": 400,
+    "replay_before_live": true,
+    "burst_updates": 10000,
+    "delivered_animation_updates": 1,
+    "private_reply": true
+  }
+]

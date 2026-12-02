@@ -1,0 +1,23 @@
+{
+  "red": {
+    "new_cases": 5,
+    "failures": 5,
+    "examples": [
+      {"input": "[1e300,1e20]", "reference": "[1.e+300 1.e+020]", "native_before": "[1.e+300 1.e+20]"},
+      {"input": "[1e300,nan]", "reference": "[1.e+300     nan]", "native_before": "[1.e+300    nan]"},
+      {"input": "[1e-300,1.]", "reference": "[1.e-300 1.e+000]", "native_before": "[1.e-300 1.e+00]"},
+      {"input": "[1e300,-inf,0.]", "reference": "[1.e+300    -inf 0.e+000]", "native_before": "[1.e+300   -inf 0.e+00]"},
+      {"input": "[1e-300,1e100,-1e-20]", "reference": "[ 1.e-300  1.e+100 -1.e-020]", "native_before": "[ 1.e-300  1.e+100 -1.e-20]"}
+    ]
+  },
+  "green": {
+    "npz_cases": 173,
+    "npy_cases": 173,
+    "exact": true,
+    "checks": ["array str", "scalar str", "flattened item str", "NumPy scalar str"]
+  },
+  "test": "scripts/benchmarks/native_workflow/check_python_strings.py",
+  "native_target": "umr-test-python-string",
+  "fixture_correction": "The --npy branch previously wrote raw filenames without the cache manifest required by this helper. It now writes numbered NPY files and a standard version-1 manifest. Initial missing-manifest failure is not counted as formatter behavior.",
+  "scope": "String metadata formatting only; no motion math or performance workload. Main executable needs root-agent final relink."
+}

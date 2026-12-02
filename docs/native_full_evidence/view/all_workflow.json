@@ -1,0 +1,92 @@
+[
+  {
+    "case": 0,
+    "fields_exact": [
+      "playback.qpos",
+      "source.points",
+      "source.slot_ids",
+      "source.colors",
+      "source.radius",
+      "source.offset"
+    ],
+    "frames": 3,
+    "robots": 2,
+    "recorded": true,
+    "pixel_equivalence_claim": false
+  },
+  {
+    "case": 1,
+    "fields_exact": [
+      "playback.qpos",
+      "source.points",
+      "source.slot_ids",
+      "source.colors",
+      "source.radius",
+      "source.offset"
+    ],
+    "frames": 3,
+    "robots": 2,
+    "recorded": false,
+    "pixel_equivalence_claim": false
+  },
+  {
+    "case": 2,
+    "fields_exact": [
+      "playback.qpos",
+      "source.points",
+      "source.slot_ids",
+      "source.colors",
+      "source.radius",
+      "source.offset"
+    ],
+    "frames": 3,
+    "robots": 2,
+    "recorded": false,
+    "pixel_equivalence_claim": false
+  },
+  {
+    "case": 3,
+    "fields_exact": [
+      "playback.qpos",
+      "source.points",
+      "source.slot_ids",
+      "source.colors",
+      "source.radius",
+      "source.offset"
+    ],
+    "frames": 3,
+    "robots": 2,
+    "recorded": false,
+    "pixel_equivalence_claim": false
+  },
+  {
+    "case": 4,
+    "fields_exact": [
+      "playback.qpos",
+      "source.points",
+      "source.slot_ids",
+      "source.colors",
+      "source.radius",
+      "source.offset"
+    ],
+    "frames": 3,
+    "robots": 2,
+    "recorded": false,
+    "pixel_equivalence_claim": false
+  },
+  {
+    "case": 5,
+    "fields_exact": [
+      "playback.qpos",
+      "source.points",
+      "source.slot_ids",
+      "source.colors",
+      "source.radius",
+      "source.offset"
+    ],
+    "frames": 3,
+    "robots": 2,
+    "recorded": false,
+    "pixel_equivalence_claim": false
+  }
+]

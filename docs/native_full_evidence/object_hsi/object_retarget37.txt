@@ -1,0 +1,4 @@
+{"exact": true, "arrays": 12, "frames": 37}
+{"exact": true, "arrays": 12, "frames": 37}
+{"exact": true, "arrays": 12, "frames": 37}
+{"exact": true, "cases": 3, "frames_per_case": 37, "fields": 12}

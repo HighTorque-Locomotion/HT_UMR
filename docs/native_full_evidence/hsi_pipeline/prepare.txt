@@ -1,0 +1,37 @@
+[HiPHI] plain motion sequence=actor: use non-interaction solver settings
+[HSIHOI] would write runtime config: /tmp/tmpp1rxwjvy/work/configs/actor_runtime_config.json
+{"exact": true, "case": 0}
+[HSIHOI] export hiphi actor frames=13 fps=30.000 gender=neutral output_up=z objects=0
+[HiPHI] plain motion sequence=actor: use non-interaction solver settings
+[HSIHOI] runtime config=/tmp/tmpp1rxwjvy/work/configs/actor_runtime_config.json
+{"prepare_exact": true, "case": 0}
+[HSIHOI] reuse shared SMPL-X correspondence template=shared for sequence=actor motion_gender=neutral
+[HiPHI] plain motion sequence=actor: use non-interaction solver settings
+[HSIHOI] would write runtime config: /tmp/tmpp1rxwjvy/work/configs/actor_runtime_config.json
+{"exact": true, "case": 1}
+[HSIHOI] export hiphi actor frames=13 fps=30.000 gender=neutral output_up=z objects=0
+[HSIHOI] reuse shared SMPL-X correspondence template=shared for sequence=actor motion_gender=neutral
+[HiPHI] plain motion sequence=actor: use non-interaction solver settings
+[HSIHOI] runtime config=/tmp/tmpp1rxwjvy/work/configs/actor_runtime_config.json
+{"prepare_exact": true, "case": 1}
+[HiPHI] plain motion sequence=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa: use non-interaction solver settings
+[HSIHOI] would write runtime config: /tmp/tmpp1rxwjvy/work/configs/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa_c2a908d98f5d_runtime_config.json
+{"exact": true, "case": 2}
+[HSIHOI] export hiphi aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa frames=13 fps=30.000 gender=neutral output_up=z objects=0
+[HiPHI] plain motion sequence=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa: use non-interaction solver settings
+[HSIHOI] runtime config=/tmp/tmpp1rxwjvy/work/configs/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa_c2a908d98f5d_runtime_config.json
+{"prepare_exact": true, "case": 2}
+[HiPHI] plain motion sequence=alias: use non-interaction solver settings
+[HSIHOI] would write runtime config: /tmp/tmpp1rxwjvy/work/configs/alias_runtime_config.json
+{"exact": true, "case": 3}
+[HSIHOI] export hiphi alias frames=13 fps=30.000 gender=neutral output_up=z objects=0
+[HiPHI] plain motion sequence=alias: use non-interaction solver settings
+[HSIHOI] runtime config=/tmp/tmpp1rxwjvy/work/configs/alias_runtime_config.json
+{"prepare_exact": true, "case": 3}
+[HiPHI] plain motion sequence=测试 actor: use non-interaction solver settings
+[HSIHOI] would write runtime config: /tmp/tmpp1rxwjvy/work/configs/actor_runtime_config.json
+{"exact": true, "case": 4}
+[HSIHOI] export hiphi 测试 actor frames=13 fps=30.000 gender=neutral output_up=z objects=0
+[HiPHI] plain motion sequence=测试 actor: use non-interaction solver settings
+[HSIHOI] runtime config=/tmp/tmpp1rxwjvy/work/configs/actor_runtime_config.json
+{"prepare_exact": true, "case": 4}

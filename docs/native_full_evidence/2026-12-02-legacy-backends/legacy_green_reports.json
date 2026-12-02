@@ -1,0 +1,59 @@
+{
+  "legacy_green_0": [
+    {
+      "exact": true,
+      "cases": 20,
+      "backend": "cpp"
+    }
+  ],
+  "legacy_green_1": [
+    {
+      "exact": true,
+      "cases": 20,
+      "backend": "cpp"
+    }
+  ],
+  "legacy_green_2": [
+    {
+      "exact": true,
+      "cases": 64,
+      "iterations": 3,
+      "backend": "cpp",
+      "edge": true
+    }
+  ],
+  "legacy_green_3": [
+    {
+      "exact": true,
+      "cases": 10,
+      "iterations": 3,
+      "backend": "cpp_core",
+      "edge": false
+    }
+  ],
+  "legacy_default_kinematics": [
+    {
+      "exact": true,
+      "cases": 20,
+      "backend": "native"
+    }
+  ],
+  "legacy_default_frame": [
+    {
+      "exact": true,
+      "cases": 64,
+      "iterations": 3,
+      "backend": "native",
+      "edge": false
+    }
+  ],
+  "legacy_frame_core_initial": [
+    {
+      "exact": true,
+      "cases": 64,
+      "iterations": 3,
+      "backend": "cpp_core",
+      "edge": false
+    }
+  ]
+}

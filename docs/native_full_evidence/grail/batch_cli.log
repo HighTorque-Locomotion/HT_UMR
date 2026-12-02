@@ -1,0 +1,39 @@
+[GRAILMJCF] 1/3 converted actor method=exact_convex_components parts=1
+[GRAILMJCF] 2/3 converted actor_b method=exact_convex_components parts=1
+[GRAILMJCF] 3/3 converted actor_c method=exact_convex_components parts=1
+[GRAILMJCF] complete indexed=3 failed=0 output=/home/sunteng/HPXLoco_ht/native_full_20261201/grail_cli_green/1/object_mjcf
+[GRAILMJCF] 1/3 converted actor method=exact_convex_components parts=1
+[GRAILMJCF] 2/3 converted actor_b method=exact_convex_components parts=1
+[GRAILMJCF] 3/3 converted actor_c method=exact_convex_components parts=1
+[GRAILMJCF] complete indexed=3 failed=0 output=/home/sunteng/HPXLoco_ht/native_full_20261201/grail_cli_green/1/object_mjcf
+[GRAILMJCF] 1/3 reused actor method=exact_convex_components parts=1
+[GRAILMJCF] 2/3 reused actor_b method=exact_convex_components parts=1
+[GRAILMJCF] 3/3 reused actor_c method=exact_convex_components parts=1
+[GRAILMJCF] complete indexed=3 failed=0 output=/home/sunteng/HPXLoco_ht/native_full_20261201/grail_cli_green/1/object_mjcf
+{"workers": 1, "trajectories": 3, "exact": true, "reuse": true}
+[GRAILMJCF] 1/3 converted actor_b method=exact_convex_components parts=1
+[GRAILMJCF] 2/3 converted actor method=exact_convex_components parts=1
+[GRAILMJCF] 3/3 converted actor_c method=exact_convex_components parts=1
+[GRAILMJCF] complete indexed=3 failed=0 output=/home/sunteng/HPXLoco_ht/native_full_20261201/grail_cli_green/2/object_mjcf
+[GRAILMJCF] 1/3 converted actor_b method=exact_convex_components parts=1
+[GRAILMJCF] 2/3 converted actor_c method=exact_convex_components parts=1
+[GRAILMJCF] 3/3 converted actor method=exact_convex_components parts=1
+[GRAILMJCF] complete indexed=3 failed=0 output=/home/sunteng/HPXLoco_ht/native_full_20261201/grail_cli_green/2/object_mjcf
+[GRAILMJCF] 1/3 reused actor_b method=exact_convex_components parts=1
+[GRAILMJCF] 2/3 reused actor method=exact_convex_components parts=1
+[GRAILMJCF] 3/3 reused actor_c method=exact_convex_components parts=1
+[GRAILMJCF] complete indexed=3 failed=0 output=/home/sunteng/HPXLoco_ht/native_full_20261201/grail_cli_green/2/object_mjcf
+{"workers": 2, "trajectories": 3, "exact": true, "reuse": true}
+[GRAILMJCF] 1/3 converted actor_b method=exact_convex_components parts=1
+[GRAILMJCF] 2/3 converted actor_c method=exact_convex_components parts=1
+[GRAILMJCF] 3/3 converted actor method=exact_convex_components parts=1
+[GRAILMJCF] complete indexed=3 failed=0 output=/home/sunteng/HPXLoco_ht/native_full_20261201/grail_cli_green/4/object_mjcf
+[GRAILMJCF] 1/3 converted actor_c method=exact_convex_components parts=1
+[GRAILMJCF] 2/3 converted actor_b method=exact_convex_components parts=1
+[GRAILMJCF] 3/3 converted actor method=exact_convex_components parts=1
+[GRAILMJCF] complete indexed=3 failed=0 output=/home/sunteng/HPXLoco_ht/native_full_20261201/grail_cli_green/4/object_mjcf
+[GRAILMJCF] 1/3 reused actor_c method=exact_convex_components parts=1
+[GRAILMJCF] 2/3 reused actor_b method=exact_convex_components parts=1
+[GRAILMJCF] 3/3 reused actor method=exact_convex_components parts=1
+[GRAILMJCF] complete indexed=3 failed=0 output=/home/sunteng/HPXLoco_ht/native_full_20261201/grail_cli_green/4/object_mjcf
+{"workers": 4, "trajectories": 3, "exact": true, "reuse": true}

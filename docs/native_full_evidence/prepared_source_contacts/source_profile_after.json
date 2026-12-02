@@ -1,0 +1,31 @@
+{
+  "status": "ok",
+  "stages": {
+    "source_motion_with_D2H": {
+      "seconds": 2.5821740429999998,
+      "calls": 14
+    },
+    "source_surface_binding_and_rotations": {
+      "seconds": 0.467973419,
+      "calls": 14
+    },
+    "cache_chunk_write": {
+      "seconds": 0.1746004410000001,
+      "calls": 56
+    },
+    "source_self_contacts": {
+      "seconds": 9.789571073,
+      "calls": 1
+    },
+    "cache_publish": {
+      "seconds": 0.057083915,
+      "calls": 1
+    },
+    "source_prepare_total": {
+      "seconds": 13.825222308,
+      "calls": 1
+    }
+  },
+  "note": "Nested stages overlap; do not sum them as wall time.",
+  "call_seconds": 15.094621425
+}

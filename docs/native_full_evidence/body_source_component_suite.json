@@ -1,0 +1,91 @@
+{
+  "status": "component parity only; full workflow acceptance remains pending",
+  "host": "192.168.150.63 RTX 4060",
+  "checks": [
+    {
+      "script": "check_smplx.py",
+      "cases": 12,
+      "devices": [
+        "cpu",
+        "cuda"
+      ],
+      "batches": [
+        1,
+        4,
+        32
+      ],
+      "exact": true
+    },
+    {
+      "script": "check_smplx.py overlay",
+      "cases": 12,
+      "devices": [
+        "cpu",
+        "cuda"
+      ],
+      "batches": [
+        1,
+        4,
+        32
+      ],
+      "exact": true
+    },
+    {
+      "script": "check_motion.py",
+      "cases": 10,
+      "exact": true
+    },
+    {
+      "script": "check_body_runtime.py",
+      "cases": 18,
+      "exact": true,
+      "limitation": "automatic probe tested without OOM; OOM equivalence remains pending"
+    },
+    {
+      "script": "check_source_surface.py",
+      "cases": 12,
+      "exact": true
+    },
+    {
+      "script": "check_source_contacts.py",
+      "cases": 15,
+      "exact": true
+    },
+    {
+      "script": "check_pickle.py",
+      "cases": 13,
+      "exact": true
+    },
+    {
+      "script": "check_smplx.py pkl",
+      "cases": 12,
+      "exact": true
+    },
+    {
+      "script": "check_random.py",
+      "cases": 63,
+      "exact": true
+    },
+    {
+      "script": "check_arguments.py",
+      "cases": 14,
+      "exact": true,
+      "excluded": "4 combinations rejected by original AdaPT module dispatch; not accepted cases"
+    },
+    {
+      "script": "check_robot_xml.py",
+      "cases": 15,
+      "exact": true
+    }
+  ],
+  "full_motion": "body_full_motion_parity.json",
+  "limitations": [
+    "Production CLI integration pending",
+    "PKL sparse matrices, object motion arrays and metadata edge cases pending",
+    "SOMA and other source families pending",
+    "Correspondence cold training pending",
+    "OOM batch selection validation pending",
+    "No new performance claim"
+  ],
+  "full_source_features": "full_native_source_features_parity.json"
+}

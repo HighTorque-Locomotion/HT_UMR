@@ -1,0 +1,209 @@
+{
+  "frozen_git_rev": "not locally verifiable: frozen copy has no .git; prior recorded baseline 66441b7",
+  "config": {
+    "trajectory_mode": "bidirectional",
+    "stream_chunk_frames": 0,
+    "filter": "lqr",
+    "source_preparation": "full outside pure timer, no cache"
+  },
+  "files": {
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/unified_protocol1/config.json": {
+      "sha256": "c77659d29c56efb7178e067dbfc663262d694588cd05a0f0b94373e70c69fccf",
+      "bytes": 6803
+    },
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/build/umr-test-unified-retarget": {
+      "sha256": "3470d172a3e319cfc1668f42f52338cafdd4e338b80d28d0a21dd00f82df18a9",
+      "bytes": 3389048
+    },
+    "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/inputs/clip_a.npz": {
+      "sha256": "5abee53b15bd34723353d67b229fdd736bbea9355eb4d68f0a9647e4dffa35b3",
+      "bytes": 2652396
+    },
+    "/home/sunteng/HPXLoco_ht/GMR/assets/unitree_g1/g1_mocap_29dof.xml": {
+      "sha256": "85a25128d42ad3cc8dd071c089806a2773a59ee0689edcc646aeb0201ae8f4c8",
+      "bytes": 27122
+    },
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/shared_full_config/binding.npz": {
+      "sha256": "89960de75eb351f90ca874af11fb342879e9b5dff6ff7c3323d1b87f15eda34e",
+      "bytes": 67830
+    },
+    "/home/sunteng/HPXLoco_ht/UMR/output/correspondence_unitree_g1_smplx_neutral_betas_c4eb7419e9/correspondence_slots_final.npz": {
+      "sha256": "13e4ed2add366056c71063ca74bc021129408d1a435a93ea9cce0f489a89563e",
+      "bytes": 916061
+    },
+    "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/scripts/retarget_smpl_to_humanoid_surface_vector.py": {
+      "sha256": "d767f5ca84866ed17efac811545a7e6603c9dd678a68e3a6e14f0e86a0753a6f",
+      "bytes": 140132
+    },
+    "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/scripts/retarget_smpl_to_humanoid_surface_vector_batch.py": {
+      "sha256": "578b913fb1dec67cdd5ce00734cbfbf4858707f30520e1da09e80a53776a8a55",
+      "bytes": 126485
+    },
+    "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/scripts/retarget_character_to_humanoid_surface_vector.py": {
+      "sha256": "a39f91979d6cb33948fbb0708b7611451114aed24c2b0fd9c93217d3df3de460",
+      "bytes": 38550
+    },
+    "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/scripts/retarget_body_segment_surface_adapt.py": {
+      "sha256": "267e67faaceaa4f4036cd89ab1c84a010c39aaa947333768334d21f5a7888452",
+      "bytes": 2137
+    },
+    "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/scripts/retarget_body_segment_surface.py": {
+      "sha256": "d9b918f06f769ceb8acc42a726fa105d64947fa2f7c9fb5da0e7687161ab4a84",
+      "bytes": 55987
+    },
+    "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/scripts/retarget_body_segment_surface_hoi_hsi.py": {
+      "sha256": "7a9f764ecd2b6518998c33fd2cc53c6d069b2f36ab20e0662d458dbe6cc972e9",
+      "bytes": 53189
+    },
+    "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/scripts/retarget_body_segment_surface_character.py": {
+      "sha256": "ff0efcca298ac00ef3a7ef257535595683337c0cee44849a94689ebf01da1cd6",
+      "bytes": 12466
+    },
+    "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/scripts/umr_acceleration/solver_core.py": {
+      "sha256": "b898f85e2bb75e3d00e260a08496c8693da607b9aba33434bcdc4944acb07382",
+      "bytes": 5673
+    },
+    "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/scripts/umr_acceleration/conic.py": {
+      "sha256": "ddcd7a91c9aa4854c320c01705719fc0f055e6121db47d3749a87f862c0e92a3",
+      "bytes": 2442
+    },
+    "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/scripts/umr_acceleration/kinematics.py": {
+      "sha256": "f01a508fa195d9f833346f30eadd6c498c1693726adb713eb92f4dac996ee097",
+      "bytes": 6803
+    },
+    "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/scripts/umr_acceleration/build_core.py": {
+      "sha256": "5a23c1aa8c45ece0ba0728d1ce97941ff9eadc7d4c95fab31269499aab61e103",
+      "bytes": 1345
+    },
+    "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/scripts/umr_acceleration/__init__.py": {
+      "sha256": "93516b159e204ad958267b637e244f5a14ba7ba91dd1d52099a0bf5f64e97ddb",
+      "bytes": 3701
+    },
+    "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/scripts/umr_acceleration/native.py": {
+      "sha256": "e3965909d35d064e3a0a995253a1f3bc137214f0c236119bc03b86d60a157b3a",
+      "bytes": 1618
+    },
+    "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/scripts/umr_acceleration/source.py": {
+      "sha256": "f132fc368f1a8c7f7dd2dcff11f5bdd050281fcd26efd8bcdb8dfafd255ceb7c",
+      "bytes": 2138
+    },
+    "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/scripts/umr_acceleration/build_cpp.py": {
+      "sha256": "f7b9a031d17a7965624163631466ff61efd78565f083ab33fab559c360aef369",
+      "bytes": 1446
+    }
+  },
+  "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+  "cpu": "\u67b6\u6784\uff1a                                   x86_64\nCPU \u8fd0\u884c\u6a21\u5f0f\uff1a                           32-bit, 64-bit\nAddress sizes:                           46 bits physical, 48 bits virtual\n\u5b57\u8282\u5e8f\uff1a                                 Little Endian\nCPU:                                     24\n\u5728\u7ebf CPU \u5217\u8868\uff1a                          0-23\n\u5382\u5546 ID\uff1a                                GenuineIntel\n\u578b\u53f7\u540d\u79f0\uff1a                               12th Gen Intel(R) Core(TM) i9-12900K\nCPU \u7cfb\u5217\uff1a                               6\n\u578b\u53f7\uff1a                                   151\n\u6bcf\u4e2a\u6838\u7684\u7ebf\u7a0b\u6570\uff1a                         2\n\u6bcf\u4e2a\u5ea7\u7684\u6838\u6570\uff1a                           16\n\u5ea7\uff1a                                     1\n\u6b65\u8fdb\uff1a                                   2\nCPU \u6700\u5927 MHz\uff1a                           5200.0000\nCPU \u6700\u5c0f MHz\uff1a                           800.0000\nBogoMIPS\uff1a                               6374.40\n\u6807\u8bb0\uff1a                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb intel_pt sha_ni xsaveopt xsavec xgetbv1 xsaves split_lock_detect user_shstk avx_vnni dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp hwp_pkg_req hfi vnmi umip pku ospke waitpkg gfni vaes vpclmulqdq tme rdpid movdiri movdir64b fsrm md_clear serialize pconfig arch_lbr ibt flush_l1d arch_capabilities ibpb_exit_to_user\n\u865a\u62df\u5316\uff1a                                 VT-x\nL1d \u7f13\u5b58\uff1a                               640 KiB (16 instances)\nL1i \u7f13\u5b58\uff1a                               768 KiB (16 instances)\nL2 \u7f13\u5b58\uff1a                                14 MiB (10 instances)\nL3 \u7f13\u5b58\uff1a                                30 MiB (1 instance)\nNUMA \u8282\u70b9\uff1a                              1\nNUMA \u8282\u70b90 CPU\uff1a                         0-23\nVulnerability Gather data sampling:      Not affected\nVulnerability Indirect target selection: Not affected\nVulnerability Itlb multihit:             Not affected\nVulnerability L1tf:                      Not affected\nVulnerability Mds:                       Not affected\nVulnerability Meltdown:                  Not affected\nVulnerability Mmio stale data:           Not affected\nVulnerability Reg file data sampling:    Mitigation; Clear Register File\nVulnerability Retbleed:                  Not affected\nVulnerability Spec rstack overflow:      Not affected\nVulnerability Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl\nVulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization\nVulnerability Spectre v2:                Mitigation; Enhanced / Automatic IBRS; IBPB conditional; PBRSB-eIBRS SW sequence; BHI BHI_DIS_S\nVulnerability Srbds:                     Not affected\nVulnerability Tsa:                       Not affected\nVulnerability Tsx async abort:           Not affected\nVulnerability Vmscape:                   Mitigation; IBPB before exit to userspace\n",
+  "gpu": "NVIDIA GeForce RTX 4060, 580.178.04, 8188 MiB\n",
+  "versions": {
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "torch": "2.15.0",
+    "mujoco": "3.3.7",
+    "clarabel": "0.11.1",
+    "warp-lang": "1.19.0"
+  },
+  "actual_acceleration_package": {
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/legacy_oracle/umr_acceleration/solver_core.py": {
+      "sha256": "b898f85e2bb75e3d00e260a08496c8693da607b9aba33434bcdc4944acb07382",
+      "bytes": 5673
+    },
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/legacy_oracle/umr_acceleration/conic.py": {
+      "sha256": "ddcd7a91c9aa4854c320c01705719fc0f055e6121db47d3749a87f862c0e92a3",
+      "bytes": 2442
+    },
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/legacy_oracle/umr_acceleration/batch.cpp": {
+      "sha256": "bacc0fd5812ab71ed834c255cd7a03445af28483fd8abdccfa64711b566d4fe1",
+      "bytes": 1498
+    },
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/legacy_oracle/umr_acceleration/kinematics.py": {
+      "sha256": "f01a508fa195d9f833346f30eadd6c498c1693726adb713eb92f4dac996ee097",
+      "bytes": 6803
+    },
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/legacy_oracle/umr_acceleration/build_core.py": {
+      "sha256": "5a23c1aa8c45ece0ba0728d1ce97941ff9eadc7d4c95fab31269499aab61e103",
+      "bytes": 1345
+    },
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/legacy_oracle/umr_acceleration/__init__.py": {
+      "sha256": "93516b159e204ad958267b637e244f5a14ba7ba91dd1d52099a0bf5f64e97ddb",
+      "bytes": 3701
+    },
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/legacy_oracle/umr_acceleration/batch.so": {
+      "sha256": "737df57338daf9478fa460332491ce07e2d9e7ee6865f0e4d3a01a3bddcf2987",
+      "bytes": 15744
+    },
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/legacy_oracle/umr_acceleration/build.json": {
+      "sha256": "58739a0cbfa4fbbc01dc4bfc1476df01d4c82a2bf433f17da9540e1480368c2b",
+      "bytes": 868
+    },
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/legacy_oracle/umr_acceleration/native.py": {
+      "sha256": "e3965909d35d064e3a0a995253a1f3bc137214f0c236119bc03b86d60a157b3a",
+      "bytes": 1618
+    },
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/legacy_oracle/umr_acceleration/source.py": {
+      "sha256": "f132fc368f1a8c7f7dd2dcff11f5bdd050281fcd26efd8bcdb8dfafd255ceb7c",
+      "bytes": 2138
+    },
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/legacy_oracle/umr_acceleration/build_cpp.py": {
+      "sha256": "f7b9a031d17a7965624163631466ff61efd78565f083ab33fab559c360aef369",
+      "bytes": 1446
+    },
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/legacy_oracle/umr_acceleration/clarabel_core/build.json": {
+      "sha256": "8c255e615137a77ebe5fc0f3d30bd5a8dbc1899120d9b2503bfaf19957398dd1",
+      "bytes": 647
+    },
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/legacy_oracle/umr_acceleration/clarabel_core/src/lib.rs": {
+      "sha256": "8ade1da29cd862b8424941d8fce145848d33789ddcaddfae8a0a7d6fc91ee442",
+      "bytes": 1955
+    },
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/legacy_oracle/umr_acceleration/clarabel_core/target/release/libhpx_clarabel_core.so": {
+      "sha256": "c6422082a350a04b79b013fa60a64b2ffdd8160f58f8ffb29437ee00b25a33c3"
+    }
+  },
+  "harness_sources": {
+    "measure_unified_backends.py": {
+      "sha256": "aa9c9bc8a0cdb66123f9e9a7a4c11e2a6aa825d7052c87b477b94e44da572237",
+      "remote_path": "/home/sunteng/HPXLoco_ht/native_full_20261201/measure_unified_backends.py",
+      "local_remote_equal": true
+    },
+    "unified_reference_worker.py": {
+      "sha256": "df05d107d081760d063822d90ad06c5de72f1212b9231ebb4bcc54ad7942c794",
+      "remote_path": "/home/sunteng/HPXLoco_ht/native_full_20261201/unified_reference_worker.py",
+      "local_remote_equal": true
+    }
+  },
+  "accepted_run": "unified_four_backends3; earlier two preflight attempts excluded from performance samples",
+  "independent_original_comparison": "11 fields byte-exact; robot_xml output basename differs, generated XML bytes must have identical SHA256. Main four-backend run shares result basename; full native requires all 12 fields exact to Python.",
+  "frozen_local_blob_verification": {
+    "commit": "66441b7620b6f056374812b486ae766a2b205052",
+    "scope": "Archived frozen files checked against local Git blobs; not proof of unlisted entire tree",
+    "checks": {
+      "scripts/retarget_smpl_to_humanoid_surface_vector.py": true,
+      "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py": true,
+      "scripts/retarget_character_to_humanoid_surface_vector.py": true,
+      "scripts/retarget_body_segment_surface_adapt.py": true,
+      "scripts/retarget_body_segment_surface.py": true,
+      "scripts/retarget_body_segment_surface_hoi_hsi.py": true,
+      "scripts/retarget_body_segment_surface_character.py": true,
+      "scripts/umr_acceleration/solver_core.py": true,
+      "scripts/umr_acceleration/conic.py": true,
+      "scripts/umr_acceleration/kinematics.py": true,
+      "scripts/umr_acceleration/build_core.py": true,
+      "scripts/umr_acceleration/__init__.py": true,
+      "scripts/umr_acceleration/native.py": true,
+      "scripts/umr_acceleration/source.py": true,
+      "scripts/umr_acceleration/build_cpp.py": true
+    }
+  },
+  "additional_verified_frozen_hashes": {
+    "scripts/smpl_surface_retarget_common.py": "10fb5bc1bcb970b736b98f65cf9be5eaa28005e615f2c2672bb39cb31e24a211",
+    "scripts/source_self_contact.py": "4e4afc770f868eae536d322ccd0c1d52ba65a385dc0dad6fd1f58f2c19d66985"
+  },
+  "measurement_controls": {
+    "cpu_affinity": "not pinned; OS scheduling retained",
+    "os_cache": "not flushed",
+    "jit": "first full warmup included in initialization; offline C++/Rust build excluded",
+    "sampling": "no frame/QP profile or resource sampler; occasional short progress file reads only",
+    "summary_script_sha256": "2274699dbccb5954a933349623552b57cf133a2f1a2c67391578775e23bc14a4"
+  }
+}

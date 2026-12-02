@@ -1,0 +1,57 @@
+[
+  {
+    "fixture": "empty",
+    "reference_error": "RuntimeError",
+    "both_rejected": true
+  },
+  {
+    "fixture": "g1",
+    "reference_error": null,
+    "exact": true
+  },
+  {
+    "fixture": "human_g1",
+    "reference_error": null,
+    "exact": true
+  },
+  {
+    "fixture": "piplus",
+    "reference_error": null,
+    "exact": true
+  },
+  {
+    "fixture": "mixed",
+    "reference_error": null,
+    "exact": true
+  },
+  {
+    "fixture": "unitree_h2",
+    "reference_error": null,
+    "exact": true
+  },
+  {
+    "fixture": "engineai_t800",
+    "reference_error": null,
+    "exact": true
+  },
+  {
+    "fixture": "agibot_a2",
+    "reference_error": "FileNotFoundError",
+    "both_rejected": true
+  },
+  {
+    "fixture": "fourier_n1",
+    "reference_error": "FileNotFoundError",
+    "both_rejected": true
+  },
+  {
+    "fixture": "booster_k1",
+    "reference_error": null,
+    "exact": true
+  },
+  {
+    "fixture": "pnd_adam_lite",
+    "reference_error": "FileNotFoundError",
+    "both_rejected": true
+  }
+]

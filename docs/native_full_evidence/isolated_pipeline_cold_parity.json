@@ -1,0 +1,15 @@
+{
+  "exact": true,
+  "files": [
+    "dataset.npz",
+    "result.npz",
+    "train/correspondence_slots_final.npz",
+    "train/checkpoint-final.pt",
+    "train/checkpoint-latest.pt",
+    "train/correspondence_slots_latest.npz"
+  ],
+  "cold_start": true,
+  "prepared_dataset_or_slots_mounted": false,
+  "python_available": false,
+  "scope": "256 points, 3 epochs, 12 frames; full cold stage integration"
+}

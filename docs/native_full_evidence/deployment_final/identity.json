@@ -1,0 +1,22 @@
+{
+  "commit": "81e90e6935d855e00d71cb5593d5fb69f0101f51",
+  "build_binary_sha256": "85411a39a430a875fb41dba10d8b7d65d293252269236ebecb8294b6a0890e72",
+  "packaged_binary_sha256": "53bd87c4355ff4714e3eb8ed7e3bccd7df561d475e8a8a217d02d12c43e855d6",
+  "bundle_identity": "SHA256 of sorted audit/SHA256SUMS (bin/lib/share file hashes)",
+  "bundle_manifest_sha256": "31494605bff1c98f54d3f388db02ee36da8a74e0eabf48b9a9557aa0b8c79e32",
+  "runtime_trace_sha256": "df5647d928ac5c2c4801ed522bf708feb4db236168666b85d28ce2393d7da315",
+  "forbidden_access_count": 0,
+  "successful_execve": [
+    "5     execve(\"/opt/umr/bin/umr-native\", [\"/opt/umr/bin/umr-native\", \"pipeline\", \"--root\", \"/home/sunteng/HPXLoco_ht/native_\"..., \"--config\", \"/home/sunteng/HPXLoco_ht/native_\"..., \"--stage\", \"all\", \"--skip-view\", \"--force-build\", \"--force-train\", \"--force-retarget\"], 0x7ffcde6bd988 /* 7 vars */) = 0"
+  ],
+  "cold_outputs": [
+    "dataset.npz",
+    "result.npz",
+    "train/checkpoint-final.pt",
+    "train/checkpoint-latest.pt",
+    "train/correspondence_slots_final.npz",
+    "train/correspondence_slots_latest.npz"
+  ],
+  "metadata_paths": "Fresh bundle9_cold outputs and robot assets mounted at original bundle8_cold logical paths; original reference payload not mounted.",
+  "no_performance_claim": true
+}

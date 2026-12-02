@@ -1,0 +1,13 @@
+# Offline benchmark instrumentation; production source stays untouched.
+file(READ "${INPUT}" source)
+set(begin "  TrajectoryResult result;\n  try {")
+set(end "  float fps = setup.motion.fps")
+foreach(marker IN ITEMS "${begin}" "${end}")
+  string(FIND "${source}" "${marker}" pos)
+  if(pos EQUAL -1)
+    message(FATAL_ERROR "Unified benchmark boundary missing")
+  endif()
+endforeach()
+string(REPLACE "${begin}" "  auto unified_start = std::chrono::steady_clock::now();\n${begin}" source "${source}")
+string(REPLACE "${end}" "  auto unified_seconds = std::chrono::duration<double>(std::chrono::steady_clock::now() - unified_start).count();\n  std::cout << \"__UMR_PURE__\" << std::setprecision(17) << unified_seconds << std::endl;\n${end}" source "${source}")
+file(WRITE "${OUTPUT}" "#include <chrono>\n#include <iomanip>\n${source}")

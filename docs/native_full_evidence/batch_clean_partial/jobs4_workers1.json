@@ -1,0 +1,237 @@
+{
+  "jobs": 4,
+  "requested_workers": 1,
+  "active_workers": 1,
+  "initialization": {
+    "reference": {
+      "startup_and_complete_warmups_seconds": 83.6408658559667,
+      "jobs": [
+        {
+          "worker": 0,
+          "job": 0,
+          "request_wall_seconds": 83.63942141807638,
+          "parity": {
+            "exact": true,
+            "fields": 12,
+            "frames": 3945
+          }
+        }
+      ]
+    },
+    "native": {
+      "startup_and_complete_warmups_seconds": 18.312648084014654,
+      "jobs": [
+        {
+          "worker": 0,
+          "job": 0,
+          "request_wall_seconds": 18.311787459999323,
+          "parity": {
+            "exact": true,
+            "fields": 12,
+            "frames": 3945
+          }
+        }
+      ]
+    }
+  },
+  "trials": [
+    {
+      "pair": 0,
+      "order": [
+        "reference",
+        "native"
+      ],
+      "reference": {
+        "wall_seconds": 330.9548256229609,
+        "frames": 15780,
+        "jobs": [
+          {
+            "worker": 0,
+            "job": 0,
+            "request_wall_seconds": 82.8662661309354,
+            "parity": {
+              "exact": true,
+              "fields": 12,
+              "frames": 3945
+            }
+          },
+          {
+            "worker": 0,
+            "job": 1,
+            "request_wall_seconds": 82.25739330297802,
+            "parity": {
+              "exact": true,
+              "fields": 12,
+              "frames": 3945
+            }
+          },
+          {
+            "worker": 0,
+            "job": 2,
+            "request_wall_seconds": 83.14455352304503,
+            "parity": {
+              "exact": true,
+              "fields": 12,
+              "frames": 3945
+            }
+          },
+          {
+            "worker": 0,
+            "job": 3,
+            "request_wall_seconds": 82.68634040199686,
+            "parity": {
+              "exact": true,
+              "fields": 12,
+              "frames": 3945
+            }
+          }
+        ]
+      },
+      "native": {
+        "wall_seconds": 73.11730065802112,
+        "frames": 15780,
+        "jobs": [
+          {
+            "worker": 0,
+            "job": 0,
+            "request_wall_seconds": 18.58072045003064,
+            "parity": {
+              "exact": true,
+              "fields": 12,
+              "frames": 3945
+            }
+          },
+          {
+            "worker": 0,
+            "job": 1,
+            "request_wall_seconds": 17.893907846999355,
+            "parity": {
+              "exact": true,
+              "fields": 12,
+              "frames": 3945
+            }
+          },
+          {
+            "worker": 0,
+            "job": 2,
+            "request_wall_seconds": 18.66015922895167,
+            "parity": {
+              "exact": true,
+              "fields": 12,
+              "frames": 3945
+            }
+          },
+          {
+            "worker": 0,
+            "job": 3,
+            "request_wall_seconds": 17.982110621989705,
+            "parity": {
+              "exact": true,
+              "fields": 12,
+              "frames": 3945
+            }
+          }
+        ]
+      }
+    },
+    {
+      "pair": 1,
+      "order": [
+        "native",
+        "reference"
+      ],
+      "native": {
+        "wall_seconds": 73.66202599392273,
+        "frames": 15780,
+        "jobs": [
+          {
+            "worker": 0,
+            "job": 0,
+            "request_wall_seconds": 18.751521619036794,
+            "parity": {
+              "exact": true,
+              "fields": 12,
+              "frames": 3945
+            }
+          },
+          {
+            "worker": 0,
+            "job": 1,
+            "request_wall_seconds": 18.056449512019753,
+            "parity": {
+              "exact": true,
+              "fields": 12,
+              "frames": 3945
+            }
+          },
+          {
+            "worker": 0,
+            "job": 2,
+            "request_wall_seconds": 18.761512393015437,
+            "parity": {
+              "exact": true,
+              "fields": 12,
+              "frames": 3945
+            }
+          },
+          {
+            "worker": 0,
+            "job": 3,
+            "request_wall_seconds": 18.09203600906767,
+            "parity": {
+              "exact": true,
+              "fields": 12,
+              "frames": 3945
+            }
+          }
+        ]
+      },
+      "reference": {
+        "wall_seconds": 331.2663046189118,
+        "frames": 15780,
+        "jobs": [
+          {
+            "worker": 0,
+            "job": 0,
+            "request_wall_seconds": 83.25558233191259,
+            "parity": {
+              "exact": true,
+              "fields": 12,
+              "frames": 3945
+            }
+          },
+          {
+            "worker": 0,
+            "job": 1,
+            "request_wall_seconds": 82.3672301779734,
+            "parity": {
+              "exact": true,
+              "fields": 12,
+              "frames": 3945
+            }
+          },
+          {
+            "worker": 0,
+            "job": 2,
+            "request_wall_seconds": 83.15370041399729,
+            "parity": {
+              "exact": true,
+              "fields": 12,
+              "frames": 3945
+            }
+          },
+          {
+            "worker": 0,
+            "job": 3,
+            "request_wall_seconds": 82.48930060199928,
+            "parity": {
+              "exact": true,
+              "fields": 12,
+              "frames": 3945
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

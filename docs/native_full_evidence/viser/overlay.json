@@ -1,0 +1,150 @@
+[
+  {
+    "case": 0,
+    "fields_exact": [
+      "source.points",
+      "source.colors",
+      "robot.points",
+      "robot.colors",
+      "ground.points",
+      "ground.colors"
+    ],
+    "active_ground": 23
+  },
+  {
+    "case": 1,
+    "fields_exact": [
+      "source.points",
+      "source.colors",
+      "robot.points",
+      "robot.colors",
+      "ground.points",
+      "ground.colors"
+    ],
+    "active_ground": 5
+  },
+  {
+    "case": 2,
+    "fields_exact": [
+      "source.points",
+      "source.colors",
+      "robot.points",
+      "robot.colors",
+      "ground.points",
+      "ground.colors"
+    ],
+    "active_ground": 0
+  },
+  {
+    "case": 3,
+    "fields_exact": [
+      "source.points",
+      "source.colors",
+      "robot.points",
+      "robot.colors",
+      "ground.points",
+      "ground.colors"
+    ],
+    "active_ground": 0
+  },
+  {
+    "case": 4,
+    "fields_exact": [
+      "source.points",
+      "source.colors",
+      "robot.points",
+      "robot.colors",
+      "ground.points",
+      "ground.colors"
+    ],
+    "active_ground": 1
+  },
+  {
+    "case": 5,
+    "fields_exact": [
+      "source.points",
+      "source.colors",
+      "robot.points",
+      "robot.colors",
+      "ground.points",
+      "ground.colors"
+    ],
+    "active_ground": 1
+  },
+  {
+    "case": 6,
+    "fields_exact": [
+      "source.points",
+      "source.colors",
+      "robot.points",
+      "robot.colors",
+      "ground.points",
+      "ground.colors"
+    ],
+    "active_ground": 0
+  },
+  {
+    "case": 7,
+    "fields_exact": [
+      "source.points",
+      "source.colors",
+      "robot.points",
+      "robot.colors",
+      "ground.points",
+      "ground.colors"
+    ],
+    "active_ground": 0
+  },
+  {
+    "case": 8,
+    "fields_exact": [
+      "source.points",
+      "source.colors",
+      "robot.points",
+      "robot.colors",
+      "ground.points",
+      "ground.colors"
+    ],
+    "active_ground": 7
+  },
+  {
+    "case": 9,
+    "fields_exact": [
+      "source.points",
+      "source.colors",
+      "robot.points",
+      "robot.colors",
+      "ground.points",
+      "ground.colors"
+    ],
+    "active_ground": 7
+  },
+  {
+    "case": 10,
+    "fields_exact": [
+      "source.points",
+      "source.colors",
+      "robot.points",
+      "robot.colors",
+      "ground.points",
+      "ground.colors"
+    ],
+    "active_ground": 0
+  },
+  {
+    "case": 11,
+    "fields_exact": [
+      "source.points",
+      "source.colors",
+      "robot.points",
+      "robot.colors",
+      "ground.points",
+      "ground.colors"
+    ],
+    "active_ground": 0
+  },
+  {
+    "rgb_dtype_cases": 6,
+    "bytes_exact": true
+  }
+]

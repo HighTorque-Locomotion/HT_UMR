@@ -1,0 +1,110 @@
+[
+  {
+    "path": "/",
+    "gzip": false,
+    "status": 200,
+    "content_exact": true
+  },
+  {
+    "path": "/",
+    "gzip": true,
+    "status": 200,
+    "content_exact": true
+  },
+  {
+    "path": "/index.html?test=1",
+    "gzip": false,
+    "status": 200,
+    "content_exact": true
+  },
+  {
+    "path": "/index.html?test=1",
+    "gzip": true,
+    "status": 200,
+    "content_exact": true
+  },
+  {
+    "path": "/script.js",
+    "gzip": false,
+    "status": 200,
+    "content_exact": true
+  },
+  {
+    "path": "/script.js",
+    "gzip": true,
+    "status": 200,
+    "content_exact": true
+  },
+  {
+    "path": "/missing",
+    "gzip": false,
+    "status": 404,
+    "content_exact": true
+  },
+  {
+    "path": "/missing",
+    "gzip": true,
+    "status": 404,
+    "content_exact": true
+  },
+  {
+    "path": "/folder",
+    "gzip": false,
+    "status": 404,
+    "content_exact": true
+  },
+  {
+    "path": "/folder",
+    "gzip": true,
+    "status": 404,
+    "content_exact": true
+  },
+  {
+    "path": "/%2e%2e/secret",
+    "gzip": false,
+    "status": 404,
+    "content_exact": true
+  },
+  {
+    "path": "/%2e%2e/secret",
+    "gzip": true,
+    "status": 404,
+    "content_exact": true
+  },
+  {
+    "path": "/folder%5c..%5cindex.html",
+    "gzip": false,
+    "status": 404,
+    "content_exact": true
+  },
+  {
+    "path": "/folder%5c..%5cindex.html",
+    "gzip": true,
+    "status": 404,
+    "content_exact": true
+  },
+  {
+    "path": "/./index.html",
+    "gzip": false,
+    "status": 200,
+    "content_exact": true
+  },
+  {
+    "path": "/./index.html",
+    "gzip": true,
+    "status": 200,
+    "content_exact": true
+  },
+  {
+    "websocket_echo_cases": 5,
+    "messages_exact": true
+  },
+  {
+    "protocol_rejection_cases": 3,
+    "close_code_and_reason_exact": true
+  },
+  {
+    "malformed_frame_cases": 3,
+    "close_code_and_reason_exact": true
+  }
+]

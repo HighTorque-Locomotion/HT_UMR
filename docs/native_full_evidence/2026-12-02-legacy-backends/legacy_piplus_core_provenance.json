@@ -1,0 +1,26 @@
+[
+  {
+    "pid": 414079,
+    "backend": "cpp_core",
+    "robot": "piplus",
+    "command": [
+      "/home/sunteng/HPXLoco_ht/native_full_20261201/build/umr-native",
+      "retarget-accelerated",
+      "--root",
+      "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo",
+      "--backend",
+      "cpp_core",
+      "--",
+      "--config",
+      "/home/sunteng/HPXLoco_ht/native_full_20261201/legacy_full_piplus_1/config.json",
+      "--out",
+      "/home/sunteng/HPXLoco_ht/native_full_20261201/legacy_full_piplus_1/result.npz",
+      "--local-region-prepared",
+      "/home/sunteng/HPXLoco_ht/HT_UMR_cpp_integration/output/piplus_validation/prepared",
+      "--local-region-audit-dir",
+      "/home/sunteng/HPXLoco_ht/native_full_20261201/legacy_full_piplus_1/audit_cpp_core_native"
+    ],
+    "exe_sha256": "078644e800e288b50c5322244025e6a437b15ae7638fcc6ad112714b973382a5",
+    "observation": "Read /proc executable during running process, not launch-time hash."
+  }
+]

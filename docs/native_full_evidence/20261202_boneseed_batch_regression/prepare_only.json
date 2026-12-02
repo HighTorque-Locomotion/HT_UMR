@@ -1,0 +1,14 @@
+[
+  {
+    "format": "npz",
+    "fields": 21,
+    "exact": true,
+    "result_absent": true
+  },
+  {
+    "format": "npycache",
+    "fields": 21,
+    "exact": true,
+    "result_absent": true
+  }
+]

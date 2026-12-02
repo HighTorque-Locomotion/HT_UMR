@@ -1,0 +1,49 @@
+{
+  "input": "LAFAN1 dance1_subject2",
+  "frames": 3945,
+  "qpos_shape": [
+    3945,
+    36
+  ],
+  "mode": "bidirectional",
+  "stream_chunk_frames": 300,
+  "environment": "macOS ARM64 CPU",
+  "reference": "batch script from commit74f28a0; ROOT path adjusted only for isolated baseline file",
+  "comparisons": {
+    "npz": {
+      "equal_arrays": {
+        "qpos": true,
+        "fps": true,
+        "frame_ids": true,
+        "robot_name": true,
+        "robot_joint_names": true,
+        "source_data": true,
+        "source_sequence_key": true,
+        "source_format": true,
+        "smpl_scale": true,
+        "ground_z": true,
+        "zero_source_finger_pose": true
+      },
+      "max_qpos_difference": 0.0,
+      "qpos_sha256": "82391795c24a1615617c599348a4b544b1a128747a89a4252ac0fdb4c4c3da30"
+    },
+    "npy": {
+      "equal_arrays": {
+        "qpos": true,
+        "fps": true,
+        "frame_ids": true,
+        "robot_name": true,
+        "robot_joint_names": true,
+        "source_data": true,
+        "source_sequence_key": true,
+        "source_format": true,
+        "smpl_scale": true,
+        "ground_z": true,
+        "zero_source_finger_pose": true
+      },
+      "max_qpos_difference": 0.0,
+      "qpos_sha256": "82391795c24a1615617c599348a4b544b1a128747a89a4252ac0fdb4c4c3da30"
+    }
+  },
+  "excluded_metadata": "robot_xml differs only because each run uses an independent output-derived XML filename"
+}

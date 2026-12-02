@@ -1,0 +1,20 @@
+{
+  "measurement": "single observed run per version; not a repeated clean speed estimate",
+  "source_self_contacts_seconds": {
+    "before": 12.458436233,
+    "after": 9.789571073,
+    "time_reduction_percent": 21.422152107105468
+  },
+  "source_prepare_seconds": {
+    "before": 16.49939435,
+    "after": 13.825222308,
+    "time_reduction_percent": 16.207698205601094
+  },
+  "mixed_batch_wall_seconds": {
+    "before": 68.41973603400402,
+    "after": 61.44989526201971,
+    "time_reduction_percent": 10.18688638102953
+  },
+  "numerical_change": "none: same per-frame distances, sort inputs/order, selected contacts, weights, solver settings, warm starts",
+  "internal_process_change": "Candidate body-part grouping is constructed once per feature pass instead of once per frame; ordered immutable groups are locally reused; no static/cross-task cache or added threading"
+}

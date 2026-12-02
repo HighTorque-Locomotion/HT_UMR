@@ -1,0 +1,20 @@
+[
+  {
+    "model": "smpl",
+    "fields": 31,
+    "exact": true,
+    "isolated": true
+  },
+  {
+    "model": "smplh",
+    "fields": 31,
+    "exact": true,
+    "isolated": true
+  },
+  {
+    "model": "smplx",
+    "fields": 31,
+    "exact": true,
+    "isolated": true
+  }
+]

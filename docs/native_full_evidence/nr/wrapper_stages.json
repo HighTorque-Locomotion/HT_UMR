@@ -1,0 +1,152 @@
+[
+  {
+    "case": [
+      "--stage",
+      "prepare"
+    ],
+    "behavior_matches": true
+  },
+  {
+    "case": [
+      "--stage",
+      "build"
+    ],
+    "behavior_matches": true
+  },
+  {
+    "case": [
+      "--stage",
+      "train"
+    ],
+    "behavior_matches": true
+  },
+  {
+    "case": [
+      "--stage",
+      "retarget"
+    ],
+    "behavior_matches": true
+  },
+  {
+    "case": [
+      "--stage",
+      "all"
+    ],
+    "behavior_matches": true
+  },
+  {
+    "case": [
+      "--stage",
+      "view"
+    ],
+    "behavior_matches": true
+  },
+  {
+    "case": [
+      "--stage",
+      "prepare",
+      "--dry-run",
+      "--force-build",
+      "--force-train",
+      "--force-retarget"
+    ],
+    "behavior_matches": true
+  },
+  {
+    "case": [
+      "--stage",
+      "build",
+      "--dry-run",
+      "--force-build",
+      "--force-train",
+      "--force-retarget"
+    ],
+    "behavior_matches": true
+  },
+  {
+    "case": [
+      "--stage",
+      "train",
+      "--dry-run",
+      "--force-build",
+      "--force-train",
+      "--force-retarget"
+    ],
+    "behavior_matches": true
+  },
+  {
+    "case": [
+      "--stage",
+      "retarget",
+      "--dry-run",
+      "--force-build",
+      "--force-train",
+      "--force-retarget"
+    ],
+    "behavior_matches": true
+  },
+  {
+    "case": [
+      "--stage",
+      "all",
+      "--dry-run",
+      "--force-build",
+      "--force-train",
+      "--force-retarget"
+    ],
+    "behavior_matches": true
+  },
+  {
+    "case": [
+      "--stage",
+      "view",
+      "--dry-run",
+      "--force-build",
+      "--force-train",
+      "--force-retarget"
+    ],
+    "behavior_matches": true
+  },
+  {
+    "case": [
+      "--stage",
+      "build",
+      "--force-build"
+    ],
+    "behavior_matches": true
+  },
+  {
+    "case": [
+      "--stage",
+      "train",
+      "--force-train"
+    ],
+    "behavior_matches": true
+  },
+  {
+    "case": [
+      "--stage",
+      "retarget",
+      "--force-retarget"
+    ],
+    "behavior_matches": true
+  },
+  {
+    "case": [
+      "--stage",
+      "prepare",
+      "--seq-key",
+      "does_not_exist"
+    ],
+    "behavior_matches": true
+  },
+  {
+    "case": [
+      "--stage",
+      "prepare",
+      "--data",
+      "/home/sunteng/HPXLoco_ht/native_full_20261201/nr_stages2/absent"
+    ],
+    "behavior_matches": true
+  }
+]

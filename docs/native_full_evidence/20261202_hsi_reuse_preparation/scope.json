@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-02",
+  "integration_cases": 8,
+  "call_count_cases": 4,
+  "remote_run": "/home/sunteng/HPXLoco_ht/native_full_20261201/hsi_reuse_preparation_2",
+  "fixture": "hsi_pipeline37b/config.json, defaults.json and reference.npz (37 frames)",
+  "coverage": "Missing/incompatible slots crossed with shared/nonshared and dry/non-dry; existing compatible result; controlled correspondence preparation failure must precede reuse. Separate source-derived C++/Python test counts successful build/train invocations.",
+  "result": "All integration branches match original success/rejection and reuse behavior. Successful nonshared preparation calls build once and train once; compatible/dry branches call neither.",
+  "fixture_correction": "Initial attempt lacked the exported motion required for dry-run compatibility. Final fixture first runs the prepare-only stage, then copies the existing result; no dataset/training computation is needed for fixture setup.",
+  "limits": "This validates preparation order and call counts, not newly trained artifact values or performance. Existing all/shared dispatch behavior was not changed."
+}

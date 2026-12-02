@@ -1,0 +1,15 @@
+{
+  "exact": true,
+  "outputs": {
+    "third_unitree_g1.npz": 9,
+    "second_unitree_g1.npz": 7,
+    "first_unitree_g1.npz": 12,
+    "fourth_unitree_g1.npz": 5
+  },
+  "elf_assets_only": true,
+  "python_available": false,
+  "native_gpu_feeder": true,
+  "native_cpu_workers": 4,
+  "profiles_present": true,
+  "cache_clean": true
+}

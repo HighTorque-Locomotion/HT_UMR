@@ -1,0 +1,387 @@
+{
+  "measurement_mode": "observed",
+  "protocol": "production batch; existing matched correspondence; cold source-feature cache each run; process startup and full workflow included; no rendering or OS page-cache flush",
+  "inputs_description": "Distinct complete dance3945 and soccer5771, same G1/shared correspondence; cold source caches, two CPU consumers and one GPU feeder; observed diagnostic only",
+  "pairs": 1,
+  "cases": [
+    {
+      "jobs": 2,
+      "workers": 2,
+      "trials": [
+        {
+          "pair": 0,
+          "order": [
+            "reference",
+            "native"
+          ],
+          "reference": {
+            "wall_seconds": 182.6023501259042,
+            "frames": 9716,
+            "exact": true,
+            "files": {
+              "unitree_g1/dance_unitree_g1.npz": {
+                "frames": 3945,
+                "fields": 12
+              },
+              "unitree_g1/soccer_unitree_g1.npz": {
+                "frames": 5771,
+                "fields": 12
+              }
+            },
+            "summaries": {
+              "unitree_g1/batch_summary.json": {
+                "cache_budget_bytes": 0,
+                "cache_reservation_bytes": 0,
+                "decoupled_source_preprocess": true,
+                "event_log": "/home/sunteng/HPXLoco_ht/native_full_20261201/batch_e2e_mixed1/jobs2_workers2/output/unitree_g1/batch_events.540b6a7bbfd44c3db27aabe705de3058.jsonl",
+                "max_inflight_tasks": 3,
+                "motion_folder": "/home/sunteng/HPXLoco_ht/native_full_20261201/batch_e2e_mixed_inputs1",
+                "patterns": [
+                  "*.npz"
+                ],
+                "persistent_workers": true,
+                "results": [
+                  {
+                    "cache_bytes": 677852504,
+                    "motion": "/home/sunteng/HPXLoco_ht/native_full_20261201/batch_e2e_mixed_inputs1/dance.npz",
+                    "out": "/home/sunteng/HPXLoco_ht/native_full_20261201/batch_e2e_mixed1/jobs2_workers2/output/unitree_g1/dance_unitree_g1.npz",
+                    "profile": {
+                      "call_seconds": 85.39058578398544,
+                      "note": "Nested stages overlap; do not sum them as wall time.",
+                      "stages": {
+                        "cache_load": {
+                          "calls": 1,
+                          "seconds": 0.001913862070068717
+                        },
+                        "result_write": {
+                          "calls": 1,
+                          "seconds": 0.014704766916111112
+                        },
+                        "robot_binding": {
+                          "calls": 1,
+                          "seconds": 0.9488583119818941
+                        },
+                        "solve_frames": {
+                          "calls": 7890,
+                          "seconds": 81.45200100285001
+                        },
+                        "trajectory_filter": {
+                          "calls": 1,
+                          "seconds": 0.3224726179614663
+                        }
+                      },
+                      "status": "ok"
+                    },
+                    "queue_seconds": 0.00012530898675322533,
+                    "source_profile": {
+                      "call_seconds": 24.718932377989404,
+                      "note": "Nested stages overlap; do not sum them as wall time.",
+                      "stages": {
+                        "cache_chunk_write": {
+                          "calls": 56,
+                          "seconds": 0.19305060780607164
+                        },
+                        "cache_publish": {
+                          "calls": 1,
+                          "seconds": 0.20667224703356624
+                        },
+                        "source_motion_with_D2H": {
+                          "calls": 14,
+                          "seconds": 2.0800370887154713
+                        },
+                        "source_prepare_total": {
+                          "calls": 1,
+                          "seconds": 23.37340006197337
+                        }
+                      },
+                      "status": "ok"
+                    },
+                    "status": "ok",
+                    "wall_seconds": 86.4686798179755
+                  },
+                  {
+                    "cache_bytes": 991503496,
+                    "motion": "/home/sunteng/HPXLoco_ht/native_full_20261201/batch_e2e_mixed_inputs1/soccer.npz",
+                    "out": "/home/sunteng/HPXLoco_ht/native_full_20261201/batch_e2e_mixed1/jobs2_workers2/output/unitree_g1/soccer_unitree_g1.npz",
+                    "profile": {
+                      "call_seconds": 119.56414804793894,
+                      "note": "Nested stages overlap; do not sum them as wall time.",
+                      "stages": {
+                        "cache_load": {
+                          "calls": 1,
+                          "seconds": 0.0018081699963659048
+                        },
+                        "result_write": {
+                          "calls": 1,
+                          "seconds": 0.02047161594964564
+                        },
+                        "robot_binding": {
+                          "calls": 1,
+                          "seconds": 0.9436463880119845
+                        },
+                        "solve_frames": {
+                          "calls": 11542,
+                          "seconds": 115.23142152605578
+                        },
+                        "trajectory_filter": {
+                          "calls": 1,
+                          "seconds": 0.4512798129580915
+                        }
+                      },
+                      "status": "ok"
+                    },
+                    "queue_seconds": 0.000168335041962564,
+                    "source_profile": {
+                      "call_seconds": 35.7543704820564,
+                      "note": "Nested stages overlap; do not sum them as wall time.",
+                      "stages": {
+                        "cache_chunk_write": {
+                          "calls": 80,
+                          "seconds": 0.2879933437798172
+                        },
+                        "cache_publish": {
+                          "calls": 1,
+                          "seconds": 0.09502299595624208
+                        },
+                        "source_motion_with_D2H": {
+                          "calls": 20,
+                          "seconds": 2.3276419368339702
+                        },
+                        "source_prepare_total": {
+                          "calls": 1,
+                          "seconds": 34.366076888050884
+                        }
+                      },
+                      "status": "ok"
+                    },
+                    "status": "ok",
+                    "wall_seconds": 120.69739778793883
+                  }
+                ],
+                "retarget_cpu_threads": 1,
+                "retarget_gpus": [
+                  "0"
+                ],
+                "robot": "unitree_g1",
+                "source_feature_cache_format": "npy",
+                "source_feature_feeders": 1,
+                "source_feature_workers_per_gpu": 1,
+                "stream_chunk_frames": 300,
+                "workers": 2
+              }
+            },
+            "source_cache_clean": true
+          },
+          "native": {
+            "wall_seconds": 68.41973603400402,
+            "frames": 9716,
+            "exact": true,
+            "files": {
+              "unitree_g1/dance_unitree_g1.npz": {
+                "frames": 3945,
+                "fields": 12
+              },
+              "unitree_g1/soccer_unitree_g1.npz": {
+                "frames": 5771,
+                "fields": 12
+              }
+            },
+            "summaries": {
+              "unitree_g1/batch_summary.json": {
+                "robot": "unitree_g1",
+                "motion_folder": "/home/sunteng/HPXLoco_ht/native_full_20261201/batch_e2e_mixed_inputs1",
+                "patterns": [
+                  "*.npz"
+                ],
+                "workers": 2,
+                "persistent_workers": true,
+                "retarget_cpu_threads": 1,
+                "retarget_gpus": [
+                  "0"
+                ],
+                "decoupled_source_preprocess": true,
+                "source_feature_feeders": 1,
+                "source_feature_workers_per_gpu": 1,
+                "source_feature_cache_format": "npy",
+                "stream_chunk_frames": 300,
+                "max_inflight_tasks": 3,
+                "cache_budget_bytes": 0,
+                "cache_reservation_bytes": 0,
+                "event_log": "/home/sunteng/HPXLoco_ht/native_full_20261201/batch_e2e_mixed1/jobs2_workers2/output/unitree_g1/batch_events.d15dc9f5aff6ccbabe3e04328201c232.jsonl",
+                "results": [
+                  {
+                    "motion": "/home/sunteng/HPXLoco_ht/native_full_20261201/batch_e2e_mixed_inputs1/dance.npz",
+                    "out": "/home/sunteng/HPXLoco_ht/native_full_20261201/batch_e2e_mixed1/jobs2_workers2/output/unitree_g1/dance_unitree_g1.npz",
+                    "status": "ok",
+                    "wall_seconds": 18.662884127,
+                    "profile": {
+                      "status": "ok",
+                      "stages": {
+                        "cache_load": {
+                          "seconds": 0.000230765,
+                          "calls": 1
+                        },
+                        "robot_binding": {
+                          "seconds": 0.090722472,
+                          "calls": 1
+                        },
+                        "qp_assembly": {
+                          "seconds": 1.1809667850000019,
+                          "calls": 7918
+                        },
+                        "qp_solver_initialize": {
+                          "seconds": 1.3717404139999987,
+                          "calls": 7918
+                        },
+                        "qp_solver_solve": {
+                          "seconds": 5.9663616000000195,
+                          "calls": 7918
+                        },
+                        "qp_step_total": {
+                          "seconds": 8.544370281,
+                          "calls": 7918
+                        },
+                        "solve_frames": {
+                          "seconds": 16.07138408299993,
+                          "calls": 7890
+                        },
+                        "trajectory_solve_and_selection": {
+                          "seconds": 16.500400338,
+                          "calls": 1
+                        },
+                        "trajectory_filter": {
+                          "seconds": 0.00515641,
+                          "calls": 1
+                        },
+                        "result_write": {
+                          "seconds": 0.014890293,
+                          "calls": 1
+                        }
+                      },
+                      "note": "Nested stages overlap; do not sum them as wall time.",
+                      "call_seconds": 18.504908121
+                    },
+                    "source_profile": {
+                      "status": "ok",
+                      "stages": {
+                        "source_motion_with_D2H": {
+                          "seconds": 2.524619098,
+                          "calls": 14
+                        },
+                        "cache_chunk_write": {
+                          "seconds": 0.174132769,
+                          "calls": 56
+                        },
+                        "cache_publish": {
+                          "seconds": 0.056658927,
+                          "calls": 1
+                        },
+                        "source_prepare_total": {
+                          "seconds": 16.623472281,
+                          "calls": 1
+                        }
+                      },
+                      "note": "Nested stages overlap; do not sum them as wall time.",
+                      "call_seconds": 17.892991831
+                    },
+                    "cache_bytes": 677852460,
+                    "queue_seconds": 0.000107732
+                  },
+                  {
+                    "motion": "/home/sunteng/HPXLoco_ht/native_full_20261201/batch_e2e_mixed_inputs1/soccer.npz",
+                    "out": "/home/sunteng/HPXLoco_ht/native_full_20261201/batch_e2e_mixed1/jobs2_workers2/output/unitree_g1/soccer_unitree_g1.npz",
+                    "status": "ok",
+                    "wall_seconds": 24.956304613,
+                    "profile": {
+                      "status": "ok",
+                      "stages": {
+                        "cache_load": {
+                          "seconds": 0.000195639,
+                          "calls": 1
+                        },
+                        "robot_binding": {
+                          "seconds": 0.084497962,
+                          "calls": 1
+                        },
+                        "qp_assembly": {
+                          "seconds": 1.676265225000001,
+                          "calls": 11570
+                        },
+                        "qp_solver_initialize": {
+                          "seconds": 1.9518357400000101,
+                          "calls": 11570
+                        },
+                        "qp_solver_solve": {
+                          "seconds": 7.289664474999959,
+                          "calls": 11570
+                        },
+                        "qp_step_total": {
+                          "seconds": 10.954694400000033,
+                          "calls": 11570
+                        },
+                        "solve_frames": {
+                          "seconds": 22.32901348799995,
+                          "calls": 11542
+                        },
+                        "trajectory_solve_and_selection": {
+                          "seconds": 23.43255155,
+                          "calls": 1
+                        },
+                        "trajectory_filter": {
+                          "seconds": 0.007926128,
+                          "calls": 1
+                        },
+                        "result_write": {
+                          "seconds": 0.020894882,
+                          "calls": 1
+                        }
+                      },
+                      "note": "Nested stages overlap; do not sum them as wall time.",
+                      "call_seconds": 24.956118742
+                    },
+                    "source_profile": {
+                      "status": "ok",
+                      "stages": {
+                        "source_motion_with_D2H": {
+                          "seconds": 2.574040168,
+                          "calls": 20
+                        },
+                        "cache_chunk_write": {
+                          "seconds": 0.25686360100000005,
+                          "calls": 80
+                        },
+                        "cache_publish": {
+                          "seconds": 0.278988918,
+                          "calls": 1
+                        },
+                        "source_prepare_total": {
+                          "seconds": 23.697579175,
+                          "calls": 1
+                        }
+                      },
+                      "note": "Nested stages overlap; do not sum them as wall time.",
+                      "call_seconds": 25.001878104
+                    },
+                    "cache_bytes": 991503452,
+                    "queue_seconds": 7.631e-06
+                  }
+                ]
+              }
+            },
+            "source_cache_clean": true
+          }
+        }
+      ],
+      "reuse": {
+        "reference": {
+          "wall_seconds": 1.1825108230113983,
+          "unchanged": true
+        },
+        "native": {
+          "wall_seconds": 0.2520173260709271,
+          "unchanged": true
+        }
+      }
+    }
+  ]
+}

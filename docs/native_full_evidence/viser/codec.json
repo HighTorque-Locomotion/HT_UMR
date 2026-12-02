@@ -1,0 +1,299 @@
+[
+  {
+    "case": 0,
+    "format": "png",
+    "variant": 0,
+    "shape": [
+      1,
+      1,
+      3
+    ],
+    "decoded_bytes_exact": true
+  },
+  {
+    "case": 1,
+    "format": "png",
+    "variant": 1,
+    "shape": [
+      1,
+      1,
+      3
+    ],
+    "decoded_bytes_exact": true
+  },
+  {
+    "case": 2,
+    "format": "png",
+    "variant": 2,
+    "shape": [
+      1,
+      1,
+      3
+    ],
+    "decoded_bytes_exact": true
+  },
+  {
+    "case": 3,
+    "format": "jpeg",
+    "variant": 0,
+    "shape": [
+      1,
+      1,
+      3
+    ],
+    "decoded_bytes_exact": true
+  },
+  {
+    "case": 4,
+    "format": "jpeg",
+    "variant": 1,
+    "shape": [
+      1,
+      1,
+      3
+    ],
+    "decoded_bytes_exact": true
+  },
+  {
+    "case": 5,
+    "format": "jpeg",
+    "variant": 2,
+    "shape": [
+      1,
+      1,
+      3
+    ],
+    "decoded_bytes_exact": true
+  },
+  {
+    "case": 6,
+    "format": "png",
+    "variant": 0,
+    "shape": [
+      1,
+      1,
+      4
+    ],
+    "decoded_bytes_exact": true
+  },
+  {
+    "case": 7,
+    "format": "png",
+    "variant": 1,
+    "shape": [
+      1,
+      1,
+      4
+    ],
+    "decoded_bytes_exact": true
+  },
+  {
+    "case": 8,
+    "format": "png",
+    "variant": 2,
+    "shape": [
+      1,
+      1,
+      4
+    ],
+    "decoded_bytes_exact": true
+  },
+  {
+    "case": 9,
+    "format": "png",
+    "variant": 0,
+    "shape": [
+      17,
+      31,
+      3
+    ],
+    "decoded_bytes_exact": true
+  },
+  {
+    "case": 10,
+    "format": "png",
+    "variant": 1,
+    "shape": [
+      17,
+      31,
+      3
+    ],
+    "decoded_bytes_exact": true
+  },
+  {
+    "case": 11,
+    "format": "png",
+    "variant": 2,
+    "shape": [
+      17,
+      31,
+      3
+    ],
+    "decoded_bytes_exact": true
+  },
+  {
+    "case": 12,
+    "format": "jpeg",
+    "variant": 0,
+    "shape": [
+      17,
+      31,
+      3
+    ],
+    "decoded_bytes_exact": true
+  },
+  {
+    "case": 13,
+    "format": "jpeg",
+    "variant": 1,
+    "shape": [
+      17,
+      31,
+      3
+    ],
+    "decoded_bytes_exact": true
+  },
+  {
+    "case": 14,
+    "format": "jpeg",
+    "variant": 2,
+    "shape": [
+      17,
+      31,
+      3
+    ],
+    "decoded_bytes_exact": true
+  },
+  {
+    "case": 15,
+    "format": "png",
+    "variant": 0,
+    "shape": [
+      17,
+      31,
+      4
+    ],
+    "decoded_bytes_exact": true
+  },
+  {
+    "case": 16,
+    "format": "png",
+    "variant": 1,
+    "shape": [
+      17,
+      31,
+      4
+    ],
+    "decoded_bytes_exact": true
+  },
+  {
+    "case": 17,
+    "format": "png",
+    "variant": 2,
+    "shape": [
+      17,
+      31,
+      4
+    ],
+    "decoded_bytes_exact": true
+  },
+  {
+    "case": 18,
+    "format": "png",
+    "variant": 0,
+    "shape": [
+      108,
+      192,
+      3
+    ],
+    "decoded_bytes_exact": true
+  },
+  {
+    "case": 19,
+    "format": "png",
+    "variant": 1,
+    "shape": [
+      108,
+      192,
+      3
+    ],
+    "decoded_bytes_exact": true
+  },
+  {
+    "case": 20,
+    "format": "png",
+    "variant": 2,
+    "shape": [
+      108,
+      192,
+      3
+    ],
+    "decoded_bytes_exact": true
+  },
+  {
+    "case": 21,
+    "format": "jpeg",
+    "variant": 0,
+    "shape": [
+      108,
+      192,
+      3
+    ],
+    "decoded_bytes_exact": true
+  },
+  {
+    "case": 22,
+    "format": "jpeg",
+    "variant": 1,
+    "shape": [
+      108,
+      192,
+      3
+    ],
+    "decoded_bytes_exact": true
+  },
+  {
+    "case": 23,
+    "format": "jpeg",
+    "variant": 2,
+    "shape": [
+      108,
+      192,
+      3
+    ],
+    "decoded_bytes_exact": true
+  },
+  {
+    "case": 24,
+    "format": "png",
+    "variant": 0,
+    "shape": [
+      108,
+      192,
+      4
+    ],
+    "decoded_bytes_exact": true
+  },
+  {
+    "case": 25,
+    "format": "png",
+    "variant": 1,
+    "shape": [
+      108,
+      192,
+      4
+    ],
+    "decoded_bytes_exact": true
+  },
+  {
+    "case": 26,
+    "format": "png",
+    "variant": 2,
+    "shape": [
+      108,
+      192,
+      4
+    ],
+    "decoded_bytes_exact": true
+  }
+]

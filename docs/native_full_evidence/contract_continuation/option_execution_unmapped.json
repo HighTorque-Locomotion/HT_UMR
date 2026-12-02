@@ -1,0 +1,5721 @@
+[
+  {
+    "source": "scripts/build_adapt_correspondence_dataset.py",
+    "flags": [
+      "--config"
+    ],
+    "declaration": "native/src/main.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/adapt/validation.json"
+    ]
+  },
+  {
+    "source": "scripts/build_adapt_correspondence_dataset.py",
+    "flags": [
+      "--force"
+    ],
+    "declaration": "native/src/main.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/adapt/validation.json"
+    ]
+  },
+  {
+    "source": "scripts/build_correspondence_ae_dataset.py",
+    "flags": [
+      "--smpl-dir"
+    ],
+    "declaration": "native/include/umr/dataset_argument_schema.inc",
+    "value_parsing_reports": [
+      "docs/native_full_evidence/dataset_cli/dataset_args1.json"
+    ],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/dataset_cli/dataset_cli1.json"
+    ]
+  },
+  {
+    "source": "scripts/build_correspondence_ae_dataset.py",
+    "flags": [
+      "--smplx-dir"
+    ],
+    "declaration": "native/include/umr/dataset_argument_schema.inc",
+    "value_parsing_reports": [
+      "docs/native_full_evidence/dataset_cli/dataset_args1.json"
+    ],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/dataset_cli/dataset_cli1.json"
+    ]
+  },
+  {
+    "source": "scripts/build_correspondence_ae_dataset.py",
+    "flags": [
+      "--smplh-dir"
+    ],
+    "declaration": "native/include/umr/dataset_argument_schema.inc",
+    "value_parsing_reports": [
+      "docs/native_full_evidence/dataset_cli/dataset_args1.json"
+    ],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/dataset_cli/dataset_cli1.json"
+    ]
+  },
+  {
+    "source": "scripts/build_correspondence_ae_dataset.py",
+    "flags": [
+      "--g1-xml"
+    ],
+    "declaration": "native/include/umr/dataset_argument_schema.inc",
+    "value_parsing_reports": [
+      "docs/native_full_evidence/dataset_cli/dataset_args1.json"
+    ],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/dataset_cli/dataset_cli1.json"
+    ]
+  },
+  {
+    "source": "scripts/build_correspondence_ae_dataset.py",
+    "flags": [
+      "--include-original-g1"
+    ],
+    "declaration": "native/include/umr/dataset_argument_schema.inc",
+    "value_parsing_reports": [
+      "docs/native_full_evidence/dataset_cli/dataset_args1.json"
+    ],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/dataset_cli/dataset_cli1.json"
+    ]
+  },
+  {
+    "source": "scripts/build_correspondence_ae_dataset.py",
+    "flags": [
+      "--g1-brainco-hand-xml",
+      "--g1-brainco-hand-urdf"
+    ],
+    "declaration": "native/include/umr/dataset_argument_schema.inc",
+    "value_parsing_reports": [
+      "docs/native_full_evidence/dataset_cli/dataset_args1.json"
+    ],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/dataset_cli/dataset_cli1.json"
+    ]
+  },
+  {
+    "source": "scripts/build_correspondence_ae_dataset.py",
+    "flags": [
+      "--include-g1-brainco-hand"
+    ],
+    "declaration": "native/include/umr/dataset_argument_schema.inc",
+    "value_parsing_reports": [
+      "docs/native_full_evidence/dataset_cli/dataset_args1.json"
+    ],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/dataset_cli/dataset_cli1.json"
+    ]
+  },
+  {
+    "source": "scripts/build_correspondence_ae_dataset.py",
+    "flags": [
+      "--no-g1-brainco-hand"
+    ],
+    "declaration": "native/include/umr/dataset_argument_schema.inc",
+    "value_parsing_reports": [
+      "docs/native_full_evidence/dataset_cli/dataset_args1.json"
+    ],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/dataset_cli/dataset_cli1.json"
+    ]
+  },
+  {
+    "source": "scripts/build_correspondence_ae_dataset.py",
+    "flags": [
+      "--pipluspro-xml"
+    ],
+    "declaration": "native/include/umr/dataset_argument_schema.inc",
+    "value_parsing_reports": [
+      "docs/native_full_evidence/dataset_cli/dataset_args1.json"
+    ],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/dataset_cli/dataset_cli1.json"
+    ]
+  },
+  {
+    "source": "scripts/build_correspondence_ae_dataset.py",
+    "flags": [
+      "--include-pipluspro"
+    ],
+    "declaration": "native/include/umr/dataset_argument_schema.inc",
+    "value_parsing_reports": [
+      "docs/native_full_evidence/dataset_cli/dataset_args1.json"
+    ],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/dataset_cli/dataset_cli1.json"
+    ]
+  },
+  {
+    "source": "scripts/build_correspondence_ae_dataset.py",
+    "flags": [
+      "--no-pipluspro"
+    ],
+    "declaration": "native/include/umr/dataset_argument_schema.inc",
+    "value_parsing_reports": [
+      "docs/native_full_evidence/dataset_cli/dataset_args1.json"
+    ],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/dataset_cli/dataset_cli1.json"
+    ]
+  },
+  {
+    "source": "scripts/build_correspondence_ae_dataset.py",
+    "flags": [
+      "--pipluspro-root-body"
+    ],
+    "declaration": "native/include/umr/dataset_argument_schema.inc",
+    "value_parsing_reports": [
+      "docs/native_full_evidence/dataset_cli/dataset_args1.json"
+    ],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/dataset_cli/dataset_cli1.json"
+    ]
+  },
+  {
+    "source": "scripts/build_correspondence_ae_dataset.py",
+    "flags": [
+      "--pipluspro-pose"
+    ],
+    "declaration": "native/include/umr/dataset_argument_schema.inc",
+    "value_parsing_reports": [
+      "docs/native_full_evidence/dataset_cli/dataset_args1.json"
+    ],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/dataset_cli/dataset_cli1.json"
+    ]
+  },
+  {
+    "source": "scripts/build_correspondence_ae_dataset.py",
+    "flags": [
+      "--include-supported-robots"
+    ],
+    "declaration": "native/include/umr/dataset_argument_schema.inc",
+    "value_parsing_reports": [
+      "docs/native_full_evidence/dataset_cli/dataset_args1.json"
+    ],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/dataset_cli/dataset_cli1.json"
+    ]
+  },
+  {
+    "source": "scripts/build_correspondence_ae_dataset.py",
+    "flags": [
+      "--no-supported-robots"
+    ],
+    "declaration": "native/include/umr/dataset_argument_schema.inc",
+    "value_parsing_reports": [
+      "docs/native_full_evidence/dataset_cli/dataset_args1.json"
+    ],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/dataset_cli/dataset_cli1.json"
+    ]
+  },
+  {
+    "source": "scripts/build_correspondence_ae_dataset.py",
+    "flags": [
+      "--supported-robot-names"
+    ],
+    "declaration": "native/include/umr/dataset_argument_schema.inc",
+    "value_parsing_reports": [
+      "docs/native_full_evidence/dataset_cli/dataset_args1.json"
+    ],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/dataset_cli/dataset_cli1.json"
+    ]
+  },
+  {
+    "source": "scripts/build_correspondence_ae_dataset.py",
+    "flags": [
+      "--supported-robot-pose"
+    ],
+    "declaration": "native/include/umr/dataset_argument_schema.inc",
+    "value_parsing_reports": [
+      "docs/native_full_evidence/dataset_cli/dataset_args1.json"
+    ],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/dataset_cli/dataset_cli1.json"
+    ]
+  },
+  {
+    "source": "scripts/build_correspondence_ae_dataset.py",
+    "flags": [
+      "--out"
+    ],
+    "declaration": "native/include/umr/dataset_argument_schema.inc",
+    "value_parsing_reports": [
+      "docs/native_full_evidence/dataset_cli/dataset_args1.json"
+    ],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/dataset_cli/dataset_cli1.json"
+    ]
+  },
+  {
+    "source": "scripts/build_correspondence_ae_dataset.py",
+    "flags": [
+      "--num-points"
+    ],
+    "declaration": "native/include/umr/dataset_argument_schema.inc",
+    "value_parsing_reports": [
+      "docs/native_full_evidence/dataset_cli/dataset_args1.json"
+    ],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/dataset_cli/dataset_cli1.json"
+    ]
+  },
+  {
+    "source": "scripts/build_correspondence_ae_dataset.py",
+    "flags": [
+      "--surface-oversample-ratio"
+    ],
+    "declaration": "native/include/umr/dataset_argument_schema.inc",
+    "value_parsing_reports": [
+      "docs/native_full_evidence/dataset_cli/dataset_args1.json"
+    ],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/dataset_cli/dataset_cli1.json"
+    ]
+  },
+  {
+    "source": "scripts/build_correspondence_ae_dataset.py",
+    "flags": [
+      "--surface-curvature-weight"
+    ],
+    "declaration": "native/include/umr/dataset_argument_schema.inc",
+    "value_parsing_reports": [
+      "docs/native_full_evidence/dataset_cli/dataset_args1.json"
+    ],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/dataset_cli/dataset_cli1.json"
+    ]
+  },
+  {
+    "source": "scripts/build_correspondence_ae_dataset.py",
+    "flags": [
+      "--surface-curvature-power"
+    ],
+    "declaration": "native/include/umr/dataset_argument_schema.inc",
+    "value_parsing_reports": [
+      "docs/native_full_evidence/dataset_cli/dataset_args1.json"
+    ],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/dataset_cli/dataset_cli1.json"
+    ]
+  },
+  {
+    "source": "scripts/build_correspondence_ae_dataset.py",
+    "flags": [
+      "--seed"
+    ],
+    "declaration": "native/include/umr/dataset_argument_schema.inc",
+    "value_parsing_reports": [
+      "docs/native_full_evidence/dataset_cli/dataset_args1.json"
+    ],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/dataset_cli/dataset_cli1.json"
+    ]
+  },
+  {
+    "source": "scripts/build_correspondence_ae_dataset.py",
+    "flags": [
+      "--smpl-center"
+    ],
+    "declaration": "native/include/umr/dataset_argument_schema.inc",
+    "value_parsing_reports": [
+      "docs/native_full_evidence/dataset_cli/dataset_args1.json"
+    ],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/dataset_cli/dataset_cli1.json"
+    ]
+  },
+  {
+    "source": "scripts/build_correspondence_ae_dataset.py",
+    "flags": [
+      "--bbox-center-ratio"
+    ],
+    "declaration": "native/include/umr/dataset_argument_schema.inc",
+    "value_parsing_reports": [
+      "docs/native_full_evidence/dataset_cli/dataset_args1.json"
+    ],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/dataset_cli/dataset_cli1.json"
+    ]
+  },
+  {
+    "source": "scripts/build_correspondence_ae_dataset.py",
+    "flags": [
+      "--g1-to-smpl-frame"
+    ],
+    "declaration": "native/include/umr/dataset_argument_schema.inc",
+    "value_parsing_reports": [
+      "docs/native_full_evidence/dataset_cli/dataset_args1.json"
+    ],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/dataset_cli/dataset_cli1.json"
+    ]
+  },
+  {
+    "source": "scripts/build_correspondence_ae_dataset.py",
+    "flags": [
+      "--no-g1-to-smpl-frame"
+    ],
+    "declaration": "native/include/umr/dataset_argument_schema.inc",
+    "value_parsing_reports": [
+      "docs/native_full_evidence/dataset_cli/dataset_args1.json"
+    ],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/dataset_cli/dataset_cli1.json"
+    ]
+  },
+  {
+    "source": "scripts/build_correspondence_ae_dataset.py",
+    "flags": [
+      "--g1-pose"
+    ],
+    "declaration": "native/include/umr/dataset_argument_schema.inc",
+    "value_parsing_reports": [
+      "docs/native_full_evidence/dataset_cli/dataset_args1.json"
+    ],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/dataset_cli/dataset_cli1.json"
+    ]
+  },
+  {
+    "source": "scripts/build_correspondence_ae_dataset.py",
+    "flags": [
+      "--robot-exterior-surface"
+    ],
+    "declaration": "native/include/umr/dataset_argument_schema.inc",
+    "value_parsing_reports": [
+      "docs/native_full_evidence/dataset_cli/dataset_args1.json"
+    ],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/dataset_cli/dataset_cli1.json"
+    ]
+  },
+  {
+    "source": "scripts/build_correspondence_ae_dataset.py",
+    "flags": [
+      "--no-robot-exterior-surface"
+    ],
+    "declaration": "native/include/umr/dataset_argument_schema.inc",
+    "value_parsing_reports": [
+      "docs/native_full_evidence/dataset_cli/dataset_args1.json"
+    ],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/dataset_cli/dataset_cli1.json"
+    ]
+  },
+  {
+    "source": "scripts/build_correspondence_ae_dataset.py",
+    "flags": [
+      "--robot-exterior-occlusion-distance"
+    ],
+    "declaration": "native/include/umr/dataset_argument_schema.inc",
+    "value_parsing_reports": [
+      "docs/native_full_evidence/dataset_cli/dataset_args1.json"
+    ],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/dataset_cli/dataset_cli1.json"
+    ]
+  },
+  {
+    "source": "scripts/build_correspondence_ae_dataset.py",
+    "flags": [
+      "--robot-exterior-method"
+    ],
+    "declaration": "native/include/umr/dataset_argument_schema.inc",
+    "value_parsing_reports": [
+      "docs/native_full_evidence/dataset_cli/dataset_args1.json"
+    ],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/dataset_cli/dataset_cli1.json"
+    ]
+  },
+  {
+    "source": "scripts/build_correspondence_ae_dataset.py",
+    "flags": [
+      "--robot-exterior-ray-distance"
+    ],
+    "declaration": "native/include/umr/dataset_argument_schema.inc",
+    "value_parsing_reports": [
+      "docs/native_full_evidence/dataset_cli/dataset_args1.json"
+    ],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/dataset_cli/dataset_cli1.json"
+    ]
+  },
+  {
+    "source": "scripts/export_adapt_correspondence_viewer.py",
+    "flags": [
+      "--config"
+    ],
+    "declaration": "native/src/main.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/metadata_cli_continuation/adapt_viewer.json"
+    ]
+  },
+  {
+    "source": "scripts/export_adapt_correspondence_viewer.py",
+    "flags": [
+      "--dataset"
+    ],
+    "declaration": "native/src/main.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/metadata_cli_continuation/adapt_viewer.json"
+    ]
+  },
+  {
+    "source": "scripts/export_adapt_correspondence_viewer.py",
+    "flags": [
+      "--slots"
+    ],
+    "declaration": "native/src/main.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/metadata_cli_continuation/adapt_viewer.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline.py",
+    "flags": [
+      "--config"
+    ],
+    "declaration": "native/src/pipeline.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/isolated_pipeline_cold_parity.json",
+      "docs/native_full_evidence/metadata_cli_continuation/pipeline_reuse_names.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline.py",
+    "flags": [
+      "--defaults"
+    ],
+    "declaration": "native/src/pipeline.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/isolated_pipeline_cold_parity.json",
+      "docs/native_full_evidence/metadata_cli_continuation/pipeline_reuse_names.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline.py",
+    "flags": [
+      "--stage"
+    ],
+    "declaration": "native/src/pipeline.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/isolated_pipeline_cold_parity.json",
+      "docs/native_full_evidence/metadata_cli_continuation/pipeline_reuse_names.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline.py",
+    "flags": [
+      "--force-build"
+    ],
+    "declaration": "native/src/pipeline.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/isolated_pipeline_cold_parity.json",
+      "docs/native_full_evidence/metadata_cli_continuation/pipeline_reuse_names.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline.py",
+    "flags": [
+      "--force-train"
+    ],
+    "declaration": "native/src/pipeline.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/isolated_pipeline_cold_parity.json",
+      "docs/native_full_evidence/metadata_cli_continuation/pipeline_reuse_names.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline.py",
+    "flags": [
+      "--force-retarget"
+    ],
+    "declaration": "native/src/pipeline.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/isolated_pipeline_cold_parity.json",
+      "docs/native_full_evidence/metadata_cli_continuation/pipeline_reuse_names.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline.py",
+    "flags": [
+      "--skip-view"
+    ],
+    "declaration": "native/src/pipeline.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/isolated_pipeline_cold_parity.json",
+      "docs/native_full_evidence/metadata_cli_continuation/pipeline_reuse_names.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline.py",
+    "flags": [
+      "--dry-run"
+    ],
+    "declaration": "native/src/pipeline.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/isolated_pipeline_cold_parity.json",
+      "docs/native_full_evidence/metadata_cli_continuation/pipeline_reuse_names.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_adapt.py",
+    "flags": [
+      "--config"
+    ],
+    "declaration": "native/src/pipeline.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/adapt/cold_pipeline.json",
+      "docs/native_full_evidence/adapt/validation.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_adapt.py",
+    "flags": [
+      "--stage"
+    ],
+    "declaration": "native/src/pipeline.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/adapt/cold_pipeline.json",
+      "docs/native_full_evidence/adapt/validation.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_adapt.py",
+    "flags": [
+      "--force-prepare"
+    ],
+    "declaration": "native/src/pipeline.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/adapt/cold_pipeline.json",
+      "docs/native_full_evidence/adapt/validation.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_adapt.py",
+    "flags": [
+      "--force-build"
+    ],
+    "declaration": "native/src/pipeline.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/adapt/cold_pipeline.json",
+      "docs/native_full_evidence/adapt/validation.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_adapt.py",
+    "flags": [
+      "--force-train"
+    ],
+    "declaration": "native/src/pipeline.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/adapt/cold_pipeline.json",
+      "docs/native_full_evidence/adapt/validation.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_adapt.py",
+    "flags": [
+      "--force-retarget"
+    ],
+    "declaration": "native/src/pipeline.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/adapt/cold_pipeline.json",
+      "docs/native_full_evidence/adapt/validation.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_adapt.py",
+    "flags": [
+      "--skip-view"
+    ],
+    "declaration": "native/src/pipeline.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/adapt/cold_pipeline.json",
+      "docs/native_full_evidence/adapt/validation.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_adapt.py",
+    "flags": [
+      "--dry-run"
+    ],
+    "declaration": "native/src/pipeline.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/adapt/cold_pipeline.json",
+      "docs/native_full_evidence/adapt/validation.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_batch.py",
+    "flags": [
+      "--config"
+    ],
+    "declaration": "native/include/umr/batch_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/scope.json",
+      "docs/native_full_evidence/isolated_batch_4_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_batch.py",
+    "flags": [
+      "--batch-config"
+    ],
+    "declaration": "native/include/umr/batch_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/scope.json",
+      "docs/native_full_evidence/isolated_batch_4_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_batch.py",
+    "flags": [
+      "--motion-folder"
+    ],
+    "declaration": "native/include/umr/batch_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/scope.json",
+      "docs/native_full_evidence/isolated_batch_4_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_batch.py",
+    "flags": [
+      "--inventory-summary"
+    ],
+    "declaration": "native/include/umr/batch_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/scope.json",
+      "docs/native_full_evidence/isolated_batch_4_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_batch.py",
+    "flags": [
+      "--motion-inventory"
+    ],
+    "declaration": "native/include/umr/batch_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/scope.json",
+      "docs/native_full_evidence/isolated_batch_4_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_batch.py",
+    "flags": [
+      "--pattern"
+    ],
+    "declaration": "native/include/umr/batch_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/scope.json",
+      "docs/native_full_evidence/isolated_batch_4_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_batch.py",
+    "flags": [
+      "--recursive"
+    ],
+    "declaration": "native/include/umr/batch_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/scope.json",
+      "docs/native_full_evidence/isolated_batch_4_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_batch.py",
+    "flags": [
+      "--workers"
+    ],
+    "declaration": "native/include/umr/batch_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/scope.json",
+      "docs/native_full_evidence/isolated_batch_4_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_batch.py",
+    "flags": [
+      "--correspondence-workers"
+    ],
+    "declaration": "native/include/umr/batch_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/scope.json",
+      "docs/native_full_evidence/isolated_batch_4_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_batch.py",
+    "flags": [
+      "--retarget-cpu-threads"
+    ],
+    "declaration": "native/include/umr/batch_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/scope.json",
+      "docs/native_full_evidence/isolated_batch_4_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_batch.py",
+    "flags": [
+      "--source-feature-cache-format"
+    ],
+    "declaration": "native/include/umr/batch_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/scope.json",
+      "docs/native_full_evidence/isolated_batch_4_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_batch.py",
+    "flags": [
+      "--retarget-gpus"
+    ],
+    "declaration": "native/include/umr/batch_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/scope.json",
+      "docs/native_full_evidence/isolated_batch_4_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_batch.py",
+    "flags": [
+      "--correspondence-devices"
+    ],
+    "declaration": "native/include/umr/batch_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/scope.json",
+      "docs/native_full_evidence/isolated_batch_4_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_batch.py",
+    "flags": [
+      "--output-root"
+    ],
+    "declaration": "native/include/umr/batch_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/scope.json",
+      "docs/native_full_evidence/isolated_batch_4_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_batch.py",
+    "flags": [
+      "--temp-config-root"
+    ],
+    "declaration": "native/include/umr/batch_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/scope.json",
+      "docs/native_full_evidence/isolated_batch_4_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_batch.py",
+    "flags": [
+      "--keep-temp-configs"
+    ],
+    "declaration": "native/include/umr/batch_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/scope.json",
+      "docs/native_full_evidence/isolated_batch_4_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_batch.py",
+    "flags": [
+      "--limit"
+    ],
+    "declaration": "native/include/umr/batch_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/scope.json",
+      "docs/native_full_evidence/isolated_batch_4_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_batch.py",
+    "flags": [
+      "--force-build"
+    ],
+    "declaration": "native/include/umr/batch_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/scope.json",
+      "docs/native_full_evidence/isolated_batch_4_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_batch.py",
+    "flags": [
+      "--force-train"
+    ],
+    "declaration": "native/include/umr/batch_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/scope.json",
+      "docs/native_full_evidence/isolated_batch_4_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_batch.py",
+    "flags": [
+      "--force-retarget"
+    ],
+    "declaration": "native/include/umr/batch_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/scope.json",
+      "docs/native_full_evidence/isolated_batch_4_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_batch.py",
+    "flags": [
+      "--no-skip-existing"
+    ],
+    "declaration": "native/include/umr/batch_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/scope.json",
+      "docs/native_full_evidence/isolated_batch_4_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_batch.py",
+    "flags": [
+      "--start"
+    ],
+    "declaration": "native/include/umr/batch_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/scope.json",
+      "docs/native_full_evidence/isolated_batch_4_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_batch.py",
+    "flags": [
+      "--end"
+    ],
+    "declaration": "native/include/umr/batch_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/scope.json",
+      "docs/native_full_evidence/isolated_batch_4_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_batch.py",
+    "flags": [
+      "--stride"
+    ],
+    "declaration": "native/include/umr/batch_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/scope.json",
+      "docs/native_full_evidence/isolated_batch_4_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_batch.py",
+    "flags": [
+      "--max-frames"
+    ],
+    "declaration": "native/include/umr/batch_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/scope.json",
+      "docs/native_full_evidence/isolated_batch_4_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_batch.py",
+    "flags": [
+      "--dry-run"
+    ],
+    "declaration": "native/include/umr/batch_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/scope.json",
+      "docs/native_full_evidence/isolated_batch_4_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_batch.py",
+    "flags": [
+      "--correspondence-only"
+    ],
+    "declaration": "native/include/umr/batch_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/scope.json",
+      "docs/native_full_evidence/isolated_batch_4_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_character.py",
+    "flags": [
+      "--config"
+    ],
+    "declaration": "native/src/pipeline.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/character/character_pipeline_full1.json",
+      "docs/native_full_evidence/character/isolated_full_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_character.py",
+    "flags": [
+      "--stage"
+    ],
+    "declaration": "native/src/pipeline.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/character/character_pipeline_full1.json",
+      "docs/native_full_evidence/character/isolated_full_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_character.py",
+    "flags": [
+      "--force-build"
+    ],
+    "declaration": "native/src/pipeline.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/character/character_pipeline_full1.json",
+      "docs/native_full_evidence/character/isolated_full_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_character.py",
+    "flags": [
+      "--force-train"
+    ],
+    "declaration": "native/src/pipeline.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/character/character_pipeline_full1.json",
+      "docs/native_full_evidence/character/isolated_full_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_character.py",
+    "flags": [
+      "--force-retarget"
+    ],
+    "declaration": "native/src/pipeline.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/character/character_pipeline_full1.json",
+      "docs/native_full_evidence/character/isolated_full_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_character.py",
+    "flags": [
+      "--skip-view"
+    ],
+    "declaration": "native/src/pipeline.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/character/character_pipeline_full1.json",
+      "docs/native_full_evidence/character/isolated_full_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_character.py",
+    "flags": [
+      "--dry-run"
+    ],
+    "declaration": "native/src/pipeline.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/character/character_pipeline_full1.json",
+      "docs/native_full_evidence/character/isolated_full_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_hiphi_batch.py",
+    "flags": [
+      "--config"
+    ],
+    "declaration": "native/src/hiphi_batch.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/hiphi_batch/isolated.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_hiphi_batch.py",
+    "flags": [
+      "--defaults"
+    ],
+    "declaration": "native/src/hiphi_batch.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/hiphi_batch/isolated.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_hiphi_batch.py",
+    "flags": [
+      "--batch-config"
+    ],
+    "declaration": "native/src/hiphi_batch.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/hiphi_batch/isolated.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_hiphi_batch.py",
+    "flags": [
+      "--data-root"
+    ],
+    "declaration": "native/src/hiphi_batch.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/hiphi_batch/isolated.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_hiphi_batch.py",
+    "flags": [
+      "--sequence"
+    ],
+    "declaration": "native/src/hiphi_batch.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/hiphi_batch/isolated.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_hiphi_batch.py",
+    "flags": [
+      "--output-root"
+    ],
+    "declaration": "native/src/hiphi_batch.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/hiphi_batch/isolated.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_hiphi_batch.py",
+    "flags": [
+      "--workers"
+    ],
+    "declaration": "native/src/hiphi_batch.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/hiphi_batch/isolated.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_hiphi_batch.py",
+    "flags": [
+      "--object-workers"
+    ],
+    "declaration": "native/src/hiphi_batch.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/hiphi_batch/isolated.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_hiphi_batch.py",
+    "flags": [
+      "--object-cpu-threads"
+    ],
+    "declaration": "native/src/hiphi_batch.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/hiphi_batch/isolated.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_hiphi_batch.py",
+    "flags": [
+      "--retarget-cpu-threads"
+    ],
+    "declaration": "native/src/hiphi_batch.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/hiphi_batch/isolated.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_hiphi_batch.py",
+    "flags": [
+      "--retarget-gpus"
+    ],
+    "declaration": "native/src/hiphi_batch.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/hiphi_batch/isolated.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_hiphi_batch.py",
+    "flags": [
+      "--limit"
+    ],
+    "declaration": "native/src/hiphi_batch.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/hiphi_batch/isolated.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_hiphi_batch.py",
+    "flags": [
+      "--start"
+    ],
+    "declaration": "native/src/hiphi_batch.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/hiphi_batch/isolated.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_hiphi_batch.py",
+    "flags": [
+      "--end"
+    ],
+    "declaration": "native/src/hiphi_batch.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/hiphi_batch/isolated.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_hiphi_batch.py",
+    "flags": [
+      "--stride"
+    ],
+    "declaration": "native/src/hiphi_batch.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/hiphi_batch/isolated.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_hiphi_batch.py",
+    "flags": [
+      "--max-frames"
+    ],
+    "declaration": "native/src/hiphi_batch.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/hiphi_batch/isolated.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_hiphi_batch.py",
+    "flags": [
+      "--stream-chunk-frames"
+    ],
+    "declaration": "native/src/hiphi_batch.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/hiphi_batch/isolated.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_hiphi_batch.py",
+    "flags": [
+      "--force-object-preprocess"
+    ],
+    "declaration": "native/src/hiphi_batch.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/hiphi_batch/isolated.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_hiphi_batch.py",
+    "flags": [
+      "--force-build"
+    ],
+    "declaration": "native/src/hiphi_batch.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/hiphi_batch/isolated.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_hiphi_batch.py",
+    "flags": [
+      "--force-train"
+    ],
+    "declaration": "native/src/hiphi_batch.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/hiphi_batch/isolated.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_hiphi_batch.py",
+    "flags": [
+      "--force-retarget"
+    ],
+    "declaration": "native/src/hiphi_batch.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/hiphi_batch/isolated.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_hiphi_batch.py",
+    "flags": [
+      "--no-skip-existing"
+    ],
+    "declaration": "native/src/hiphi_batch.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/hiphi_batch/isolated.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_hiphi_batch.py",
+    "flags": [
+      "--object-only"
+    ],
+    "declaration": "native/src/hiphi_batch.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/hiphi_batch/isolated.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_hiphi_batch.py",
+    "flags": [
+      "--correspondence-only"
+    ],
+    "declaration": "native/src/hiphi_batch.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/hiphi_batch/isolated.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_hiphi_batch.py",
+    "flags": [
+      "--dry-run"
+    ],
+    "declaration": "native/src/hiphi_batch.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/hiphi_batch/isolated.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_hsi_hoi.py",
+    "flags": [
+      "--config"
+    ],
+    "declaration": "native/src/hsi_pipeline.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/hsi_pipeline/isolated.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_hsi_hoi.py",
+    "flags": [
+      "--defaults"
+    ],
+    "declaration": "native/src/hsi_pipeline.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/hsi_pipeline/isolated.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_hsi_hoi.py",
+    "flags": [
+      "--stage"
+    ],
+    "declaration": "native/src/hsi_pipeline.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/hsi_pipeline/isolated.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_hsi_hoi.py",
+    "flags": [
+      "--data"
+    ],
+    "declaration": "native/src/hsi_pipeline.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/hsi_pipeline/isolated.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_hsi_hoi.py",
+    "flags": [
+      "--seq-key"
+    ],
+    "declaration": "native/src/hsi_pipeline.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/hsi_pipeline/isolated.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_hsi_hoi.py",
+    "flags": [
+      "--out"
+    ],
+    "declaration": "native/src/hsi_pipeline.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/hsi_pipeline/isolated.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_hsi_hoi.py",
+    "flags": [
+      "--start"
+    ],
+    "declaration": "native/src/hsi_pipeline.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/hsi_pipeline/isolated.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_hsi_hoi.py",
+    "flags": [
+      "--end"
+    ],
+    "declaration": "native/src/hsi_pipeline.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/hsi_pipeline/isolated.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_hsi_hoi.py",
+    "flags": [
+      "--stride"
+    ],
+    "declaration": "native/src/hsi_pipeline.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/hsi_pipeline/isolated.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_hsi_hoi.py",
+    "flags": [
+      "--max-frames"
+    ],
+    "declaration": "native/src/hsi_pipeline.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/hsi_pipeline/isolated.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_hsi_hoi.py",
+    "flags": [
+      "--stream-chunk-frames"
+    ],
+    "declaration": "native/src/hsi_pipeline.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/hsi_pipeline/isolated.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_hsi_hoi.py",
+    "flags": [
+      "--work-dir"
+    ],
+    "declaration": "native/src/hsi_pipeline.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/hsi_pipeline/isolated.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_hsi_hoi.py",
+    "flags": [
+      "--force-build"
+    ],
+    "declaration": "native/src/hsi_pipeline.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/hsi_pipeline/isolated.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_hsi_hoi.py",
+    "flags": [
+      "--force-train"
+    ],
+    "declaration": "native/src/hsi_pipeline.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/hsi_pipeline/isolated.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_hsi_hoi.py",
+    "flags": [
+      "--force-retarget"
+    ],
+    "declaration": "native/src/hsi_pipeline.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/hsi_pipeline/isolated.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_hsi_hoi.py",
+    "flags": [
+      "--skip-view"
+    ],
+    "declaration": "native/src/hsi_pipeline.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/hsi_pipeline/isolated.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_hsi_hoi.py",
+    "flags": [
+      "--dry-run"
+    ],
+    "declaration": "native/src/hsi_pipeline.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/hsi_pipeline/isolated.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_nr.py",
+    "flags": [
+      "--config"
+    ],
+    "declaration": "native/src/nr_pipeline.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/nr/wrapper_stages.json",
+      "docs/native_full_evidence/nr/wrapper_cold.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_nr.py",
+    "flags": [
+      "--defaults"
+    ],
+    "declaration": "native/src/nr_pipeline.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/nr/wrapper_stages.json",
+      "docs/native_full_evidence/nr/wrapper_cold.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_nr.py",
+    "flags": [
+      "--out"
+    ],
+    "declaration": "native/src/nr_pipeline.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/nr/wrapper_stages.json",
+      "docs/native_full_evidence/nr/wrapper_cold.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_nr.py",
+    "flags": [
+      "--start"
+    ],
+    "declaration": "native/src/nr_pipeline.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/nr/wrapper_stages.json",
+      "docs/native_full_evidence/nr/wrapper_cold.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_nr.py",
+    "flags": [
+      "--end"
+    ],
+    "declaration": "native/src/nr_pipeline.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/nr/wrapper_stages.json",
+      "docs/native_full_evidence/nr/wrapper_cold.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_nr.py",
+    "flags": [
+      "--stride"
+    ],
+    "declaration": "native/src/nr_pipeline.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/nr/wrapper_stages.json",
+      "docs/native_full_evidence/nr/wrapper_cold.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_nr.py",
+    "flags": [
+      "--max-frames"
+    ],
+    "declaration": "native/src/nr_pipeline.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/nr/wrapper_stages.json",
+      "docs/native_full_evidence/nr/wrapper_cold.json"
+    ]
+  },
+  {
+    "source": "scripts/humanoid_retarget_pipeline_nr.py",
+    "flags": [
+      "--skip-view"
+    ],
+    "declaration": "native/src/nr_pipeline.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/nr/wrapper_stages.json",
+      "docs/native_full_evidence/nr/wrapper_cold.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_accelerated.py",
+    "flags": [
+      "--backend"
+    ],
+    "declaration": "native/src/main.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_legacy_backend_cli/green.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_accelerated.py",
+    "flags": [
+      "retarget_args"
+    ],
+    "declaration": "native/src/main.cpp",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_legacy_backend_cli/green.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_character_to_humanoid_surface_vector.py",
+    "flags": [],
+    "declaration": "native/include/umr/character_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/character/character_retarget_branches2.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_character_to_humanoid_surface_vector.py",
+    "flags": [
+      "--config"
+    ],
+    "declaration": "native/include/umr/character_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/character/character_retarget_branches2.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_character_to_humanoid_surface_vector.py",
+    "flags": [
+      "--seq-index"
+    ],
+    "declaration": "native/include/umr/character_argument_schema.inc",
+    "value_parsing_reports": [
+      "docs/native_full_evidence/character/character_args1.json"
+    ],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/character/character_retarget_branches2.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_character_to_humanoid_surface_vector.py",
+    "flags": [
+      "--source-name"
+    ],
+    "declaration": "native/include/umr/character_argument_schema.inc",
+    "value_parsing_reports": [
+      "docs/native_full_evidence/character/character_args1.json"
+    ],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/character/character_retarget_branches2.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_character_to_humanoid_surface_vector.py",
+    "flags": [
+      "--slots-field"
+    ],
+    "declaration": "native/include/umr/character_argument_schema.inc",
+    "value_parsing_reports": [
+      "docs/native_full_evidence/character/character_args1.json"
+    ],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/character/character_retarget_branches2.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_character_to_humanoid_surface_vector.py",
+    "flags": [
+      "--robot-name"
+    ],
+    "declaration": "native/include/umr/character_argument_schema.inc",
+    "value_parsing_reports": [
+      "docs/native_full_evidence/character/character_args1.json"
+    ],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/character/character_retarget_branches2.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_character_to_humanoid_surface_vector.py",
+    "flags": [
+      "--max-frames"
+    ],
+    "declaration": "native/include/umr/character_argument_schema.inc",
+    "value_parsing_reports": [
+      "docs/native_full_evidence/character/character_args1.json"
+    ],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/character/character_retarget_branches2.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_character_to_humanoid_surface_vector.py",
+    "flags": [
+      "--source-height-axis"
+    ],
+    "declaration": "native/include/umr/character_argument_schema.inc",
+    "value_parsing_reports": [
+      "docs/native_full_evidence/character/character_args1.json"
+    ],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/character/character_retarget_branches2.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_character_to_humanoid_surface_vector.py",
+    "flags": [
+      "--robot-height-axis"
+    ],
+    "declaration": "native/include/umr/character_argument_schema.inc",
+    "value_parsing_reports": [
+      "docs/native_full_evidence/character/character_args1.json"
+    ],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/character/character_retarget_branches2.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_character_to_humanoid_surface_vector.py",
+    "flags": [
+      "--mat-height"
+    ],
+    "declaration": "native/include/umr/character_argument_schema.inc",
+    "value_parsing_reports": [
+      "docs/native_full_evidence/character/character_args1.json"
+    ],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/character/character_retarget_branches2.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_character_to_humanoid_surface_vector.py",
+    "flags": [
+      "--ground-contact-map-cost"
+    ],
+    "declaration": "native/include/umr/character_argument_schema.inc",
+    "value_parsing_reports": [
+      "docs/native_full_evidence/character/character_args1.json"
+    ],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/character/character_retarget_branches2.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_character_to_humanoid_surface_vector.py",
+    "flags": [
+      "--ground-contact-map-threshold"
+    ],
+    "declaration": "native/include/umr/character_argument_schema.inc",
+    "value_parsing_reports": [
+      "docs/native_full_evidence/character/character_args1.json"
+    ],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/character/character_retarget_branches2.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_character_to_humanoid_surface_vector.py",
+    "flags": [
+      "--ground-contact-map-snap-threshold"
+    ],
+    "declaration": "native/include/umr/character_argument_schema.inc",
+    "value_parsing_reports": [
+      "docs/native_full_evidence/character/character_args1.json"
+    ],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/character/character_retarget_branches2.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_character_to_humanoid_surface_vector.py",
+    "flags": [
+      "--ground-contact-map-max-points"
+    ],
+    "declaration": "native/include/umr/character_argument_schema.inc",
+    "value_parsing_reports": [
+      "docs/native_full_evidence/character/character_args1.json"
+    ],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/character/character_retarget_branches2.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_character_to_humanoid_surface_vector.py",
+    "flags": [
+      "--self-contact-map-max-pairs"
+    ],
+    "declaration": "native/include/umr/character_argument_schema.inc",
+    "value_parsing_reports": [
+      "docs/native_full_evidence/character/character_args1.json"
+    ],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/character/character_retarget_branches2.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_character_to_humanoid_surface_vector.py",
+    "flags": [
+      "--joint-map-cost"
+    ],
+    "declaration": "native/include/umr/character_argument_schema.inc",
+    "value_parsing_reports": [
+      "docs/native_full_evidence/character/character_args1.json"
+    ],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/character/character_retarget_branches2.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_character_to_humanoid_surface_vector.py",
+    "flags": [
+      "--smooth-cost"
+    ],
+    "declaration": "native/include/umr/character_argument_schema.inc",
+    "value_parsing_reports": [
+      "docs/native_full_evidence/character/character_args1.json"
+    ],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/character/character_retarget_branches2.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_character_to_humanoid_surface_vector.py",
+    "flags": [
+      "--temporal-smooth-cost"
+    ],
+    "declaration": "native/include/umr/character_argument_schema.inc",
+    "value_parsing_reports": [
+      "docs/native_full_evidence/character/character_args1.json"
+    ],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/character/character_retarget_branches2.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_character_to_humanoid_surface_vector.py",
+    "flags": [
+      "--damping"
+    ],
+    "declaration": "native/include/umr/character_argument_schema.inc",
+    "value_parsing_reports": [
+      "docs/native_full_evidence/character/character_args1.json"
+    ],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/character/character_retarget_branches2.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_character_to_humanoid_surface_vector.py",
+    "flags": [
+      "--collision-threshold"
+    ],
+    "declaration": "native/include/umr/character_argument_schema.inc",
+    "value_parsing_reports": [
+      "docs/native_full_evidence/character/character_args1.json"
+    ],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/character/character_retarget_branches2.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_character_to_humanoid_surface_vector.py",
+    "flags": [
+      "--robot-self-penetration-cost"
+    ],
+    "declaration": "native/include/umr/character_argument_schema.inc",
+    "value_parsing_reports": [
+      "docs/native_full_evidence/character/character_args1.json"
+    ],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/character/character_retarget_branches2.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_character_to_humanoid_surface_vector.py",
+    "flags": [
+      "--robot-self-penetration-tolerance"
+    ],
+    "declaration": "native/include/umr/character_argument_schema.inc",
+    "value_parsing_reports": [
+      "docs/native_full_evidence/character/character_args1.json"
+    ],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/character/character_retarget_branches2.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_character_to_humanoid_surface_vector.py",
+    "flags": [
+      "--iters"
+    ],
+    "declaration": "native/include/umr/character_argument_schema.inc",
+    "value_parsing_reports": [
+      "docs/native_full_evidence/character/character_args1.json"
+    ],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/character/character_retarget_branches2.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_character_to_humanoid_surface_vector.py",
+    "flags": [
+      "--pose-init-iters"
+    ],
+    "declaration": "native/include/umr/character_argument_schema.inc",
+    "value_parsing_reports": [
+      "docs/native_full_evidence/character/character_args1.json"
+    ],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/character/character_retarget_branches2.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_character_to_humanoid_surface_vector.py",
+    "flags": [
+      "--max-dq"
+    ],
+    "declaration": "native/include/umr/character_argument_schema.inc",
+    "value_parsing_reports": [
+      "docs/native_full_evidence/character/character_args1.json"
+    ],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/character/character_retarget_branches2.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_character_to_humanoid_surface_vector.py",
+    "flags": [
+      "--seed"
+    ],
+    "declaration": "native/include/umr/character_argument_schema.inc",
+    "value_parsing_reports": [
+      "docs/native_full_evidence/character/character_args1.json"
+    ],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/character/character_retarget_branches2.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_character_to_humanoid_surface_vector.py",
+    "flags": [
+      "--batch-size"
+    ],
+    "declaration": "native/include/umr/character_argument_schema.inc",
+    "value_parsing_reports": [
+      "docs/native_full_evidence/character/character_args1.json"
+    ],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/character/character_retarget_branches2.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_character_to_humanoid_surface_vector.py",
+    "flags": [
+      "--bind-nearest-vertex-k"
+    ],
+    "declaration": "native/include/umr/character_argument_schema.inc",
+    "value_parsing_reports": [
+      "docs/native_full_evidence/character/character_args1.json"
+    ],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/character/character_retarget_branches2.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_character_to_humanoid_surface_vector.py",
+    "flags": [
+      "--project-robot-slots"
+    ],
+    "declaration": "native/include/umr/character_argument_schema.inc",
+    "value_parsing_reports": [
+      "docs/native_full_evidence/character/character_args1.json"
+    ],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/character/character_retarget_branches2.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--config"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--seq-index"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--slots-field"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--smpl-name"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--robot-name"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--start"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--end"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--stride"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--max-frames"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--robot-height"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--human-height"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--mat-height"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--source-ground-align"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--surface-normal-cost-mode",
+      "--surface-normal-mode"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--zero-source-finger-pose"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--no-zero-source-finger-pose"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--ground-contact-map-cost"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--ground-contact-anchor-cost"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--ground-contact-map-threshold"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--ground-contact-map-snap-threshold"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--ground-contact-map-max-points"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--ground-penetration-hard-constraint"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--no-ground-penetration-hard-constraint"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--ground-penetration-hard-constraint-mode"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--ground-penetration-margin"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--ground-penetration-hard-slack"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--no-ground-penetration-hard-slack"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--ground-penetration-hard-slack-cost"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--ground-penetration-threshold"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--ground-penetration-max-points"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--self-contact-map-cost"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--self-contact-map-mode"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--self-contact-map-threshold"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--self-contact-map-max-pairs"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--self-contact-map-body-topk",
+      "--self-contact-map-body-slot-caps"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--object-contact-map-cost"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--object-contact-map-threshold"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--object-contact-map-snap-threshold"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--object-contact-map-max-points"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--object-contact-map-samples"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--retarget-object-size"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--robot-object-penetration-soft-cost"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--robot-object-hard-constraint",
+      "--robot-object-penetration-hard-constraint"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--no-robot-object-hard-constraint",
+      "--no-robot-object-penetration-hard-constraint"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--robot-object-margin"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--robot-object-hard-slack"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--no-robot-object-hard-slack"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--robot-object-hard-slack-cost"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--robot-object-threshold"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--robot-object-max-pairs"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--joint-map-cost"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--smooth-cost"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--temporal-smooth-cost"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--trajectory-filter-mode"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--trajectory-filter-data-cost"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--trajectory-filter-velocity-cost"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--trajectory-filter-acceleration-cost"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--trajectory-filter-jerk-cost"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--trajectory-filter-root-translation"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--no-trajectory-filter-root-translation"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--trajectory-filter-anchor-start-frames"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--trajectory-filter-anchor-end-frames"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--trajectory-warm-start-mode"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--trajectory-warm-start-bidirectional-continuity-cost"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--trajectory-warm-start-bidirectional-switch-cost"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--damping"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--collision-threshold"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--robot-self-penetration-cost"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--robot-self-penetration-hard-constraint"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--no-robot-self-penetration-hard-constraint"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--robot-self-penetration-margin"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--robot-self-penetration-hard-slack"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--no-robot-self-penetration-hard-slack"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--robot-self-penetration-hard-slack-cost"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--robot-self-penetration-tolerance"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--iters"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--pose-init-iters"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--step-limit-mode"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--max-dq"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--global-step-size"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--root-step-limit-mode"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--root-max-translation-dq"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--root-max-rotation-dq"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--root-global-translation-step-size"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--root-global-rotation-step-size"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--seed"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--batch-size"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--bind-nearest-vertex-k"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--project-robot-slots"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--no-project-robot-slots"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+    "flags": [
+      "--force-no-floating-root"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/deployment/g1_full.json",
+      "docs/native_full_evidence/deployment/piplus_full.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--config"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--seq-index"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--slots-field"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--smpl-name"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--robot-name"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--start"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--end"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--stride"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--max-frames"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--robot-height"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--human-height"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--mat-height"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--source-ground-align"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--surface-normal-cost-mode",
+      "--surface-normal-mode"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--zero-source-finger-pose"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--no-zero-source-finger-pose"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--ground-contact-map-cost"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--ground-contact-anchor-cost"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--ground-contact-map-threshold"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--ground-contact-map-snap-threshold"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--ground-contact-map-max-points"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--ground-penetration-hard-constraint"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--no-ground-penetration-hard-constraint"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--ground-penetration-hard-constraint-mode"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--ground-penetration-margin"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--ground-penetration-hard-slack"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--no-ground-penetration-hard-slack"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--ground-penetration-hard-slack-cost"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--ground-penetration-threshold"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--ground-penetration-max-points"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--self-contact-map-cost"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--self-contact-map-mode"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--self-contact-map-threshold"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--self-contact-map-max-pairs"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--self-contact-map-body-topk",
+      "--self-contact-map-body-slot-caps"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--object-contact-map-cost"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--object-contact-map-threshold"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--object-contact-map-snap-threshold"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--object-contact-map-max-points"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--object-contact-map-samples"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--retarget-object-size"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--robot-object-penetration-soft-cost"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--robot-object-hard-constraint",
+      "--robot-object-penetration-hard-constraint"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--no-robot-object-hard-constraint",
+      "--no-robot-object-penetration-hard-constraint"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--robot-object-margin"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--robot-object-hard-slack"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--no-robot-object-hard-slack"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--robot-object-hard-slack-cost"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--robot-object-threshold"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--robot-object-max-pairs"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--joint-map-cost"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--smooth-cost"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--temporal-smooth-cost"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--trajectory-filter-mode"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--trajectory-filter-data-cost"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--trajectory-filter-velocity-cost"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--trajectory-filter-acceleration-cost"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--trajectory-filter-jerk-cost"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--trajectory-filter-root-translation"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--no-trajectory-filter-root-translation"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--trajectory-filter-anchor-start-frames"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--trajectory-filter-anchor-end-frames"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--trajectory-warm-start-mode"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--trajectory-warm-start-bidirectional-continuity-cost"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--trajectory-warm-start-bidirectional-switch-cost"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--damping"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--collision-threshold"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--robot-self-penetration-cost"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--robot-self-penetration-hard-constraint"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--no-robot-self-penetration-hard-constraint"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--robot-self-penetration-margin"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--robot-self-penetration-hard-slack"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--no-robot-self-penetration-hard-slack"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--robot-self-penetration-hard-slack-cost"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--robot-self-penetration-tolerance"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--iters"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--pose-init-iters"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--step-limit-mode"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--max-dq"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--global-step-size"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--root-step-limit-mode"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--root-max-translation-dq"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--root-max-rotation-dq"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--root-global-translation-step-size"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--root-global-rotation-step-size"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--seed"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--batch-size"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--bind-nearest-vertex-k"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--project-robot-slots"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--no-project-robot-slots"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--force-no-floating-root"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--stream-chunk-frames"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--source-feature-cache"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+    "flags": [
+      "--prepare-source-cache-only"
+    ],
+    "declaration": "native/include/umr/argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "docs/native_full_evidence/uncached_stream_g1_3945_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/train_correspondence_template_residual_ae.py",
+    "flags": [
+      "--data"
+    ],
+    "declaration": "native/include/umr/training_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/training_workflow_parity.json",
+      "docs/native_full_evidence/training_production_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/train_correspondence_template_residual_ae.py",
+    "flags": [
+      "--out-dir"
+    ],
+    "declaration": "native/include/umr/training_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/training_workflow_parity.json",
+      "docs/native_full_evidence/training_production_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/train_correspondence_template_residual_ae.py",
+    "flags": [
+      "--template-name"
+    ],
+    "declaration": "native/include/umr/training_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/training_workflow_parity.json",
+      "docs/native_full_evidence/training_production_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/train_correspondence_template_residual_ae.py",
+    "flags": [
+      "--template-sort"
+    ],
+    "declaration": "native/include/umr/training_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/training_workflow_parity.json",
+      "docs/native_full_evidence/training_production_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/train_correspondence_template_residual_ae.py",
+    "flags": [
+      "--num-points"
+    ],
+    "declaration": "native/include/umr/training_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/training_workflow_parity.json",
+      "docs/native_full_evidence/training_production_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/train_correspondence_template_residual_ae.py",
+    "flags": [
+      "--latent-dim"
+    ],
+    "declaration": "native/include/umr/training_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/training_workflow_parity.json",
+      "docs/native_full_evidence/training_production_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/train_correspondence_template_residual_ae.py",
+    "flags": [
+      "--hidden-dim"
+    ],
+    "declaration": "native/include/umr/training_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/training_workflow_parity.json",
+      "docs/native_full_evidence/training_production_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/train_correspondence_template_residual_ae.py",
+    "flags": [
+      "--epochs"
+    ],
+    "declaration": "native/include/umr/training_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/training_workflow_parity.json",
+      "docs/native_full_evidence/training_production_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/train_correspondence_template_residual_ae.py",
+    "flags": [
+      "--batch-size"
+    ],
+    "declaration": "native/include/umr/training_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/training_workflow_parity.json",
+      "docs/native_full_evidence/training_production_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/train_correspondence_template_residual_ae.py",
+    "flags": [
+      "--fixed-template"
+    ],
+    "declaration": "native/include/umr/training_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/training_workflow_parity.json",
+      "docs/native_full_evidence/training_production_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/train_correspondence_template_residual_ae.py",
+    "flags": [
+      "--lr"
+    ],
+    "declaration": "native/include/umr/training_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/training_workflow_parity.json",
+      "docs/native_full_evidence/training_production_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/train_correspondence_template_residual_ae.py",
+    "flags": [
+      "--lr-scheduler"
+    ],
+    "declaration": "native/include/umr/training_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/training_workflow_parity.json",
+      "docs/native_full_evidence/training_production_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/train_correspondence_template_residual_ae.py",
+    "flags": [
+      "--min-lr"
+    ],
+    "declaration": "native/include/umr/training_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/training_workflow_parity.json",
+      "docs/native_full_evidence/training_production_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/train_correspondence_template_residual_ae.py",
+    "flags": [
+      "--chamfer-weight"
+    ],
+    "declaration": "native/include/umr/training_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/training_workflow_parity.json",
+      "docs/native_full_evidence/training_production_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/train_correspondence_template_residual_ae.py",
+    "flags": [
+      "--repulsion-weight"
+    ],
+    "declaration": "native/include/umr/training_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/training_workflow_parity.json",
+      "docs/native_full_evidence/training_production_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/train_correspondence_template_residual_ae.py",
+    "flags": [
+      "--repulsion-k"
+    ],
+    "declaration": "native/include/umr/training_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/training_workflow_parity.json",
+      "docs/native_full_evidence/training_production_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/train_correspondence_template_residual_ae.py",
+    "flags": [
+      "--repulsion-radius"
+    ],
+    "declaration": "native/include/umr/training_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/training_workflow_parity.json",
+      "docs/native_full_evidence/training_production_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/train_correspondence_template_residual_ae.py",
+    "flags": [
+      "--residual-weight"
+    ],
+    "declaration": "native/include/umr/training_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/training_workflow_parity.json",
+      "docs/native_full_evidence/training_production_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/train_correspondence_template_residual_ae.py",
+    "flags": [
+      "--edge-weight"
+    ],
+    "declaration": "native/include/umr/training_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/training_workflow_parity.json",
+      "docs/native_full_evidence/training_production_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/train_correspondence_template_residual_ae.py",
+    "flags": [
+      "--edge-graph"
+    ],
+    "declaration": "native/include/umr/training_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/training_workflow_parity.json",
+      "docs/native_full_evidence/training_production_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/train_correspondence_template_residual_ae.py",
+    "flags": [
+      "--edge-k"
+    ],
+    "declaration": "native/include/umr/training_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/training_workflow_parity.json",
+      "docs/native_full_evidence/training_production_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/train_correspondence_template_residual_ae.py",
+    "flags": [
+      "--noise-std"
+    ],
+    "declaration": "native/include/umr/training_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/training_workflow_parity.json",
+      "docs/native_full_evidence/training_production_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/train_correspondence_template_residual_ae.py",
+    "flags": [
+      "--dropout-ratio"
+    ],
+    "declaration": "native/include/umr/training_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/training_workflow_parity.json",
+      "docs/native_full_evidence/training_production_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/train_correspondence_template_residual_ae.py",
+    "flags": [
+      "--normalize"
+    ],
+    "declaration": "native/include/umr/training_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/training_workflow_parity.json",
+      "docs/native_full_evidence/training_production_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/train_correspondence_template_residual_ae.py",
+    "flags": [
+      "--robot-height"
+    ],
+    "declaration": "native/include/umr/training_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/training_workflow_parity.json",
+      "docs/native_full_evidence/training_production_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/train_correspondence_template_residual_ae.py",
+    "flags": [
+      "--resample-every"
+    ],
+    "declaration": "native/include/umr/training_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/training_workflow_parity.json",
+      "docs/native_full_evidence/training_production_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/train_correspondence_template_residual_ae.py",
+    "flags": [
+      "--resample-surface-oversample-ratio"
+    ],
+    "declaration": "native/include/umr/training_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/training_workflow_parity.json",
+      "docs/native_full_evidence/training_production_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/train_correspondence_template_residual_ae.py",
+    "flags": [
+      "--resample-surface-curvature-weight"
+    ],
+    "declaration": "native/include/umr/training_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/training_workflow_parity.json",
+      "docs/native_full_evidence/training_production_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/train_correspondence_template_residual_ae.py",
+    "flags": [
+      "--resample-surface-curvature-power"
+    ],
+    "declaration": "native/include/umr/training_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/training_workflow_parity.json",
+      "docs/native_full_evidence/training_production_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/train_correspondence_template_residual_ae.py",
+    "flags": [
+      "--no-zero-init-residual"
+    ],
+    "declaration": "native/include/umr/training_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/training_workflow_parity.json",
+      "docs/native_full_evidence/training_production_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/train_correspondence_template_residual_ae.py",
+    "flags": [
+      "--log-every"
+    ],
+    "declaration": "native/include/umr/training_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/training_workflow_parity.json",
+      "docs/native_full_evidence/training_production_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/train_correspondence_template_residual_ae.py",
+    "flags": [
+      "--save-every"
+    ],
+    "declaration": "native/include/umr/training_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/training_workflow_parity.json",
+      "docs/native_full_evidence/training_production_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/train_correspondence_template_residual_ae.py",
+    "flags": [
+      "--seed"
+    ],
+    "declaration": "native/include/umr/training_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/training_workflow_parity.json",
+      "docs/native_full_evidence/training_production_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/train_correspondence_template_residual_ae.py",
+    "flags": [
+      "--device"
+    ],
+    "declaration": "native/include/umr/training_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/training_workflow_parity.json",
+      "docs/native_full_evidence/training_production_parity.json"
+    ]
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--all"
+    ],
+    "declaration": "native/include/umr/view_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/view/workflow.json",
+      "docs/native_full_evidence/view/isolated.json",
+      "docs/native_full_evidence/viser/viewer_capture.json"
+    ]
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--all-spacing"
+    ],
+    "declaration": "native/include/umr/view_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/view/workflow.json",
+      "docs/native_full_evidence/view/isolated.json",
+      "docs/native_full_evidence/viser/viewer_capture.json"
+    ]
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--all-show-smpl-points"
+    ],
+    "declaration": "native/include/umr/view_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/view/workflow.json",
+      "docs/native_full_evidence/view/isolated.json",
+      "docs/native_full_evidence/viser/viewer_capture.json"
+    ]
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--no-all-show-smpl-points"
+    ],
+    "declaration": "native/include/umr/view_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/view/workflow.json",
+      "docs/native_full_evidence/view/isolated.json",
+      "docs/native_full_evidence/viser/viewer_capture.json"
+    ]
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--all-smpl-point-offset"
+    ],
+    "declaration": "native/include/umr/view_argument_schema.inc",
+    "value_parsing_reports": [
+      "docs/native_full_evidence/view/arguments.json"
+    ],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/view/workflow.json",
+      "docs/native_full_evidence/view/isolated.json",
+      "docs/native_full_evidence/viser/viewer_capture.json"
+    ]
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--all-smpl-point-radius"
+    ],
+    "declaration": "native/include/umr/view_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/view/workflow.json",
+      "docs/native_full_evidence/view/isolated.json",
+      "docs/native_full_evidence/viser/viewer_capture.json"
+    ]
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--all-smpl-point-alpha"
+    ],
+    "declaration": "native/include/umr/view_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/view/workflow.json",
+      "docs/native_full_evidence/view/isolated.json",
+      "docs/native_full_evidence/viser/viewer_capture.json"
+    ]
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--result"
+    ],
+    "declaration": "native/include/umr/view_argument_schema.inc",
+    "value_parsing_reports": [
+      "docs/native_full_evidence/view/arguments.json"
+    ],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/view/workflow.json",
+      "docs/native_full_evidence/view/isolated.json",
+      "docs/native_full_evidence/viser/viewer_capture.json"
+    ]
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--result-dir"
+    ],
+    "declaration": "native/include/umr/view_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/view/workflow.json",
+      "docs/native_full_evidence/view/isolated.json",
+      "docs/native_full_evidence/viser/viewer_capture.json"
+    ]
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--robot-xml"
+    ],
+    "declaration": "native/include/umr/view_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/view/workflow.json",
+      "docs/native_full_evidence/view/isolated.json",
+      "docs/native_full_evidence/viser/viewer_capture.json"
+    ]
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--fps"
+    ],
+    "declaration": "native/include/umr/view_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/view/workflow.json",
+      "docs/native_full_evidence/view/isolated.json",
+      "docs/native_full_evidence/viser/viewer_capture.json"
+    ]
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--seek-hold-speed"
+    ],
+    "declaration": "native/include/umr/view_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/view/workflow.json",
+      "docs/native_full_evidence/view/isolated.json",
+      "docs/native_full_evidence/viser/viewer_capture.json"
+    ]
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--rate-limit"
+    ],
+    "declaration": "native/include/umr/view_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/view/workflow.json",
+      "docs/native_full_evidence/view/isolated.json",
+      "docs/native_full_evidence/viser/viewer_capture.json"
+    ]
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--no-rate-limit"
+    ],
+    "declaration": "native/include/umr/view_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/view/workflow.json",
+      "docs/native_full_evidence/view/isolated.json",
+      "docs/native_full_evidence/viser/viewer_capture.json"
+    ]
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--loop"
+    ],
+    "declaration": "native/include/umr/view_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/view/workflow.json",
+      "docs/native_full_evidence/view/isolated.json",
+      "docs/native_full_evidence/viser/viewer_capture.json"
+    ]
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--no-loop"
+    ],
+    "declaration": "native/include/umr/view_argument_schema.inc",
+    "value_parsing_reports": [
+      "docs/native_full_evidence/view/arguments.json"
+    ],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/view/workflow.json",
+      "docs/native_full_evidence/view/isolated.json",
+      "docs/native_full_evidence/viser/viewer_capture.json"
+    ]
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--paused"
+    ],
+    "declaration": "native/include/umr/view_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/view/workflow.json",
+      "docs/native_full_evidence/view/isolated.json",
+      "docs/native_full_evidence/viser/viewer_capture.json"
+    ]
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--play"
+    ],
+    "declaration": "native/include/umr/view_argument_schema.inc",
+    "value_parsing_reports": [
+      "docs/native_full_evidence/view/arguments.json"
+    ],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/view/workflow.json",
+      "docs/native_full_evidence/view/isolated.json",
+      "docs/native_full_evidence/viser/viewer_capture.json"
+    ]
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--show-source-slots"
+    ],
+    "declaration": "native/include/umr/view_argument_schema.inc",
+    "value_parsing_reports": [
+      "docs/native_full_evidence/view/arguments.json"
+    ],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/view/workflow.json",
+      "docs/native_full_evidence/view/isolated.json",
+      "docs/native_full_evidence/viser/viewer_capture.json"
+    ]
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--no-show-source-slots"
+    ],
+    "declaration": "native/include/umr/view_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/view/workflow.json",
+      "docs/native_full_evidence/view/isolated.json",
+      "docs/native_full_evidence/viser/viewer_capture.json"
+    ]
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--source-slot-mode"
+    ],
+    "declaration": "native/include/umr/view_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/view/workflow.json",
+      "docs/native_full_evidence/view/isolated.json",
+      "docs/native_full_evidence/viser/viewer_capture.json"
+    ]
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--source-slot-stride"
+    ],
+    "declaration": "native/include/umr/view_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/view/workflow.json",
+      "docs/native_full_evidence/view/isolated.json",
+      "docs/native_full_evidence/viser/viewer_capture.json"
+    ]
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--source-slot-max"
+    ],
+    "declaration": "native/include/umr/view_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/view/workflow.json",
+      "docs/native_full_evidence/view/isolated.json",
+      "docs/native_full_evidence/viser/viewer_capture.json"
+    ]
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--source-slot-radius"
+    ],
+    "declaration": "native/include/umr/view_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/view/workflow.json",
+      "docs/native_full_evidence/view/isolated.json",
+      "docs/native_full_evidence/viser/viewer_capture.json"
+    ]
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--source-slot-alpha"
+    ],
+    "declaration": "native/include/umr/view_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/view/workflow.json",
+      "docs/native_full_evidence/view/isolated.json",
+      "docs/native_full_evidence/viser/viewer_capture.json"
+    ]
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--source-slot-offset"
+    ],
+    "declaration": "native/include/umr/view_argument_schema.inc",
+    "value_parsing_reports": [
+      "docs/native_full_evidence/view/arguments.json"
+    ],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/view/workflow.json",
+      "docs/native_full_evidence/view/isolated.json",
+      "docs/native_full_evidence/viser/viewer_capture.json"
+    ]
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--show-source-object-points"
+    ],
+    "declaration": "native/include/umr/view_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/view/workflow.json",
+      "docs/native_full_evidence/view/isolated.json",
+      "docs/native_full_evidence/viser/viewer_capture.json"
+    ]
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--no-show-source-object-points"
+    ],
+    "declaration": "native/include/umr/view_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/view/workflow.json",
+      "docs/native_full_evidence/view/isolated.json",
+      "docs/native_full_evidence/viser/viewer_capture.json"
+    ]
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--show-source-objects"
+    ],
+    "declaration": "native/include/umr/view_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/view/workflow.json",
+      "docs/native_full_evidence/view/isolated.json",
+      "docs/native_full_evidence/viser/viewer_capture.json"
+    ]
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--no-show-source-objects"
+    ],
+    "declaration": "native/include/umr/view_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/view/workflow.json",
+      "docs/native_full_evidence/view/isolated.json",
+      "docs/native_full_evidence/viser/viewer_capture.json"
+    ]
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--source-object-offset"
+    ],
+    "declaration": "native/include/umr/view_argument_schema.inc",
+    "value_parsing_reports": [
+      "docs/native_full_evidence/view/arguments.json"
+    ],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/view/workflow.json",
+      "docs/native_full_evidence/view/isolated.json",
+      "docs/native_full_evidence/viser/viewer_capture.json"
+    ]
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--source-object-scale"
+    ],
+    "declaration": "native/include/umr/view_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/view/workflow.json",
+      "docs/native_full_evidence/view/isolated.json",
+      "docs/native_full_evidence/viser/viewer_capture.json"
+    ]
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--source-object-alpha"
+    ],
+    "declaration": "native/include/umr/view_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/view/workflow.json",
+      "docs/native_full_evidence/view/isolated.json",
+      "docs/native_full_evidence/viser/viewer_capture.json"
+    ]
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--show-robot-objects"
+    ],
+    "declaration": "native/include/umr/view_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/view/workflow.json",
+      "docs/native_full_evidence/view/isolated.json",
+      "docs/native_full_evidence/viser/viewer_capture.json"
+    ]
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--no-show-robot-objects"
+    ],
+    "declaration": "native/include/umr/view_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/view/workflow.json",
+      "docs/native_full_evidence/view/isolated.json",
+      "docs/native_full_evidence/viser/viewer_capture.json"
+    ]
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--robot-object-offset"
+    ],
+    "declaration": "native/include/umr/view_argument_schema.inc",
+    "value_parsing_reports": [
+      "docs/native_full_evidence/view/arguments.json"
+    ],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/view/workflow.json",
+      "docs/native_full_evidence/view/isolated.json",
+      "docs/native_full_evidence/viser/viewer_capture.json"
+    ]
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--show-robot-slots"
+    ],
+    "declaration": "native/include/umr/view_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/view/workflow.json",
+      "docs/native_full_evidence/view/isolated.json",
+      "docs/native_full_evidence/viser/viewer_capture.json"
+    ]
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--no-show-robot-slots"
+    ],
+    "declaration": "native/include/umr/view_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/view/workflow.json",
+      "docs/native_full_evidence/view/isolated.json",
+      "docs/native_full_evidence/viser/viewer_capture.json"
+    ]
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--robot-slot-mode"
+    ],
+    "declaration": "native/include/umr/view_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/view/workflow.json",
+      "docs/native_full_evidence/view/isolated.json",
+      "docs/native_full_evidence/viser/viewer_capture.json"
+    ]
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--robot-slot-stride"
+    ],
+    "declaration": "native/include/umr/view_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/view/workflow.json",
+      "docs/native_full_evidence/view/isolated.json",
+      "docs/native_full_evidence/viser/viewer_capture.json"
+    ]
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--robot-slot-max"
+    ],
+    "declaration": "native/include/umr/view_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/view/workflow.json",
+      "docs/native_full_evidence/view/isolated.json",
+      "docs/native_full_evidence/viser/viewer_capture.json"
+    ]
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--robot-slot-radius"
+    ],
+    "declaration": "native/include/umr/view_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/view/workflow.json",
+      "docs/native_full_evidence/view/isolated.json",
+      "docs/native_full_evidence/viser/viewer_capture.json"
+    ]
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--robot-slot-alpha"
+    ],
+    "declaration": "native/include/umr/view_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/view/workflow.json",
+      "docs/native_full_evidence/view/isolated.json",
+      "docs/native_full_evidence/viser/viewer_capture.json"
+    ]
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--show-robot-object-points"
+    ],
+    "declaration": "native/include/umr/view_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/view/workflow.json",
+      "docs/native_full_evidence/view/isolated.json",
+      "docs/native_full_evidence/viser/viewer_capture.json"
+    ]
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--no-show-robot-object-points"
+    ],
+    "declaration": "native/include/umr/view_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/view/workflow.json",
+      "docs/native_full_evidence/view/isolated.json",
+      "docs/native_full_evidence/viser/viewer_capture.json"
+    ]
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--show-ground-contact-map"
+    ],
+    "declaration": "native/include/umr/view_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/view/workflow.json",
+      "docs/native_full_evidence/view/isolated.json",
+      "docs/native_full_evidence/viser/viewer_capture.json"
+    ]
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--no-show-ground-contact-map"
+    ],
+    "declaration": "native/include/umr/view_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/view/workflow.json",
+      "docs/native_full_evidence/view/isolated.json",
+      "docs/native_full_evidence/viser/viewer_capture.json"
+    ]
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--show-contact-links"
+    ],
+    "declaration": "native/include/umr/view_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/view/workflow.json",
+      "docs/native_full_evidence/view/isolated.json",
+      "docs/native_full_evidence/viser/viewer_capture.json"
+    ]
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--no-show-contact-links"
+    ],
+    "declaration": "native/include/umr/view_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/view/workflow.json",
+      "docs/native_full_evidence/view/isolated.json",
+      "docs/native_full_evidence/viser/viewer_capture.json"
+    ]
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--ground-contact-map-threshold"
+    ],
+    "declaration": "native/include/umr/view_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/view/workflow.json",
+      "docs/native_full_evidence/view/isolated.json",
+      "docs/native_full_evidence/viser/viewer_capture.json"
+    ]
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--ground-contact-map-max-points"
+    ],
+    "declaration": "native/include/umr/view_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/view/workflow.json",
+      "docs/native_full_evidence/view/isolated.json",
+      "docs/native_full_evidence/viser/viewer_capture.json"
+    ]
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--ground-contact-map-radius"
+    ],
+    "declaration": "native/include/umr/view_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/view/workflow.json",
+      "docs/native_full_evidence/view/isolated.json",
+      "docs/native_full_evidence/viser/viewer_capture.json"
+    ]
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--ground-contact-map-alpha"
+    ],
+    "declaration": "native/include/umr/view_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/view/workflow.json",
+      "docs/native_full_evidence/view/isolated.json",
+      "docs/native_full_evidence/viser/viewer_capture.json"
+    ]
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--camera-distance"
+    ],
+    "declaration": "native/include/umr/view_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/view/workflow.json",
+      "docs/native_full_evidence/view/isolated.json",
+      "docs/native_full_evidence/viser/viewer_capture.json"
+    ]
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--camera-azimuth"
+    ],
+    "declaration": "native/include/umr/view_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/view/workflow.json",
+      "docs/native_full_evidence/view/isolated.json",
+      "docs/native_full_evidence/viser/viewer_capture.json"
+    ]
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--camera-elevation"
+    ],
+    "declaration": "native/include/umr/view_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/view/workflow.json",
+      "docs/native_full_evidence/view/isolated.json",
+      "docs/native_full_evidence/viser/viewer_capture.json"
+    ]
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--camera-mode"
+    ],
+    "declaration": "native/include/umr/view_argument_schema.inc",
+    "value_parsing_reports": [
+      "docs/native_full_evidence/view/arguments.json"
+    ],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/view/workflow.json",
+      "docs/native_full_evidence/view/isolated.json",
+      "docs/native_full_evidence/viser/viewer_capture.json"
+    ]
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--lock-camera"
+    ],
+    "declaration": "native/include/umr/view_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/view/workflow.json",
+      "docs/native_full_evidence/view/isolated.json",
+      "docs/native_full_evidence/viser/viewer_capture.json"
+    ]
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--no-lock-camera"
+    ],
+    "declaration": "native/include/umr/view_argument_schema.inc",
+    "value_parsing_reports": [
+      "docs/native_full_evidence/view/arguments.json"
+    ],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/view/workflow.json",
+      "docs/native_full_evidence/view/isolated.json",
+      "docs/native_full_evidence/viser/viewer_capture.json"
+    ]
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--camera-smooth"
+    ],
+    "declaration": "native/include/umr/view_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/view/workflow.json",
+      "docs/native_full_evidence/view/isolated.json",
+      "docs/native_full_evidence/viser/viewer_capture.json"
+    ]
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--follow-root"
+    ],
+    "declaration": "native/include/umr/view_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/view/workflow.json",
+      "docs/native_full_evidence/view/isolated.json",
+      "docs/native_full_evidence/viser/viewer_capture.json"
+    ]
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--no-follow-root"
+    ],
+    "declaration": "native/include/umr/view_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/view/workflow.json",
+      "docs/native_full_evidence/view/isolated.json",
+      "docs/native_full_evidence/viser/viewer_capture.json"
+    ]
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--show-collision-geoms"
+    ],
+    "declaration": "native/include/umr/view_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/view/workflow.json",
+      "docs/native_full_evidence/view/isolated.json",
+      "docs/native_full_evidence/viser/viewer_capture.json"
+    ]
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--collision-geom-alpha"
+    ],
+    "declaration": "native/include/umr/view_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/view/workflow.json",
+      "docs/native_full_evidence/view/isolated.json",
+      "docs/native_full_evidence/viser/viewer_capture.json"
+    ]
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--show-left-ui"
+    ],
+    "declaration": "native/include/umr/view_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/view/workflow.json",
+      "docs/native_full_evidence/view/isolated.json",
+      "docs/native_full_evidence/viser/viewer_capture.json"
+    ]
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--show-right-ui"
+    ],
+    "declaration": "native/include/umr/view_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/view/workflow.json",
+      "docs/native_full_evidence/view/isolated.json",
+      "docs/native_full_evidence/viser/viewer_capture.json"
+    ]
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--viewer-backend"
+    ],
+    "declaration": "native/include/umr/view_argument_schema.inc",
+    "value_parsing_reports": [
+      "docs/native_full_evidence/view/arguments.json"
+    ],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/view/workflow.json",
+      "docs/native_full_evidence/view/isolated.json",
+      "docs/native_full_evidence/viser/viewer_capture.json"
+    ]
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--ui-panel-width"
+    ],
+    "declaration": "native/include/umr/view_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/view/workflow.json",
+      "docs/native_full_evidence/view/isolated.json",
+      "docs/native_full_evidence/viser/viewer_capture.json"
+    ]
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--ui-window-width"
+    ],
+    "declaration": "native/include/umr/view_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/view/workflow.json",
+      "docs/native_full_evidence/view/isolated.json",
+      "docs/native_full_evidence/viser/viewer_capture.json"
+    ]
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--ui-window-height"
+    ],
+    "declaration": "native/include/umr/view_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/view/workflow.json",
+      "docs/native_full_evidence/view/isolated.json",
+      "docs/native_full_evidence/viser/viewer_capture.json"
+    ]
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--viser-host"
+    ],
+    "declaration": "native/include/umr/view_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/view/workflow.json",
+      "docs/native_full_evidence/view/isolated.json",
+      "docs/native_full_evidence/viser/viewer_capture.json"
+    ]
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--viser-port"
+    ],
+    "declaration": "native/include/umr/view_argument_schema.inc",
+    "value_parsing_reports": [
+      "docs/native_full_evidence/view/arguments.json"
+    ],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/view/workflow.json",
+      "docs/native_full_evidence/view/isolated.json",
+      "docs/native_full_evidence/viser/viewer_capture.json"
+    ]
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--viser-public-url"
+    ],
+    "declaration": "native/include/umr/view_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/view/workflow.json",
+      "docs/native_full_evidence/view/isolated.json",
+      "docs/native_full_evidence/viser/viewer_capture.json"
+    ]
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--viser-label"
+    ],
+    "declaration": "native/include/umr/view_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/view/workflow.json",
+      "docs/native_full_evidence/view/isolated.json",
+      "docs/native_full_evidence/viser/viewer_capture.json"
+    ]
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--object-render-source"
+    ],
+    "declaration": "native/include/umr/view_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/view/workflow.json",
+      "docs/native_full_evidence/view/isolated.json",
+      "docs/native_full_evidence/viser/viewer_capture.json"
+    ]
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--ghost-trail"
+    ],
+    "declaration": "native/include/umr/view_argument_schema.inc",
+    "value_parsing_reports": [
+      "docs/native_full_evidence/view/arguments.json"
+    ],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/view/workflow.json",
+      "docs/native_full_evidence/view/isolated.json",
+      "docs/native_full_evidence/viser/viewer_capture.json"
+    ]
+  },
+  {
+    "source": "scripts/visualize_robot_retarget_result.py",
+    "flags": [
+      "--ghost-interval"
+    ],
+    "declaration": "native/include/umr/view_argument_schema.inc",
+    "value_parsing_reports": [],
+    "entrypoint_reports": [
+      "docs/native_full_evidence/view/workflow.json",
+      "docs/native_full_evidence/view/isolated.json",
+      "docs/native_full_evidence/viser/viewer_capture.json"
+    ]
+  }
+]

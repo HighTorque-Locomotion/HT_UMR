@@ -1,0 +1,78 @@
+{
+  "cases": [
+    {
+      "compact_log": false,
+      "tail_lines_on_error": 0,
+      "results": {
+        "reference": {
+          "failed_tasks": 1,
+          "cause_in_parent_stdout": true,
+          "temporary_configs_removed": true,
+          "tail_lines": 0
+        },
+        "native": {
+          "failed_tasks": 1,
+          "cause_in_parent_stdout": true,
+          "temporary_configs_removed": true,
+          "tail_lines": 0
+        }
+      }
+    },
+    {
+      "compact_log": false,
+      "tail_lines_on_error": 3,
+      "results": {
+        "reference": {
+          "failed_tasks": 1,
+          "cause_in_parent_stdout": true,
+          "temporary_configs_removed": true,
+          "tail_lines": 0
+        },
+        "native": {
+          "failed_tasks": 1,
+          "cause_in_parent_stdout": true,
+          "temporary_configs_removed": true,
+          "tail_lines": 0
+        }
+      }
+    },
+    {
+      "compact_log": true,
+      "tail_lines_on_error": 0,
+      "results": {
+        "reference": {
+          "failed_tasks": 1,
+          "cause_in_parent_stdout": true,
+          "temporary_configs_removed": true,
+          "tail_lines": 0
+        },
+        "native": {
+          "failed_tasks": 1,
+          "cause_in_parent_stdout": true,
+          "temporary_configs_removed": true,
+          "tail_lines": 0
+        }
+      }
+    },
+    {
+      "compact_log": true,
+      "tail_lines_on_error": 3,
+      "results": {
+        "reference": {
+          "failed_tasks": 1,
+          "cause_in_parent_stdout": true,
+          "temporary_configs_removed": true,
+          "tail_lines": 3
+        },
+        "native": {
+          "failed_tasks": 1,
+          "cause_in_parent_stdout": true,
+          "temporary_configs_removed": true,
+          "tail_lines": 1
+        }
+      }
+    }
+  ],
+  "persistent": "Excluded: persistent_workers requires decoupled_source_preprocess=true in both implementations.",
+  "scope": "Real CPU-child failure diagnostics and temporary-config cleanup; no traceback-byte or numerical/timing equivalence claim."
+}

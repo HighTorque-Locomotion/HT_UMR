@@ -1,0 +1,9 @@
+[HiPHIMJCF] converted object=chair mesh=/home/sunteng/HPXLoco_ht/native_full_20261201/hiphi_cli_green/object_meshes/chair.obj method=exact_convex_components parts=1 xml=/home/sunteng/HPXLoco_ht/native_full_20261201/hiphi_cli_green/object_meshes/chair.xml
+[HiPHIMJCF] object=chair xml=/home/sunteng/HPXLoco_ht/native_full_20261201/hiphi_cli_green/object_meshes/chair.xml
+[HiPHIMJCF] object=chair xml=/home/sunteng/HPXLoco_ht/native_full_20261201/hiphi_cli_green/object_meshes/chair.xml
+{"case": 0, "exact": true, "warm_reuse": true}
+[HiPHIMJCF] converted object=box mesh=/home/sunteng/HPXLoco_ht/native_full_20261201/hiphi_cli_green/object_meshes/box.obj method=exact_convex_components parts=1 xml=/home/sunteng/HPXLoco_ht/native_full_20261201/hiphi_cli_green/object_meshes/box.xml
+[HiPHIMJCF] object=box xml=/home/sunteng/HPXLoco_ht/native_full_20261201/hiphi_cli_green/object_meshes/box.xml
+[HiPHIMJCF] object=box xml=/home/sunteng/HPXLoco_ht/native_full_20261201/hiphi_cli_green/object_meshes/box.xml
+{"case": 1, "exact": true, "warm_reuse": true}
+{"invalid_cases": 4, "rejected": true}

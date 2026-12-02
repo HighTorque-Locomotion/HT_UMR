@@ -13,7 +13,10 @@ import sys
 import tempfile
 import threading
 import zipfile
-from concurrent.futures import FIRST_COMPLETED, ProcessPoolExecutor, ThreadPoolExecutor, as_completed, wait
+import uuid
+import time
+from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor, as_completed
+from contextlib import ExitStack
 from pathlib import Path
 from queue import Queue
 from typing import Any
@@ -33,6 +36,10 @@ if str(SCRIPTS) not in sys.path:
     sys.path.insert(0, str(SCRIPTS))
 
 import soma_source  # noqa: E402
+from batch_observability import PREFIX as PROFILE_PREFIX, last_report
+from batch_cpu_worker import DONE as WORKER_DONE
+from batch_dispatch import Admission, dispatch, running_consumers
+from source_feature_storage import remove_cache, task_cache_path  # noqa: E402
 from humanoid_retarget_config import load_config, resolve_path, robot_config, section  # noqa: E402
 from humanoid_retarget_pipeline import (  # noqa: E402
     build_correspondence_dataset,
@@ -63,6 +70,7 @@ def parse_args():
     parser.add_argument("--workers", type=int, default=None)
     parser.add_argument("--correspondence-workers", type=int, default=None)
     parser.add_argument("--retarget-cpu-threads", type=int, default=None, help="OpenMP/BLAS threads allowed per retarget worker.")
+    parser.add_argument("--source-feature-cache-format", choices=("npz", "npy"), default=None, help="Decoupled source handoff: legacy NPZ or read-only memory-mapped NPY arrays.")
     parser.add_argument("--retarget-gpus", type=str, default=None, help="Comma-separated GPU ids, 'auto', or 'none' for retarget workers.")
     parser.add_argument("--correspondence-devices", type=str, default=None, help="Comma-separated CUDA device indices assigned round-robin to correspondence templates.")
     parser.add_argument("--output-root", type=Path, default=None)
@@ -564,7 +572,7 @@ def run_source_preprocess_task(argv: list[str], cache_path: str, motion: str) ->
     if _SOURCE_PREPROCESS_MODULE is None:
         raise RuntimeError("Source feature feeder was not initialized.")
     _SOURCE_PREPROCESS_MODULE.main(argv)
-    return {"cache": str(cache_path), "motion": str(motion)}
+    return {"cache": str(cache_path), "motion": str(motion), "profile": last_report()}
 
 
 def parse_progress_line(line: str) -> tuple[int, int] | None:
@@ -640,7 +648,21 @@ def set_bar_state(progress_bar, total: int, done: int, description: str | None =
     progress_bar.refresh()
 
 
-def run_one(task: dict[str, Any], print_lock: threading.Lock, progress_bar=None):
+def validate_unique_outputs(entries):
+    seen = {}
+    for entry in entries:
+        output = str(Path(entry["out_path"]).resolve())
+        if output in seen:
+            raise ValueError(f"Batch output collision: {seen[output]} and {entry['motion_file']} map to {output}")
+        seen[output] = str(entry["motion_file"])
+
+
+def run_one(
+    task: dict[str, Any],
+    print_lock: threading.Lock,
+    progress_bar=None,
+    worker_state=None,
+):
     worker = task["worker"]
     index = task["index"]
     total = task["total"]
@@ -661,26 +683,68 @@ def run_one(task: dict[str, Any], print_lock: threading.Lock, progress_bar=None)
         with print_lock:
             print(f"{prefix} loading {motion_file.name}")
     if dry_run:
-        bar_write(print_lock, f"{prefix} dry-run " + " ".join(str(part) for part in cmd))
+        bar_write(
+            print_lock, f"{prefix} dry-run " + " ".join(str(part) for part in cmd)
+        )
         set_bar_state(progress_bar, 1, 1, bar_desc, "dry-run")
         return {"status": "dry_run", "motion": str(motion_file), "out": str(out_path)}
 
-    proc = subprocess.Popen(
-        cmd,
-        cwd=ROOT,
-        stdout=subprocess.PIPE,
-        stderr=subprocess.STDOUT,
-        text=True,
-        bufsize=1,
-        env=retarget_worker_env(
-            progress=progress_bar is not None,
-            cpu_threads=retarget_cpu_threads,
-            cuda_device=retarget_cuda_device,
-        ),
+    started = time.perf_counter()
+    stage_profile = None
+    persistent = bool(task.get("persistent_workers"))
+    env = retarget_worker_env(
+        progress=progress_bar is not None,
+        cpu_threads=retarget_cpu_threads,
+        cuda_device=retarget_cuda_device,
     )
+    if persistent:
+        assert worker_state is not None
+        key = (cmd[0], retarget_cpu_threads, retarget_cuda_device)
+        proc = worker_state.get("proc")
+        if proc is not None and (
+            proc.poll() is not None or worker_state.get("key") != key
+        ):
+            close_cpu_worker(worker_state)
+            proc = None
+        if proc is None:
+            proc = subprocess.Popen(
+                [cmd[0], "-u", str(SCRIPTS / "batch_cpu_worker.py")],
+                cwd=ROOT,
+                stdin=subprocess.PIPE,
+                stdout=subprocess.PIPE,
+                stderr=subprocess.STDOUT,
+                text=True,
+                bufsize=1,
+                env=env,
+            )
+            worker_state.update(proc=proc, key=key)
+        proc.stdin.write(json.dumps({"id": index, "argv": cmd[2:]}) + "\n")
+        proc.stdin.flush()
+    else:
+        proc = subprocess.Popen(
+            cmd,
+            cwd=ROOT,
+            stdout=subprocess.PIPE,
+            stderr=subprocess.STDOUT,
+            text=True,
+            bufsize=1,
+            env=env,
+        )
+    code = None
     tail: list[str] = []
     assert proc.stdout is not None
     for raw_line in proc.stdout:
+        if persistent and raw_line.startswith(WORKER_DONE):
+            reply = json.loads(raw_line[len(WORKER_DONE) :])
+            if reply["id"] != index:
+                raise RuntimeError(
+                    "Persistent CPU worker returned a mismatched task id"
+                )
+            code = int(reply["code"])
+            break
+        if raw_line.startswith(PROFILE_PREFIX):
+            stage_profile = json.loads(raw_line[len(PROFILE_PREFIX) :])
+            continue
         progress = parse_progress_line(raw_line)
         if progress is not None:
             done, total_frames = progress
@@ -697,22 +761,51 @@ def run_one(task: dict[str, Any], print_lock: threading.Lock, progress_bar=None)
                 if is_error_line(filtered):
                     bar_write(print_lock, f"{prefix} {filtered}")
                 elif "source=" in filtered:
-                    set_bar_state(progress_bar, progress_bar.total or 1, progress_bar.n, bar_desc, motion_file.name)
+                    set_bar_state(
+                        progress_bar,
+                        progress_bar.total or 1,
+                        progress_bar.n,
+                        bar_desc,
+                        motion_file.name,
+                    )
                 elif "saved " in filtered:
-                    set_bar_state(progress_bar, progress_bar.total or 1, progress_bar.n, bar_desc, "saving")
+                    set_bar_state(
+                        progress_bar,
+                        progress_bar.total or 1,
+                        progress_bar.n,
+                        bar_desc,
+                        "saving",
+                    )
             else:
                 with print_lock:
                     print(f"{prefix} {filtered}")
-    code = proc.wait()
+    if not persistent:
+        proc.stdout.close()
+        code = proc.wait()
+    elif code is None:
+        code = proc.wait() or -1
+        close_cpu_worker(worker_state)
+
     if code != 0:
         progress_total = (progress_bar.total or 1) if progress_bar is not None else 1
         progress_done = progress_bar.n if progress_bar is not None else 0
         set_bar_state(progress_bar, progress_total, progress_done, bar_desc, "FAILED")
-        bar_write(print_lock, f"{prefix} FAILED code={code} temp_config={temp_config_path}")
+        bar_write(
+            print_lock, f"{prefix} FAILED code={code} temp_config={temp_config_path}"
+        )
         if compact:
             for line in tail[-tail_lines:]:
                 bar_write(print_lock, f"{prefix} tail> {line}")
-        return {"status": "failed", "code": code, "motion": str(motion_file), "out": str(out_path)}
+        return {
+            "status": "failed",
+            "code": code,
+            "motion": str(motion_file),
+            "out": str(out_path),
+            "wall_seconds": time.perf_counter() - started,
+            "profile": stage_profile,
+            "source_profile": task.get("source_profile"),
+            "cache_bytes": task.get("cache_bytes"),
+        }
     progress_total = (progress_bar.total or 1) if progress_bar is not None else 1
     set_bar_state(progress_bar, progress_total, progress_total, bar_desc, "done")
     if progress_bar is None:
@@ -720,8 +813,34 @@ def run_one(task: dict[str, Any], print_lock: threading.Lock, progress_bar=None)
             print(f"{prefix} done {out_path}")
     source_feature_cache = task.get("source_feature_cache")
     if source_feature_cache:
-        Path(source_feature_cache).unlink(missing_ok=True)
-    return {"status": "ok", "motion": str(motion_file), "out": str(out_path)}
+        remove_cache(source_feature_cache)
+    return {
+        "status": "ok",
+        "motion": str(motion_file),
+        "out": str(out_path),
+        "wall_seconds": time.perf_counter() - started,
+        "profile": stage_profile,
+        "source_profile": task.get("source_profile"),
+        "cache_bytes": task.get("cache_bytes"),
+    }
+
+
+def close_cpu_worker(state):
+    proc = state.pop("proc", None)
+    if proc is None:
+        return
+    if proc.stdin is not None:
+        try:
+            proc.stdin.close()
+        except BrokenPipeError:
+            pass
+    try:
+        proc.wait(timeout=10)
+    except subprocess.TimeoutExpired:
+        proc.kill()
+        proc.wait()
+    if proc.stdout is not None:
+        proc.stdout.close()
 
 
 def worker_loop(
@@ -731,7 +850,10 @@ def worker_loop(
     results_lock: threading.Lock,
     print_lock: threading.Lock,
     use_progress_bars: bool,
+    admission=None,
+    journal_path=None,
 ) -> None:
+    worker_state = {}
     progress_bar = None
     if use_progress_bars and tqdm is not None:
         progress_bar = tqdm(
@@ -748,9 +870,17 @@ def worker_loop(
                 task_queue.task_done()
                 break
             task["worker"] = worker_id
+            ready_at = task.get("ready_at")
+            task["queue_seconds"] = time.perf_counter() - ready_at if ready_at is not None else 0.0
             try:
-                result = run_one(task, print_lock, progress_bar=progress_bar)
+                result = run_one(
+                    task,
+                    print_lock,
+                    progress_bar=progress_bar,
+                    worker_state=worker_state,
+                )
             except Exception as exc:
+                close_cpu_worker(worker_state)
                 result = {
                     "status": "failed",
                     "code": -1,
@@ -758,12 +888,31 @@ def worker_loop(
                     "out": str(task.get("out_path", "")),
                     "error": repr(exc),
                 }
-                bar_write(print_lock, f"[BatchRetarget][W{worker_id:02d}] FAILED worker exception: {exc!r}")
+                bar_write(
+                    print_lock,
+                    f"[BatchRetarget][W{worker_id:02d}] FAILED worker exception: {exc!r}",
+                )
             finally:
+                cache = task.get("source_feature_cache")
+                if cache:
+                    try:
+                        remove_cache(cache)
+                    except OSError as exc:
+                        result.update(status="failed", cleanup_error=repr(exc))
+                if admission is not None:
+                    admission.release()
                 task_queue.task_done()
+            result["queue_seconds"] = task.get("queue_seconds", 0)
             with results_lock:
                 results.append(result)
+                if journal_path is not None:
+                    try:
+                        with journal_path.open("a") as handle:
+                            handle.write(json.dumps(result) + "\n")
+                    except OSError as exc:
+                        result.update(status="failed", journal_error=repr(exc))
     finally:
+        close_cpu_worker(worker_state)
         if progress_bar is not None:
             progress_bar.close()
 
@@ -1086,7 +1235,12 @@ def main():
             "motion_templates": motion_templates,
         }
         summary_path = result_root / "correspondence_summary.json"
-        summary_path.write_text(json.dumps(summary, indent=2, sort_keys=True))
+        temporary_summary = summary_path.with_name(f".{summary_path.name}.{uuid.uuid4().hex}.tmp")
+        try:
+            temporary_summary.write_text(json.dumps(summary, indent=2, sort_keys=True))
+            os.replace(temporary_summary, summary_path)
+        finally:
+            temporary_summary.unlink(missing_ok=True)
         print(
             f"[BatchRetarget] correspondence-only complete motions={len(motions)} "
             f"templates={len(templates)} summary={summary_path}"
@@ -1094,6 +1248,14 @@ def main():
         return
 
     decoupled_source_preprocess = bool(batch_retarget.get("decoupled_source_preprocess", False))
+    if batch.get("persistent_workers", False) and not decoupled_source_preprocess:
+        raise ValueError("persistent_workers requires decoupled_source_preprocess=true (CPU-only consumers)")
+    source_cache_format = args.source_feature_cache_format or str(batch_retarget.get("source_feature_cache_format", "npz"))
+    if source_cache_format not in {"npz", "npy"}:
+        raise ValueError("source_feature_cache_format must be npz or npy")
+    if source_cache_format == "npy" and not decoupled_source_preprocess:
+        raise ValueError("NPY source cache requires decoupled_source_preprocess=true")
+    source_cache_run_id = uuid.uuid4().hex
     source_feature_workers_per_gpu = max(1, int(batch_retarget.get("source_feature_workers_per_gpu", 2)))
     source_feeder_devices = [
         gpu_id
@@ -1114,6 +1276,7 @@ def main():
             atexit.register(source_cache_tmp.cleanup)
             source_cache_root = Path(source_cache_tmp.name)
 
+    validate_unique_outputs(clip_entries)
     tasks = []
     for entry in clip_entries:
         idx = int(entry["index"])
@@ -1166,7 +1329,8 @@ def main():
         source_feature_cache = None
         preprocess_argv = None
         if decoupled_source_preprocess:
-            source_feature_cache = source_cache_root / f"{stem}_{robot_name}.source_features.npz"
+            source_feature_cache = task_cache_path(source_cache_root, stem, robot_name,
+                                                  source_cache_run_id, idx, source_cache_format)
             cmd.extend(["--source-feature-cache", str(source_feature_cache)])
             preprocess_argv = [
                 *cmd[2:],
@@ -1190,6 +1354,7 @@ def main():
                 "preprocess_argv": preprocess_argv,
                 "source_feature_cache": source_feature_cache,
                 "dry_run": args.dry_run,
+                "persistent_workers": bool(batch.get("persistent_workers", False)),
                 "retarget_cpu_threads": retarget_cpu_threads,
                 "retarget_cuda_device": retarget_cuda_device,
                 "compact_log": compact_log,
@@ -1215,65 +1380,106 @@ def main():
 
     results = []
     results_lock = threading.Lock()
-    use_progress_bars = bool(batch.get("progress_bars", True)) and tqdm is not None and not args.dry_run
+    use_progress_bars = (
+        bool(batch.get("progress_bars", True)) and tqdm is not None and not args.dry_run
+    )
     if use_progress_bars:
-        print("[BatchRetarget] progress_bars=true; normal worker logs are hidden until failure.")
+        print(
+            "[BatchRetarget] progress_bars=true; normal worker logs are hidden until failure."
+        )
 
     active_workers = max(1, min(int(workers), max(1, len(tasks))))
-    task_queue = Queue(maxsize=max(active_workers, 1))
+    admission = None
+    cache_budget = int(batch.get("cache_budget_bytes", 0))
+    cache_reservation = int(batch.get("cache_reservation_bytes", 0))
+    if decoupled_source_preprocess and not args.dry_run:
+        admission = Admission(
+            int(
+                batch.get(
+                    "max_inflight_tasks", active_workers + len(source_feeder_devices)
+                )
+            ),
+            cache_budget,
+            cache_reservation,
+        )
+    task_queue = Queue(maxsize=0 if admission else max(active_workers, 1))
+    journal_path = result_root / f"batch_events.{uuid.uuid4().hex}.jsonl"
+
     threads = [
         threading.Thread(
             target=worker_loop,
-            args=(worker_id, task_queue, results, results_lock, print_lock, use_progress_bars),
+            args=(
+                worker_id,
+                task_queue,
+                results,
+                results_lock,
+                print_lock,
+                use_progress_bars,
+                admission,
+                journal_path,
+            ),
             daemon=False,
         )
         for worker_id in range(active_workers)
     ]
-    for thread in threads:
-        thread.start()
-    if decoupled_source_preprocess and not args.dry_run:
-        print(
-            f"[BatchRetarget] source_feature_feeders={len(source_feeder_devices)} "
-            f"workers_per_gpu={source_feature_workers_per_gpu} "
-            f"cpu_retarget_workers={active_workers} cache_root={source_cache_root}"
-        )
-        mp_context = multiprocessing.get_context("spawn")
-        executors = [
-            ProcessPoolExecutor(
-                max_workers=1,
-                mp_context=mp_context,
-                initializer=initialize_source_preprocess_worker,
-                initargs=(gpu_id, 1),
-            )
-            for gpu_id in source_feeder_devices
-        ]
-        task_iter = iter(tasks)
-        pending = {}
+    try:
+        with running_consumers(threads, task_queue):
+            if decoupled_source_preprocess and not args.dry_run:
+                print(
+                    f"[BatchRetarget] source_feature_feeders={len(source_feeder_devices)} "
+                    f"workers_per_gpu={source_feature_workers_per_gpu} "
+                    f"cpu_retarget_workers={active_workers} cache_root={source_cache_root}"
+                )
+                mp_context = multiprocessing.get_context("spawn")
+                with ExitStack() as stack:
+                    executors = [
+                        stack.enter_context(
+                            ProcessPoolExecutor(
+                                max_workers=1,
+                                mp_context=mp_context,
+                                initializer=initialize_source_preprocess_worker,
+                                initargs=(gpu_id, 1),
+                            )
+                        )
+                        for gpu_id in source_feeder_devices
+                    ]
 
-        def submit_next(executor_index):
-            try:
-                task = next(task_iter)
-            except StopIteration:
-                return False
-            future = executors[executor_index].submit(
-                run_source_preprocess_task,
-                list(task["preprocess_argv"]),
-                str(task["source_feature_cache"]),
-                str(task["motion_file"]),
-            )
-            pending[future] = (executor_index, task)
-            return True
+                    def submit(executor_index, task):
+                        return executors[executor_index].submit(
+                            run_source_preprocess_task,
+                            list(task["preprocess_argv"]),
+                            str(task["source_feature_cache"]),
+                            str(task["motion_file"]),
+                        )
 
-        for executor_index in range(len(executors)):
-            submit_next(executor_index)
-        try:
-            while pending:
-                completed, _not_done = wait(tuple(pending), return_when=FIRST_COMPLETED)
-                for future in completed:
-                    executor_index, task = pending.pop(future)
-                    try:
-                        future.result()
-                    except Exception as exc:
+                    def ready(task, source_result):
+                        task["source_profile"] = source_result.get("profile")
+                        cache = Path(task["source_feature_cache"])
+                        size = (
+                            sum(
+                                p.stat().st_size
+                                for p in cache.rglob("*")
+                                if p.is_file()
+                            )
+                            if cache.is_dir()
+                            else cache.stat().st_size
+                        )
+                        task["cache_bytes"] = size
+                        if cache_budget and size > cache_reservation:
+                            raise ValueError(
+                                f"Published cache {size} exceeds per-task reservation {cache_reservation}"
+                            )
+                        task["ready_at"] = time.perf_counter()
+                        task_queue.put_nowait(task)
+
+                    def failed(executor_index, task, exc):
+                        cleanup_error = None
+                        try:
+                            remove_cache(
+                                task["source_feature_cache"], include_temporary=True
+                            )
+                        except OSError as cleanup_exc:
+                            cleanup_error = repr(cleanup_exc)
                         failure = {
                             "status": "failed",
                             "code": -2,
@@ -1282,43 +1488,66 @@ def main():
                             "out": str(task["out_path"]),
                             "error": repr(exc),
                         }
+                        if cleanup_error:
+                            failure["cleanup_error"] = cleanup_error
                         with results_lock:
                             results.append(failure)
-                        with print_lock:
-                            print(
-                                f"[SourceFeatureFeeder][FAILED] gpu={source_feeder_devices[executor_index]} "
-                                f"motion={task['motion_file']} error={exc!r}"
-                            )
-                    else:
-                        task_queue.put(task)
-                    submit_next(executor_index)
-        finally:
-            for executor in executors:
-                executor.shutdown(wait=True, cancel_futures=True)
-    else:
+                            try:
+                                with journal_path.open("a") as handle:
+                                    handle.write(json.dumps(failure) + "\n")
+                            except OSError as journal_exc:
+                                failure["journal_error"] = repr(journal_exc)
+                        bar_write(
+                            print_lock,
+                            f"[SourceFeatureFeeder][FAILED] motion={task['motion_file']} error={exc!r}",
+                        )
+
+                    dispatch(tasks, len(executors), submit, ready, failed, admission)
+            else:
+                for task in tasks:
+                    task_queue.put(task)
+    finally:
+        # Producers and consumers have exited before cleaning unpublished staging files.
         for task in tasks:
-            task_queue.put(task)
-    for _ in threads:
-        task_queue.put(None)
-    task_queue.join()
-    for thread in threads:
-        thread.join()
+            if task.get("source_feature_cache"):
+                try:
+                    remove_cache(task["source_feature_cache"], include_temporary=True)
+                except OSError as exc:
+                    print(
+                        f"[BatchRetarget] cache cleanup failed: {exc!r}",
+                        file=sys.stderr,
+                    )
 
     summary = {
         "robot": robot_name,
         "motion_folder": str(motion_folder),
         "patterns": patterns,
         "workers": workers,
+        "persistent_workers": bool(batch.get("persistent_workers", False)),
         "retarget_cpu_threads": retarget_cpu_threads,
         "retarget_gpus": retarget_gpus,
         "decoupled_source_preprocess": decoupled_source_preprocess,
-        "source_feature_feeders": len(source_feeder_devices) if decoupled_source_preprocess else 0,
+        "source_feature_feeders": len(source_feeder_devices)
+        if decoupled_source_preprocess
+        else 0,
         "source_feature_workers_per_gpu": source_feature_workers_per_gpu,
+        "source_feature_cache_format": source_cache_format,
         "stream_chunk_frames": int(batch_retarget.get("stream_chunk_frames", 0)),
+        "max_inflight_tasks": admission.limit if admission else None,
+        "cache_budget_bytes": cache_budget,
+        "cache_reservation_bytes": cache_reservation,
+        "event_log": str(journal_path),
         "results": sorted(results, key=lambda item: item["motion"]),
     }
     summary_path = result_root / "batch_summary.json"
-    summary_path.write_text(json.dumps(summary, indent=2, sort_keys=True))
+    temporary_summary = summary_path.with_name(
+        f".{summary_path.name}.{uuid.uuid4().hex}.tmp"
+    )
+    try:
+        temporary_summary.write_text(json.dumps(summary, indent=2, sort_keys=True))
+        os.replace(temporary_summary, summary_path)
+    finally:
+        temporary_summary.unlink(missing_ok=True)
     ok = sum(1 for item in results if item["status"] in {"ok", "dry_run"})
     failed = sum(1 for item in results if item["status"] == "failed")
     print(f"[BatchRetarget] summary={summary_path} ok={ok} failed={failed}")

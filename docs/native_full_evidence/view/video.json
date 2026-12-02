@@ -1,0 +1,87 @@
+{
+  "fraction_cases": 115,
+  "ffmpeg": "/home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/imageio_ffmpeg/binaries/ffmpeg-linux-x86_64-v9.0.2",
+  "ffmpeg_sha256": "0d709a0bed1a43f24cd2c420878c63afea4580671b6949ad19ed124572f3bc3d",
+  "cases": [
+    {
+      "extension": "mp4",
+      "fps": 30.0,
+      "encoded_bytes_exact": true,
+      "decoded_bytes_exact": true,
+      "encoded_packets_exact": true,
+      "reference_repeat_bytes_exact": true,
+      "reference_sha256": "ed6c405a21c3243142f87cd536d2e3aacf738a46dd38b536b8bef3321358e984",
+      "native_sha256": "ed6c405a21c3243142f87cd536d2e3aacf738a46dd38b536b8bef3321358e984"
+    },
+    {
+      "extension": "mp4",
+      "fps": 29.97002997002997,
+      "encoded_bytes_exact": true,
+      "decoded_bytes_exact": true,
+      "encoded_packets_exact": true,
+      "reference_repeat_bytes_exact": true,
+      "reference_sha256": "cc968191c82f32190cfb8b8c057d2aa2c86a444fb7a5b3f2558680ed19778905",
+      "native_sha256": "cc968191c82f32190cfb8b8c057d2aa2c86a444fb7a5b3f2558680ed19778905"
+    },
+    {
+      "extension": "mkv",
+      "fps": 30.0,
+      "encoded_bytes_exact": false,
+      "decoded_bytes_exact": true,
+      "encoded_packets_exact": true,
+      "reference_repeat_bytes_exact": false,
+      "reference_sha256": "95e25daf322caadbec43f50915c775cfae7edee6110844c8d42d06659b3af57c",
+      "native_sha256": "b25c5238511581b9b4fd070dffe3b322a3b78be2dd8e45a332f671cc4485365b"
+    },
+    {
+      "extension": "mkv",
+      "fps": 29.97002997002997,
+      "encoded_bytes_exact": false,
+      "decoded_bytes_exact": true,
+      "encoded_packets_exact": true,
+      "reference_repeat_bytes_exact": false,
+      "reference_sha256": "f84939745b59dd2e13f7cc2b3d7d704aaa1ec6adbeafa2e52492f9c16c57ee70",
+      "native_sha256": "843a10d83c7974b69eaaf6f450e2f21a5122893de852ca39770748503049cdf4"
+    },
+    {
+      "extension": "avi",
+      "fps": 30.0,
+      "encoded_bytes_exact": true,
+      "decoded_bytes_exact": true,
+      "encoded_packets_exact": true,
+      "reference_repeat_bytes_exact": true,
+      "reference_sha256": "e35c9b2d2b45b18031885919178d55ff9f99819a36568f1621e4dcf91ba8a7fa",
+      "native_sha256": "e35c9b2d2b45b18031885919178d55ff9f99819a36568f1621e4dcf91ba8a7fa"
+    },
+    {
+      "extension": "avi",
+      "fps": 29.97002997002997,
+      "encoded_bytes_exact": true,
+      "decoded_bytes_exact": true,
+      "encoded_packets_exact": true,
+      "reference_repeat_bytes_exact": true,
+      "reference_sha256": "c01417132beab449cc4265326d06041fa2df4bd5ccbcce9f03a9df81f38d0d1a",
+      "native_sha256": "c01417132beab449cc4265326d06041fa2df4bd5ccbcce9f03a9df81f38d0d1a"
+    },
+    {
+      "extension": "wmv",
+      "fps": 30.0,
+      "encoded_bytes_exact": true,
+      "decoded_bytes_exact": true,
+      "encoded_packets_exact": true,
+      "reference_repeat_bytes_exact": true,
+      "reference_sha256": "efa7e38f254deab86036ff9c7781e22ea4ce946437cacbb58d11b74b87054f3f",
+      "native_sha256": "efa7e38f254deab86036ff9c7781e22ea4ce946437cacbb58d11b74b87054f3f"
+    },
+    {
+      "extension": "wmv",
+      "fps": 29.97002997002997,
+      "encoded_bytes_exact": true,
+      "decoded_bytes_exact": true,
+      "encoded_packets_exact": true,
+      "reference_repeat_bytes_exact": true,
+      "reference_sha256": "17d0fc7eb7e6b65d38769e74efe3d560075232ce1797e9cf050624c98da8bd10",
+      "native_sha256": "17d0fc7eb7e6b65d38769e74efe3d560075232ce1797e9cf050624c98da8bd10"
+    }
+  ]
+}

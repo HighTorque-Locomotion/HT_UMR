@@ -1,0 +1,32 @@
+[
+  {
+    "case": 0,
+    "frames": 20,
+    "states_and_camera_exact": true
+  },
+  {
+    "case": 1,
+    "frames": 20,
+    "states_and_camera_exact": true
+  },
+  {
+    "case": 2,
+    "frames": 20,
+    "states_and_camera_exact": true
+  },
+  {
+    "case": 3,
+    "frames": 20,
+    "states_and_camera_exact": true
+  },
+  {
+    "case": 4,
+    "frames": 20,
+    "states_and_camera_exact": true
+  },
+  {
+    "case": 5,
+    "frames": 20,
+    "states_and_camera_exact": true
+  }
+]

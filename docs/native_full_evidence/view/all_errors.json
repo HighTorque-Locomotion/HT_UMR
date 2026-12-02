@@ -1,0 +1,44 @@
+[
+  {
+    "case": 0,
+    "success": false,
+    "original_error": "FileNotFoundError",
+    "status_matches": true
+  },
+  {
+    "case": 1,
+    "success": false,
+    "original_error": "FileNotFoundError",
+    "status_matches": true
+  },
+  {
+    "case": 2,
+    "success": false,
+    "original_error": "KeyError",
+    "status_matches": true
+  },
+  {
+    "case": 3,
+    "success": false,
+    "original_error": "ValueError",
+    "status_matches": true
+  },
+  {
+    "case": 4,
+    "success": false,
+    "original_error": "ValueError",
+    "status_matches": true
+  },
+  {
+    "case": 5,
+    "success": true,
+    "original_error": null,
+    "status_matches": true
+  },
+  {
+    "case": 6,
+    "success": false,
+    "original_error": "ValueError",
+    "status_matches": true
+  }
+]

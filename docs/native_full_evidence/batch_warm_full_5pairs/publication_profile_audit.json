@@ -1,0 +1,6 @@
+{
+  "measured_job_records": 130,
+  "each_result_write_calls": 1,
+  "each_directional_frame_calls": 7890,
+  "note": "Existing observed reports prove every measured job executed solver and result_write scopes. Original harness lacked pre-run stale-output removal; updated harness adds that guard. Scope evidence alone is not a filesystem publication identity audit."
+}
