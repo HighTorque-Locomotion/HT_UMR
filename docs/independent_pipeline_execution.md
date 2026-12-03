@@ -1,5 +1,7 @@
 # Independent complete trajectory pipelines
 
+Latest matched single-pipeline comparison: [three-round full-trajectory report](independent_pipeline_serial_comparison.md). On the same final binary, 8 processes achieved a median paired 4.817× speedup and 8 threads 2.496× over one pipeline for 8 motions / 38,793 frames. Earlier measurements below remain historical acceptance evidence.
+
 This mode implements static trajectory-level parallelism. Before execution the pending ordered manifest is divided into contiguous equal-count lists. With 800 tasks and 8 workers each worker owns 100 tasks. The difference is at most one for uneven counts. Workers never steal tasks or hand source arrays to another worker.
 
 Each worker executes the original full source computation, sequential frame solver, filtering and atomic save for each owned trajectory. Process mode uses persistent `pipeline-worker` children; thread mode calls the same native job entry inside private threads. The parent prepares immutable correspondence/config metadata, supervises workers and writes results. There are no source producers, shared ready queue or cross-worker source cache.
