@@ -134,6 +134,8 @@ SMPL-X weights are not distributed.
 网格使用相对路径，克隆后无需原工作站的 Assets 文件夹。膝盖防反屈限位已写入 XML，
 局部分界、手臂每步变化限制和平滑参数保存在 `robot_configs/local_regions/`。
 
+对 SOMA uniform BVH 和 SMPL-X，可用 `--flat-support-output` 额外生成平地双脚支撑修正版。触发条件、使用命令及回归结果见[足底支撑指南](docs/piplus_flat_support_zh.md)。
+
 ### 1. 环境和人体输入
 
 先按上面的 Installation 安装 UMR 依赖。另行准备已授权的 BONES-SEED **SOMA uniform BVH**、

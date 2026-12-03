@@ -13,10 +13,24 @@ p = argparse.ArgumentParser(description=__doc__)
 p.add_argument("--config", type=Path, required=True)
 p.add_argument("--prepared", type=Path, required=True)
 p.add_argument("--audit-dir", type=Path, required=True)
-p.add_argument("--soma-assets", type=Path, help="SOMA assets; not needed for SMPL-X input")
-p.add_argument("--backend", choices=("native", "cpp", "cpp_core"), default="native",
-               help="Optional native acceleration; defaults to the original solver")
+p.add_argument(
+    "--soma-assets", type=Path, help="SOMA assets; not needed for SMPL-X input"
+)
+p.add_argument(
+    "--backend",
+    choices=("native", "cpp", "cpp_core"),
+    default="native",
+    help="Optional native acceleration; defaults to the original solver",
+)
+p.add_argument(
+    "--flat-support-output",
+    type=Path,
+    help="Additional PiPlus 0908 flat-ground double-support NPZ",
+)
 args = p.parse_args()
+support_context = {}
+if args.flat_support_output and args.flat_support_output.exists():
+    raise FileExistsError(args.flat_support_output)
 TEMPLATE = args.prepared.resolve()
 OUT = args.audit_dir.resolve()
 OUT.mkdir(parents=True, exist_ok=False)
@@ -28,6 +42,7 @@ if args.soma_assets is not None:
     os.environ["UMR_SOMA_ASSETS_PATH"] = str(args.soma_assets.resolve())
 import retarget_smpl_to_humanoid_surface_vector as rt
 from umr_acceleration import enable
+
 enable(rt, args.backend)
 
 original = rt.bind_robot_slots
@@ -115,6 +130,21 @@ def bind(model, args, *a, **kw):
         v["template_vertices"][v["faces"][binding["face_ids"]]]
         * binding["bary"][..., None]
     ).sum(1)
+    if cli_support_path is not None:
+        from flat_support import sole_tracks
+
+        if v["source_model_type"] not in ("smplx", "soma"):
+            raise ValueError("Flat support requires SMPL-X or SOMA")
+        baseline = Path(args.out)
+        if cli_support_path.resolve() == baseline.resolve():
+            raise ValueError("The flat support output must differ from the baseline")
+        support_context.update(
+            baseline=baseline,
+            model=model,
+            tracks=sole_tracks(
+                src, v["source_slots"], v["source_slot_part_ids"], rt.SMPLX_PART_IDS
+            ),
+        )
     selected = np.zeros(len(src), bool)
     selected[v["selected_slot_ids"]] = True
     bn = np.array(
@@ -167,6 +197,7 @@ def bind(model, args, *a, **kw):
     return result
 
 
+cli_support_path = args.flat_support_output
 rt.bind_robot_slots = bind
 sys.argv = [
     "retarget",
@@ -176,3 +207,8 @@ sys.argv = [
     str(TEMPLATE / "constrained_slots.npz"),
 ]
 rt.main()
+
+if cli_support_path is not None:
+    from flat_support import save_variant
+
+    save_variant(cli_support_path, **support_context)
