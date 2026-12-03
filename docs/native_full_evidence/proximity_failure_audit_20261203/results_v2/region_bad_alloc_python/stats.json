@@ -1,0 +1,67 @@
+{
+  "mode": "bad_alloc",
+  "allocation_injections": 14,
+  "vector_error_injections": 0,
+  "scalar_calls": 2368,
+  "vector_calls": 14,
+  "vector_failures": [
+    {
+      "category": "MemoryError",
+      "error": "controlled np.empty failure inside Rtree vector candidate allocation"
+    },
+    {
+      "category": "MemoryError",
+      "error": "controlled np.empty failure inside Rtree vector candidate allocation"
+    },
+    {
+      "category": "MemoryError",
+      "error": "controlled np.empty failure inside Rtree vector candidate allocation"
+    },
+    {
+      "category": "MemoryError",
+      "error": "controlled np.empty failure inside Rtree vector candidate allocation"
+    },
+    {
+      "category": "MemoryError",
+      "error": "controlled np.empty failure inside Rtree vector candidate allocation"
+    },
+    {
+      "category": "MemoryError",
+      "error": "controlled np.empty failure inside Rtree vector candidate allocation"
+    },
+    {
+      "category": "MemoryError",
+      "error": "controlled np.empty failure inside Rtree vector candidate allocation"
+    },
+    {
+      "category": "MemoryError",
+      "error": "controlled np.empty failure inside Rtree vector candidate allocation"
+    },
+    {
+      "category": "MemoryError",
+      "error": "controlled np.empty failure inside Rtree vector candidate allocation"
+    },
+    {
+      "category": "MemoryError",
+      "error": "controlled np.empty failure inside Rtree vector candidate allocation"
+    },
+    {
+      "category": "MemoryError",
+      "error": "controlled np.empty failure inside Rtree vector candidate allocation"
+    },
+    {
+      "category": "MemoryError",
+      "error": "controlled np.empty failure inside Rtree vector candidate allocation"
+    },
+    {
+      "category": "MemoryError",
+      "error": "controlled np.empty failure inside Rtree vector candidate allocation"
+    },
+    {
+      "category": "MemoryError",
+      "error": "controlled np.empty failure inside Rtree vector candidate allocation"
+    }
+  ],
+  "original_memory_limit": 17179869184,
+  "success": true
+}

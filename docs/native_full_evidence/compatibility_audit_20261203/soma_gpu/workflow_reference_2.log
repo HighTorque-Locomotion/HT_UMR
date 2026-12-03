@@ -1,0 +1,49 @@
+Warp UserWarning: Kernel cache artifacts from a previous Warp version were found in '/tmp/warp-cache'. These will be ignored. You can safely delete them.
+/home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/soma/geometry/skeleton_transfer.py:248: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/Context.cpp:916.)
+  self.sparse_rbf_matrix = torch.sparse_csr_tensor(
+/home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/soma/geometry/skeleton_transfer.py:248: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:49.)
+  self.sparse_rbf_matrix = torch.sparse_csr_tensor(
+/home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/torch/jit/_serialization.py:176: FutureWarning: `torch.jit.load` is deprecated. Please switch to `torch.export`.
+  warnings.warn(
+/home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/trimesh/visual/texture.py:295: RuntimeWarning: All-NaN slice encountered
+  result.append(np.nanmedian(masks_nan, axis=0).astype(np.int64))
+/home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/trimesh/visual/texture.py:295: RuntimeWarning: invalid value encountered in cast
+  result.append(np.nanmedian(masks_nan, axis=0).astype(np.int64))
+[HumanoidRetarget] body_segment_module=retarget_body_segment_surface schema=smplx_55_to_19_upper_arm_v1 segments=19
+[HumanoidRetarget] source=/home/sunteng/HPXLoco_ht/native_full_20261201/boneseed_source_integration/motions_proportional/A021_motion.bvh format=soma_bvh_boneseed_proportional seq=A021_motion frames=37 fps=120.005
+Warp 1.19.0 initialized:
+   CUDA Toolkit 13.4, Driver 13.0
+   Devices:
+     "cpu"      : "x86_64"
+     "cuda:0"   : "NVIDIA GeForce RTX 4060" (8 GiB, sm_89, mempool supported)
+   Kernel cache:
+     /tmp/warp-cache/1.19.0
+[SOMA] BoneSeed SOMA layer device=cuda:0 lod=mid
+Module soma.geometry.align_vectors_warp 924fca9 load on device 'cuda:0' took 0.96 ms  (cached)
+[HumanoidRetarget] inferred robot_height=1.32278 from slots sample=unitree_g1 field=target_points mode=y_extent
+[HumanoidRetarget] source slots=soma_A021 center_mode=pelvis template_center=[0.0, 0.0, 0.0]
+[HumanoidRetarget] bound SOMA slots: slots=4096, error_mean=0.04200, p95=0.13125
+[HumanoidRetarget][WARN] SOMA body labels use nearest skeleton joints because optional SMPLX-SOMA wrap assets are unavailable: {'rightHand': 162, 'rightUpLeg': 345, 'head': 335, 'leftLeg': 405, 'leftFoot': 308, 'torso': 459, 'rightFoot': 315, 'leftHand': 164, 'rightLeg': 413, 'leftForeArm': 148, 'rightForeArm': 148, 'leftUpLeg': 339, 'hips': 63, 'leftShoulder': 51, 'rightShoulder': 58, 'leftUpperArm': 196, 'rightUpperArm': 187}
+[HumanoidRetarget] human_height=1.74109 robot_height=1.32278 smpl_scale=0.759743 ground_z=0.00000 source_ground_align=none source_template=soma_A021
+[SurfaceRetarget][GroundContactMap] slots=4096, frames=37, min=0.0000, p5=0.0000, p50=0.7403, max=1.3174, snap<0.0050m=10428/151552
+[HumanoidRetarget] SOMA smplx_55_to_19_upper_arm_v1 body segment slots: rightHand=162, rightUpLeg=345, leftArm=0, head=335, leftLeg=405, leftFoot=308, torso=459, rightFoot=315, rightArm=0, leftHand=164, rightLeg=413, leftForeArm=148, rightForeArm=148, leftUpLeg=339, hips=63, leftShoulder=51, rightShoulder=58, leftUpperArm=196, rightUpperArm=187
+[HumanoidRetarget] selected segment slots: total=426, rightHand=15/15, rightUpLeg=25/25, leftArm=0/15, head=20/20, leftLeg=20/20, leftFoot=30/30, torso=50/50, rightFoot=30/30, rightArm=0/15, leftHand=15/15, rightLeg=20/20, leftForeArm=8/8, rightForeArm=8/8, leftUpLeg=25/25, hips=40/40, leftShoulder=30/30, rightShoulder=30/30, leftUpperArm=30/30, rightUpperArm=30/30
+[HumanoidRetarget][GroundPenetration] hard_constraint=true mode=surface_slots_all margin=0.0000 slack=False slack_cost=1000.0000 threshold=0.0500 max_points=128 candidate_slots=4096
+[HumanoidRetarget][GroundContactMap] active selected slots under threshold=0.1000: min=35, mean=35.00, max=35, active_frames=37/37, selected_slots=426, max_points=128
+[HumanoidRetarget][GroundContactAnchor] snapped-to-zero selected slots: min=21, mean=22.89, max=23, active_frames=37/37, cost=5.0000
+[HumanoidRetarget][SurfacePoint] segment costs rightHand=10.0000, rightUpLeg=10.0000, leftArm=10.0000, head=1.0000, leftLeg=10.0000, leftFoot=10.0000, torso=20.0000, rightFoot=10.0000, rightArm=10.0000, leftHand=10.0000, rightLeg=10.0000, leftForeArm=10.0000, rightForeArm=10.0000, leftUpLeg=10.0000, hips=20.0000, leftShoulder=0.0000, rightShoulder=0.0000, leftUpperArm=0.0000, rightUpperArm=0.0000; active_slots=3604/4096
+[HumanoidRetarget][SurfaceNormal] segment costs rightHand=1.0000, rightUpLeg=5.0000, leftArm=5.0000, head=1.0000, leftLeg=5.0000, leftFoot=1.0000, torso=5.0000, rightFoot=1.0000, rightArm=5.0000, leftHand=1.0000, rightLeg=5.0000, leftForeArm=5.0000, rightForeArm=5.0000, leftUpLeg=5.0000, hips=0.0000, leftShoulder=0.5000, rightShoulder=0.5000, leftUpperArm=0.1000, rightUpperArm=0.1000; active_slots=4033/4096
+[HumanoidRetarget][SelfContactMap] selected_slots=426, candidate_pairs=72234, threshold=0.1000, active_pairs min=256, mean=256.00, max=256, max_pairs=256
+[HumanoidRetarget][SelfContactMap] mode=source_clearance_body_pair_topk, selected_slots=426, candidate_pairs=72234, body_pairs=122, active_pairs min=122, mean=122.00, max=122, body_topk={"default": 1}, default_body_topk=1, rank_weight_range=[1.0000, 0.1000]
+[HumanoidRetarget][SelfContactMap] merged modes=['threshold_global_topk', 'source_clearance_body_pair_topk'] pairs min=0, mean=364.00, max=364
+[HumanoidRetarget][JointLimit] configured=8 matched_same_name=8 scalar_joints=29
+[HumanoidRetarget][StepLimit] dof_max_dq_box configured=0 matched_same_name=0
+[HumanoidRetarget] robot slot bind pose=tpose qpos_joints=4 source_model=soma
+[HumanoidRetarget] bound robot slots: slots=4096, visual_geoms=35, point_cloud_center=body:waist_yaw_link
+[HumanoidRetarget][SurfaceNormal] reference-pose normal offset magnitude: mean=0.83807, p95=1.95220, max=1.99998
+[HumanoidRetarget] scalar_joints=29 robot_xml=/home/sunteng/HPXLoco_ht/GMR/assets/unitree_g1/workflow_reference_2.floating_mjcf.xml
+[HumanoidRetarget] retarget forward:   0%|          | 0/37 [00:00<?, ?it/s][HumanoidRetarget] retarget forward:   3%|▎         | 1/37 [00:00<00:05,  6.85it/s][HumanoidRetarget] retarget forward:  32%|███▏      | 12/37 [00:00<00:00, 55.51it/s][HumanoidRetarget] retarget forward:  62%|██████▏   | 23/37 [00:00<00:00, 74.93it/s][HumanoidRetarget] retarget forward:  92%|█████████▏| 34/37 [00:00<00:00, 84.90it/s][HumanoidRetarget] retarget forward: 100%|██████████| 37/37 [00:00<00:00, 73.83it/s]
+[HumanoidRetarget] retarget backward:   0%|          | 0/37 [00:00<?, ?it/s][HumanoidRetarget] retarget backward:   3%|▎         | 1/37 [00:00<00:05,  6.87it/s][HumanoidRetarget] retarget backward:  32%|███▏      | 12/37 [00:00<00:00, 55.64it/s][HumanoidRetarget] retarget backward:  62%|██████▏   | 23/37 [00:00<00:00, 75.13it/s][HumanoidRetarget] retarget backward:  92%|█████████▏| 34/37 [00:00<00:00, 85.12it/s][HumanoidRetarget] retarget backward: 100%|██████████| 37/37 [00:00<00:00, 73.99it/s]
+[HumanoidRetarget][WarmStart] mode=bidirectional selection=dp picked_backward=37/37 switches=0 forward_mean=0.025859 backward_mean=0.025857 combined_mean=0.025857
+[HumanoidRetarget][TrajectoryFilter] mode=lqr data=1 vel=0 acc=0.1 jerk=0.01 root_translation=True anchor_start=1 anchor_end=1 step_p95 0.00944009->0.00571857 accel_p95 0.016642->0.00759708 jerk_p95 0.0290267->0.0124145
+[HumanoidRetarget] saved /home/sunteng/HPXLoco_ht/native_full_20261201/acceptance_audit_20261203/soma_gpu_repeat1/workflow_reference_2.npz qpos=(37, 36) cost mean=0.025857 max=0.026511

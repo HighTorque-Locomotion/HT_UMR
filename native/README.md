@@ -14,6 +14,10 @@ backend. The governing plan is
 [`feature_contract.json`](feature_contract.json) distinguishes implemented paths,
 parsing checks, execution fixtures and remaining coverage.
 
+## Confirmed compatibility defects (2026-12-03)
+
+The current general SMPL/SMPL-X motion loader does not accept the original Pickle/Joblib multi-motion collections. Proximity queries also lack the original scalar fallback after vector-query failure and its candidate-memory guard. These are reproduced/confirmed migration defects, not merely untested options. See the [updated audit](../docs/native_compatibility_audit_20261203.md) for evidence and scoped GPU repeatability results.
+
 ## What runs natively
 
 | Workflow | Implemented work | Verified evidence |

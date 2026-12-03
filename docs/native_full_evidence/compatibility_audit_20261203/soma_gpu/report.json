@@ -1,0 +1,464 @@
+{
+  "status": "complete",
+  "fixture": "existing synthetic 37-frame BONES-SEED BVH with nonzero A021 identity; not production motion quality validation",
+  "source_repeats_each": 5,
+  "workflow_repeats_each": 3,
+  "dtype": "unchanged production dtype",
+  "deterministic_algorithms_override": false,
+  "runs": [
+    {
+      "case": "source_reference_0",
+      "command": [
+        "/home/sunteng/HPXLoco_ht/UMR/.venv/bin/python",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/check_soma_gpu_repeatability_20261203.py",
+        "--root",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201",
+        "--reference-root",
+        "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo",
+        "--out",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/acceptance_audit_20261203/soma_gpu_repeat1/source_reference_0.npz",
+        "--reference-source"
+      ],
+      "exit_code": 0
+    },
+    {
+      "case": "source_native_0",
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-soma-mhr-source",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/boneseed_source_integration/motions_proportional/A021_motion.bvh",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/boneseed_source_integration/shapes/soma_proportion_fit_mhr_params/A021.npz",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/boneseed_source_integration/soma_assets",
+        "mid",
+        "cuda:0",
+        "7",
+        "1",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/acceptance_audit_20261203/soma_gpu_repeat1/source_native_0.npz"
+      ],
+      "exit_code": 0
+    },
+    {
+      "case": "source_reference_1",
+      "command": [
+        "/home/sunteng/HPXLoco_ht/UMR/.venv/bin/python",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/check_soma_gpu_repeatability_20261203.py",
+        "--root",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201",
+        "--reference-root",
+        "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo",
+        "--out",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/acceptance_audit_20261203/soma_gpu_repeat1/source_reference_1.npz",
+        "--reference-source"
+      ],
+      "exit_code": 0
+    },
+    {
+      "case": "source_native_1",
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-soma-mhr-source",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/boneseed_source_integration/motions_proportional/A021_motion.bvh",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/boneseed_source_integration/shapes/soma_proportion_fit_mhr_params/A021.npz",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/boneseed_source_integration/soma_assets",
+        "mid",
+        "cuda:0",
+        "7",
+        "1",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/acceptance_audit_20261203/soma_gpu_repeat1/source_native_1.npz"
+      ],
+      "exit_code": 0
+    },
+    {
+      "case": "source_reference_2",
+      "command": [
+        "/home/sunteng/HPXLoco_ht/UMR/.venv/bin/python",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/check_soma_gpu_repeatability_20261203.py",
+        "--root",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201",
+        "--reference-root",
+        "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo",
+        "--out",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/acceptance_audit_20261203/soma_gpu_repeat1/source_reference_2.npz",
+        "--reference-source"
+      ],
+      "exit_code": 0
+    },
+    {
+      "case": "source_native_2",
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-soma-mhr-source",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/boneseed_source_integration/motions_proportional/A021_motion.bvh",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/boneseed_source_integration/shapes/soma_proportion_fit_mhr_params/A021.npz",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/boneseed_source_integration/soma_assets",
+        "mid",
+        "cuda:0",
+        "7",
+        "1",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/acceptance_audit_20261203/soma_gpu_repeat1/source_native_2.npz"
+      ],
+      "exit_code": 0
+    },
+    {
+      "case": "source_reference_3",
+      "command": [
+        "/home/sunteng/HPXLoco_ht/UMR/.venv/bin/python",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/check_soma_gpu_repeatability_20261203.py",
+        "--root",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201",
+        "--reference-root",
+        "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo",
+        "--out",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/acceptance_audit_20261203/soma_gpu_repeat1/source_reference_3.npz",
+        "--reference-source"
+      ],
+      "exit_code": 0
+    },
+    {
+      "case": "source_native_3",
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-soma-mhr-source",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/boneseed_source_integration/motions_proportional/A021_motion.bvh",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/boneseed_source_integration/shapes/soma_proportion_fit_mhr_params/A021.npz",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/boneseed_source_integration/soma_assets",
+        "mid",
+        "cuda:0",
+        "7",
+        "1",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/acceptance_audit_20261203/soma_gpu_repeat1/source_native_3.npz"
+      ],
+      "exit_code": 0
+    },
+    {
+      "case": "source_reference_4",
+      "command": [
+        "/home/sunteng/HPXLoco_ht/UMR/.venv/bin/python",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/check_soma_gpu_repeatability_20261203.py",
+        "--root",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201",
+        "--reference-root",
+        "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo",
+        "--out",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/acceptance_audit_20261203/soma_gpu_repeat1/source_reference_4.npz",
+        "--reference-source"
+      ],
+      "exit_code": 0
+    },
+    {
+      "case": "source_native_4",
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-soma-mhr-source",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/boneseed_source_integration/motions_proportional/A021_motion.bvh",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/boneseed_source_integration/shapes/soma_proportion_fit_mhr_params/A021.npz",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/boneseed_source_integration/soma_assets",
+        "mid",
+        "cuda:0",
+        "7",
+        "1",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/acceptance_audit_20261203/soma_gpu_repeat1/source_native_4.npz"
+      ],
+      "exit_code": 0
+    },
+    {
+      "case": "workflow_reference_0",
+      "command": [
+        "/home/sunteng/HPXLoco_ht/UMR/.venv/bin/python",
+        "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/scripts/retarget_smpl_to_humanoid_surface_vector.py",
+        "--config",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/acceptance_audit_20261203/soma_gpu_repeat1/config.json",
+        "--slots",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/boneseed_source_integration/slots.npz",
+        "--out",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/acceptance_audit_20261203/soma_gpu_repeat1/workflow_reference_0.npz"
+      ],
+      "exit_code": 0
+    },
+    {
+      "case": "workflow_native_0",
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-native",
+        "retarget",
+        "--root",
+        "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo",
+        "--config",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/acceptance_audit_20261203/soma_gpu_repeat1/config.json",
+        "--slots",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/boneseed_source_integration/slots.npz",
+        "--out",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/acceptance_audit_20261203/soma_gpu_repeat1/workflow_native_0.npz"
+      ],
+      "exit_code": 0
+    },
+    {
+      "case": "workflow_reference_1",
+      "command": [
+        "/home/sunteng/HPXLoco_ht/UMR/.venv/bin/python",
+        "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/scripts/retarget_smpl_to_humanoid_surface_vector.py",
+        "--config",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/acceptance_audit_20261203/soma_gpu_repeat1/config.json",
+        "--slots",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/boneseed_source_integration/slots.npz",
+        "--out",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/acceptance_audit_20261203/soma_gpu_repeat1/workflow_reference_1.npz"
+      ],
+      "exit_code": 0
+    },
+    {
+      "case": "workflow_native_1",
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-native",
+        "retarget",
+        "--root",
+        "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo",
+        "--config",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/acceptance_audit_20261203/soma_gpu_repeat1/config.json",
+        "--slots",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/boneseed_source_integration/slots.npz",
+        "--out",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/acceptance_audit_20261203/soma_gpu_repeat1/workflow_native_1.npz"
+      ],
+      "exit_code": 0
+    },
+    {
+      "case": "workflow_reference_2",
+      "command": [
+        "/home/sunteng/HPXLoco_ht/UMR/.venv/bin/python",
+        "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/scripts/retarget_smpl_to_humanoid_surface_vector.py",
+        "--config",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/acceptance_audit_20261203/soma_gpu_repeat1/config.json",
+        "--slots",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/boneseed_source_integration/slots.npz",
+        "--out",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/acceptance_audit_20261203/soma_gpu_repeat1/workflow_reference_2.npz"
+      ],
+      "exit_code": 0
+    },
+    {
+      "case": "workflow_native_2",
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-native",
+        "retarget",
+        "--root",
+        "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo",
+        "--config",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/acceptance_audit_20261203/soma_gpu_repeat1/config.json",
+        "--slots",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/boneseed_source_integration/slots.npz",
+        "--out",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/acceptance_audit_20261203/soma_gpu_repeat1/workflow_native_2.npz"
+      ],
+      "exit_code": 0
+    }
+  ],
+  "source": {
+    "reference": {
+      "pairs": 10,
+      "maximum_over_pairs": {
+        "template_points": {
+          "max_abs": 1.8477439880371094e-06,
+          "mean_abs": 1.511433676173965e-07,
+          "p99_abs": 1.0728836059570312e-06,
+          "unequal": 50136,
+          "finite": true
+        },
+        "template_joints": {
+          "max_abs": 1.5497207641601562e-06,
+          "mean_abs": 1.8614959210539476e-07,
+          "p99_abs": 1.1128187179565422e-06,
+          "unequal": 217,
+          "finite": true
+        },
+        "template_faces": {
+          "exact": true
+        },
+        "vertices": {
+          "max_abs": 1.430511474609375e-06,
+          "mean_abs": 1.2161808797839552e-07,
+          "p99_abs": 7.152557373046875e-07,
+          "unequal": 1790680,
+          "finite": true
+        },
+        "joints": {
+          "max_abs": 1.1920928955078125e-06,
+          "mean_abs": 1.5234987442450658e-07,
+          "p99_abs": 7.152557373046875e-07,
+          "unequal": 7706,
+          "finite": true
+        },
+        "faces": {
+          "exact": true
+        }
+      }
+    },
+    "native": {
+      "pairs": 10,
+      "maximum_over_pairs": {
+        "template_points": {
+          "max_abs": 1.1622905731201172e-06,
+          "mean_abs": 1.1919329014740047e-07,
+          "p99_abs": 7.748603820800781e-07,
+          "unequal": 48870,
+          "finite": true
+        },
+        "template_joints": {
+          "max_abs": 8.642673492431641e-07,
+          "mean_abs": 1.4600222611911278e-07,
+          "p99_abs": 7.450580596923828e-07,
+          "unequal": 216,
+          "finite": true
+        },
+        "template_faces": {
+          "exact": true
+        },
+        "vertices": {
+          "max_abs": 1.5497207641601562e-06,
+          "mean_abs": 1.3533910547549447e-07,
+          "p99_abs": 7.152557373046875e-07,
+          "unequal": 1803203,
+          "finite": true
+        },
+        "joints": {
+          "max_abs": 1.4007091522216797e-06,
+          "mean_abs": 1.5890049719832342e-07,
+          "p99_abs": 8.344650268554688e-07,
+          "unequal": 7799,
+          "finite": true
+        },
+        "faces": {
+          "exact": true
+        }
+      }
+    },
+    "cross": {
+      "pairs": 25,
+      "maximum_over_pairs": {
+        "template_points": {
+          "max_abs": 1.4901161193847656e-06,
+          "mean_abs": 1.3692013579551974e-07,
+          "p99_abs": 1.0728836059570312e-06,
+          "unequal": 49841,
+          "finite": true
+        },
+        "template_joints": {
+          "max_abs": 1.1622905731201172e-06,
+          "mean_abs": 1.840381962684994e-07,
+          "p99_abs": 1.0532140731811516e-06,
+          "unequal": 220,
+          "finite": true
+        },
+        "template_faces": {
+          "exact": true
+        },
+        "vertices": {
+          "max_abs": 1.6093254089355469e-06,
+          "mean_abs": 1.3073192297313476e-07,
+          "p99_abs": 7.152557373046875e-07,
+          "unequal": 1802795,
+          "finite": true
+        },
+        "joints": {
+          "max_abs": 1.3113021850585938e-06,
+          "mean_abs": 1.6158158894025825e-07,
+          "p99_abs": 8.344650268554688e-07,
+          "unequal": 7792,
+          "finite": true
+        },
+        "faces": {
+          "exact": true
+        }
+      }
+    }
+  },
+  "workflow": {
+    "reference": {
+      "pairs": 3,
+      "maximum_over_pairs": {
+        "qpos": {
+          "max_abs": 0.0003827810287475586,
+          "mean_abs": 4.152653846736589e-05,
+          "p99_abs": 0.00033823102712631246,
+          "unequal": 1213,
+          "finite": true
+        },
+        "smpl_scale": {
+          "max_abs": 1.7881393432617188e-07,
+          "mean_abs": 1.7881393432617188e-07,
+          "p99_abs": 1.7881393432617188e-07,
+          "unequal": 1,
+          "finite": true
+        },
+        "ground_z": {
+          "max_abs": 0.0,
+          "mean_abs": 0.0,
+          "p99_abs": 0.0,
+          "unequal": 0,
+          "finite": true
+        }
+      },
+      "physical_maxima": {
+        "root_position_max_m": 3.3041566284375165e-06,
+        "joint_angle_max_rad": 0.0003827810287475586,
+        "root_rotation_max_rad": 9.536230922898648e-06
+      }
+    },
+    "native": {
+      "pairs": 3,
+      "maximum_over_pairs": {
+        "qpos": {
+          "max_abs": 6.198883056640625e-05,
+          "mean_abs": 9.305390719347926e-06,
+          "p99_abs": 3.931283950805666e-05,
+          "unequal": 1197,
+          "finite": true
+        },
+        "smpl_scale": {
+          "max_abs": 1.7881393432617188e-07,
+          "mean_abs": 1.7881393432617188e-07,
+          "p99_abs": 1.7881393432617188e-07,
+          "unequal": 1,
+          "finite": true
+        },
+        "ground_z": {
+          "max_abs": 0.0,
+          "mean_abs": 0.0,
+          "p99_abs": 0.0,
+          "unequal": 0,
+          "finite": true
+        }
+      },
+      "physical_maxima": {
+        "root_position_max_m": 2.284430054627479e-06,
+        "joint_angle_max_rad": 6.198883056640625e-05,
+        "root_rotation_max_rad": 2.9023239192821786e-06
+      }
+    },
+    "cross": {
+      "pairs": 9,
+      "maximum_over_pairs": {
+        "qpos": {
+          "max_abs": 0.00038567185401916504,
+          "mean_abs": 4.361490233447837e-05,
+          "p99_abs": 0.0003418341279029852,
+          "unequal": 1222,
+          "finite": true
+        },
+        "smpl_scale": {
+          "max_abs": 1.7881393432617188e-07,
+          "mean_abs": 1.7881393432617188e-07,
+          "p99_abs": 1.7881393432617188e-07,
+          "unequal": 1,
+          "finite": true
+        },
+        "ground_z": {
+          "max_abs": 0.0,
+          "mean_abs": 0.0,
+          "p99_abs": 0.0,
+          "unequal": 0,
+          "finite": true
+        }
+      },
+      "physical_maxima": {
+        "root_position_max_m": 5.448970050619959e-06,
+        "joint_angle_max_rad": 0.00038567185401916504,
+        "root_rotation_max_rad": 1.1733186057244394e-05
+      }
+    }
+  }
+}

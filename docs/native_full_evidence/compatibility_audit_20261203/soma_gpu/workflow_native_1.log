@@ -1,0 +1,6 @@
+[W1203 23:55:26.180422281 SparseCsrTensorImpl.cpp:49] Warning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (function operator())
+[SOMA] BoneSeed SOMA layer device=cuda:0 lod=mid
+[NativeRetarget] solving 37 frames
+[NativeRetarget] saved /home/sunteng/HPXLoco_ht/native_full_20261201/acceptance_audit_20261203/soma_gpu_repeat1/workflow_native_1.npz
+Warp CUDA error 4 (in function ContextGuard, /builds/omniverse/warp/warp/native/cuda_util.h:300)
+Warp CUDA error 4 (in function release_now, /builds/omniverse/warp/warp/native/warp.cu:557)

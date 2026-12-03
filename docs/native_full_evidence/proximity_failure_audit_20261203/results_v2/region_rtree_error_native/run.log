@@ -1,0 +1,2 @@
+[FaultProbe] rtree_vector_error
+{"error":"RuntimeError","message":"RTree intersection failure"}

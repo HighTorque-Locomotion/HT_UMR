@@ -1,0 +1,4 @@
+Warp CUDA error 100: no CUDA-capable device is detected (in function init_cuda_driver, /builds/omniverse/warp/warp/native/cuda_util.cpp:333)
+[W1203 23:58:54.432529445 SparseCsrTensorImpl.cpp:49] Warning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (function operator())
+[SOMA] BoneSeed SOMA layer device=cpu lod=mid
+CAPTURED 4096 426

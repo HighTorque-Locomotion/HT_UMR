@@ -1,0 +1,44 @@
+Warp CUDA error 100: no CUDA-capable device is detected (in function init_cuda_driver, /builds/omniverse/warp/warp/native/cuda_util.cpp:333)
+Warp UserWarning: Kernel cache artifacts from a previous Warp version were found in '/tmp/warp-cache'. These will be ignored. You can safely delete them.
+/home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/soma/geometry/skeleton_transfer.py:248: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/Context.cpp:916.)
+  self.sparse_rbf_matrix = torch.sparse_csr_tensor(
+/home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/soma/geometry/skeleton_transfer.py:248: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:49.)
+  self.sparse_rbf_matrix = torch.sparse_csr_tensor(
+/home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/torch/jit/_serialization.py:176: FutureWarning: `torch.jit.load` is deprecated. Please switch to `torch.export`.
+  warnings.warn(
+/home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/trimesh/visual/texture.py:295: RuntimeWarning: All-NaN slice encountered
+  result.append(np.nanmedian(masks_nan, axis=0).astype(np.int64))
+/home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/trimesh/visual/texture.py:295: RuntimeWarning: invalid value encountered in cast
+  result.append(np.nanmedian(masks_nan, axis=0).astype(np.int64))
+[HumanoidRetarget] body_segment_module=retarget_body_segment_surface schema=smplx_55_to_19_upper_arm_v1 segments=19
+[HumanoidRetarget] source=/home/sunteng/HPXLoco_ht/native_full_20261201/boneseed_source_integration/motions_proportional/A021_motion.bvh format=soma_bvh_boneseed_proportional seq=A021_motion frames=37 fps=120.005
+Warp 1.19.0 initialized:
+   CUDA Toolkit 13.4, CUDA driver not available (NVRTC compilation available)
+   Devices:
+     "cpu"      : "x86_64"
+   Kernel cache:
+     /tmp/warp-cache/1.19.0
+[SOMA] BoneSeed SOMA layer device=cpu lod=mid
+Module soma.geometry.align_vectors_warp 652dec6 load on device 'cpu' took 0.78 ms  (cached)
+[HumanoidRetarget] source slots=soma_A021 center_mode=bbox_ratio_0.531331 template_center=[0.001876741647720337, -0.09375903755426407, 0.03739359974861145]
+[HumanoidRetarget] bound SOMA slots: slots=4096, error_mean=0.00926, p95=0.02490
+[HumanoidRetarget][WARN] SOMA body labels use nearest skeleton joints because optional SMPLX-SOMA wrap assets are unavailable: {'rightHand': 117, 'rightUpLeg': 384, 'head': 420, 'leftLeg': 384, 'leftFoot': 233, 'torso': 470, 'rightFoot': 229, 'leftHand': 130, 'rightLeg': 377, 'leftForeArm': 143, 'rightForeArm': 146, 'leftUpLeg': 372, 'hips': 81, 'leftShoulder': 68, 'rightShoulder': 73, 'leftUpperArm': 243, 'rightUpperArm': 226}
+[HumanoidRetarget] human_height=1.74109 robot_height=0.70726 smpl_scale=0.406216 ground_z=0.00000 source_ground_align=none source_template=soma_A021
+[SurfaceRetarget][GroundContactMap] slots=4096, frames=37, min=0.0000, p5=0.0198, p50=0.4244, max=0.7050, snap<0.0050m=4262/151552
+[HumanoidRetarget] SOMA smplx_55_to_19_upper_arm_v1 body segment slots: rightHand=117, rightUpLeg=384, leftArm=0, head=420, leftLeg=384, leftFoot=233, torso=470, rightFoot=229, rightArm=0, leftHand=130, rightLeg=377, leftForeArm=143, rightForeArm=146, leftUpLeg=372, hips=81, leftShoulder=68, rightShoulder=73, leftUpperArm=243, rightUpperArm=226
+[HumanoidRetarget] selected segment slots: total=426, rightHand=15/15, rightUpLeg=25/25, leftArm=0/15, head=20/20, leftLeg=20/20, leftFoot=30/30, torso=50/50, rightFoot=30/30, rightArm=0/15, leftHand=15/15, rightLeg=20/20, leftForeArm=8/8, rightForeArm=8/8, leftUpLeg=25/25, hips=40/40, leftShoulder=30/30, rightShoulder=30/30, leftUpperArm=30/30, rightUpperArm=30/30
+[HumanoidRetarget][GroundPenetration] hard_constraint=true mode=surface_slots_all margin=0.0060 slack=False slack_cost=1000.0000 threshold=0.0500 max_points=128 candidate_slots=4096
+[HumanoidRetarget][RobotSelfPenetration] hard_constraint=true margin=-0.0010 slack=False slack_cost=1000.0000 collision_threshold=0.1000
+[HumanoidRetarget][GroundContactMap] active selected slots under threshold=0.1000: min=51, mean=52.49, max=53, active_frames=37/37, selected_slots=426, max_points=128
+[HumanoidRetarget][GroundContactAnchor] snapped-to-zero selected slots: min=11, mean=12.95, max=13, active_frames=37/37, cost=5.0000
+[HumanoidRetarget][SurfacePoint] segment costs rightHand=10.0000, rightUpLeg=10.0000, leftArm=10.0000, head=1.0000, leftLeg=10.0000, leftFoot=10.0000, torso=20.0000, rightFoot=10.0000, rightArm=10.0000, leftHand=10.0000, rightLeg=10.0000, leftForeArm=10.0000, rightForeArm=10.0000, leftUpLeg=10.0000, hips=20.0000, leftShoulder=0.0000, rightShoulder=0.0000, leftUpperArm=0.0000, rightUpperArm=0.0000; active_slots=3486/4096
+[HumanoidRetarget][SurfaceNormal] segment costs rightHand=1.0000, rightUpLeg=5.0000, leftArm=5.0000, head=1.0000, leftLeg=5.0000, leftFoot=1.0000, torso=5.0000, rightFoot=1.0000, rightArm=5.0000, leftHand=1.0000, rightLeg=5.0000, leftForeArm=5.0000, rightForeArm=5.0000, leftUpLeg=5.0000, hips=0.0000, leftShoulder=0.5000, rightShoulder=0.5000, leftUpperArm=0.1000, rightUpperArm=0.1000; active_slots=4015/4096
+[HumanoidRetarget][SelfContactMap] selected_slots=426, candidate_pairs=72234, threshold=0.1000, active_pairs min=256, mean=256.00, max=256, max_pairs=256
+[HumanoidRetarget][SelfContactMap] mode=source_clearance_body_pair_topk, selected_slots=426, candidate_pairs=72234, body_pairs=122, active_pairs min=122, mean=122.00, max=122, body_topk={"default": 1}, default_body_topk=1, rank_weight_range=[1.0000, 0.1000]
+[HumanoidRetarget][SelfContactMap] merged modes=['threshold_global_topk', 'source_clearance_body_pair_topk'] pairs min=0, mean=362.00, max=363
+[SurfaceRetarget][RobotSelfPenetration] cost=0.0000, hard_constraint=True, margin=-0.0010, hard_slack=False, slack_cost=1000.0000, tolerance=0.0100, collision_threshold=0.1000, geoms=45
+[HumanoidRetarget][JointLimit] configured=12 matched_same_name=12 scalar_joints=22
+[HumanoidRetarget][StepLimit] dof_max_dq_box configured=6 matched_same_name=6
+[HumanoidRetarget] robot slot bind pose=tpose qpos_joints=22 source_model=soma
+[HumanoidRetarget] bound robot slots: slots=4096, visual_geoms=27, point_cloud_center=body:torso_link
+CAPTURED 4096 426

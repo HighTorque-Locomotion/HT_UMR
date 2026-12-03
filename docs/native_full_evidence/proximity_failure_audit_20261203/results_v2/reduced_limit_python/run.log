@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/home/sunteng/HPXLoco_ht/native_full_20261201/proximity_fault_audit_20261203/check_proximity_fallback.py", line 220, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/home/sunteng/HPXLoco_ht/native_full_20261201/proximity_fault_audit_20261203/check_proximity_fallback.py", line 218, in main
+    {'oracle':oracle,'region-oracle':region_oracle,'audit':audit}[args.command](args)
+  File "/home/sunteng/HPXLoco_ht/native_full_20261201/proximity_fault_audit_20261203/check_proximity_fallback.py", line 68, in oracle
+    candidates = trimesh.proximity.nearby_faces(mesh, queries)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/trimesh/proximity.py", line 86, in nearby_faces
+    raise MemoryError(f"{total} candidate faces exceeds `_MEMORY_LIMIT`")
+MemoryError: 2048 candidate faces exceeds `_MEMORY_LIMIT`

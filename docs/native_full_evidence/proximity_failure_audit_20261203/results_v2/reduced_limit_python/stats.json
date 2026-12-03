@@ -1,0 +1,18 @@
+{
+  "mode": "reduced_limit",
+  "allocation_injections": 0,
+  "vector_error_injections": 0,
+  "scalar_calls": 4,
+  "vector_calls": 1,
+  "vector_failures": [
+    {
+      "category": "TypeError",
+      "error": "expected a sequence of integers or a single integer, got '528.0'"
+    }
+  ],
+  "original_memory_limit": 17179869184,
+  "test_memory_limit": 32768,
+  "success": false,
+  "category": "MemoryError",
+  "error": "2048 candidate faces exceeds `_MEMORY_LIMIT`"
+}

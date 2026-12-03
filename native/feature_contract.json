@@ -1,4 +1,17 @@
 {
+  "latest_compatibility_audit": {
+    "report": "docs/native_compatibility_audit_20261203.md",
+    "audited_native_commit": "7cdc118",
+    "confirmed_missing_implementations": [
+      "general SMPL/SMPL-X Pickle/Joblib motion collection loader and sequence selection",
+      "proximity scalar fallback after vector-query errors or allocation failure",
+      "proximity candidate-memory chunk/limit policy",
+      "SOMA local-region retarget audit mapping loses source_joint_names (motion output unchanged in tested case)"
+    ],
+    "yaml_compatibility": "deferred by user",
+    "soma_gpu": "quantified small differences on 37-frame identity fixture; not a universal bitwise equality gate",
+    "piplus_identity_regions": "capture and preparation exact with jointly trained slots and required wrap assets; 37-frame motion output exact but retarget audit joint-name metadata fails"
+  },
   "baseline_commit": "66441b7",
   "inventory_status": "2026-12-02 source/evidence audit: 22 owners exist; option declarations distinguished from value parsing and execution. No blanket completion claim.",
   "completion_policy": "No unimplemented paths; no Python in runtime dependency closure; counts are verified paths, never source-line percentages",

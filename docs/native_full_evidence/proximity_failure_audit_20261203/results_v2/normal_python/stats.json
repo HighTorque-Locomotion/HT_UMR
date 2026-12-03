@@ -1,0 +1,19 @@
+{
+  "mode": "normal",
+  "allocation_injections": 0,
+  "vector_error_injections": 0,
+  "scalar_calls": 256,
+  "vector_calls": 2,
+  "vector_failures": [
+    {
+      "category": "TypeError",
+      "error": "expected a sequence of integers or a single integer, got '1024.0'"
+    },
+    {
+      "category": "TypeError",
+      "error": "expected a sequence of integers or a single integer, got '1024.0'"
+    }
+  ],
+  "original_memory_limit": 17179869184,
+  "success": true
+}

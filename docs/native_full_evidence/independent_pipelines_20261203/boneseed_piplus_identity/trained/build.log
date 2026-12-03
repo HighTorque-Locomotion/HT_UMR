@@ -1,0 +1,2 @@
+[W1203 23:56:27.140304344 SparseCsrTensorImpl.cpp:49] Warning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (function operator())
+[SOMA] BoneSeed SOMA layer device=cpu lod=mid

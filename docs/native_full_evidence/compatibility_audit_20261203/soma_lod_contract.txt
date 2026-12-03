@@ -1,0 +1,23 @@
+BODY_LODS = ("mid", "low", "xlo")
+
+
+def _resolve_body_lod(low_lod: bool, lod: str | None) -> str:
+    """Resolve legacy ``low_lod`` and the explicit body LOD selector."""
+    if lod is None:
+        return "low" if low_lod else "mid"
+    lod = lod.lower()
+    if lod not in BODY_LODS:
+        raise ValueError(f"lod must be one of {BODY_LODS}, got {lod!r}")
+    if low_lod and lod != "low":
+        raise ValueError("low_lod=True is only compatible with lod='low'")
+    return lod
+
+                transforms). Default ``Unit.METERS``.
+            identity_model_kwargs: Extra keyword arguments forwarded to
+                the identity-model constructor. Used e.g. by SMPL/SMPL-X
+                to pass ``model_path``.
+            lod: Body mesh level of detail: ``"mid"`` (18,056 vertices),
+                ``"low"`` (4,505 vertices), or ``"xlo"`` (612 vertices).
+                ``"xlo"`` loads mesh topology, bind shape, skinning
+                weights, and UVs from
+                the xlo mesh in ``SOMA_template_rig.usda`` in ``data_root``.

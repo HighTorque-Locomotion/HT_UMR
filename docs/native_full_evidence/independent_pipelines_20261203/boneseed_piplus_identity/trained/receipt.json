@@ -1,0 +1,48 @@
+{
+  "scope": "new native 500-epoch genuine A021 identity and PiPlus correspondence training; not an original-vs-native training comparison",
+  "training": {
+    "epochs": 500,
+    "batch_size": 2,
+    "device": "cuda",
+    "num_points": 4096,
+    "seed": 0
+  },
+  "source": {
+    "device": "cpu",
+    "identity_file": "/home/sunteng/HPXLoco_ht/native_full_20261201/boneseed_source_integration/shapes/soma_proportion_fit_mhr_params/A021.npz"
+  },
+  "sha256": {
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/boneseed_piplus_trained_identity_20261203/config.json": "ed071ade96d4b2536f0a4086a3b20ea7939042d65c530b153a5cbe73eaf778ad",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/boneseed_piplus_trained_identity_20261203/dataset.npz": "745cde6da011ed698276e677caabd638c091eb68c5172fe687037a244915b1f8",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/boneseed_piplus_trained_identity_20261203/training/correspondence_slots_final.npz": "58cef6abca9ec3ab089abdccf753f317e96f532f189d4a2fba3c791174582d5d",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/boneseed_piplus_trained_identity_20261203/build.log": "879fe70a7db67c62738deb7d7d50ddc8dad306911faa64923d7cc94669eb4a26",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/boneseed_piplus_trained_identity_20261203/train.log": "4861a75f2a774af6c7c4bf82e837f6266f0b14698461f36eea644d773cfa56d0"
+  },
+  "dataset": {
+    "names": [
+      "soma_A021",
+      "piplus_s_40v"
+    ],
+    "points_shape": [
+      2,
+      4096,
+      3
+    ],
+    "center_modes": [
+      "bbox_ratio_0.531331",
+      "body:torso_link"
+    ]
+  },
+  "slots": {
+    "names": [
+      "soma_A021",
+      "piplus_s_40v"
+    ],
+    "shape": [
+      2,
+      4096,
+      3
+    ],
+    "training_mode": "all_samples"
+  }
+}

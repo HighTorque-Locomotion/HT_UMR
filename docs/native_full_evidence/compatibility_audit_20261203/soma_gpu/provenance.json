@@ -1,0 +1,10 @@
+{
+  "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-native": "44965794c32bf67c3c9eded83a55bcd27fae4e852a4fa7a066a39a946a73acb6",
+  "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-soma-mhr-source": "ce7ae5cb289701edc0f336bb2562f01de1d69b701dab8e9c020c00b6412237f5",
+  "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/scripts/soma_source.py": "25425fde6b77a260acfed8c9d39d14298bc99b004aa62be9fc6c8487cc24e817",
+  "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/scripts/retarget_smpl_to_humanoid_surface_vector.py": "d767f5ca84866ed17efac811545a7e6603c9dd678a68e3a6e14f0e86a0753a6f",
+  "/home/sunteng/HPXLoco_ht/native_full_20261201/boneseed_source_integration/config.json": "dfbbbf498502ed51a75f7b7d1aee5d6d03f92dd7482aa4504369fc33546c0449",
+  "/home/sunteng/HPXLoco_ht/native_full_20261201/boneseed_source_integration/slots.npz": "19c9de3d3e544acbec94833319f4bad140fd67c9b176bf6bbdfccd086ee4c0ee",
+  "/home/sunteng/HPXLoco_ht/native_full_20261201/boneseed_source_integration/shapes/soma_proportion_fit_mhr_params/A021.npz": "9a4f2908680095af8dd9b35cd7d9ebe947747192afa2ef5cce1511db3042882f",
+  "/home/sunteng/HPXLoco_ht/native_full_20261201/acceptance_audit_20261203/soma_gpu_repeat1/config.json": "a96f5738faa0e5e3ba9c0cde40660cf254526ad988df989d7614450fef016a7d"
+}

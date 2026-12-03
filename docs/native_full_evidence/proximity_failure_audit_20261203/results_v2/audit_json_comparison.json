@@ -1,0 +1,17 @@
+{
+  "normal_native": {
+    "json_values_exact": true,
+    "baseline_sha256": "f082ea80ebf37f41e8fae3bda2f29dcd24e0eee48af790bb16001ab398a501b4",
+    "candidate_sha256": "ccc907c4d01bacde9283cf5030a8ee4977292331340e94562954cd0899857ad9"
+  },
+  "rtree_error_python": {
+    "json_values_exact": true,
+    "baseline_sha256": "f082ea80ebf37f41e8fae3bda2f29dcd24e0eee48af790bb16001ab398a501b4",
+    "candidate_sha256": "f082ea80ebf37f41e8fae3bda2f29dcd24e0eee48af790bb16001ab398a501b4"
+  },
+  "bad_alloc_python": {
+    "json_values_exact": true,
+    "baseline_sha256": "f082ea80ebf37f41e8fae3bda2f29dcd24e0eee48af790bb16001ab398a501b4",
+    "candidate_sha256": "f082ea80ebf37f41e8fae3bda2f29dcd24e0eee48af790bb16001ab398a501b4"
+  }
+}
