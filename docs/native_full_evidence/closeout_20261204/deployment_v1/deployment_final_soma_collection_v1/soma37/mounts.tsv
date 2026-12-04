@@ -1,0 +1,11 @@
+ro	/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/robot_configs	/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/robot_configs
+ro	/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/assets	/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/assets
+ro	/home/sunteng/HPXLoco_ht/native_full_20261201/boneseed_piplus_real_retarget37_cpu_20261204/config.json	/home/sunteng/HPXLoco_ht/native_full_20261201/boneseed_piplus_real_retarget37_cpu_20261204/config.json
+ro	/home/sunteng/HPXLoco_ht/native_full_20261201/boneseed_piplus_real_regions_wrap_cpu_20261203/prepare_reference	/home/sunteng/HPXLoco_ht/native_full_20261201/boneseed_piplus_real_regions_wrap_cpu_20261203/prepare_reference
+ro	/home/sunteng/HPXLoco_ht/native_full_20261201/boneseed_source_integration/motions_proportional/A021_motion.bvh	/home/sunteng/HPXLoco_ht/native_full_20261201/boneseed_source_integration/motions_proportional/A021_motion.bvh
+ro	/home/sunteng/HPXLoco_ht/native_full_20261201/boneseed_source_integration/shapes	/home/sunteng/HPXLoco_ht/native_full_20261201/boneseed_source_integration/shapes
+ro	/home/sunteng/HPXLoco_ht/native_full_20261201/assets/soma_v036	/home/sunteng/HPXLoco_ht/native_full_20261201/assets/soma_v036
+ro	/home/sunteng/HPXLoco_ht/native_full_20261201/assets/soma_wrap_verified/SMPLX	/home/sunteng/HPXLoco_ht/native_full_20261201/assets/soma_wrap_verified/SMPLX
+rw	/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/deployment_final_soma_collection_v1/soma37/robot_assets	/home/sunteng/HPXLoco_ht/HT_UMR_cpp_integration/assets/piplus_40v_0908
+ro	/home/sunteng/HPXLoco_ht/native_full_20261201/boneseed_source_integration/soma_assets	/home/sunteng/HPXLoco_ht/native_full_20261201/boneseed_source_integration/soma_assets
+ro	/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/humanoid_retarget_defaults.json	/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/humanoid_retarget_defaults.json

@@ -1,0 +1,182 @@
+{
+  "soma37": {
+    "command": [
+      "bash",
+      "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/deployment_tools/run_isolated_bundle.sh",
+      "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/bundle",
+      "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/deployment_final_soma_collection_v1/soma37/audit",
+      "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/deployment_final_soma_collection_v1/soma37/mounts.tsv",
+      "--",
+      "retarget",
+      "--root",
+      "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo",
+      "--config",
+      "/home/sunteng/HPXLoco_ht/native_full_20261201/boneseed_piplus_real_retarget37_cpu_20261204/config.json",
+      "--local-region-prepared",
+      "/home/sunteng/HPXLoco_ht/native_full_20261201/boneseed_piplus_real_regions_wrap_cpu_20261203/prepare_reference",
+      "--local-region-audit-dir",
+      "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/deployment_final_soma_collection_v1/soma37/audit/mapping",
+      "--out",
+      "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/deployment_final_soma_collection_v1/soma37/audit/result.npz"
+    ],
+    "compare": [
+      [
+        "/home/sunteng/HPXLoco_ht/UMR/.venv/bin/python",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/deployment_helpers/compare_npz.py",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/boneseed_piplus_real_retarget37_cpu_20261204/reference.npz",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/deployment_final_soma_collection_v1/soma37/audit/result.npz",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/deployment_final_soma_collection_v1/soma37/parity.json"
+      ],
+      [
+        "/home/sunteng/HPXLoco_ht/UMR/.venv/bin/python",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/deployment_helpers/compare_npz.py",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/boneseed_piplus_real_retarget37_cpu_20261204/audit_reference/mapping.npz",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/deployment_final_soma_collection_v1/soma37/audit/mapping/mapping.npz",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/deployment_final_soma_collection_v1/soma37/mapping_parity.json"
+      ]
+    ],
+    "environment": {
+      "UMR_SOMA_ASSETS_PATH": "/home/sunteng/HPXLoco_ht/native_full_20261201/assets/soma_v036",
+      "UMR_SOMA_SMPLX_ASSETS_PATH": "/home/sunteng/HPXLoco_ht/native_full_20261201/assets/soma_wrap_verified/SMPLX",
+      "UMR_SOMA_DEVICE": "cpu",
+      "CUDA_VISIBLE_DEVICES": ""
+    },
+    "mounts": [
+      [
+        "ro",
+        "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/robot_configs",
+        "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/robot_configs"
+      ],
+      [
+        "ro",
+        "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/assets",
+        "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/assets"
+      ],
+      [
+        "ro",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/boneseed_piplus_real_retarget37_cpu_20261204/config.json",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/boneseed_piplus_real_retarget37_cpu_20261204/config.json"
+      ],
+      [
+        "ro",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/boneseed_piplus_real_regions_wrap_cpu_20261203/prepare_reference",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/boneseed_piplus_real_regions_wrap_cpu_20261203/prepare_reference"
+      ],
+      [
+        "ro",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/boneseed_source_integration/motions_proportional/A021_motion.bvh",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/boneseed_source_integration/motions_proportional/A021_motion.bvh"
+      ],
+      [
+        "ro",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/boneseed_source_integration/shapes",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/boneseed_source_integration/shapes"
+      ],
+      [
+        "ro",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/assets/soma_v036",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/assets/soma_v036"
+      ],
+      [
+        "ro",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/assets/soma_wrap_verified/SMPLX",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/assets/soma_wrap_verified/SMPLX"
+      ],
+      [
+        "rw",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/deployment_final_soma_collection_v1/soma37/robot_assets",
+        "/home/sunteng/HPXLoco_ht/HT_UMR_cpp_integration/assets/piplus_40v_0908"
+      ],
+      [
+        "ro",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/boneseed_source_integration/soma_assets",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/boneseed_source_integration/soma_assets"
+      ],
+      [
+        "ro",
+        "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/humanoid_retarget_defaults.json",
+        "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/humanoid_retarget_defaults.json"
+      ]
+    ]
+  },
+  "collection": {
+    "command": [
+      "bash",
+      "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/deployment_tools/run_isolated_bundle.sh",
+      "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/bundle",
+      "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/deployment_final_soma_collection_v1/collection/audit",
+      "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/deployment_final_soma_collection_v1/collection/mounts.tsv",
+      "--",
+      "retarget",
+      "--root",
+      "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo",
+      "--config",
+      "/home/sunteng/HPXLoco_ht/native_full_20261201/joblib_collection_full_build2/config.json",
+      "--slots",
+      "/home/sunteng/HPXLoco_ht/UMR/output/correspondence_unitree_g1_smplx_neutral_betas_c4eb7419e9/correspondence_slots_final.npz",
+      "--seq-index",
+      "1",
+      "--out",
+      "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/deployment_final_soma_collection_v1/collection/audit/result.npz"
+    ],
+    "compare": [
+      [
+        "/home/sunteng/HPXLoco_ht/UMR/.venv/bin/python",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/deployment_helpers/compare_npz.py",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/joblib_collection_full_build2/reference.npz",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/deployment_final_soma_collection_v1/collection/audit/result.npz",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/deployment_final_soma_collection_v1/collection/parity.json"
+      ]
+    ],
+    "environment": {
+      "CUDA_VISIBLE_DEVICES": "0"
+    },
+    "mounts": [
+      [
+        "ro",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/joblib_collection_full_build2/config.json",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/joblib_collection_full_build2/config.json"
+      ],
+      [
+        "ro",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/joblib_collection_full_build2/motions.pkl",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/joblib_collection_full_build2/motions.pkl"
+      ],
+      [
+        "ro",
+        "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/robot_configs",
+        "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/robot_configs"
+      ],
+      [
+        "ro",
+        "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/assets",
+        "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/assets"
+      ],
+      [
+        "ro",
+        "/home/sunteng/HPXLoco_ht/UMR/smpl/SMPLX_NEUTRAL.npz",
+        "/home/sunteng/HPXLoco_ht/UMR/smpl/SMPLX_NEUTRAL.npz"
+      ],
+      [
+        "ro",
+        "/home/sunteng/HPXLoco_ht/UMR/output/correspondence_unitree_g1_smplx_neutral_betas_c4eb7419e9/correspondence_slots_final.npz",
+        "/home/sunteng/HPXLoco_ht/UMR/output/correspondence_unitree_g1_smplx_neutral_betas_c4eb7419e9/correspondence_slots_final.npz"
+      ],
+      [
+        "ro",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/shared_full_config/binding.npz",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/shared_full_config/binding.npz"
+      ],
+      [
+        "ro",
+        "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/humanoid_retarget_defaults.json",
+        "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/humanoid_retarget_defaults.json"
+      ],
+      [
+        "rw",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/deployment_final_soma_collection_v1/collection/robot_assets",
+        "/home/sunteng/HPXLoco_ht/GMR/assets/unitree_g1"
+      ]
+    ]
+  }
+}

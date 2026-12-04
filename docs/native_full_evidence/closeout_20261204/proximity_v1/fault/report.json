@@ -1,0 +1,686 @@
+{
+  "scope": "CPU-only bounded synthetic candidate load and targeted failure injection; not system OOM",
+  "trimesh_version": "5.2.2",
+  "trimesh_file": "/home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/trimesh/__init__.py",
+  "memory_limit": 17179869184,
+  "runs": {
+    "normal_python": {
+      "code": 0,
+      "seconds": 0.3669842639937997,
+      "log": "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/proximity_v1/fault/normal_python/run.log",
+      "output_exists": true,
+      "fault_stats": {
+        "mode": "normal",
+        "allocation_injections": 0,
+        "vector_error_injections": 0,
+        "scalar_calls": 256,
+        "vector_calls": 2,
+        "vector_failures": [
+          {
+            "category": "TypeError",
+            "error": "expected a sequence of integers or a single integer, got '1024.0'"
+          },
+          {
+            "category": "TypeError",
+            "error": "expected a sequence of integers or a single integer, got '1024.0'"
+          }
+        ],
+        "original_memory_limit": 17179869184,
+        "success": true
+      },
+      "injection_markers": []
+    },
+    "normal_native": {
+      "code": 0,
+      "seconds": 0.2676617279648781,
+      "log": "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/proximity_v1/fault/normal_native/run.log",
+      "output_exists": true,
+      "injection_markers": [],
+      "baseline_parity": {
+        "exact": true,
+        "fields": {
+          "candidate_counts": true,
+          "candidate_ids": true,
+          "distance": true,
+          "faces": true,
+          "geoms": true,
+          "normals": true,
+          "points": true,
+          "triangle_id": true,
+          "vertices": true
+        }
+      }
+    },
+    "rtree_error_python": {
+      "code": 0,
+      "seconds": 0.3670536889694631,
+      "log": "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/proximity_v1/fault/rtree_error_python/run.log",
+      "output_exists": true,
+      "fault_stats": {
+        "mode": "rtree_error",
+        "allocation_injections": 0,
+        "vector_error_injections": 2,
+        "scalar_calls": 256,
+        "vector_calls": 2,
+        "vector_failures": [
+          {
+            "category": "RTreeError",
+            "error": "controlled vector query error"
+          },
+          {
+            "category": "RTreeError",
+            "error": "controlled vector query error"
+          }
+        ],
+        "original_memory_limit": 17179869184,
+        "success": true
+      },
+      "injection_markers": [],
+      "baseline_parity": {
+        "exact": true,
+        "fields": {
+          "candidate_counts": true,
+          "candidate_ids": true,
+          "distance": true,
+          "faces": true,
+          "geoms": true,
+          "normals": true,
+          "points": true,
+          "triangle_id": true,
+          "vertices": true
+        }
+      }
+    },
+    "rtree_error_native": {
+      "code": 0,
+      "seconds": 0.2676498679211363,
+      "log": "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/proximity_v1/fault/rtree_error_native/run.log",
+      "output_exists": true,
+      "injection_markers": [
+        "[FaultProbe] rtree_vector_error"
+      ],
+      "baseline_parity": {
+        "exact": true,
+        "fields": {
+          "candidate_counts": true,
+          "candidate_ids": true,
+          "distance": true,
+          "faces": true,
+          "geoms": true,
+          "normals": true,
+          "points": true,
+          "triangle_id": true,
+          "vertices": true
+        }
+      }
+    },
+    "bad_alloc_python": {
+      "code": 0,
+      "seconds": 0.36703774600755423,
+      "log": "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/proximity_v1/fault/bad_alloc_python/run.log",
+      "output_exists": true,
+      "fault_stats": {
+        "mode": "bad_alloc",
+        "allocation_injections": 2,
+        "vector_error_injections": 0,
+        "scalar_calls": 256,
+        "vector_calls": 2,
+        "vector_failures": [
+          {
+            "category": "MemoryError",
+            "error": "controlled np.empty failure inside Rtree vector candidate allocation"
+          },
+          {
+            "category": "MemoryError",
+            "error": "controlled np.empty failure inside Rtree vector candidate allocation"
+          }
+        ],
+        "original_memory_limit": 17179869184,
+        "success": true
+      },
+      "injection_markers": [],
+      "baseline_parity": {
+        "exact": true,
+        "fields": {
+          "candidate_counts": true,
+          "candidate_ids": true,
+          "distance": true,
+          "faces": true,
+          "geoms": true,
+          "normals": true,
+          "points": true,
+          "triangle_id": true,
+          "vertices": true
+        }
+      }
+    },
+    "bad_alloc_native": {
+      "code": 0,
+      "seconds": 0.2676153810461983,
+      "log": "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/proximity_v1/fault/bad_alloc_native/run.log",
+      "output_exists": true,
+      "injection_markers": [
+        "[FaultProbe] arm_cpp_new candidate_buffer_growth",
+        "[FaultProbe] cpp_new_bad_alloc candidate_buffer_growth"
+      ],
+      "baseline_parity": {
+        "exact": true,
+        "fields": {
+          "candidate_counts": true,
+          "candidate_ids": true,
+          "distance": true,
+          "faces": true,
+          "geoms": true,
+          "normals": true,
+          "points": true,
+          "triangle_id": true,
+          "vertices": true
+        }
+      }
+    },
+    "reduced_limit_python": {
+      "code": 1,
+      "seconds": 0.3168439819710329,
+      "log": "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/proximity_v1/fault/reduced_limit_python/run.log",
+      "output_exists": false,
+      "fault_stats": {
+        "mode": "reduced_limit",
+        "allocation_injections": 0,
+        "vector_error_injections": 0,
+        "scalar_calls": 4,
+        "vector_calls": 1,
+        "vector_failures": [
+          {
+            "category": "TypeError",
+            "error": "expected a sequence of integers or a single integer, got '528.0'"
+          }
+        ],
+        "original_memory_limit": 17179869184,
+        "test_memory_limit": 32768,
+        "success": false,
+        "category": "MemoryError",
+        "error": "2048 candidate faces exceeds `_MEMORY_LIMIT`"
+      },
+      "injection_markers": []
+    },
+    "reduced_limit_native": {
+      "code": 1,
+      "seconds": 0.21666318597272038,
+      "log": "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/proximity_v1/fault/reduced_limit_native/run.log",
+      "output_exists": false,
+      "injection_markers": []
+    }
+  },
+  "regions": {
+    "normal_python": {
+      "code": 0,
+      "seconds": 6.8255167179740965,
+      "log": "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/proximity_v1/fault/region_normal_python/run.log",
+      "output_files": [
+        "constrained_slots.npz",
+        "region_audit.json",
+        "regions.npz"
+      ],
+      "fault_stats": {
+        "mode": "normal",
+        "allocation_injections": 0,
+        "vector_error_injections": 0,
+        "scalar_calls": 2368,
+        "vector_calls": 14,
+        "vector_failures": [
+          {
+            "category": "TypeError",
+            "error": "expected a sequence of integers or a single integer, got '344.0'"
+          },
+          {
+            "category": "TypeError",
+            "error": "expected a sequence of integers or a single integer, got '1572.0'"
+          },
+          {
+            "category": "TypeError",
+            "error": "expected a sequence of integers or a single integer, got '473.0'"
+          },
+          {
+            "category": "TypeError",
+            "error": "expected a sequence of integers or a single integer, got '1132.0'"
+          },
+          {
+            "category": "TypeError",
+            "error": "expected a sequence of integers or a single integer, got '517.0'"
+          },
+          {
+            "category": "TypeError",
+            "error": "expected a sequence of integers or a single integer, got '494.0'"
+          },
+          {
+            "category": "TypeError",
+            "error": "expected a sequence of integers or a single integer, got '434.0'"
+          },
+          {
+            "category": "TypeError",
+            "error": "expected a sequence of integers or a single integer, got '462.0'"
+          },
+          {
+            "category": "TypeError",
+            "error": "expected a sequence of integers or a single integer, got '1307.0'"
+          },
+          {
+            "category": "TypeError",
+            "error": "expected a sequence of integers or a single integer, got '739.0'"
+          },
+          {
+            "category": "TypeError",
+            "error": "expected a sequence of integers or a single integer, got '696.0'"
+          },
+          {
+            "category": "TypeError",
+            "error": "expected a sequence of integers or a single integer, got '2089.0'"
+          },
+          {
+            "category": "TypeError",
+            "error": "expected a sequence of integers or a single integer, got '269.0'"
+          },
+          {
+            "category": "TypeError",
+            "error": "expected a sequence of integers or a single integer, got '294.0'"
+          }
+        ],
+        "original_memory_limit": 17179869184,
+        "success": true
+      },
+      "injection_markers": []
+    },
+    "normal_native": {
+      "code": 0,
+      "seconds": 3.9715624899836257,
+      "log": "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/proximity_v1/fault/region_normal_native/run.log",
+      "output_files": [
+        "constrained_slots.npz",
+        "region_audit.json",
+        "regions.npz"
+      ],
+      "injection_markers": [],
+      "baseline_parity": {
+        "regions.npz": {
+          "exact": true,
+          "fields": {
+            "body_names": true,
+            "constrained": true,
+            "geom_ordinal": true,
+            "local_normals": true,
+            "local_pos": true,
+            "robot_points": true,
+            "source_part_ids": true
+          }
+        },
+        "constrained_slots.npz": {
+          "exact": true,
+          "fields": {
+            "center_modes": true,
+            "mapping_method": true,
+            "names": true,
+            "reconstructed_slots": true,
+            "slot_index": true,
+            "target_points": true
+          }
+        }
+      }
+    },
+    "rtree_error_python": {
+      "code": 0,
+      "seconds": 6.875671732937917,
+      "log": "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/proximity_v1/fault/region_rtree_error_python/run.log",
+      "output_files": [
+        "constrained_slots.npz",
+        "region_audit.json",
+        "regions.npz"
+      ],
+      "fault_stats": {
+        "mode": "rtree_error",
+        "allocation_injections": 0,
+        "vector_error_injections": 14,
+        "scalar_calls": 2368,
+        "vector_calls": 14,
+        "vector_failures": [
+          {
+            "category": "RTreeError",
+            "error": "controlled vector query error"
+          },
+          {
+            "category": "RTreeError",
+            "error": "controlled vector query error"
+          },
+          {
+            "category": "RTreeError",
+            "error": "controlled vector query error"
+          },
+          {
+            "category": "RTreeError",
+            "error": "controlled vector query error"
+          },
+          {
+            "category": "RTreeError",
+            "error": "controlled vector query error"
+          },
+          {
+            "category": "RTreeError",
+            "error": "controlled vector query error"
+          },
+          {
+            "category": "RTreeError",
+            "error": "controlled vector query error"
+          },
+          {
+            "category": "RTreeError",
+            "error": "controlled vector query error"
+          },
+          {
+            "category": "RTreeError",
+            "error": "controlled vector query error"
+          },
+          {
+            "category": "RTreeError",
+            "error": "controlled vector query error"
+          },
+          {
+            "category": "RTreeError",
+            "error": "controlled vector query error"
+          },
+          {
+            "category": "RTreeError",
+            "error": "controlled vector query error"
+          },
+          {
+            "category": "RTreeError",
+            "error": "controlled vector query error"
+          },
+          {
+            "category": "RTreeError",
+            "error": "controlled vector query error"
+          }
+        ],
+        "original_memory_limit": 17179869184,
+        "success": true
+      },
+      "injection_markers": [],
+      "baseline_parity": {
+        "regions.npz": {
+          "exact": true,
+          "fields": {
+            "body_names": true,
+            "constrained": true,
+            "geom_ordinal": true,
+            "local_normals": true,
+            "local_pos": true,
+            "robot_points": true,
+            "source_part_ids": true
+          }
+        },
+        "constrained_slots.npz": {
+          "exact": true,
+          "fields": {
+            "center_modes": true,
+            "mapping_method": true,
+            "names": true,
+            "reconstructed_slots": true,
+            "slot_index": true,
+            "target_points": true
+          }
+        }
+      }
+    },
+    "rtree_error_native": {
+      "code": 0,
+      "seconds": 4.122031511971727,
+      "log": "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/proximity_v1/fault/region_rtree_error_native/run.log",
+      "output_files": [
+        "constrained_slots.npz",
+        "region_audit.json",
+        "regions.npz"
+      ],
+      "injection_markers": [
+        "[FaultProbe] rtree_vector_error"
+      ],
+      "baseline_parity": {
+        "regions.npz": {
+          "exact": true,
+          "fields": {
+            "body_names": true,
+            "constrained": true,
+            "geom_ordinal": true,
+            "local_normals": true,
+            "local_pos": true,
+            "robot_points": true,
+            "source_part_ids": true
+          }
+        },
+        "constrained_slots.npz": {
+          "exact": true,
+          "fields": {
+            "center_modes": true,
+            "mapping_method": true,
+            "names": true,
+            "reconstructed_slots": true,
+            "slot_index": true,
+            "target_points": true
+          }
+        }
+      }
+    },
+    "bad_alloc_python": {
+      "code": 0,
+      "seconds": 6.775203104014508,
+      "log": "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/proximity_v1/fault/region_bad_alloc_python/run.log",
+      "output_files": [
+        "constrained_slots.npz",
+        "region_audit.json",
+        "regions.npz"
+      ],
+      "fault_stats": {
+        "mode": "bad_alloc",
+        "allocation_injections": 14,
+        "vector_error_injections": 0,
+        "scalar_calls": 2368,
+        "vector_calls": 14,
+        "vector_failures": [
+          {
+            "category": "MemoryError",
+            "error": "controlled np.empty failure inside Rtree vector candidate allocation"
+          },
+          {
+            "category": "MemoryError",
+            "error": "controlled np.empty failure inside Rtree vector candidate allocation"
+          },
+          {
+            "category": "MemoryError",
+            "error": "controlled np.empty failure inside Rtree vector candidate allocation"
+          },
+          {
+            "category": "MemoryError",
+            "error": "controlled np.empty failure inside Rtree vector candidate allocation"
+          },
+          {
+            "category": "MemoryError",
+            "error": "controlled np.empty failure inside Rtree vector candidate allocation"
+          },
+          {
+            "category": "MemoryError",
+            "error": "controlled np.empty failure inside Rtree vector candidate allocation"
+          },
+          {
+            "category": "MemoryError",
+            "error": "controlled np.empty failure inside Rtree vector candidate allocation"
+          },
+          {
+            "category": "MemoryError",
+            "error": "controlled np.empty failure inside Rtree vector candidate allocation"
+          },
+          {
+            "category": "MemoryError",
+            "error": "controlled np.empty failure inside Rtree vector candidate allocation"
+          },
+          {
+            "category": "MemoryError",
+            "error": "controlled np.empty failure inside Rtree vector candidate allocation"
+          },
+          {
+            "category": "MemoryError",
+            "error": "controlled np.empty failure inside Rtree vector candidate allocation"
+          },
+          {
+            "category": "MemoryError",
+            "error": "controlled np.empty failure inside Rtree vector candidate allocation"
+          },
+          {
+            "category": "MemoryError",
+            "error": "controlled np.empty failure inside Rtree vector candidate allocation"
+          },
+          {
+            "category": "MemoryError",
+            "error": "controlled np.empty failure inside Rtree vector candidate allocation"
+          }
+        ],
+        "original_memory_limit": 17179869184,
+        "success": true
+      },
+      "injection_markers": [],
+      "baseline_parity": {
+        "regions.npz": {
+          "exact": true,
+          "fields": {
+            "body_names": true,
+            "constrained": true,
+            "geom_ordinal": true,
+            "local_normals": true,
+            "local_pos": true,
+            "robot_points": true,
+            "source_part_ids": true
+          }
+        },
+        "constrained_slots.npz": {
+          "exact": true,
+          "fields": {
+            "center_modes": true,
+            "mapping_method": true,
+            "names": true,
+            "reconstructed_slots": true,
+            "slot_index": true,
+            "target_points": true
+          }
+        }
+      }
+    },
+    "bad_alloc_native": {
+      "code": 0,
+      "seconds": 3.971947576967068,
+      "log": "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/proximity_v1/fault/region_bad_alloc_native/run.log",
+      "output_files": [
+        "constrained_slots.npz",
+        "region_audit.json",
+        "regions.npz"
+      ],
+      "injection_markers": [
+        "[FaultProbe] arm_cpp_new candidate_buffer_growth",
+        "[FaultProbe] cpp_new_bad_alloc candidate_buffer_growth"
+      ],
+      "baseline_parity": {
+        "regions.npz": {
+          "exact": true,
+          "fields": {
+            "body_names": true,
+            "constrained": true,
+            "geom_ordinal": true,
+            "local_normals": true,
+            "local_pos": true,
+            "robot_points": true,
+            "source_part_ids": true
+          }
+        },
+        "constrained_slots.npz": {
+          "exact": true,
+          "fields": {
+            "center_modes": true,
+            "mapping_method": true,
+            "names": true,
+            "reconstructed_slots": true,
+            "slot_index": true,
+            "target_points": true
+          }
+        }
+      }
+    }
+  },
+  "native_sha256": "890687cdcf4984574b069ab7067223c4ae3da4d6f3b6b35cb10c80c6da6b21ef",
+  "cli_sha256": "9610b169cc4afc296106a10ab594468ede4a1a6f9464171ee94b468c4ae1b47f",
+  "nearby_faces_sha256": "2c27e72aca29f61e97e3d72d301dbcabc5064d8116e00567fe9b945df2689d27",
+  "closest_point_sha256": "00385985a5cdea7b16ae6b428a0370e8b0ec3c513f3b8ed8ed3e856816b5600d",
+  "intersection_v_sha256": "808d8213328b09068d9566f73ec76891fce9888592380d9b19ecbe92fea20b66",
+  "input_hashes_before": {
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/proximity_v1/tools/check_proximity_fallback.py": "9716cc0e0f11f32e5c6c34934aae4789238ec1c94a5b1039ff228ac60ba68ae3",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/proximity_v1/tools/proximity_fault_inject.so": "8e9cc95e5452ea313a101268885b37a0768066bd6b8fdfe960488e79e7a807ca",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/region_chain_parity/capture/mapping.npz": "574936ca9c964fd1f1021bd2c2719d577e2549f9b27da9e9c5f5bfa64ce0f295",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/region_chain_parity/capture/mapping.json": "a34005d28493d6c8f262e2b28092364a2c7b5fc510719c025fd90bc493696350",
+    "/home/sunteng/HPXLoco_ht/HT_UMR_cpp_integration/output/piplus_validation/trained/correspondence_slots_final.npz": "332383aab945526764a240093dd7292f32cb8a3494d9a66251235330a2e68b22",
+    "/home/sunteng/HPXLoco_ht/HT_UMR_cpp_integration/robot_configs/local_regions/piplus_40v_0908.json": "280fa70509ce2901d768c1b60144cb57ed6e3a362c328f64d4740f37ddbb205f",
+    "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/scripts/local_regions/prepare.py": "d27d786638d761184ab7739a09380316cbcbf04c582a809c158b67b6f1bdceda",
+    "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/scripts/local_regions/clipped_surface.py": "9cff5f947a4dd8dcdaf85b2af6cb16e9cc32777ced94735d5af369ad2afa0874"
+  },
+  "synthetic": {
+    "faces": 512,
+    "queries": 128,
+    "expected_candidate_count": 65536,
+    "estimated_candidate_work_bytes": 26214400
+  },
+  "sparse_chunk_tail": {
+    "python": {
+      "code": 0,
+      "seconds": 0.31774893298279494,
+      "log": "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/proximity_v1/fault/sparse_python/run.log",
+      "fault_stats": {
+        "mode": "reduced_limit",
+        "allocation_injections": 0,
+        "vector_error_injections": 0,
+        "scalar_calls": 0,
+        "vector_calls": 12,
+        "vector_failures": [],
+        "original_memory_limit": 17179869184,
+        "test_memory_limit": 24576,
+        "success": true
+      }
+    },
+    "native": {
+      "code": 0,
+      "seconds": 0.2167395990109071,
+      "log": "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/proximity_v1/fault/sparse_native/run.log"
+    },
+    "parity": {
+      "exact": true,
+      "fields": {
+        "candidate_counts": true,
+        "candidate_ids": true,
+        "distance": true,
+        "faces": true,
+        "geoms": true,
+        "normals": true,
+        "points": true,
+        "triangle_id": true,
+        "vertices": true
+      }
+    }
+  },
+  "native_unchanged": true,
+  "input_hashes_after": {
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/proximity_v1/tools/check_proximity_fallback.py": "9716cc0e0f11f32e5c6c34934aae4789238ec1c94a5b1039ff228ac60ba68ae3",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/proximity_v1/tools/proximity_fault_inject.so": "8e9cc95e5452ea313a101268885b37a0768066bd6b8fdfe960488e79e7a807ca",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/region_chain_parity/capture/mapping.npz": "574936ca9c964fd1f1021bd2c2719d577e2549f9b27da9e9c5f5bfa64ce0f295",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/region_chain_parity/capture/mapping.json": "a34005d28493d6c8f262e2b28092364a2c7b5fc510719c025fd90bc493696350",
+    "/home/sunteng/HPXLoco_ht/HT_UMR_cpp_integration/output/piplus_validation/trained/correspondence_slots_final.npz": "332383aab945526764a240093dd7292f32cb8a3494d9a66251235330a2e68b22",
+    "/home/sunteng/HPXLoco_ht/HT_UMR_cpp_integration/robot_configs/local_regions/piplus_40v_0908.json": "280fa70509ce2901d768c1b60144cb57ed6e3a362c328f64d4740f37ddbb205f",
+    "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/scripts/local_regions/prepare.py": "d27d786638d761184ab7739a09380316cbcbf04c582a809c158b67b6f1bdceda",
+    "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/scripts/local_regions/clipped_surface.py": "9cff5f947a4dd8dcdaf85b2af6cb16e9cc32777ced94735d5af369ad2afa0874"
+  },
+  "inputs_unchanged": true,
+  "recovery_parity_exact": true,
+  "memory_rejection_parity": true,
+  "experiment_completed": true
+}

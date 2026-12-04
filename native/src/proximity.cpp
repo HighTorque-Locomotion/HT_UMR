@@ -2,9 +2,11 @@
 #include "umr/kdtree.hpp"
 #include "umr/numerics.hpp"
 #include "umr/sort.hpp"
+#include "umr/value.hpp"
 #include <algorithm>
 #include <cmath>
 #include <memory>
+#include <limits>
 #include <numeric>
 #include <stdexcept>
 // libspatialindex 2.1 C ABI, also used by the reference Rtree 1.x wrapper.
@@ -19,6 +21,7 @@ void *Index_CreateWithStream(void *,
                              int (*)(int64_t *, double **, double **,
                                      uint32_t *, unsigned char **, size_t *));
 void Index_Destroy(void *);
+int Index_Intersects_id(void *, double *, double *, uint32_t, int64_t **, uint64_t *);
 int Index_Intersects_id_v(void *, int64_t, uint32_t, uint64_t, uint64_t,
                           uint64_t, void *, void *, void *, void *, int64_t *);
 }
@@ -57,6 +60,76 @@ int next_box(int64_t *id, double **lo, double **hi, uint32_t *dim,
   *data = nullptr;
   *len = 0;
   return 0;
+}
+// The C stream callback is thread-local, and must be restored even if an
+// allocation failure escapes construction of the index.
+struct StreamScope {
+  Stream *previous;
+  explicit StreamScope(Stream &value) : previous(stream) { stream = &value; }
+  ~StreamScope() { stream = previous; }
+};
+struct Candidates {
+  std::vector<int64_t> ids;
+  std::vector<uint64_t> counts;
+};
+Candidates vector_candidates(void *tree, std::vector<Vec3> &mins,
+                             std::vector<Vec3> &maxs) {
+  const size_t n = mins.size();
+  Candidates result;
+  if (n > size_t(std::numeric_limits<int64_t>::max()) ||
+      n > result.ids.max_size() / 2)
+    throw std::length_error("RTree query batch is too large");
+  result.ids.resize(2 * n);
+  result.counts.resize(n);
+  size_t offn = 0, offi = 0;
+  while (offn < n) {
+    int64_t nr = 0;
+    const int error = Index_Intersects_id_v(
+        tree, n - offn, 3, result.ids.size() - offi, 3, 1,
+        mins.data() + offn, maxs.data() + offn,
+        result.ids.data() + offi, result.counts.data() + offn, &nr);
+    if (error || nr < 0 || uint64_t(nr) > n - offn)
+      throw std::runtime_error("RTree intersection failure");
+    for (int64_t j = 0; j < nr; ++j) {
+      const auto count = result.counts[offn + size_t(j)];
+      if (count > result.ids.size() - offi)
+        throw std::runtime_error("RTree returned invalid candidate counts");
+      offi += size_t(count);
+    }
+    offn += size_t(nr);
+    if (offn < n) {
+      const auto needed = result.counts[offn];
+      if (result.ids.size() > result.ids.max_size() / 2 ||
+          needed > result.ids.max_size() - 2 * result.ids.size())
+        throw std::length_error("RTree candidate capacity overflow");
+      const size_t capacity = 2 * result.ids.size() + size_t(needed);
+      if (capacity <= result.ids.size())
+        throw std::runtime_error("RTree candidate query made no progress");
+      result.ids.resize(capacity);
+    }
+  }
+  result.ids.resize(offi);
+  return result;
+}
+Candidates scalar_candidates(void *tree, std::vector<Vec3> &mins,
+                             std::vector<Vec3> &maxs) {
+  Candidates result;
+  result.counts.reserve(mins.size());
+  for (size_t i = 0; i < mins.size(); ++i) {
+    int64_t *raw = nullptr;
+    uint64_t count = 0;
+    const int error = Index_Intersects_id(tree, mins[i].data(), maxs[i].data(),
+                                         3, &raw, &count);
+    // The C API owns this allocation, even when returning an error.
+    std::unique_ptr<int64_t, decltype(&Index_Free)> ids(raw, Index_Free);
+    if (error || (count && !raw))
+      throw std::runtime_error("RTree scalar intersection failure");
+    if (count > result.ids.max_size() - result.ids.size())
+      throw std::length_error("RTree scalar candidate capacity overflow");
+    result.counts.push_back(count);
+    if (count) result.ids.insert(result.ids.end(), raw, raw + size_t(count));
+  }
+  return result;
 }
 } // namespace
 ClippedMesh clip_region_mesh(const std::vector<Vec3> &vertices,
@@ -120,7 +193,8 @@ ClippedMesh clip_region_mesh(const std::vector<Vec3> &vertices,
 }
 SurfaceProjection project_surface(const std::vector<Vec3> &vertices,
                                   const std::vector<Face> &faces,
-                                  const std::vector<Vec3> &queries) {
+                                  const std::vector<Vec3> &queries,
+                                  ProximityOptions options) {
   SurfaceProjection out;
   if (queries.empty())
     return out;
@@ -161,15 +235,15 @@ SurfaceProjection project_surface(const std::vector<Vec3> &vertices,
   if (!property || IndexProperty_SetDimension(property.get(), 3) ||
       IndexProperty_SetIndexStorage(property.get(), 0))
     throw std::runtime_error("RTree property failure");
-  auto previous = stream;
-  stream = &boxes;
-  void *raw = Index_CreateWithStream(property.get(), next_box);
-  stream = previous;
+  void *raw;
+  {
+    StreamScope callback_stream(boxes);
+    raw = Index_CreateWithStream(property.get(), next_box);
+  }
   std::unique_ptr<void, decltype(&Index_Destroy)> tree(raw, Index_Destroy);
   if (!tree) {
-    auto msg = Error_GetLastErrorMsg();
-    std::string error = msg ? msg : "unknown";
-    Index_Free(msg);
+    std::unique_ptr<char, decltype(&Index_Free)> msg(Error_GetLastErrorMsg(), Index_Free);
+    std::string error = msg ? msg.get() : "unknown";
     throw std::runtime_error("RTree stream construction failure: " + error);
   }
   std::vector<Vec3> refs;
@@ -177,35 +251,50 @@ SurfaceProjection project_surface(const std::vector<Vec3> &vertices,
     if (referenced[i])
       refs.push_back(vertices[i]);
   KDTree kd(refs);
-  auto nearest = kd.query(queries, 1);
-  std::vector<Vec3> mins(queries.size()), maxs(queries.size());
-  for (size_t i = 0; i < queries.size(); ++i) {
-    auto d = sub(queries[i], refs[nearest[i]]);
-    double distance =
-        std::sqrt((d[0] * d[0] + d[1] * d[1]) + d[2] * d[2]) + 1e-8;
-    for (int k = 0; k < 3; ++k) {
-      mins[i][k] = queries[i][k] - distance;
-      maxs[i][k] = queries[i][k] + distance;
-    }
-  }
+  // Avoid 16 * face_count overflow. This integer division is exactly the
+  // original floor(limit / (16 * face_count)), with a minimum chunk of one.
+  const uint64_t chunk_limit = std::max<uint64_t>(
+      1, (options.candidate_memory_limit / 16) / faces.size());
+  const size_t chunk = size_t(std::min<uint64_t>(chunk_limit, queries.size()));
   std::vector<uint64_t> counts(queries.size());
-  out.candidate_ids.resize(2 * queries.size());
-  size_t offn = 0, offi = 0;
-  while (offn < queries.size()) {
-    int64_t nr = 0;
-    int error = Index_Intersects_id_v(
-        tree.get(), queries.size() - offn, 3, out.candidate_ids.size() - offi,
-        3, 1, mins.data() + offn, maxs.data() + offn,
-        out.candidate_ids.data() + offi, counts.data() + offn, &nr);
-    if (error || nr < 0)
-      throw std::runtime_error("RTree intersection failure");
-    for (int64_t j = 0; j < nr; ++j)
-      offi += counts[offn + j];
-    offn += nr;
-    if (offn < queries.size())
-      out.candidate_ids.resize(2 * out.candidate_ids.size() + counts[offn]);
+  for (size_t start = 0; start < queries.size();) {
+    const size_t n = std::min(chunk, queries.size() - start);
+    std::vector<Vec3> query(queries.begin() + start, queries.begin() + start + n);
+    auto nearest = kd.query(query, 1);
+    std::vector<Vec3> mins(n), maxs(n);
+    for (size_t i = 0; i < n; ++i) {
+      auto d = sub(query[i], refs[nearest[i]]);
+      double distance =
+          std::sqrt((d[0] * d[0] + d[1] * d[1]) + d[2] * d[2]) + 1e-8;
+      for (int k = 0; k < 3; ++k) {
+        mins[i][k] = query[i][k] - distance;
+        maxs[i][k] = query[i][k] + distance;
+      }
+    }
+    Candidates candidates;
+    try {
+      candidates = vector_candidates(tree.get(), mins, maxs);
+    } catch (const std::exception &) {
+      // Trimesh retries this chunk with scalar intersections when the vector
+      // API (including its candidate allocation) fails. Retry exactly once;
+      // a scalar allocation/query failure propagates, never loops.
+      candidates = scalar_candidates(tree.get(), mins, maxs);
+    }
+    // Python checks accumulated candidate bytes after each complete chunk and
+    // before appending it. Division prevents overflow in total * 400.
+    const uint64_t allowed = options.candidate_memory_limit / 400;
+    if (out.candidate_ids.size() > allowed ||
+        candidates.ids.size() > allowed - out.candidate_ids.size()) {
+      const auto total = uint64_t(out.candidate_ids.size()) + uint64_t(candidates.ids.size());
+      throw Error("MemoryError", std::to_string(total) +
+                  " candidate faces exceeds `_MEMORY_LIMIT`");
+    }
+    if (candidates.ids.size() > out.candidate_ids.max_size() - out.candidate_ids.size())
+      throw std::length_error("RTree combined candidate capacity overflow");
+    out.candidate_ids.insert(out.candidate_ids.end(), candidates.ids.begin(), candidates.ids.end());
+    std::copy(candidates.counts.begin(), candidates.counts.end(), counts.begin() + start);
+    start += n;
   }
-  out.candidate_ids.resize(offi);
   out.candidate_counts.assign(counts.begin(), counts.end());
   std::vector<std::array<Vec3, 3>> candidate_triangles;
   std::vector<Vec3> points;

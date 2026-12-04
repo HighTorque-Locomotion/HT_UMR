@@ -1,0 +1,29 @@
+THREE.FBXLoader: Vertex has more than 4 skinning weights assigned to vertex. Deleting additional weights.
+[NRFBX] exported mesh=c_skin_mid1 vertices=108279 faces=36093 bones=68
+[HumanoidRetarget] body_segment_module=retarget_body_segment_surface_hoi_hsi schema=smplx_55_to_19_upper_arm_v1 segments=19
+[HumanoidRetarget] source=/home/sunteng/HPXLoco_ht/native_full_20261201/joblib_serialized_sources_build3/nr/motions.pkl format=nr_fbx_bvh seq=motion frames=13 fps=90.001
+[NRSource] export FBX skin: node --no-warnings --experimental-loader /home/sunteng/HPXLoco_ht/native_exact_20261201/repo/scripts/nr_three_loader.mjs /home/sunteng/HPXLoco_ht/native_exact_20261201/repo/scripts/export_nr_fbx_skin.mjs /home/sunteng/HPXLoco_ht/native_exact_20261201/repo/sample_data/nr/xuzeyan_seat09/Character_xuzeyan_Rig_v03.fbx /tmp/nr_fbx_ofo4zoyq/asset.json
+[HumanoidRetarget] inferred robot_height=1.27350 from slots sample=unitree_g1 field=target_points mode=y_extent
+[HumanoidRetarget] source slots=nr_fbx center_mode=spine1 template_center=[1.9300000531075057e-06, 0.9916273355484009, 0.011152620427310467]
+[HumanoidRetarget][UniformSurface] preselected 32/64 correspondence slots with joint source/robot FPS before dynamic FBX skinning
+[HumanoidRetarget] bound uniform NR FBX slots: slots=32 error_mean=0.00000 error_p95=0.00000
+[HumanoidRetarget] human_height=1.81057 robot_height=1.27350 smpl_scale=0.703368 ground_z=0.00000 source_ground_align=none source_template=nr_fbx
+[SurfaceRetarget][GroundContactMap] slots=32, frames=13, min=0.0000, p5=0.0205, p50=0.7769, max=1.2348, snap<0.0050m=13/416
+[HumanoidRetarget] NR_FBX has no semantic body segmentation; uniformly sampled 32/64 slots (body-segment configured total=456)
+[HumanoidRetarget][GroundContactMap] active selected slots under threshold=0.1000: min=4, mean=4.00, max=4, active_frames=13/13, selected_slots=32, max_points=128
+[HumanoidRetarget][GroundContactAnchor] snapped-to-zero selected slots: min=1, mean=1.00, max=1, active_frames=13/13, cost=5.0000
+[HumanoidRetarget][UniformSurface] point_cost=8.9474 normal_cost=1.7763 selected=32
+[HumanoidRetarget][WARN] source has no semantic body segmentation; disabling semantic self-contact map.
+[HumanoidRetarget][JointLimit] configured=8 matched_same_name=8 scalar_joints=29
+[HumanoidRetarget][StepLimit] dof_max_dq_box configured=0 matched_same_name=0
+[HumanoidRetarget] robot slot bind pose=tpose qpos_joints=4 source_model=nr_fbx
+[HumanoidRetarget] bound robot slots: slots=32, visual_geoms=35, point_cloud_center=body:waist_yaw_link
+[HumanoidRetarget] robot slot bind pose=tpose qpos_joints=4 source_model=nr_fbx
+[HumanoidRetarget] bound robot slots: slots=64, visual_geoms=35, point_cloud_center=body:waist_yaw_link
+[HumanoidRetarget][UniformSurface] retained full robot slot binding for visualization: 64 slots
+[HumanoidRetarget][SurfaceNormal] reference-pose normal offset magnitude: mean=1.29437, p95=1.94542, max=1.97300
+[HumanoidRetarget][SurfaceNormal] mode=tpose_offset: transported robot T-pose normals through NR FBX bound-face deformation.
+[HumanoidRetarget] scalar_joints=29 robot_xml=/home/sunteng/HPXLoco_ht/GMR/assets/unitree_g1/result.floating_mjcf.xml
+[HumanoidRetarget] retarget forward:   0%|          | 0/13 [00:00<?, ?it/s][HumanoidRetarget] retarget forward: 100%|██████████| 13/13 [00:00<00:00, 227.73it/s]
+[HumanoidRetarget][TrajectoryFilter] mode=lqr data=1 vel=0 acc=0.1 jerk=0.01 root_translation=True anchor_start=1 anchor_end=1 step_p95 0.0909422->0.0906449 accel_p95 0.0296863->0.0280429 jerk_p95 0.0311539->0.0215725
+[HumanoidRetarget] saved /home/sunteng/HPXLoco_ht/native_full_20261201/joblib_serialized_sources_build3/nr/result.npz qpos=(13, 36) cost mean=0.505121 max=0.656909

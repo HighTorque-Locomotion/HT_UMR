@@ -1,0 +1,8 @@
+ro	/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/robot_configs	/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/robot_configs
+ro	/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/assets	/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/assets
+ro	/home/sunteng/HPXLoco_ht/HT_UMR_cpp_integration/humanoid_retarget_defaults.json	/home/sunteng/HPXLoco_ht/HT_UMR_cpp_integration/humanoid_retarget_defaults.json
+ro	/home/sunteng/HPXLoco_ht/HT_UMR_cpp_integration/output/piplus_validation/prepared	/home/sunteng/HPXLoco_ht/HT_UMR_cpp_integration/output/piplus_validation/prepared
+ro	/home/sunteng/HPXLoco_ht/native_full_20261201/piplus_soccer/config.json	/home/sunteng/HPXLoco_ht/native_full_20261201/piplus_soccer/config.json
+ro	/home/sunteng/HPXLoco_ht/UMR/smpl/SMPLX_NEUTRAL.npz	/home/sunteng/HPXLoco_ht/UMR/smpl/SMPLX_NEUTRAL.npz
+ro	/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/sample_data/omnicontact/soccer/case3_kick_right/20260330000586_1_1775269234/motion_actor.npz	/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/sample_data/omnicontact/soccer/case3_kick_right/20260330000586_1_1775269234/motion_actor.npz
+rw	/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/deployment_final_v1/piplus/robot_assets	/home/sunteng/HPXLoco_ht/HT_UMR_cpp_integration/assets/piplus_40v_0908

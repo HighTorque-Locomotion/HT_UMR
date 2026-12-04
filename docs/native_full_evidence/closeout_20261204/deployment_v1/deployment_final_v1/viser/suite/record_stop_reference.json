@@ -1,0 +1,56 @@
+[
+  {
+    "save_immediately": true,
+    "transfer_uuid": "TRANSFER_UUID",
+    "filename": "motion_TIME.mp4",
+    "mime_type": "video/mp4",
+    "part_count": 1,
+    "size_bytes": 2231,
+    "type": "FileTransferStartDownload"
+  },
+  {
+    "source_component_uuid": null,
+    "transfer_uuid": "TRANSFER_UUID",
+    "part_index": 0,
+    "content": {
+      "size": 2231,
+      "sha256": "e8eed1cbb2fee3a249f9a14605e27cac2f4c9c04ca20388553b50fe0b76270c6"
+    },
+    "type": "FileTransferPart"
+  },
+  {
+    "uuid": "Record screen (Ctrl+V)",
+    "updates": {
+      "label": "Record screen (Ctrl+V)"
+    },
+    "type": "GuiUpdateMessage"
+  },
+  {
+    "uuid": "Record screen (Ctrl+V)",
+    "updates": {
+      "color": null
+    },
+    "type": "GuiUpdateMessage"
+  },
+  {
+    "uuid": "Record screen (Ctrl+V)",
+    "updates": {
+      "disabled": false
+    },
+    "type": "GuiUpdateMessage"
+  },
+  {
+    "uuid": "UUID",
+    "updates": {
+      "disabled": false
+    },
+    "type": "GuiUpdateMessage"
+  },
+  {
+    "uuid": "Refresh",
+    "updates": {
+      "disabled": false
+    },
+    "type": "GuiUpdateMessage"
+  }
+]

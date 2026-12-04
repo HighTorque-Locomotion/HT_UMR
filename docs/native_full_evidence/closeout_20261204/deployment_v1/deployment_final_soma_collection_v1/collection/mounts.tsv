@@ -1,0 +1,9 @@
+ro	/home/sunteng/HPXLoco_ht/native_full_20261201/joblib_collection_full_build2/config.json	/home/sunteng/HPXLoco_ht/native_full_20261201/joblib_collection_full_build2/config.json
+ro	/home/sunteng/HPXLoco_ht/native_full_20261201/joblib_collection_full_build2/motions.pkl	/home/sunteng/HPXLoco_ht/native_full_20261201/joblib_collection_full_build2/motions.pkl
+ro	/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/robot_configs	/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/robot_configs
+ro	/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/assets	/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/assets
+ro	/home/sunteng/HPXLoco_ht/UMR/smpl/SMPLX_NEUTRAL.npz	/home/sunteng/HPXLoco_ht/UMR/smpl/SMPLX_NEUTRAL.npz
+ro	/home/sunteng/HPXLoco_ht/UMR/output/correspondence_unitree_g1_smplx_neutral_betas_c4eb7419e9/correspondence_slots_final.npz	/home/sunteng/HPXLoco_ht/UMR/output/correspondence_unitree_g1_smplx_neutral_betas_c4eb7419e9/correspondence_slots_final.npz
+ro	/home/sunteng/HPXLoco_ht/native_full_20261201/shared_full_config/binding.npz	/home/sunteng/HPXLoco_ht/native_full_20261201/shared_full_config/binding.npz
+ro	/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/humanoid_retarget_defaults.json	/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/humanoid_retarget_defaults.json
+rw	/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/deployment_final_soma_collection_v1/collection/robot_assets	/home/sunteng/HPXLoco_ht/GMR/assets/unitree_g1

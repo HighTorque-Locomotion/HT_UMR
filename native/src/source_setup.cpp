@@ -80,9 +80,17 @@ SmplSourceSetup prepare_smpl_source(Value &args,
                                       number(args, "seq_index"));
   out.sequence_key = std::move(selection.first);
   out.motion = std::move(selection.second);
-  out.frames = slice_frames(out.motion.pose.size(0), number(args, "start"),
+  out.frames = slice_frames(motion_frame_count(out.motion), number(args, "start"),
                             number(args, "end"), number(args, "stride"),
                             number(args, "max_frames"));
+  // Python allocates the missing translation after slicing pose, then indexes
+  // that short zero array with the original IDs (including its error behavior).
+  if (out.motion.translation_defaulted) {
+    out.motion.translation = at::zeros({static_cast<int64_t>(out.frames.size()), 3}, at::kFloat);
+    for (auto frame : out.frames)
+      if (frame < -static_cast<int64_t>(out.frames.size()) || frame >= static_cast<int64_t>(out.frames.size()))
+        throw Error("IndexError", "motion translation frame index out of bounds");
+  }
   auto &config = *args.find("config_data");
   auto template_cfg = config_section(config, "smpl_template");
   auto source = text(template_cfg, "source", "motion"),
@@ -577,7 +585,7 @@ SmplSourceSetup prepare_smpl_source(Value &args,
   o.metadata = {
       {"version", make_array("<i4", {1}, false, std::move(version))},
       {"source_data", unicode_scalar(fs::weakly_canonical(path).string())},
-      {"source_sequence_key", unicode_scalar(out.sequence_key)},
+      {"source_sequence_key", motion_sequence_key(out.motion, out.sequence_key)},
       {"template_name", unicode_scalar(out.template_name)},
       {"slots_path",
        unicode_scalar(fs::weakly_canonical(text(args, "slots")).string())}};

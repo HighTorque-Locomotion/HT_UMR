@@ -1,0 +1,12 @@
+[
+  {
+    "name": "process_2",
+    "executor": "process",
+    "workers": 2
+  },
+  {
+    "name": "thread_2",
+    "executor": "thread",
+    "workers": 2
+  }
+]

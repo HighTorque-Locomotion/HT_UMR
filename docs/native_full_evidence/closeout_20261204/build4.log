@@ -1,0 +1,327 @@
+[  1%] Built target umr-probe-mujoco
+[  1%] Built target umr-legacy-core-build
+[  1%] Built target umr-config
+[  1%] Built target umr-three-math
+[  1%] Built target umr-coacd
+[  2%] Built target umr-view-scene
+[  2%] Built target umr-process
+[ 26%] Built target umr-superlu
+[ 26%] Built target umr-viser-network
+[ 26%] Built target umr-view-ui-state
+[ 26%] Built target umr-probe-aten
+[ 26%] Built target umr-view-ui-panel
+[ 26%] Built target umr-viser-wire
+[ 27%] Built target umr-mujoco-simulate
+[ 27%] Built target umr-viser-playback
+[ 27%] Built target umr-viser-gui
+[ 27%] Built target umr-viser-bootstrap
+[ 27%] Built target umr-viser-image
+[ 28%] Built target umr-pillow-zlib
+[ 28%] Built target umr-viser-capture-protocol
+[ 28%] Built target umr-viser-render-requests
+[ 28%] Built target umr-viser-result-scan
+[ 29%] Built target umr-viser-tasks
+[ 29%] Built target umr-test-view-scene
+[ 29%] Built target umr-test-view-object-xml
+[ 29%] Built target umr-test-view-source-path
+[ 30%] Built target umr-test-view-all-scene
+[ 30%] Built target umr-test-view-ui-state
+[ 31%] Built target umr-test-view-ui-panel
+[ 31%] Built target umr-test-view-ui-tick
+[ 31%] Built target umr-test-viser-wire
+[ 31%] Built target umr-test-viser-playback
+[ 31%] Built target umr-test-viser-bootstrap
+[ 31%] Built target umr-test-viser-capture-protocol
+[ 31%] Built target umr-test-viser-result-scan
+[ 32%] Built target umr-test-viser-render-requests
+[ 32%] Built target umr-test-viser-tasks
+[ 32%] Built target umr-test-viser-network
+[ 33%] Built target umr-test-gpu-coordinator-host
+[ 33%] Built target umr-solver
+[ 34%] Built target umr-sparse
+[ 35%] Built target umr-storage
+[ 35%] Built target umr-robot-xml
+[ 35%] Built target umr-video
+[ 35%] Built target umr-viser-capsule
+[ 35%] Built target umr-viser-transport
+[ 35%] Built target umr-viser-buffer
+[ 35%] Built target umr-viser-codec
+[ 35%] Built target umr-viser-png
+[ 35%] Built target umr-test-python-string
+[ 35%] Built target umr-test-storage-generate
+[ 35%] Built target umr-test-chunks
+[ 36%] Built target umr-test-unicode-scalars
+[ 37%] Built target umr-test-solver-abi
+[ 38%] Built target umr-qp-replay
+[ 38%] Built target umr-test-sparse-validation
+[ 38%] Built target umr-test-sparse
+[ 38%] Built target umr-test-pickle
+[ 39%] Built target umr-test-robot-xml
+[ 39%] Built target umr-test-object-array
+[ 39%] Built target umr-test-atomic-result
+[ 39%] Built target umr-test-coacd
+[ 40%] Built target umr-test-three-math
+[ 40%] Built target umr-test-video
+[ 40%] Built target umr-test-viser-transport
+[ 40%] Built target umr-test-viser-capsule
+[ 40%] Built target umr-test-viser-buffer
+[ 40%] Built target umr-test-viser-gui
+[ 40%] Built target umr-test-viser-image
+[ 40%] Built target umr-test-viser-codec
+[ 40%] Built target umr-test-viser-png
+[ 40%] Built target umr-numerics
+[ 40%] Built target umr-soma-reader
+[ 41%] Built target umr-fbx-document
+[ 41%] Built target umr-view-capture
+[ 42%] Built target umr-viser-camera
+[ 43%] Built target umr-viser-delivery
+[ 43%] Built target umr-test-legacy-norm
+[ 44%] Built target umr-test-matmul
+[ 45%] Built target umr-test-sort
+[ 45%] Built target umr-test-random
+[ 46%] Built target umr-test-legacy-random
+[ 47%] Built target umr-test-soma-reader
+[ 47%] Built target umr-test-fbx-document
+[ 47%] Built target umr-test-view-capture
+[ 47%] Built target umr-test-viser-camera
+[ 48%] Built target umr-test-viser-delivery
+[ 49%] Built target umr-test-viser-camera-handle
+[ 49%] Built target umr-kinematics
+[ 49%] Built target umr-qp-step
+[ 49%] Built target umr-soma-kinematics
+[ 49%] Built target umr-nr-fbx
+[ 49%] Built target umr-mesh-process
+[ 49%] Built target umr-test-legacy-core
+[ 49%] Built target umr-test-qp-step
+[ 49%] Built target umr-test-kinematics
+[ 49%] Built target umr-test-cache-reuse
+[ 50%] Built target umr-test-soma-kinematics
+[ 50%] Built target umr-test-soma-bvh-pose
+[ 50%] Built target umr-test-mesh-process
+[ 50%] Built target umr-test-mesh-winding
+[ 50%] Built target umr-test-convex-components
+[ 50%] Built target umr-test-nr-fbx
+[ 50%] Built target umr-test-normal-backend
+[ 50%] Built target umr-lqr
+[ 50%] Built target umr-gpu-batch
+[ 50%] Built target umr-frame
+[ 52%] Built target umr-kdtree
+[ 52%] Built target umr-collision-assets
+[ 52%] Built target umr-grail-usd
+[ 52%] Built target umr-scipy-rotation
+[ 52%] Built target umr-lafan
+[ 53%] Built target umr-test-frame
+[ 53%] Built target umr-test-frame-cache-reuse
+[ 54%] Built target umr-frame-replay
+[ 54%] Built target umr-test-source-cache
+[ 54%] Built target umr-test-lqr
+[ 54%] Built target umr-test-kdtree
+[ 54%] Built target umr-test-mesh-binding
+[ 54%] Built target umr-test-robot-mesh
+[ 54%] Built target umr-test-slots
+[ 54%] Built target umr-test-slot-decode
+[ 55%] Built target umr-test-source-surface
+[ 55%] Built target umr-test-source-contacts
+[ 55%] Built target umr-test-prepared-source-contacts
+[ 55%] Building CXX object CMakeFiles/umr-body-model.dir/src/motion.cpp.o
+[ 56%] Built target umr-test-collision-assets
+[ 56%] Built target umr-test-grail-usd
+[ 56%] Built target umr-test-scipy-rotation
+[ 56%] Built target umr-test-segment-config
+[ 57%] Built target umr-test-lafan
+[ 57%] Built target umr-test-gpu-operator
+[ 57%] Built target umr-proximity
+[ 57%] Built target umr-test-proximity-candidates
+[ 57%] Linking CXX static library libumr-body-model.a
+[ 57%] Built target umr-body-model
+[ 58%] Built target umr-nr-source
+[ 59%] Built target umr-soma-body
+[ 60%] Built target umr-mhr
+[ 60%] Built target umr-soma-tetra
+[ 61%] Built target umr-training
+[ 61%] Built target umr-soma-rig
+[ 61%] Built target umr-soma-laplacian
+[ 62%] Built target umr-soma-regressor
+[ 62%] Built target umr-soma-quaternion
+[ 63%] Built target umr-soma-skinning
+[ 64%] Built target umr-warp-alignment
+[ 65%] Built target umr-label-transfer
+[ 66%] Built target umr-object-source
+[ 67%] Built target umr-local-regions
+[ 68%] Built target umr-grail-motion
+[ 68%] Built target umr-view-data
+[ 68%] Built target umr-hsi-config
+[ 68%] Built target umr-view-objects
+[ 68%] Built target umr-lafan-convert
+[ 69%] Built target umr-character
+[ 69%] Linking CXX executable umr-test-motion
+[ 69%] Linking CXX executable umr-test-smplx
+[ 69%] Linking CXX executable umr-test-hsi-motion
+[ 69%] Built target umr-test-smplx
+[ 69%] Built target umr-test-hsi-motion
+[ 69%] Built target umr-test-motion
+[ 69%] Linking CXX executable umr-test-body-runtime
+[ 69%] Linking CXX executable umr-test-training
+[ 69%] Linking CXX executable umr-test-local-regions
+[ 69%] Built target umr-test-body-runtime
+[ 69%] Built target umr-test-local-regions
+[ 69%] Built target umr-test-training
+[ 69%] Linking CXX executable umr-test-training-data
+[ 69%] Linking CXX executable umr-test-training-schedule
+[ 69%] Linking CXX executable umr-test-training-geometry
+[ 69%] Built target umr-test-training-data
+[ 69%] Built target umr-test-training-schedule
+[ 69%] Linking CXX executable umr-test-training-surface
+[ 70%] Built target umr-test-training-geometry
+[ 70%] Linking CXX executable umr-test-training-exterior
+[ 70%] Linking CXX executable umr-test-proximity
+[ 70%] Built target umr-test-training-surface
+[ 70%] Linking CXX executable umr-test-soma-body
+[ 70%] Built target umr-test-training-exterior
+[ 70%] Linking CXX executable umr-test-soma-motion
+[ 70%] Built target umr-test-proximity
+[ 70%] Linking CXX executable umr-test-soma-invalid
+[ 70%] Built target umr-test-soma-body
+[ 71%] Linking CXX executable umr-test-mhr
+[ 72%] Built target umr-test-soma-motion
+[ 72%] Linking CXX executable umr-test-soma-tetra
+[ 72%] Built target umr-test-soma-invalid
+[ 72%] Linking CXX executable umr-test-soma-laplacian
+[ 72%] Built target umr-test-mhr
+[ 72%] Linking CXX executable umr-test-soma-rig
+[ 72%] Built target umr-test-soma-tetra
+[ 72%] Built target umr-test-soma-laplacian
+[ 72%] Linking CXX executable umr-test-soma-regressor
+[ 72%] Linking CXX executable umr-test-warp-alignment
+[ 72%] Built target umr-test-soma-rig
+[ 72%] Linking CXX executable umr-test-soma-public-rig
+[ 72%] Built target umr-test-soma-regressor
+[ 72%] Linking CXX executable umr-test-soma-quaternion
+[ 72%] Built target umr-test-warp-alignment
+[ 72%] Linking CXX executable umr-test-soma-skinning
+[ 72%] Built target umr-test-soma-public-rig
+[ 72%] Linking CXX executable umr-test-object-motion
+[ 72%] Built target umr-test-soma-quaternion
+[ 72%] Linking CXX executable umr-test-object-surface
+[ 72%] Built target umr-test-soma-skinning
+[ 72%] Linking CXX executable umr-test-object-source
+[ 72%] Built target umr-test-object-motion
+[ 72%] Linking CXX executable umr-test-object-collision
+[ 72%] Built target umr-test-object-surface
+[ 73%] Linking CXX executable umr-test-grail-motion
+[ 73%] Built target umr-test-object-source
+[ 73%] Linking CXX executable umr-test-nr-source
+[ 74%] Built target umr-test-object-collision
+[ 74%] Linking CXX executable umr-test-label-transfer
+[ 74%] Built target umr-test-grail-motion
+[ 74%] Linking CXX executable umr-test-view-data
+[ 74%] Built target umr-test-nr-source
+[ 74%] Linking CXX executable umr-test-view-objects
+[ 74%] Built target umr-test-label-transfer
+[ 74%] Linking CXX executable umr-test-view-obj-mesh
+[ 74%] Built target umr-test-view-data
+[ 74%] Linking CXX executable umr-test-lafan-convert
+[ 74%] Built target umr-test-view-objects
+[ 74%] Linking CXX executable umr-test-character
+[ 74%] Built target umr-test-view-obj-mesh
+[ 74%] Linking CXX executable umr-test-character-collection
+[ 74%] Built target umr-test-lafan-convert
+[ 74%] Built target umr-mhr-identity
+[ 74%] Built target umr-soma-skeleton
+[ 74%] Built target umr-soma-procedural
+[ 75%] Built target umr-test-character
+[ 76%] Built target umr-composite-racket
+[ 76%] Built target umr-grail-assets
+[ 77%] Built target umr-character-surface
+[ 77%] Built target umr-view-render
+[ 77%] Built target umr-test-character-collection
+[ 78%] Linking CXX executable umr-test-mhr-identity
+[ 78%] Linking CXX executable umr-test-soma-skeleton
+[ 78%] Linking CXX executable umr-test-soma-procedural
+[ 78%] Built target umr-test-soma-procedural
+[ 78%] Linking CXX executable umr-test-grail-assets
+[ 78%] Built target umr-test-mhr-identity
+[ 78%] Built target umr-test-soma-skeleton
+[ 78%] Linking CXX executable umr-test-composite-racket
+[ 78%] Linking CXX executable umr-test-view-render
+[ 78%] Built target umr-test-view-render
+[ 78%] Built target umr-test-composite-racket
+[ 78%] Linking CXX executable umr-test-character-segments
+[ 78%] Linking CXX executable umr-test-character-surface
+[ 78%] Built target umr-test-grail-assets
+[ 78%] Built target umr-soma-mhr-body
+[ 79%] Built target umr-view-glfw
+[ 79%] Built target umr-view-passive
+[ 79%] Built target umr-viser-scene
+[ 80%] Built target umr-viser-overlay
+[ 81%] Built target umr-viser-point-cloud
+[ 81%] Built target umr-character-arguments
+[ 81%] Built target umr-test-character-segments
+[ 82%] Linking CXX executable umr-test-viser-scene
+[ 83%] Built target umr-test-character-surface
+[ 83%] Linking CXX executable umr-test-viser-replacement
+[ 83%] Linking CXX executable umr-test-soma-mhr-body
+[ 83%] Built target umr-test-viser-scene
+[ 83%] Linking CXX executable umr-test-viser-overlay
+[ 83%] Built target umr-test-viser-replacement
+[ 83%] Linking CXX executable umr-test-viser-point-cloud
+[ 83%] Built target umr-test-soma-mhr-body
+[ 83%] Linking CXX executable umr-test-character-arguments
+[ 84%] Built target umr-test-viser-overlay
+[ 84%] Built target umr-test-viser-point-cloud
+[ 85%] Built target umr-soma-mhr-source
+[ 85%] Built target umr-view-viser
+[ 85%] Linking CXX executable umr-test-soma-mhr-source
+[ 85%] Built target umr-test-character-arguments
+[ 85%] Built target umr-source-features
+[ 85%] Built target umr-source-setup
+[ 86%] Built target umr-view-workflow
+[ 86%] Linking CXX executable umr-test-source-features
+[ 86%] Linking CXX executable umr-test-batch-source
+[ 86%] Built target umr-test-soma-mhr-source
+[ 86%] Linking CXX executable umr-test-soma-wrap
+[ 86%] Built target umr-test-source-features
+[ 87%] Built target umr-test-batch-source
+[ 87%] Linking CXX executable umr-test-view-arguments
+[ 88%] Linking CXX executable umr-test-shared-slots
+[ 88%] Built target umr-test-soma-wrap
+[ 88%] Linking CXX executable umr-test-view-glfw
+[ 88%] Built target umr-test-shared-slots
+[ 88%] Built target umr-test-view-arguments
+[ 88%] Linking CXX executable umr-test-view-passive
+[ 89%] Linking CXX executable umr-test-view-viser
+[ 90%] Built target umr-test-view-glfw
+[ 91%] Built target umr-retarget
+[ 92%] Built target umr-training-workflow
+[ 93%] Built target umr-test-view-passive
+[ 93%] Built target umr-region-prepare
+[ 93%] Built target umr-test-view-viser
+[ 93%] Built target umr-character-retarget
+[ 93%] Linking CXX executable umr-test-unified-retarget
+[ 94%] Linking CXX executable umr-test-warm-retarget
+[ 94%] Linking CXX executable umr-test-full-source
+[ 94%] Built target umr-test-unified-retarget
+[ 94%] Built target umr-test-warm-retarget
+[ 94%] Built target umr-test-full-source
+[ 94%] Linking CXX executable umr-test-parallel-retarget
+[ 94%] Linking CXX executable umr-test-fused-v4-retarget
+[ 94%] Linking CXX executable umr-test-qp-gpu-retarget
+[ 95%] Built target umr-test-parallel-retarget
+[ 96%] Built target umr-test-qp-gpu-retarget
+[ 96%] Built target umr-test-fused-v4-retarget
+[ 97%] Built target umr-pipeline
+[ 98%] Linking CXX executable umr-test-hsi-result
+[ 98%] Linking CXX executable umr-test-hsi-config
+[ 98%] Built target umr-character-pipeline
+[ 98%] Linking CXX executable umr-test-boneseed-templates
+[ 98%] Built target umr-test-hsi-result
+[ 98%] Built target umr-test-hsi-config
+[100%] Linking CXX executable umr-test-process
+[100%] Linking CXX executable umr-test-nr-config
+[100%] Built target umr-test-boneseed-templates
+[100%] Linking CXX executable umr-test-batch-executor
+[100%] Built target umr-test-process
+[100%] Linking CXX executable umr-native
+[100%] Built target umr-test-nr-config
+[100%] Built target umr-test-batch-executor
+[100%] Built target umr-native

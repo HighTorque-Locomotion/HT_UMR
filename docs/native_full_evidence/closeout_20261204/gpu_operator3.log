@@ -1,0 +1,5 @@
+openblas_core=Haswell problems=1134 frozen_problems=0 elements=105705
+mode=0 differences=16448 frozen_differences=0 signed_zero=10440
+mode=1 differences=0 frozen_differences=0 signed_zero=0
+mode=2 differences=6008 frozen_differences=0 signed_zero=0
+mode=3 differences=10440 frozen_differences=0 signed_zero=10440

@@ -1,0 +1,17 @@
+{
+  "normal_native": {
+    "region_audit.json": true
+  },
+  "rtree_error_python": {
+    "region_audit.json": true
+  },
+  "bad_alloc_python": {
+    "region_audit.json": true
+  },
+  "rtree_error_native": {
+    "region_audit.json": true
+  },
+  "bad_alloc_native": {
+    "region_audit.json": true
+  }
+}

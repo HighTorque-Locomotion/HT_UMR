@@ -1,0 +1,102 @@
+{
+  "mode": "acceptance",
+  "affinity": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14
+  ],
+  "openblas_coretype": "Haswell",
+  "hashes_before": {
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-native": "64a7ad35705f25ab52aa3962e424b930e247a78d24493a3d5746ce93a0ed5d45",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-unified-retarget": "71c78b78438a30d2f43e4c60046cf221243af3c08a43729245416c4de3817f8b",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-parallel-retarget": "7928ecd5f9d6219c574f6d69bd7c319121e4e29c024cb7254b11ada222698d53",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/final_artifacts_audit.y7dnepn0/normal_jacobian.cubin": "0ae01b1458fbc043e02460e2d248c8694a7893c08eef28012dcae1f5bf85b454"
+  },
+  "tasks": [
+    {
+      "name": "worker_recovery",
+      "command": [
+        "/home/sunteng/HPXLoco_ht/UMR/.venv/bin/python",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/native/tests/check_pipeline_worker_recovery.py",
+        "--work",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/independent_pipeline_20261203/work8",
+        "--native",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-native",
+        "--root",
+        "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo",
+        "--out",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/acceptance_v1/worker_recovery"
+      ],
+      "started": 1796349568.073243,
+      "status": "passed",
+      "returncode": 0,
+      "finished": 1796349573.652081
+    },
+    {
+      "name": "repeated_ownership",
+      "command": [
+        "/home/sunteng/HPXLoco_ht/UMR/.venv/bin/python",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/runner/measure_independent_pipelines.py",
+        "--work",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/independent_pipeline_20261203/work8",
+        "--native",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-native",
+        "--root",
+        "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo",
+        "--cases",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/acceptance_v1/repeated_cases.json",
+        "--baseline",
+        "process_2",
+        "--rounds",
+        "0",
+        "--out",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/acceptance_v1/repeated_ownership"
+      ],
+      "started": 1796349573.6786172,
+      "status": "passed",
+      "returncode": 0,
+      "finished": 1796349953.9034457
+    },
+    {
+      "name": "gpu_full32",
+      "command": [
+        "/home/sunteng/HPXLoco_ht/UMR/.venv/bin/python",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/runner/measure_parallel_backends.py",
+        "--binary",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-parallel-retarget",
+        "--cubin",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/final_artifacts_audit.y7dnepn0/normal_jacobian.cubin",
+        "--root",
+        "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo",
+        "--cases",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/acceptance_v1/gpu_cases.json",
+        "--baseline",
+        "cpu_thread_8",
+        "--timeout",
+        "1200",
+        "--manifest",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/final_artifacts_audit.y7dnepn0/full32_manifest.json",
+        "--rounds",
+        "0",
+        "--out",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/acceptance_v1/gpu_full32"
+      ],
+      "started": 1796349953.9178429,
+      "status": "passed",
+      "returncode": 0,
+      "finished": 1796350368.5274034
+    }
+  ],
+  "complete": true,
+  "hashes_after": {
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-native": "64a7ad35705f25ab52aa3962e424b930e247a78d24493a3d5746ce93a0ed5d45",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-unified-retarget": "71c78b78438a30d2f43e4c60046cf221243af3c08a43729245416c4de3817f8b",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-parallel-retarget": "7928ecd5f9d6219c574f6d69bd7c319121e4e29c024cb7254b11ada222698d53",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/final_artifacts_audit.y7dnepn0/normal_jacobian.cubin": "0ae01b1458fbc043e02460e2d248c8694a7893c08eef28012dcae1f5bf85b454"
+  }
+}

@@ -7,16 +7,25 @@ Worker subprocesses are the same native executable. There is no embedded Python,
 Python callback, Python subprocess or prerequisite Python data conversion in the
 native runtime. The original Python code remains an offline reference.
 
-The complete migration is still under acceptance. A successful default path does
-not establish equivalence for every configuration, malformed input or legacy
-backend. The governing plan is
+The runtime migration and the four identified compatibility repairs are implemented.
+Final-bundle acceptance passed the eight workflows documented below. Four matched
+three-round timing matrices and full-trajectory CPU/GPU correctness checks passed;
+see the closeout report for the measured performance and publication record.
+The governing plan is
 [`full-native-workflow`](../docs/superpowers/plans/2026-12-01-full-native-workflow.md);
 [`feature_contract.json`](feature_contract.json) distinguishes implemented paths,
 parsing checks, execution fixtures and remaining coverage.
 
-## Confirmed compatibility defects (2026-12-03)
+## Compatibility closeout (2026-12-04)
 
-The current general SMPL/SMPL-X motion loader does not accept the original Pickle/Joblib multi-motion collections. Proximity queries also lack the original scalar fallback after vector-query failure and its candidate-memory guard. These are reproduced/confirmed migration defects, not merely untested options. See the [updated audit](../docs/native_compatibility_audit_20261203.md) for evidence and scoped GPU repeatability results.
+The four confirmed defects are repaired: general Pickle/Joblib multi-motion input,
+proximity scalar fallback and memory budgeting, and SOMA joint-name audit metadata.
+The collection loader passed 83 reference cases and full 3,945-frame G1 output
+comparison. The final bundle also passed eight isolated workflows without Python,
+including full G1/PiPlus, GPU eight-motion export, cold build/train/retarget and viewers.
+See the [closeout report](../docs/native_delivery_closeout_20261204.md) for exact
+artifact identities, validation scopes and final matched measurements. YAML boundary
+compatibility remains deferred by the user.
 
 ## What runs natively
 
@@ -27,7 +36,7 @@ The current general SMPL/SMPL-X motion loader does not accept the original Pickl
 | G1 / PiPlus | Original sequential warm starts, forward/reverse selection, all QP assembly, pinned Rust Clarabel, MuJoCo integration and SuperLU LQR | G1 7,890 directional states; PiPlus 5,771-frame soccer; all 12 final fields exact; original dance failure at frame 2,080 preserved |
 | Correspondence | Native mesh sampling, original RNG consumption, normalization, training, AdamW, scheduling, checkpoint and slot export | 4,096-point / 500-epoch CUDA fixture plus CPU component cases; [standalone dataset CLI](../docs/native_dataset_cli.md) |
 | MimicKit Character | Raw PKL/YAML/MJCF, original exponential-map FK, binding, dataset, training, retarget and orchestration | [Full 78-frame / 4,096-point / 500-epoch cold workflow](../docs/native_character_migration.md), including isolated deployment |
-| SOMA / BONES-SEED | Raw BVH/USD, fixed body, MHR CPU identity/shape transfer, procedural transforms, native Warp cold compilation | CPU mid/low/XLO 37-frame exact cases; default GPU MHR equality remains blocked by original self-variation |
+| SOMA / BONES-SEED | Raw BVH/USD, fixed body, MHR CPU identity/shape transfer, procedural transforms, native Warp cold compilation | CPU mid/low/XLO 37-frame exact cases; GPU MHR small differences quantified and accepted for the tested 37-frame identity fixture |
 | NR | Raw FBX/BVH, original preparation, reduced mesh and retarget | [NR evidence](../docs/native_full_evidence/nr/), complete 5,509-frame fixture |
 | AdaPT / objects | Racket composition, object contacts/collisions, asset preparation and correspondence viewer | [AdaPT evidence](../docs/native_full_evidence/adapt/), complete 3,945-frame case |
 | HSI / HiPHI / GRAIL | Joblib input, native CoACD/OpenUSD assets, prepare/build/train/retarget orchestration and metadata | [GRAIL](../docs/native_full_evidence/grail/) and [object/HSI](../docs/native_full_evidence/object_hsi/) cases, including full GRAIL and worker failure checks |
@@ -44,7 +53,7 @@ The cached and uncached streaming reference paths have different floating-point
 operation orders. Native `retarget-batch` preserves each path separately; it does
 not silently substitute the cache path for uncached processing.
 
-Latest compatibility changes and versioned evidence: [2026-12-02 continuation](../docs/native_continuation_20261202.md).
+Latest compatibility changes and versioned evidence: [2026-12-04 closeout](../docs/native_delivery_closeout_20261204.md). The [2026-12-02 continuation](../docs/native_continuation_20261202.md) remains historical evidence.
 
 Current targeted optimization and full mixed-motion evidence: [source-contact grouping reuse](../docs/native_source_contact_optimization.md).
 
@@ -120,16 +129,21 @@ SOMA assets retain original discovery and `UMR_SOMA_ASSETS_PATH` behavior.
 default resources resolve relative to the executable and cache under
 `$HOME/.cache/umr/warp`. Vendor TorchScript `.pt` files load directly in C++.
 
-## Open release gates
+## Accepted limits and remaining release work
 
-- Default GPU SOMA/MHR original atomic/sparse reductions self-vary; deterministic
-  or shared-fit diagnostics are not accepted replacements for that baseline.
-- Dynamic configuration, legacy scalar/schema and malformed-input envelope;
-  historical `cpp`/`cpp_core` selector compatibility must not silently substitute
-  different numerical semantics.
-- Remaining source-specific isolated deployment and viewer/lifecycle branches.
-- Complete cold/warm batch end-to-end performance matrix, mixed full motions,
-  final current-binary regression, independent whole-branch review and release.
+- SOMA/MHR GPU differences are quantified and accepted for the tested 37-frame
+  nonzero-identity fixture; bitwise equality is not claimed. Original atomic/sparse
+  reductions are retained, without replacing the baseline by deterministic diagnostics.
+- YAML boundary compatibility is deferred by the user. Historical `cpp`/`cpp_core`
+  semantics remain distinct; their selector does not promise equality to native.
+- The final relocated bundle passed eight scoped no-Python workflows, including
+  EGL video generation and Viser capture. EGL pixel equality is not claimed.
+- Final matched performance reporting and release publication remain in progress.
+
+CPU independent mode assigns fixed trajectory partitions to process or thread
+workers, each owning read/source/retarget/filter/save. The separate single-process
+GPU route batches supported CUDA operators across trajectories; FK and QP remain
+on CPU. See the [closeout architecture](../docs/native_delivery_closeout_20261204.md).
 
 All original runtime Python files remain in the repository as reference. Their
 presence is distinct from runtime dependence; the native dependency closure is

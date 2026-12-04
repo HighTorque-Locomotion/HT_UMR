@@ -1,0 +1,604 @@
+{
+  "date": "2026-12-04",
+  "scope": "Read-only source/evidence inventory; no new execution tests or performance claims. Snapshot before final motion-boundary build/package freeze.",
+  "contract": "native/feature_contract.json",
+  "contract_sha256": "3149ce14d35e2e7c96551f5b83568c009afa47e13ac3490196d44649beac3673",
+  "major_entrypoint_count": 22,
+  "entrypoints": [
+    {
+      "source": "scripts/build_adapt_correspondence_dataset.py",
+      "native_owner": "native/src/correspondence_dataset.cpp",
+      "owner_present": true,
+      "implementation": "present; scoped evidence, not all-input equivalence",
+      "historical_evidence": [
+        {
+          "path": "docs/native_full_evidence/adapt/validation.json",
+          "exists": true,
+          "sha256": "c9552b67f45fcf8d2805315a170d57c7142761ac677394cb7d8e7e4f16dfc213"
+        }
+      ],
+      "closeout_disposition": "shared_path_targeted_regression_required",
+      "reason": "Dataset motion template selection uses select_smpl_motion; AdaPT dataset mathematics unchanged.",
+      "new_evidence": []
+    },
+    {
+      "source": "scripts/build_correspondence_ae_dataset.py",
+      "native_owner": "native/src/correspondence_dataset.cpp",
+      "owner_present": true,
+      "implementation": "present; scoped evidence, not all-input equivalence",
+      "historical_evidence": [
+        {
+          "path": "docs/native_full_evidence/dataset_cli/dataset_cli1.json",
+          "exists": true,
+          "sha256": "d5d781d20eee1032bd8f74039032c995e770ab6533fc38a43827d11ad8e378b9"
+        }
+      ],
+      "closeout_disposition": "shared_path_targeted_regression_required",
+      "reason": "Dataset motion template selection uses select_smpl_motion.",
+      "new_evidence": []
+    },
+    {
+      "source": "scripts/export_adapt_correspondence_viewer.py",
+      "native_owner": "native/src/adapt_viewer.cpp",
+      "owner_present": true,
+      "implementation": "present; scoped evidence, not all-input equivalence",
+      "historical_evidence": [
+        {
+          "path": "docs/native_full_evidence/metadata_cli_continuation/adapt_viewer.json",
+          "exists": true,
+          "sha256": "8e1433e43cf515503db7f48ef7baecbdb504c7b2a5ea6238a38bd79ecaca2f06"
+        }
+      ],
+      "closeout_disposition": "retain_historical_scoped_acceptance",
+      "reason": "Owner implementation and relevant mathematics are unchanged in this closeout; preserve cited historical scope.",
+      "new_evidence": []
+    },
+    {
+      "source": "scripts/humanoid_retarget_pipeline.py",
+      "native_owner": "native/src/pipeline.cpp",
+      "owner_present": true,
+      "implementation": "present; scoped evidence, not all-input equivalence",
+      "historical_evidence": [
+        {
+          "path": "docs/native_full_evidence/isolated_pipeline_cold_parity.json",
+          "exists": true,
+          "sha256": "3f01a1de4c81adfca8b5b79548f1e235ceb06fa8252d0919efed9b7c8ba57a46"
+        },
+        {
+          "path": "docs/native_full_evidence/metadata_cli_continuation/pipeline_reuse_names.json",
+          "exists": true,
+          "sha256": "0e6cddb2ad95c83952d5df5458107af9cecac61ab984022673cacb970ee2bc24"
+        }
+      ],
+      "closeout_disposition": "shared_path_targeted_regression_required",
+      "reason": "Pipeline selection and source/retarget stages call changed shared motion/source_setup/retarget.",
+      "new_evidence": [
+        "docs/native_full_evidence/closeout_20261204/audit_names_v1/README.md"
+      ]
+    },
+    {
+      "source": "scripts/humanoid_retarget_pipeline_adapt.py",
+      "native_owner": "native/src/pipeline.cpp",
+      "owner_present": true,
+      "implementation": "present; scoped evidence, not all-input equivalence",
+      "historical_evidence": [
+        {
+          "path": "docs/native_full_evidence/adapt/cold_pipeline.json",
+          "exists": true,
+          "sha256": "4aa25565429a1e91b0f9eddf294016b05dc5d48b8e14df5b6131eebf4ee6846c"
+        },
+        {
+          "path": "docs/native_full_evidence/adapt/validation.json",
+          "exists": true,
+          "sha256": "c9552b67f45fcf8d2805315a170d57c7142761ac677394cb7d8e7e4f16dfc213"
+        }
+      ],
+      "closeout_disposition": "shared_path_targeted_regression_required",
+      "reason": "AdaPT orchestration can call shared motion/source/retarget; racket solver unchanged.",
+      "new_evidence": []
+    },
+    {
+      "source": "scripts/humanoid_retarget_pipeline_batch.py",
+      "native_owner": "native/src/batch.cpp",
+      "owner_present": true,
+      "implementation": "present; scoped evidence, not all-input equivalence",
+      "historical_evidence": [
+        {
+          "path": "docs/native_full_evidence/20261202_boneseed_batch_regression/scope.json",
+          "exists": true,
+          "sha256": "184cfc24972a1ceb68ac46fb2b53321ae8297b38898e8ef48b762c4c58abb8b3"
+        },
+        {
+          "path": "docs/native_full_evidence/isolated_batch_4_parity.json",
+          "exists": true,
+          "sha256": "97f53df65b6b8784b0536a9734dd10ced7b2f6b774aba11734e12f9819ff2f69"
+        }
+      ],
+      "closeout_disposition": "shared_path_targeted_regression_required",
+      "reason": "Independent and staged batch workers call shared retarget/source preparation; scheduling unchanged.",
+      "new_evidence": [
+        "docs/native_full_evidence/closeout_20261204/audit_names_v1/README.md"
+      ]
+    },
+    {
+      "source": "scripts/humanoid_retarget_pipeline_character.py",
+      "native_owner": "native/src/character_pipeline.cpp",
+      "owner_present": true,
+      "implementation": "present; scoped evidence, not all-input equivalence",
+      "historical_evidence": [
+        {
+          "path": "docs/native_full_evidence/character/character_pipeline_full1.json",
+          "exists": true,
+          "sha256": "f608eac7164da7ca17084690dc60f4739079928782f30023fa1629cfe90fb4da"
+        },
+        {
+          "path": "docs/native_full_evidence/character/isolated_full_parity.json",
+          "exists": true,
+          "sha256": "676100876c7af3ce220624244107dd17eb43fcf5d98e1a9841a980c85b2ec26c"
+        }
+      ],
+      "closeout_disposition": "retain_historical_scoped_acceptance",
+      "reason": "Owner implementation and relevant mathematics are unchanged in this closeout; preserve cited historical scope.",
+      "new_evidence": []
+    },
+    {
+      "source": "scripts/humanoid_retarget_pipeline_hiphi.py",
+      "native_owner": "native/src/hsi_pipeline.cpp",
+      "owner_present": true,
+      "implementation": "present; scoped evidence, not all-input equivalence",
+      "historical_evidence": [
+        {
+          "path": "docs/native_full_evidence/hsi_pipeline/hiphi_object_pipeline37.txt",
+          "exists": true,
+          "sha256": "c27c8a5242bf298fe09391166cb5335ca607018b892f3c1e9ccb7cfe48d00d56"
+        }
+      ],
+      "closeout_disposition": "shared_path_targeted_regression_required",
+      "reason": "Shared SMPL retarget stage affected; object/HiPHI preparation and orchestration unchanged.",
+      "new_evidence": []
+    },
+    {
+      "source": "scripts/humanoid_retarget_pipeline_hiphi_batch.py",
+      "native_owner": "native/src/hiphi_batch.cpp",
+      "owner_present": true,
+      "implementation": "present; scoped evidence, not all-input equivalence",
+      "historical_evidence": [
+        {
+          "path": "docs/native_full_evidence/hiphi_batch/isolated.json",
+          "exists": true,
+          "sha256": "216292843d8090232dc84547ba529d298636837d5003b2b362efc0fa0175de81"
+        }
+      ],
+      "closeout_disposition": "shared_path_targeted_regression_required",
+      "reason": "Shared SMPL retarget stage affected; HiPHI batch scheduling unchanged.",
+      "new_evidence": []
+    },
+    {
+      "source": "scripts/humanoid_retarget_pipeline_hsi_hoi.py",
+      "native_owner": "native/src/hsi_pipeline.cpp",
+      "owner_present": true,
+      "implementation": "present; scoped evidence, not all-input equivalence",
+      "historical_evidence": [
+        {
+          "path": "docs/native_full_evidence/hsi_pipeline/isolated.json",
+          "exists": true,
+          "sha256": "9c960831f3a23bc823692e926eaa42bede68f3f73c61a676b4712d53a31decea"
+        }
+      ],
+      "closeout_disposition": "shared_path_targeted_regression_required",
+      "reason": "Shared SMPL retarget stage affected; HSI/HOI objective and object preparation unchanged.",
+      "new_evidence": []
+    },
+    {
+      "source": "scripts/humanoid_retarget_pipeline_nr.py",
+      "native_owner": "native/src/nr_pipeline.cpp",
+      "owner_present": true,
+      "implementation": "present; scoped evidence, not all-input equivalence",
+      "historical_evidence": [
+        {
+          "path": "docs/native_full_evidence/nr/wrapper_stages.json",
+          "exists": true,
+          "sha256": "12cb4eb175c4fa4377826a556e906541b51cc2e23fce5a0ff08ca6cdc4d41195"
+        },
+        {
+          "path": "docs/native_full_evidence/nr/wrapper_cold.json",
+          "exists": true,
+          "sha256": "39e8cb45da7ea9ad9e0bbf07db5be3e78192d4a02a6315321f5dbde942f06ad0"
+        }
+      ],
+      "closeout_disposition": "shared_path_targeted_regression_required",
+      "reason": "NR wrapper selects motion and invokes shared pipeline; NR reader/converter unchanged.",
+      "new_evidence": []
+    },
+    {
+      "source": "scripts/retarget_accelerated.py",
+      "native_owner": "native/src/main.cpp",
+      "owner_present": true,
+      "implementation": "present; scoped evidence, not all-input equivalence",
+      "historical_evidence": [
+        {
+          "path": "docs/native_full_evidence/20261202_legacy_backend_cli/green.json",
+          "exists": true,
+          "sha256": "c690f9f8a43a5430d84b257bb542a2bc78c4065db869edb6af7ff4e8035e50df"
+        },
+        {
+          "path": "docs/native_full_evidence/2026-12-02-legacy-backends/g1_full.json",
+          "exists": true,
+          "sha256": "305b42f695501ecd35a14e23cc071dd481d2dc105974fb006f1a7aa3a0eed96c"
+        },
+        {
+          "path": "docs/native_full_evidence/2026-12-02-legacy-backends/piplus_full.json",
+          "exists": true,
+          "sha256": "079558e33d9c9bcc24c1fa6cf3ddb7d0ee6983f95238c009f29564a8e30d274c"
+        }
+      ],
+      "closeout_disposition": "shared_path_targeted_regression_required",
+      "reason": "Shared retarget output/source stage affected; native/cpp/cpp_core solver implementations unchanged.",
+      "new_evidence": [
+        "docs/native_full_evidence/closeout_20261204/audit_names_v1/README.md"
+      ]
+    },
+    {
+      "source": "scripts/retarget_body_segment_surface.py",
+      "native_owner": "native/src/segments.cpp",
+      "owner_present": true,
+      "implementation": "present; scoped evidence, not all-input equivalence",
+      "historical_evidence": [
+        {
+          "path": "docs/native_full_evidence/g1_frame_parity.json",
+          "exists": true,
+          "sha256": "e39b11c71d9b4ddaa5ba3b5617e38cc8542b8cc721294bbde953f8a7279e99e5"
+        }
+      ],
+      "closeout_disposition": "retain_historical_scoped_acceptance",
+      "reason": "Owner implementation and relevant mathematics are unchanged in this closeout; preserve cited historical scope.",
+      "new_evidence": []
+    },
+    {
+      "source": "scripts/retarget_body_segment_surface_adapt.py",
+      "native_owner": "native/src/segments.cpp",
+      "owner_present": true,
+      "implementation": "present; scoped evidence, not all-input equivalence",
+      "historical_evidence": [
+        {
+          "path": "docs/native_full_evidence/adapt/validation.json",
+          "exists": true,
+          "sha256": "c9552b67f45fcf8d2805315a170d57c7142761ac677394cb7d8e7e4f16dfc213"
+        }
+      ],
+      "closeout_disposition": "retain_historical_scoped_acceptance",
+      "reason": "Owner implementation and relevant mathematics are unchanged in this closeout; preserve cited historical scope.",
+      "new_evidence": []
+    },
+    {
+      "source": "scripts/retarget_body_segment_surface_character.py",
+      "native_owner": "native/src/character_segments.cpp",
+      "owner_present": true,
+      "implementation": "present; scoped evidence, not all-input equivalence",
+      "historical_evidence": [
+        {
+          "path": "docs/native_full_evidence/character/character_segments1.json",
+          "exists": true,
+          "sha256": "557f6e945e1134957742ae001d809565c19d3c69e58eb40ac7bd98d229fd6f89"
+        }
+      ],
+      "closeout_disposition": "retain_historical_scoped_acceptance",
+      "reason": "Owner implementation and relevant mathematics are unchanged in this closeout; preserve cited historical scope.",
+      "new_evidence": []
+    },
+    {
+      "source": "scripts/retarget_body_segment_surface_hoi_hsi.py",
+      "native_owner": "native/src/segments.cpp",
+      "owner_present": true,
+      "implementation": "present; scoped evidence, not all-input equivalence",
+      "historical_evidence": [
+        {
+          "path": "docs/native_full_evidence/object_hsi/object_retarget37.txt",
+          "exists": true,
+          "sha256": "3f2d1432edb300c129bb65dbe5160b7c8186a0c4d540f8074aa473489cbbf28b"
+        }
+      ],
+      "closeout_disposition": "retain_historical_scoped_acceptance",
+      "reason": "Owner implementation and relevant mathematics are unchanged in this closeout; preserve cited historical scope.",
+      "new_evidence": []
+    },
+    {
+      "source": "scripts/retarget_character_to_humanoid_surface_vector.py",
+      "native_owner": "native/src/character_retarget.cpp",
+      "owner_present": true,
+      "implementation": "present; scoped evidence, not all-input equivalence",
+      "historical_evidence": [
+        {
+          "path": "docs/native_full_evidence/character/character_retarget_branches2.json",
+          "exists": true,
+          "sha256": "9792c27c62445c74c9e64b04abcddd189a4620574f15869a69c48d9feb9fd847"
+        }
+      ],
+      "closeout_disposition": "retain_historical_scoped_acceptance",
+      "reason": "Owner implementation and relevant mathematics are unchanged in this closeout; preserve cited historical scope.",
+      "new_evidence": []
+    },
+    {
+      "source": "scripts/retarget_composite_racket.py",
+      "native_owner": "native/src/composite_racket.cpp",
+      "owner_present": true,
+      "implementation": "present; scoped evidence, not all-input equivalence",
+      "historical_evidence": [
+        {
+          "path": "docs/native_full_evidence/adapt/validation.json",
+          "exists": true,
+          "sha256": "c9552b67f45fcf8d2805315a170d57c7142761ac677394cb7d8e7e4f16dfc213"
+        }
+      ],
+      "closeout_disposition": "retain_historical_scoped_acceptance",
+      "reason": "Owner implementation and relevant mathematics are unchanged in this closeout; preserve cited historical scope.",
+      "new_evidence": []
+    },
+    {
+      "source": "scripts/retarget_smpl_to_humanoid_surface_vector.py",
+      "native_owner": "native/src/retarget.cpp",
+      "owner_present": true,
+      "implementation": "present; scoped evidence, not all-input equivalence",
+      "historical_evidence": [
+        {
+          "path": "docs/native_full_evidence/deployment/g1_full.json",
+          "exists": true,
+          "sha256": "86970e98341445cd019a3e32e11fe451d7a503f11de8ccd47814d321e0087ff1"
+        },
+        {
+          "path": "docs/native_full_evidence/deployment/piplus_full.json",
+          "exists": true,
+          "sha256": "1bc48ff8779d0b27a552e5703355ba16222ef6209b325daa6949decdd02c44c1"
+        }
+      ],
+      "closeout_disposition": "shared_path_targeted_regression_required",
+      "reason": "Directly changed source_joint_names audit metadata and typed sequence-key output; shared source slicing/collection loader changed.",
+      "new_evidence": [
+        "docs/native_full_evidence/closeout_20261204/audit_names_v1/README.md"
+      ]
+    },
+    {
+      "source": "scripts/retarget_smpl_to_humanoid_surface_vector_batch.py",
+      "native_owner": "native/src/retarget.cpp",
+      "owner_present": true,
+      "implementation": "present; scoped evidence, not all-input equivalence",
+      "historical_evidence": [
+        {
+          "path": "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+          "exists": true,
+          "sha256": "62a4bc951bdb91040ae6b9ac640beb721941959c552c1725e056dc90f4e5e430"
+        },
+        {
+          "path": "docs/native_full_evidence/uncached_stream_g1_3945_parity.json",
+          "exists": true,
+          "sha256": "32657ef1d1a57622844541656ae94b7a7bfeddc2dc6832f92b865cd3557362ee"
+        }
+      ],
+      "closeout_disposition": "shared_path_targeted_regression_required",
+      "reason": "Same shared retarget/source implementation; streaming and prepare-only modes need representative regression.",
+      "new_evidence": [
+        "docs/native_full_evidence/closeout_20261204/audit_names_v1/README.md"
+      ]
+    },
+    {
+      "source": "scripts/train_correspondence_template_residual_ae.py",
+      "native_owner": "native/src/training_workflow.cpp",
+      "owner_present": true,
+      "implementation": "present; scoped evidence, not all-input equivalence",
+      "historical_evidence": [
+        {
+          "path": "docs/native_full_evidence/training_workflow_parity.json",
+          "exists": true,
+          "sha256": "2aaf9ba97d766427a29958e51b8fbf87902c71d89ce4c4cd1047b05de87f7439"
+        },
+        {
+          "path": "docs/native_full_evidence/training_production_parity.json",
+          "exists": true,
+          "sha256": "10a06cd840ca1287ed2b6524c5850b31067b3c452e420d3f2e73016a8e2f4bbb"
+        }
+      ],
+      "closeout_disposition": "retain_historical_scoped_acceptance",
+      "reason": "Owner implementation and relevant mathematics are unchanged in this closeout; preserve cited historical scope.",
+      "new_evidence": []
+    },
+    {
+      "source": "scripts/visualize_robot_retarget_result.py",
+      "native_owner": "native/src/view_workflow.cpp",
+      "owner_present": true,
+      "implementation": "present; scoped evidence, not all-input equivalence",
+      "historical_evidence": [
+        {
+          "path": "docs/native_full_evidence/view/workflow.json",
+          "exists": true,
+          "sha256": "cc4f44fdae598cc5402a0de6e20512b60a0a13d9e180b5e9082eb58b847add6e"
+        },
+        {
+          "path": "docs/native_full_evidence/view/isolated.json",
+          "exists": true,
+          "sha256": "65ae2daeea6af508ae4dedb2c416d9747308884dfb34bde773d26ce4878aab5b"
+        },
+        {
+          "path": "docs/native_full_evidence/viser/viewer_capture.json",
+          "exists": true,
+          "sha256": "3484c4899f57757e5d5b17744c1c47328a47d2aa2d5d3afac7c1ffeaaa20043e"
+        },
+        {
+          "path": "docs/native_full_evidence/view/glfw.json",
+          "exists": true,
+          "sha256": "3ee83ac4ff003fc2685add20637757b4a76979ba46c1c46e56eec2c272abb89f"
+        },
+        {
+          "path": "docs/native_full_evidence/view/glfw_capture.json",
+          "exists": true,
+          "sha256": "fa4fcca5e0f141245cbd7e5b2a714c3861bcb728dffda4e85353019c8a0ab106"
+        },
+        {
+          "path": "docs/native_full_evidence/viser/folder_capture.json",
+          "exists": true,
+          "sha256": "f7a93153f8bdf9e2dfbc096dd2e31fde7d197aac5ac449a96cbc30ab5e46c654"
+        }
+      ],
+      "closeout_disposition": "retain_historical_scoped_acceptance",
+      "reason": "Owner implementation and relevant mathematics are unchanged in this closeout; preserve cited historical scope.",
+      "new_evidence": []
+    }
+  ],
+  "auxiliary_commands": [
+    {
+      "command": "capture-regions",
+      "native_owner": "native/src/region_prepare.cpp",
+      "owner_present": true,
+      "disposition": "shared source_setup/motion changed; repeat source capture metadata",
+      "evidence": "docs/native_full_evidence/piplus_region_chain.json",
+      "evidence_exists": true
+    },
+    {
+      "command": "prepare-regions",
+      "native_owner": "native/src/region_prepare.cpp",
+      "owner_present": true,
+      "disposition": "proximity changed; build2 normal/fault/budget/mock passed",
+      "evidence": "docs/native_full_evidence/closeout_20261204/proximity_v1/fault/report.json",
+      "evidence_exists": true
+    },
+    {
+      "command": "prepare-source-cache",
+      "native_owner": "native/src/source_setup.cpp",
+      "owner_present": true,
+      "disposition": "shared motion/frame slicing/typed key metadata changed; target cache regression",
+      "evidence": "docs/native_full_evidence/prepared_source_contacts/full_cache.json",
+      "evidence_exists": true
+    },
+    {
+      "command": "cpu-worker",
+      "native_owner": "native/src/main.cpp",
+      "owner_present": true,
+      "disposition": "shared retarget changed; representative worker output regression required, protocol unchanged",
+      "evidence": "docs/native_full_evidence/batch_failure_recovery_parity.json",
+      "evidence_exists": true
+    },
+    {
+      "command": "source-worker",
+      "native_owner": "native/src/main.cpp",
+      "owner_present": true,
+      "disposition": "shared source preparation changed; source-cache regression required, protocol unchanged",
+      "evidence": "docs/native_full_evidence/20261202_boneseed_batch_regression/prepare_only.json",
+      "evidence_exists": true
+    },
+    {
+      "command": "pipeline-worker",
+      "native_owner": "native/src/batch_executor.cpp",
+      "owner_present": true,
+      "disposition": "shared complete pipeline changed; latest-binary failure/reuse and output regression required",
+      "evidence": "docs/native_full_evidence/independent_pipeline_20261203/recovery_latest/report.json",
+      "evidence_exists": true
+    },
+    {
+      "command": "grail-asset-worker",
+      "native_owner": "native/src/main.cpp",
+      "owner_present": true,
+      "disposition": "unchanged worker/preparation path; preserve historical scoped evidence",
+      "evidence": "docs/native_full_evidence/grail/isolated37.json",
+      "evidence_exists": true
+    },
+    {
+      "command": "prepare-grail-objects",
+      "native_owner": "native/src/grail_asset_cli.cpp",
+      "owner_present": true,
+      "disposition": "unchanged object preparation; preserve historical scoped evidence",
+      "evidence": "docs/native_full_evidence/grail/isolated37.json",
+      "evidence_exists": true
+    },
+    {
+      "command": "prepare-hiphi-object",
+      "native_owner": "native/src/object_asset_cli.cpp",
+      "owner_present": true,
+      "disposition": "unchanged object preparation; preserve historical scoped evidence",
+      "evidence": "docs/native_full_evidence/hsi_pipeline/hiphi_object_pipeline37.txt",
+      "evidence_exists": true
+    },
+    {
+      "command": "adapt-prepare",
+      "native_owner": "native/src/adapt_prepare.cpp",
+      "owner_present": true,
+      "disposition": "unchanged preparation; preserve historical scoped evidence",
+      "evidence": "docs/native_full_evidence/adapt/validation.json",
+      "evidence_exists": true
+    },
+    {
+      "command": "convert-lafan",
+      "native_owner": "native/src/lafan.cpp",
+      "owner_present": true,
+      "disposition": "unchanged converter; successful CPU and original CUDA device-mixing error retained",
+      "evidence": "docs/native_full_evidence/lafan/report.json",
+      "evidence_exists": true
+    },
+    {
+      "command": "copy-cache",
+      "native_owner": "native/src/main.cpp",
+      "owner_present": true,
+      "disposition": "unchanged cache utility; preserve storage component evidence",
+      "evidence": "docs/native_full_evidence/prepared_source_contacts/full_cache.json",
+      "evidence_exists": true
+    }
+  ],
+  "inspection_commands": "inspect-args, inspect-training-args, inspect-dataset-args, inspect-pipeline*, inspect-batch*, inspect-character-pipeline are diagnostics, not missing workflow implementations.",
+  "changed_shared_components": [
+    "native/src/motion.cpp",
+    "native/src/source_setup.cpp",
+    "native/src/retarget.cpp",
+    "native/src/proximity.cpp",
+    "native/src/joblib_compression.cpp"
+  ],
+  "new_functional_gaps_found": [],
+  "pending_acceptance": [
+    {
+      "scope": "Pickle/Joblib collection loading and scalar/container boundaries",
+      "status": "implemented_in_current_worktree; final differential suite and final-build integration pending at inventory time",
+      "reason": "Previously missing loader is now present; do not label unimplemented based on stale contract checkpoint."
+    },
+    {
+      "scope": "Final relocated native bundle with latest source/CUBIN and runtime isolation",
+      "status": "pending_final_freeze_evidence",
+      "reason": "Historical isolated bundles do not establish that the latest source changes are packaged."
+    },
+    {
+      "scope": "Source setup/retarget integration",
+      "status": "build2 scoped regressions passed; final motion-boundary changes still require final-build regression",
+      "evidence": "docs/native_full_evidence/closeout_20261204/audit_names_v1/README.md"
+    }
+  ],
+  "resolved_previous_gaps": [
+    {
+      "scope": "Proximity fallback, chunks, cumulative budget",
+      "status": "build2 accepted for named normal/fault/mock fixtures",
+      "evidence": "docs/native_full_evidence/closeout_20261204/proximity_v1/README.md"
+    },
+    {
+      "scope": "SOMA source_joint_names retarget audit loss",
+      "status": "build2 exact on CPU SOMA 37 frames and full SMPL-X PiPlus 5771 frames",
+      "evidence": "docs/native_full_evidence/closeout_20261204/audit_names_v1/README.md"
+    }
+  ],
+  "retained_limits": [
+    {
+      "scope": "YAML",
+      "status": "deferred_by_user"
+    },
+    {
+      "scope": "SOMA GPU",
+      "status": "quantified_small_differences_not_universal_bitwise_acceptance",
+      "evidence": "docs/native_full_evidence/compatibility_audit_20261203/soma_gpu/report.json",
+      "scope_detail": "37-frame synthetic nonzero A021 identity, source 5 repeats each/workflow 3 repeats each; no dtype/determinism override. Retain report metrics unchanged; not production-motion quality validation."
+    },
+    {
+      "scope": "LAFAN CUDA converter",
+      "status": "original device-mixing error retained, not newly missing implementation",
+      "evidence": "docs/native_full_evidence/lafan/body_cuda.json"
+    },
+    {
+      "scope": "Rendering",
+      "status": "historical GLFW/Viser scoped equality retained; NVIDIA EGL self-variation not closed by this inventory"
+    }
+  ],
+  "coverage_policy": "Unmapped optional CLI combinations are coverage attribution gaps, not implementation gaps. Shared-path regressions can cover multiple wrappers; do not demand all combinations or repeat unaffected core mathematics."
+}

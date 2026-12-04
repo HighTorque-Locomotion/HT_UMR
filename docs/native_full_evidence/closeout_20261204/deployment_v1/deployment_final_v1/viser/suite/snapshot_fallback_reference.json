@@ -1,0 +1,97 @@
+[
+  {
+    "format": "image/png",
+    "height": 2160,
+    "width": 3840,
+    "quality": 80,
+    "wxyz": [
+      -0.543042764104999,
+      0.7474342425568127,
+      -0.3095974002490934,
+      0.22493567784086388
+    ],
+    "position": [
+      -1.4794967263207062,
+      -1.4794967263207064,
+      1.6798373876248842
+    ],
+    "fov": 1.2,
+    "render_uuid": "RENDER_UUID",
+    "type": "GetRenderRequestMessage"
+  },
+  {
+    "format": "image/png",
+    "height": 1800,
+    "width": 3200,
+    "quality": 80,
+    "wxyz": [
+      -0.543042764104999,
+      0.7474342425568127,
+      -0.3095974002490934,
+      0.22493567784086388
+    ],
+    "position": [
+      -1.4794967263207062,
+      -1.4794967263207064,
+      1.6798373876248842
+    ],
+    "fov": 1.2,
+    "render_uuid": "RENDER_UUID",
+    "type": "GetRenderRequestMessage"
+  },
+  {
+    "format": "image/png",
+    "height": 1440,
+    "width": 2560,
+    "quality": 80,
+    "wxyz": [
+      -0.543042764104999,
+      0.7474342425568127,
+      -0.3095974002490934,
+      0.22493567784086388
+    ],
+    "position": [
+      -1.4794967263207062,
+      -1.4794967263207064,
+      1.6798373876248842
+    ],
+    "fov": 1.2,
+    "render_uuid": "RENDER_UUID",
+    "type": "GetRenderRequestMessage"
+  },
+  {
+    "save_immediately": true,
+    "transfer_uuid": "TRANSFER_UUID",
+    "filename": "umr_snapshot_TIME.png",
+    "mime_type": "image/png",
+    "part_count": 1,
+    "size_bytes": 415355,
+    "type": "FileTransferStartDownload"
+  },
+  {
+    "source_component_uuid": null,
+    "transfer_uuid": "TRANSFER_UUID",
+    "part_index": 0,
+    "content": {
+      "size": 415355,
+      "sha256": "3f8c941946885c423d37c2f4e78b30b3286ec6a483df0264184b85b251dd4355"
+    },
+    "type": "FileTransferPart"
+  },
+  {
+    "uuid": "UUID",
+    "props": {
+      "title": "Snapshot ready",
+      "body": "umr_snapshot_TIME.png \u00b7 2560\u00d71440 \u00b7 1\u00d7 SSAA",
+      "loading": false,
+      "with_close_button": true,
+      "auto_close_seconds": 0.003,
+      "color": [
+        54,
+        76,
+        96
+      ]
+    },
+    "type": "NotificationShowMessage"
+  }
+]

@@ -1,0 +1,67 @@
+[
+  {
+    "format": "image/png",
+    "height": 2160,
+    "width": 3840,
+    "quality": 80,
+    "wxyz": [
+      -0.543042764104999,
+      0.7474342425568127,
+      -0.3095974002490934,
+      0.22493567784086388
+    ],
+    "position": [
+      -1.4794967263207062,
+      -1.4794967263207064,
+      1.6798373876248842
+    ],
+    "fov": 1.2,
+    "render_uuid": "RENDER_UUID",
+    "type": "GetRenderRequestMessage"
+  },
+  {
+    "save_immediately": true,
+    "transfer_uuid": "TRANSFER_UUID",
+    "filename": "umr_snapshot_TIME.png",
+    "mime_type": "image/png",
+    "part_count": 2,
+    "size_bytes": 1179695,
+    "type": "FileTransferStartDownload"
+  },
+  {
+    "source_component_uuid": null,
+    "transfer_uuid": "TRANSFER_UUID",
+    "part_index": 0,
+    "content": {
+      "size": 1048576,
+      "sha256": "c6becd0cbea56afb3df37d35e1938a23212136b4028e00c6c76e20c502e65089"
+    },
+    "type": "FileTransferPart"
+  },
+  {
+    "source_component_uuid": null,
+    "transfer_uuid": "TRANSFER_UUID",
+    "part_index": 1,
+    "content": {
+      "size": 131119,
+      "sha256": "fd1639fcaf13e5f36dad37f3afb939ccc5eb46086954998f72bca61e5272e5ff"
+    },
+    "type": "FileTransferPart"
+  },
+  {
+    "uuid": "UUID",
+    "props": {
+      "title": "Snapshot ready",
+      "body": "umr_snapshot_TIME.png \u00b7 2560\u00d71440 \u00b7 1.5\u00d7 SSAA",
+      "loading": false,
+      "with_close_button": true,
+      "auto_close_seconds": 0.003,
+      "color": [
+        54,
+        76,
+        96
+      ]
+    },
+    "type": "NotificationShowMessage"
+  }
+]

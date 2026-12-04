@@ -1,0 +1,39 @@
+{
+  "exact": true,
+  "jobs": {
+    "dance1_subject2": [
+      3945,
+      "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/inputs/clip_a.npz"
+    ],
+    "push1_subject2": [
+      3066,
+      "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/motions/push1_subject2.npz"
+    ],
+    "fallAndGetUp3_subject1": [
+      3066,
+      "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/motions/fallAndGetUp3_subject1.npz"
+    ],
+    "multipleActions1_subject4": [
+      4587,
+      "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/motions/multipleActions1_subject4.npz"
+    ],
+    "ground1_subject1": [
+      4742,
+      "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/motions/ground1_subject1.npz"
+    ],
+    "walk4_subject1": [
+      4918,
+      "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/motions/walk4_subject1.npz"
+    ],
+    "run1_subject2": [
+      7135,
+      "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/motions/run1_subject2.npz"
+    ],
+    "jumps1_subject2": [
+      7334,
+      "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/motions/jumps1_subject2.npz"
+    ]
+  },
+  "frames": 38793,
+  "note": "Same eight motions/38793 frames; all full-source export, independent CPU vs staged GPU architecture"
+}

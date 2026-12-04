@@ -1,0 +1,70 @@
+[
+  {
+    "uuid": "Record screen (Ctrl+V)",
+    "updates": {
+      "label": "Stop recording (Ctrl+V)"
+    },
+    "type": "GuiUpdateMessage"
+  },
+  {
+    "uuid": "Record screen (Ctrl+V)",
+    "updates": {
+      "color": [
+        51,
+        122,
+        184
+      ]
+    },
+    "type": "GuiUpdateMessage"
+  },
+  {
+    "uuid": "UUID",
+    "updates": {
+      "disabled": true
+    },
+    "type": "GuiUpdateMessage"
+  },
+  {
+    "uuid": "Refresh",
+    "updates": {
+      "disabled": true
+    },
+    "type": "GuiUpdateMessage"
+  },
+  {
+    "format": "image/jpeg",
+    "height": 64,
+    "width": 96,
+    "quality": 80,
+    "wxyz": [
+      -0.543042764104999,
+      0.7474342425568127,
+      -0.3095974002490934,
+      0.22493567784086388
+    ],
+    "position": [
+      -1.4794967263207062,
+      -1.4794967263207064,
+      1.6798373876248842
+    ],
+    "fov": 1.2,
+    "render_uuid": "RENDER_UUID",
+    "type": "GetRenderRequestMessage"
+  },
+  {
+    "uuid": "UUID",
+    "props": {
+      "title": "Recording started",
+      "body": "Press Ctrl+V again to stop and download.",
+      "loading": false,
+      "with_close_button": true,
+      "auto_close_seconds": 0.003,
+      "color": [
+        54,
+        76,
+        96
+      ]
+    },
+    "type": "NotificationShowMessage"
+  }
+]

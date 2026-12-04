@@ -1,0 +1,143 @@
+{
+  "reference_commit": "66441b7 (frozen export; module hash recorded)",
+  "reference_module_sha256": "10fb5bc1bcb970b736b98f65cf9be5eaa28005e615f2c2672bb39cb31e24a211",
+  "original_module": "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/scripts/smpl_surface_retarget_common.py",
+  "output": "/home/sunteng/HPXLoco_ht/native_full_20261201/joblib_collection_audit_cbdek2ji",
+  "cases": [
+    {
+      "input": "/home/sunteng/HPXLoco_ht/native_full_20261201/joblib_collection_audit_cbdek2ji/joblib.pkl",
+      "sha256": "9cf611a1959a2d59afc8c14875cecacc604eec55833e6fe6e31a18d2b18a12c8",
+      "key": "second",
+      "index": 0,
+      "original_key": "second",
+      "original_format": "compressed_smpl_joblib",
+      "original_value": 0.10000000149011612,
+      "native_cmd": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/joblib_collection_audit_cbdek2ji/joblib.pkl",
+        "-",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/joblib_collection_audit_cbdek2ji/joblib_key.npz",
+        "cpu",
+        "second",
+        "0"
+      ],
+      "native_returncode": -6,
+      "native_output": "terminate called after throwing an instance of 'umr::Error'\n  what():  Invalid NPZ archive: /home/sunteng/HPXLoco_ht/native_full_20261201/joblib_collection_audit_cbdek2ji/joblib.pkl\n"
+    },
+    {
+      "input": "/home/sunteng/HPXLoco_ht/native_full_20261201/joblib_collection_audit_cbdek2ji/joblib.pkl",
+      "sha256": "9cf611a1959a2d59afc8c14875cecacc604eec55833e6fe6e31a18d2b18a12c8",
+      "key": "",
+      "index": 1,
+      "original_key": "second",
+      "original_format": "compressed_smpl_joblib",
+      "original_value": 0.10000000149011612,
+      "native_cmd": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/joblib_collection_audit_cbdek2ji/joblib.pkl",
+        "-",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/joblib_collection_audit_cbdek2ji/joblib_index.npz",
+        "cpu",
+        "",
+        "1"
+      ],
+      "native_returncode": -6,
+      "native_output": "terminate called after throwing an instance of 'umr::Error'\n  what():  Invalid NPZ archive: /home/sunteng/HPXLoco_ht/native_full_20261201/joblib_collection_audit_cbdek2ji/joblib.pkl\n"
+    },
+    {
+      "input": "/home/sunteng/HPXLoco_ht/native_full_20261201/joblib_collection_audit_cbdek2ji/outer_zlib_joblib.pkl",
+      "sha256": "9ed6e1e0aba686ceb5fdecdbaeeaaa3c5c796efaeb5be6a1dc758f5dfa49a99b",
+      "key": "second",
+      "index": 0,
+      "original_key": "second",
+      "original_format": "compressed_smpl_joblib",
+      "original_value": 0.10000000149011612,
+      "native_cmd": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/joblib_collection_audit_cbdek2ji/outer_zlib_joblib.pkl",
+        "-",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/joblib_collection_audit_cbdek2ji/outer_zlib_joblib_key.npz",
+        "cpu",
+        "second",
+        "0"
+      ],
+      "native_returncode": -6,
+      "native_output": "terminate called after throwing an instance of 'umr::Error'\n  what():  Invalid NPZ archive: /home/sunteng/HPXLoco_ht/native_full_20261201/joblib_collection_audit_cbdek2ji/outer_zlib_joblib.pkl\n"
+    },
+    {
+      "input": "/home/sunteng/HPXLoco_ht/native_full_20261201/joblib_collection_audit_cbdek2ji/outer_zlib_joblib.pkl",
+      "sha256": "9ed6e1e0aba686ceb5fdecdbaeeaaa3c5c796efaeb5be6a1dc758f5dfa49a99b",
+      "key": "",
+      "index": 1,
+      "original_key": "second",
+      "original_format": "compressed_smpl_joblib",
+      "original_value": 0.10000000149011612,
+      "native_cmd": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/joblib_collection_audit_cbdek2ji/outer_zlib_joblib.pkl",
+        "-",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/joblib_collection_audit_cbdek2ji/outer_zlib_joblib_index.npz",
+        "cpu",
+        "",
+        "1"
+      ],
+      "native_returncode": -6,
+      "native_output": "terminate called after throwing an instance of 'umr::Error'\n  what():  Invalid NPZ archive: /home/sunteng/HPXLoco_ht/native_full_20261201/joblib_collection_audit_cbdek2ji/outer_zlib_joblib.pkl\n"
+    },
+    {
+      "input": "/home/sunteng/HPXLoco_ht/native_full_20261201/joblib_collection_audit_cbdek2ji/pickle.pkl",
+      "sha256": "06a42e49d52e938d1b01531df48de216dee93e4cd5614ea3ae0562d5999b1592",
+      "key": "second",
+      "index": 0,
+      "original_key": "second",
+      "original_format": "compressed_smpl_joblib",
+      "original_value": 0.10000000149011612,
+      "native_cmd": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/joblib_collection_audit_cbdek2ji/pickle.pkl",
+        "-",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/joblib_collection_audit_cbdek2ji/pickle_key.npz",
+        "cpu",
+        "second",
+        "0"
+      ],
+      "native_returncode": -6,
+      "native_output": "terminate called after throwing an instance of 'umr::Error'\n  what():  Invalid NPZ archive: /home/sunteng/HPXLoco_ht/native_full_20261201/joblib_collection_audit_cbdek2ji/pickle.pkl\n"
+    },
+    {
+      "input": "/home/sunteng/HPXLoco_ht/native_full_20261201/joblib_collection_audit_cbdek2ji/pickle.pkl",
+      "sha256": "06a42e49d52e938d1b01531df48de216dee93e4cd5614ea3ae0562d5999b1592",
+      "key": "",
+      "index": 1,
+      "original_key": "second",
+      "original_format": "compressed_smpl_joblib",
+      "original_value": 0.10000000149011612,
+      "native_cmd": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/joblib_collection_audit_cbdek2ji/pickle.pkl",
+        "-",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/joblib_collection_audit_cbdek2ji/pickle_index.npz",
+        "cpu",
+        "",
+        "1"
+      ],
+      "native_returncode": -6,
+      "native_output": "terminate called after throwing an instance of 'umr::Error'\n  what():  Invalid NPZ archive: /home/sunteng/HPXLoco_ht/native_full_20261201/joblib_collection_audit_cbdek2ji/pickle.pkl\n"
+    }
+  ],
+  "public_retarget": {
+    "cmd": [
+      "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-native",
+      "retarget",
+      "--root",
+      "/home/sunteng/HPXLoco_ht/native_full_20261201/joblib_collection_audit_cbdek2ji",
+      "--config",
+      "/home/sunteng/HPXLoco_ht/native_full_20261201/joblib_collection_audit_cbdek2ji/config.json"
+    ],
+    "returncode": 1,
+    "output": "{\"error\":\"ValueError\",\"message\":\"Invalid NPZ archive: /home/sunteng/HPXLoco_ht/native_full_20261201/joblib_collection_audit_cbdek2ji/outer_zlib_joblib.pkl\"}\n"
+  },
+  "native_sha256": "44965794c32bf67c3c9eded83a55bcd27fae4e852a4fa7a066a39a946a73acb6",
+  "confirmed": true,
+  "reference_module_matches_local_66441b7": true
+}

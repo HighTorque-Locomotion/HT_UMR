@@ -1,0 +1,12 @@
+[
+  {
+    "name": "raw_gpu8",
+    "executor": "thread",
+    "workers": 8,
+    "backend": "gpu",
+    "batch_size": 8,
+    "wait_us": 100,
+    "streams": 1,
+    "source_workers": 4
+  }
+]

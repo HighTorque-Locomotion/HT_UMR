@@ -1,0 +1,244 @@
+{
+  "scope": "complete existing 37-frame fixture, genuine trained A021/PiPlus slots, CPU source, no timing claim",
+  "accepted": true,
+  "commands": [
+    {
+      "kind": "reference",
+      "argv": [
+        "/home/sunteng/HPXLoco_ht/UMR/.venv/bin/python",
+        "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/scripts/local_regions/retarget.py",
+        "--config",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/audit_names_v1/soma37/config.json",
+        "--prepared",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/boneseed_piplus_real_regions_wrap_cpu_20261203/prepare_reference",
+        "--audit-dir",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/audit_names_v1/soma37/audit_reference",
+        "--backend",
+        "native"
+      ],
+      "returncode": 0,
+      "seconds": 21.442518502939492
+    },
+    {
+      "kind": "native",
+      "argv": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-native",
+        "retarget",
+        "--root",
+        "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo",
+        "--config",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/audit_names_v1/soma37/config.json",
+        "--local-region-prepared",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/boneseed_piplus_real_regions_wrap_cpu_20261203/prepare_reference",
+        "--local-region-audit-dir",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/audit_names_v1/soma37/audit_native"
+      ],
+      "returncode": 0,
+      "seconds": 10.96554002002813
+    }
+  ],
+  "provenance": {
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-native": "9610b169cc4afc296106a10ab594468ede4a1a6f9464171ee94b468c4ae1b47f",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/boneseed_piplus_real_regions_wrap_cpu_20261203/config.json": "662f561be5c307747b5b286595c48e5bf7b6f18aede1aa9c6b7b78869fc4b29e",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/audit_names_v1/soma37/config.json": "bbadfd7a614f33a4a4cfa006e0b77b7354526e277d3295443ce9e14f5f263dd7",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/boneseed_piplus_real_regions_wrap_cpu_20261203/prepare_reference/regions.npz": "0962c0bac7a44c79232810c114a54be2a821ea9f6dd8c57efc222cd5dd0c0fa5",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/boneseed_piplus_real_regions_wrap_cpu_20261203/prepare_reference/constrained_slots.npz": "f89fe490e7c06a71bf0f22db6dbaf34f10e9dc0cba1bd6b4a5118996f161ac01",
+    "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/scripts/local_regions/retarget.py": "2a4f56db6b291202fffce7161bf6b3d5a0a1044cf2f361a54885440461ded43c",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/boneseed_source_integration/motions_proportional/A021_motion.bvh": "fd0323e63669fb0d129d04d14536265ec6ac07006b87c9906c4a2ef19d6eedfc"
+  },
+  "output": {
+    "qpos": {
+      "exact": true,
+      "shape": [
+        37,
+        29
+      ],
+      "dtype": "<f4"
+    },
+    "fps": {
+      "exact": true,
+      "shape": [
+        1
+      ],
+      "dtype": "<f4"
+    },
+    "frame_ids": {
+      "exact": true,
+      "shape": [
+        37
+      ],
+      "dtype": "<i4"
+    },
+    "robot_xml": {
+      "exact": true,
+      "shape": [],
+      "dtype": "<U95"
+    },
+    "robot_name": {
+      "exact": true,
+      "shape": [],
+      "dtype": "<U12"
+    },
+    "robot_joint_names": {
+      "exact": true,
+      "shape": [
+        22
+      ],
+      "dtype": "|O"
+    },
+    "source_data": {
+      "exact": true,
+      "shape": [],
+      "dtype": "<U110"
+    },
+    "source_sequence_key": {
+      "exact": true,
+      "shape": [],
+      "dtype": "<U11"
+    },
+    "source_format": {
+      "exact": true,
+      "shape": [],
+      "dtype": "<U30"
+    },
+    "smpl_scale": {
+      "exact": true,
+      "shape": [
+        1
+      ],
+      "dtype": "<f4"
+    },
+    "ground_z": {
+      "exact": true,
+      "shape": [
+        1
+      ],
+      "dtype": "<f4"
+    },
+    "zero_source_finger_pose": {
+      "exact": true,
+      "shape": [
+        1
+      ],
+      "dtype": "|b1"
+    }
+  },
+  "mapping": {
+    "source_points": {
+      "exact": true,
+      "shape": [
+        4096,
+        3
+      ],
+      "dtype": "<f4"
+    },
+    "source_joints": {
+      "exact": true,
+      "shape": [
+        78,
+        3
+      ],
+      "dtype": "<f4"
+    },
+    "source_joint_names": {
+      "exact": true,
+      "shape": [
+        78
+      ],
+      "dtype": "<U18"
+    },
+    "source_vertices": {
+      "exact": true,
+      "shape": [
+        18056,
+        3
+      ],
+      "dtype": "<f4"
+    },
+    "source_faces": {
+      "exact": true,
+      "shape": [
+        36108,
+        3
+      ],
+      "dtype": "<i4"
+    },
+    "source_part_ids": {
+      "exact": true,
+      "shape": [
+        4096
+      ],
+      "dtype": "<i4"
+    },
+    "robot_points": {
+      "exact": true,
+      "shape": [
+        4096,
+        3
+      ],
+      "dtype": "<f8"
+    },
+    "robot_geom_ids": {
+      "exact": true,
+      "shape": [
+        4096
+      ],
+      "dtype": "<i4"
+    },
+    "robot_body_names": {
+      "exact": true,
+      "shape": [
+        4096
+      ],
+      "dtype": "<U21"
+    },
+    "robot_qpos": {
+      "exact": true,
+      "shape": [
+        29
+      ],
+      "dtype": "<f8"
+    },
+    "robot_xml": {
+      "exact": true,
+      "shape": [],
+      "dtype": "<U110"
+    },
+    "selected": {
+      "exact": true,
+      "shape": [
+        4096
+      ],
+      "dtype": "|b1"
+    },
+    "source_scale": {
+      "exact": true,
+      "shape": [],
+      "dtype": "<f8"
+    }
+  },
+  "joint_name_contract": {
+    "reference": {
+      "valid": true,
+      "shape": [
+        78
+      ],
+      "dtype": "<U18"
+    },
+    "native": {
+      "valid": true,
+      "shape": [
+        78
+      ],
+      "dtype": "<U18"
+    }
+  },
+  "retarget_outputs_exact": true,
+  "audit_metadata_exact": true,
+  "audits": {
+    "mapping.json": true,
+    "source_binding_audit.json": true
+  },
+  "dependencies_unchanged": true,
+  "frames": 37
+}

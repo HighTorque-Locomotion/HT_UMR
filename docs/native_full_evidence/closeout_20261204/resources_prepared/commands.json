@@ -1,0 +1,31 @@
+{
+  "purpose": "diagnostic_only_not_speed_measurement",
+  "runs": [
+    {
+      "name": "independent_process8",
+      "command_json": "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/resources_prepared/independent_process8_command.json",
+      "resource_report": "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/resources_diagnostic_v1/independent_process8/resources.json",
+      "scope": "eight independent complete native pipelines, original CUDA source preprocessing retained"
+    },
+    {
+      "name": "independent_thread8",
+      "command_json": "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/resources_prepared/independent_thread8_command.json",
+      "resource_report": "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/resources_diagnostic_v1/independent_thread8/resources.json",
+      "scope": "eight independent complete native pipelines, original CUDA source preprocessing retained"
+    },
+    {
+      "name": "raw_gpu8",
+      "command_json": "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/resources_prepared/raw_gpu8_command.json",
+      "resource_report": "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/resources_diagnostic_v1/raw_gpu8/resources.json",
+      "scope": "raw full-source complete export, one GPU solver coordinator with eight solver threads; four configured source workers"
+    }
+  ],
+  "interval_seconds": 0.5,
+  "notes": [
+    "Each run separately samples full eight-trajectory rounds=0 correctness workload.",
+    "Includes offline helper plus native descendants; excludes sampler itself.",
+    "CPU cases still use configured CUDA SMPL-X source; collect GPU memory too.",
+    "All cases include original full source preprocessing and export. GPU uses staged architecture with four configured source workers; CPU cases use independent complete pipelines.",
+    "RSS sums shared mappings; prefer complete PSS. Peaks are sampled lower bounds."
+  ]
+}

@@ -1,0 +1,25 @@
+[BatchRetarget][W02][0003/0008] loading fallAndGetUp3_subject1.npz
+[BatchRetarget][W08][0002/0008] loading push1_subject2.npz
+[BatchRetarget][W06][0001/0008] loading clip_a.npz
+[BatchRetarget][W01][0004/0008] loading multipleActions1_subject4.npz
+[BatchRetarget][W08][0002/0008] [NativeRetarget] saved /home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/timing_v1/raw_cpu_gpu/round-2-thread_8/output/unitree_g1/push1_subject2_unitree_g1.npz
+[BatchRetarget][W08][0002/0008] done /home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/timing_v1/raw_cpu_gpu/round-2-thread_8/output/unitree_g1/push1_subject2_unitree_g1.npz
+[BatchRetarget][W02][0003/0008] [NativeRetarget] saved /home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/timing_v1/raw_cpu_gpu/round-2-thread_8/output/unitree_g1/fallAndGetUp3_subject1_unitree_g1.npz
+[BatchRetarget][W02][0003/0008] done /home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/timing_v1/raw_cpu_gpu/round-2-thread_8/output/unitree_g1/fallAndGetUp3_subject1_unitree_g1.npz
+[BatchRetarget][W06][0001/0008] [NativeRetarget] saved /home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/timing_v1/raw_cpu_gpu/round-2-thread_8/output/unitree_g1/clip_a_unitree_g1.npz
+[BatchRetarget][W06][0001/0008] done /home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/timing_v1/raw_cpu_gpu/round-2-thread_8/output/unitree_g1/clip_a_unitree_g1.npz
+[BatchRetarget][W01][0004/0008] [NativeRetarget] saved /home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/timing_v1/raw_cpu_gpu/round-2-thread_8/output/unitree_g1/multipleActions1_subject4_unitree_g1.npz
+[BatchRetarget][W01][0004/0008] done /home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/timing_v1/raw_cpu_gpu/round-2-thread_8/output/unitree_g1/multipleActions1_subject4_unitree_g1.npz
+[BatchRetarget][W05][0005/0008] loading ground1_subject1.npz
+[BatchRetarget][W07][0006/0008] loading walk4_subject1.npz
+[BatchRetarget][W02][0007/0008] loading run1_subject2.npz
+[BatchRetarget][W05][0005/0008] [NativeRetarget] saved /home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/timing_v1/raw_cpu_gpu/round-2-thread_8/output/unitree_g1/ground1_subject1_unitree_g1.npz
+[BatchRetarget][W05][0005/0008] done /home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/timing_v1/raw_cpu_gpu/round-2-thread_8/output/unitree_g1/ground1_subject1_unitree_g1.npz
+[BatchRetarget][W03][0008/0008] loading jumps1_subject2.npz
+[BatchRetarget][W07][0006/0008] [NativeRetarget] saved /home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/timing_v1/raw_cpu_gpu/round-2-thread_8/output/unitree_g1/walk4_subject1_unitree_g1.npz
+[BatchRetarget][W07][0006/0008] done /home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/timing_v1/raw_cpu_gpu/round-2-thread_8/output/unitree_g1/walk4_subject1_unitree_g1.npz
+[BatchRetarget][W02][0007/0008] [NativeRetarget] saved /home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/timing_v1/raw_cpu_gpu/round-2-thread_8/output/unitree_g1/run1_subject2_unitree_g1.npz
+[BatchRetarget][W02][0007/0008] done /home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/timing_v1/raw_cpu_gpu/round-2-thread_8/output/unitree_g1/run1_subject2_unitree_g1.npz
+[BatchRetarget][W03][0008/0008] [NativeRetarget] saved /home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/timing_v1/raw_cpu_gpu/round-2-thread_8/output/unitree_g1/jumps1_subject2_unitree_g1.npz
+[BatchRetarget][W03][0008/0008] done /home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/timing_v1/raw_cpu_gpu/round-2-thread_8/output/unitree_g1/jumps1_subject2_unitree_g1.npz
+[BatchRetarget] summary="/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/timing_v1/raw_cpu_gpu/round-2-thread_8/output/unitree_g1/batch_summary.json" tasks=8 failed=0

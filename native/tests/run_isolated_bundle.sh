@@ -30,8 +30,9 @@ while IFS= read -r lib; do
 done < <(ldd "${drivers[@]}" 2>/dev/null | awk '/=> \/.* \(/ {print $3}' | sort -u)
 args+=(--ro-bind /usr/share/glvnd/egl_vendor.d /usr/share/glvnd/egl_vendor.d)
 args+=(--chdir "$audit" --clearenv --setenv PATH /opt/umr/bin --setenv HOME "$audit" --setenv LD_LIBRARY_PATH /driver --setenv OPENBLAS_NUM_THREADS 1 --setenv OMP_NUM_THREADS 1 --setenv UMR_BATCH_PROFILE 1)
-for key in UMR_VISER_TEST_PORT UMR_VISER_TEST_STOP; do
- [[ -z ${!key:-} ]] || args+=(--setenv "$key" "${!key}")
+for key in UMR_VISER_TEST_PORT UMR_VISER_TEST_STOP UMR_SOMA_ASSETS_PATH UMR_SOMA_SMPLX_ASSETS_PATH UMR_SOMA_DEVICE CUDA_VISIBLE_DEVICES; do
+ # Preserve an explicitly empty CUDA_VISIBLE_DEVICES (CPU-only test), too.
+ [[ ! -v $key ]] || args+=(--setenv "$key" "${!key}")
 done
 # strace's own loader closure is separate from the product's audited closure.
 bwrap "${args[@]}" /lib64/ld-linux-x86-64.so.2 --library-path "$audit/tools/lib" "$audit/tools/strace" -f -e trace=execve,openat -o "$audit/runtime.trace" /opt/umr/bin/umr-native "$@" > "$audit/runtime.log" 2>&1

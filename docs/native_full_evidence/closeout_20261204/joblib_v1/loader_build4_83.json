@@ -1,0 +1,1254 @@
+{
+  "reference": "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo",
+  "reference_module_sha256": "10fb5bc1bcb970b736b98f65cf9be5eaa28005e615f2c2672bb39cb31e24a211",
+  "native": "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+  "native_sha256": "903a4619026052b468389cbbcee6a4ea490e66e92362af4f40ffb004c4a1547d",
+  "cases": [
+    {
+      "name": "joblib_raw_key",
+      "passed": true,
+      "expected_error": null,
+      "returncode": 0,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/joblib_raw_key.pkl",
+        "-",
+        "joblib_collection_regression_build4/joblib_raw_key.npz",
+        "cpu",
+        "a_second",
+        "0"
+      ]
+    },
+    {
+      "name": "joblib_raw_index",
+      "passed": true,
+      "expected_error": null,
+      "returncode": 0,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/joblib_raw_index.pkl",
+        "-",
+        "joblib_collection_regression_build4/joblib_raw_index.npz",
+        "cpu",
+        "",
+        "1"
+      ]
+    },
+    {
+      "name": "joblib_raw_default",
+      "passed": true,
+      "expected_error": null,
+      "returncode": 0,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/joblib_raw_default.pkl",
+        "-",
+        "joblib_collection_regression_build4/joblib_raw_default.npz",
+        "cpu",
+        "",
+        "0"
+      ]
+    },
+    {
+      "name": "joblib_zlib_key",
+      "passed": true,
+      "expected_error": null,
+      "returncode": 0,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/joblib_zlib_key.pkl",
+        "-",
+        "joblib_collection_regression_build4/joblib_zlib_key.npz",
+        "cpu",
+        "a_second",
+        "0"
+      ]
+    },
+    {
+      "name": "joblib_zlib_index",
+      "passed": true,
+      "expected_error": null,
+      "returncode": 0,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/joblib_zlib_index.pkl",
+        "-",
+        "joblib_collection_regression_build4/joblib_zlib_index.npz",
+        "cpu",
+        "",
+        "1"
+      ]
+    },
+    {
+      "name": "joblib_zlib_default",
+      "passed": true,
+      "expected_error": null,
+      "returncode": 0,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/joblib_zlib_default.pkl",
+        "-",
+        "joblib_collection_regression_build4/joblib_zlib_default.npz",
+        "cpu",
+        "",
+        "0"
+      ]
+    },
+    {
+      "name": "joblib_gzip_key",
+      "passed": true,
+      "expected_error": null,
+      "returncode": 0,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/joblib_gzip_key.pkl",
+        "-",
+        "joblib_collection_regression_build4/joblib_gzip_key.npz",
+        "cpu",
+        "a_second",
+        "0"
+      ]
+    },
+    {
+      "name": "joblib_gzip_index",
+      "passed": true,
+      "expected_error": null,
+      "returncode": 0,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/joblib_gzip_index.pkl",
+        "-",
+        "joblib_collection_regression_build4/joblib_gzip_index.npz",
+        "cpu",
+        "",
+        "1"
+      ]
+    },
+    {
+      "name": "joblib_gzip_default",
+      "passed": true,
+      "expected_error": null,
+      "returncode": 0,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/joblib_gzip_default.pkl",
+        "-",
+        "joblib_collection_regression_build4/joblib_gzip_default.npz",
+        "cpu",
+        "",
+        "0"
+      ]
+    },
+    {
+      "name": "joblib_bz2_key",
+      "passed": true,
+      "expected_error": null,
+      "returncode": 0,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/joblib_bz2_key.pkl",
+        "-",
+        "joblib_collection_regression_build4/joblib_bz2_key.npz",
+        "cpu",
+        "a_second",
+        "0"
+      ]
+    },
+    {
+      "name": "joblib_bz2_index",
+      "passed": true,
+      "expected_error": null,
+      "returncode": 0,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/joblib_bz2_index.pkl",
+        "-",
+        "joblib_collection_regression_build4/joblib_bz2_index.npz",
+        "cpu",
+        "",
+        "1"
+      ]
+    },
+    {
+      "name": "joblib_bz2_default",
+      "passed": true,
+      "expected_error": null,
+      "returncode": 0,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/joblib_bz2_default.pkl",
+        "-",
+        "joblib_collection_regression_build4/joblib_bz2_default.npz",
+        "cpu",
+        "",
+        "0"
+      ]
+    },
+    {
+      "name": "joblib_xz_key",
+      "passed": true,
+      "expected_error": null,
+      "returncode": 0,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/joblib_xz_key.pkl",
+        "-",
+        "joblib_collection_regression_build4/joblib_xz_key.npz",
+        "cpu",
+        "a_second",
+        "0"
+      ]
+    },
+    {
+      "name": "joblib_xz_index",
+      "passed": true,
+      "expected_error": null,
+      "returncode": 0,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/joblib_xz_index.pkl",
+        "-",
+        "joblib_collection_regression_build4/joblib_xz_index.npz",
+        "cpu",
+        "",
+        "1"
+      ]
+    },
+    {
+      "name": "joblib_xz_default",
+      "passed": true,
+      "expected_error": null,
+      "returncode": 0,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/joblib_xz_default.pkl",
+        "-",
+        "joblib_collection_regression_build4/joblib_xz_default.npz",
+        "cpu",
+        "",
+        "0"
+      ]
+    },
+    {
+      "name": "joblib_lzma_key",
+      "passed": true,
+      "expected_error": null,
+      "returncode": 0,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/joblib_lzma_key.pkl",
+        "-",
+        "joblib_collection_regression_build4/joblib_lzma_key.npz",
+        "cpu",
+        "a_second",
+        "0"
+      ]
+    },
+    {
+      "name": "joblib_lzma_index",
+      "passed": true,
+      "expected_error": null,
+      "returncode": 0,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/joblib_lzma_index.pkl",
+        "-",
+        "joblib_collection_regression_build4/joblib_lzma_index.npz",
+        "cpu",
+        "",
+        "1"
+      ]
+    },
+    {
+      "name": "joblib_lzma_default",
+      "passed": true,
+      "expected_error": null,
+      "returncode": 0,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/joblib_lzma_default.pkl",
+        "-",
+        "joblib_collection_regression_build4/joblib_lzma_default.npz",
+        "cpu",
+        "",
+        "0"
+      ]
+    },
+    {
+      "name": "pickle4_key",
+      "passed": true,
+      "expected_error": null,
+      "returncode": 0,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/pickle4_key.pkl",
+        "-",
+        "joblib_collection_regression_build4/pickle4_key.npz",
+        "cpu",
+        "a_second",
+        "0"
+      ]
+    },
+    {
+      "name": "pickle4_index",
+      "passed": true,
+      "expected_error": null,
+      "returncode": 0,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/pickle4_index.pkl",
+        "-",
+        "joblib_collection_regression_build4/pickle4_index.npz",
+        "cpu",
+        "",
+        "1"
+      ]
+    },
+    {
+      "name": "pickle4_default",
+      "passed": true,
+      "expected_error": null,
+      "returncode": 0,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/pickle4_default.pkl",
+        "-",
+        "joblib_collection_regression_build4/pickle4_default.npz",
+        "cpu",
+        "",
+        "0"
+      ]
+    },
+    {
+      "name": "pickle5_key",
+      "passed": true,
+      "expected_error": null,
+      "returncode": 0,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/pickle5_key.pkl",
+        "-",
+        "joblib_collection_regression_build4/pickle5_key.npz",
+        "cpu",
+        "a_second",
+        "0"
+      ]
+    },
+    {
+      "name": "pickle5_index",
+      "passed": true,
+      "expected_error": null,
+      "returncode": 0,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/pickle5_index.pkl",
+        "-",
+        "joblib_collection_regression_build4/pickle5_index.npz",
+        "cpu",
+        "",
+        "1"
+      ]
+    },
+    {
+      "name": "pickle5_default",
+      "passed": true,
+      "expected_error": null,
+      "returncode": 0,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/pickle5_default.pkl",
+        "-",
+        "joblib_collection_regression_build4/pickle5_default.npz",
+        "cpu",
+        "",
+        "0"
+      ]
+    },
+    {
+      "name": "outer_small_window_zlib_key",
+      "passed": true,
+      "expected_error": null,
+      "returncode": 0,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/outer_small_window_zlib_key.pkl",
+        "-",
+        "joblib_collection_regression_build4/outer_small_window_zlib_key.npz",
+        "cpu",
+        "a_second",
+        "0"
+      ]
+    },
+    {
+      "name": "outer_small_window_zlib_index",
+      "passed": true,
+      "expected_error": null,
+      "returncode": 0,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/outer_small_window_zlib_index.pkl",
+        "-",
+        "joblib_collection_regression_build4/outer_small_window_zlib_index.npz",
+        "cpu",
+        "",
+        "1"
+      ]
+    },
+    {
+      "name": "outer_small_window_zlib_default",
+      "passed": true,
+      "expected_error": null,
+      "returncode": 0,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/outer_small_window_zlib_default.pkl",
+        "-",
+        "joblib_collection_regression_build4/outer_small_window_zlib_default.npz",
+        "cpu",
+        "",
+        "0"
+      ]
+    },
+    {
+      "name": "outer_zlib_joblib_key",
+      "passed": true,
+      "expected_error": null,
+      "returncode": 0,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/outer_zlib_joblib_key.pkl",
+        "-",
+        "joblib_collection_regression_build4/outer_zlib_joblib_key.npz",
+        "cpu",
+        "a_second",
+        "0"
+      ]
+    },
+    {
+      "name": "outer_zlib_joblib_index",
+      "passed": true,
+      "expected_error": null,
+      "returncode": 0,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/outer_zlib_joblib_index.pkl",
+        "-",
+        "joblib_collection_regression_build4/outer_zlib_joblib_index.npz",
+        "cpu",
+        "",
+        "1"
+      ]
+    },
+    {
+      "name": "outer_zlib_joblib_default",
+      "passed": true,
+      "expected_error": null,
+      "returncode": 0,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/outer_zlib_joblib_default.pkl",
+        "-",
+        "joblib_collection_regression_build4/outer_zlib_joblib_default.npz",
+        "cpu",
+        "",
+        "0"
+      ]
+    },
+    {
+      "name": "outer_zlib_gzip_joblib_key",
+      "passed": true,
+      "expected_error": null,
+      "returncode": 0,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/outer_zlib_gzip_joblib_key.pkl",
+        "-",
+        "joblib_collection_regression_build4/outer_zlib_gzip_joblib_key.npz",
+        "cpu",
+        "a_second",
+        "0"
+      ]
+    },
+    {
+      "name": "outer_zlib_gzip_joblib_index",
+      "passed": true,
+      "expected_error": null,
+      "returncode": 0,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/outer_zlib_gzip_joblib_index.pkl",
+        "-",
+        "joblib_collection_regression_build4/outer_zlib_gzip_joblib_index.npz",
+        "cpu",
+        "",
+        "1"
+      ]
+    },
+    {
+      "name": "outer_zlib_gzip_joblib_default",
+      "passed": true,
+      "expected_error": null,
+      "returncode": 0,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/outer_zlib_gzip_joblib_default.pkl",
+        "-",
+        "joblib_collection_regression_build4/outer_zlib_gzip_joblib_default.npz",
+        "cpu",
+        "",
+        "0"
+      ]
+    },
+    {
+      "name": "typed_key_0",
+      "passed": true,
+      "expected_error": null,
+      "returncode": 0,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/typed_key_0.pkl",
+        "-",
+        "joblib_collection_regression_build4/typed_key_0.npz",
+        "cpu",
+        "",
+        "0"
+      ]
+    },
+    {
+      "name": "typed_key_1",
+      "passed": true,
+      "expected_error": null,
+      "returncode": 0,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/typed_key_1.pkl",
+        "-",
+        "joblib_collection_regression_build4/typed_key_1.npz",
+        "cpu",
+        "",
+        "0"
+      ]
+    },
+    {
+      "name": "typed_key_2",
+      "passed": true,
+      "expected_error": null,
+      "returncode": 0,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/typed_key_2.pkl",
+        "-",
+        "joblib_collection_regression_build4/typed_key_2.npz",
+        "cpu",
+        "",
+        "0"
+      ]
+    },
+    {
+      "name": "typed_key_3",
+      "passed": true,
+      "expected_error": null,
+      "returncode": 0,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/typed_key_3.pkl",
+        "-",
+        "joblib_collection_regression_build4/typed_key_3.npz",
+        "cpu",
+        "",
+        "0"
+      ]
+    },
+    {
+      "name": "typed_key_4",
+      "passed": true,
+      "expected_error": null,
+      "returncode": 0,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/typed_key_4.pkl",
+        "-",
+        "joblib_collection_regression_build4/typed_key_4.npz",
+        "cpu",
+        "",
+        "0"
+      ]
+    },
+    {
+      "name": "typed_key_5",
+      "passed": true,
+      "expected_error": null,
+      "returncode": 0,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/typed_key_5.pkl",
+        "-",
+        "joblib_collection_regression_build4/typed_key_5.npz",
+        "cpu",
+        "",
+        "0"
+      ]
+    },
+    {
+      "name": "typed_key_6",
+      "passed": true,
+      "expected_error": null,
+      "returncode": 0,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/typed_key_6.pkl",
+        "-",
+        "joblib_collection_regression_build4/typed_key_6.npz",
+        "cpu",
+        "",
+        "0"
+      ]
+    },
+    {
+      "name": "typed_key_7",
+      "passed": true,
+      "expected_error": null,
+      "returncode": 0,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/typed_key_7.pkl",
+        "-",
+        "joblib_collection_regression_build4/typed_key_7.npz",
+        "cpu",
+        "",
+        "0"
+      ]
+    },
+    {
+      "name": "typed_key_8",
+      "passed": true,
+      "expected_error": null,
+      "returncode": 0,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/typed_key_8.pkl",
+        "-",
+        "joblib_collection_regression_build4/typed_key_8.npz",
+        "cpu",
+        "",
+        "0"
+      ]
+    },
+    {
+      "name": "typed_key_9",
+      "passed": true,
+      "expected_error": null,
+      "returncode": 0,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/typed_key_9.pkl",
+        "-",
+        "joblib_collection_regression_build4/typed_key_9.npz",
+        "cpu",
+        "",
+        "0"
+      ]
+    },
+    {
+      "name": "typed_key_10",
+      "passed": true,
+      "expected_error": null,
+      "returncode": 0,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/typed_key_10.pkl",
+        "-",
+        "joblib_collection_regression_build4/typed_key_10.npz",
+        "cpu",
+        "",
+        "0"
+      ]
+    },
+    {
+      "name": "typed_key_11",
+      "passed": true,
+      "expected_error": null,
+      "returncode": 0,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/typed_key_11.pkl",
+        "-",
+        "joblib_collection_regression_build4/typed_key_11.npz",
+        "cpu",
+        "",
+        "0"
+      ]
+    },
+    {
+      "name": "typed_key_12",
+      "passed": true,
+      "expected_error": null,
+      "returncode": 0,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/typed_key_12.pkl",
+        "-",
+        "joblib_collection_regression_build4/typed_key_12.npz",
+        "cpu",
+        "",
+        "0"
+      ]
+    },
+    {
+      "name": "typed_key_13",
+      "passed": true,
+      "expected_error": null,
+      "returncode": 0,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/typed_key_13.pkl",
+        "-",
+        "joblib_collection_regression_build4/typed_key_13.npz",
+        "cpu",
+        "",
+        "0"
+      ]
+    },
+    {
+      "name": "typed_key_14",
+      "passed": true,
+      "expected_error": null,
+      "returncode": 0,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/typed_key_14.pkl",
+        "-",
+        "joblib_collection_regression_build4/typed_key_14.npz",
+        "cpu",
+        "",
+        "0"
+      ]
+    },
+    {
+      "name": "typed_key_15",
+      "passed": true,
+      "expected_error": null,
+      "returncode": 0,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/typed_key_15.pkl",
+        "-",
+        "joblib_collection_regression_build4/typed_key_15.npz",
+        "cpu",
+        "",
+        "0"
+      ]
+    },
+    {
+      "name": "typed_key_16",
+      "passed": true,
+      "expected_error": null,
+      "returncode": 0,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/typed_key_16.pkl",
+        "-",
+        "joblib_collection_regression_build4/typed_key_16.npz",
+        "cpu",
+        "",
+        "0"
+      ]
+    },
+    {
+      "name": "typed_key_17",
+      "passed": true,
+      "expected_error": null,
+      "returncode": 0,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/typed_key_17.pkl",
+        "-",
+        "joblib_collection_regression_build4/typed_key_17.npz",
+        "cpu",
+        "",
+        "0"
+      ]
+    },
+    {
+      "name": "typed_key_18",
+      "passed": true,
+      "expected_error": null,
+      "returncode": 0,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/typed_key_18.pkl",
+        "-",
+        "joblib_collection_regression_build4/typed_key_18.npz",
+        "cpu",
+        "",
+        "0"
+      ]
+    },
+    {
+      "name": "typed_key_19",
+      "passed": true,
+      "expected_error": null,
+      "returncode": 0,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/typed_key_19.pkl",
+        "-",
+        "joblib_collection_regression_build4/typed_key_19.npz",
+        "cpu",
+        "",
+        "0"
+      ]
+    },
+    {
+      "name": "typed_key_20",
+      "passed": true,
+      "expected_error": null,
+      "returncode": 0,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/typed_key_20.pkl",
+        "-",
+        "joblib_collection_regression_build4/typed_key_20.npz",
+        "cpu",
+        "",
+        "0"
+      ]
+    },
+    {
+      "name": "typed_key_21",
+      "passed": true,
+      "expected_error": null,
+      "returncode": 0,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/typed_key_21.pkl",
+        "-",
+        "joblib_collection_regression_build4/typed_key_21.npz",
+        "cpu",
+        "",
+        "0"
+      ]
+    },
+    {
+      "name": "numeric_string_0",
+      "passed": true,
+      "expected_error": null,
+      "returncode": 0,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/numeric_string_0.pkl",
+        "-",
+        "joblib_collection_regression_build4/numeric_string_0.npz",
+        "cpu",
+        "",
+        "0"
+      ]
+    },
+    {
+      "name": "numeric_string_1",
+      "passed": true,
+      "expected_error": null,
+      "returncode": 0,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/numeric_string_1.pkl",
+        "-",
+        "joblib_collection_regression_build4/numeric_string_1.npz",
+        "cpu",
+        "",
+        "0"
+      ]
+    },
+    {
+      "name": "numeric_string_2",
+      "passed": true,
+      "expected_error": null,
+      "returncode": 0,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/numeric_string_2.pkl",
+        "-",
+        "joblib_collection_regression_build4/numeric_string_2.npz",
+        "cpu",
+        "",
+        "0"
+      ]
+    },
+    {
+      "name": "numeric_string_3",
+      "passed": true,
+      "expected_error": null,
+      "returncode": 0,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/numeric_string_3.pkl",
+        "-",
+        "joblib_collection_regression_build4/numeric_string_3.npz",
+        "cpu",
+        "",
+        "0"
+      ]
+    },
+    {
+      "name": "numeric_string_4",
+      "passed": true,
+      "expected_error": null,
+      "returncode": 0,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/numeric_string_4.pkl",
+        "-",
+        "joblib_collection_regression_build4/numeric_string_4.npz",
+        "cpu",
+        "",
+        "0"
+      ]
+    },
+    {
+      "name": "bad_numeric_string_0",
+      "passed": true,
+      "expected_error": "ValueError",
+      "returncode": 1,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/bad_numeric_string_0.pkl",
+        "-",
+        "joblib_collection_regression_build4/bad_numeric_string_0.npz",
+        "cpu",
+        "",
+        "0"
+      ]
+    },
+    {
+      "name": "bad_numeric_string_1",
+      "passed": true,
+      "expected_error": "ValueError",
+      "returncode": 1,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/bad_numeric_string_1.pkl",
+        "-",
+        "joblib_collection_regression_build4/bad_numeric_string_1.npz",
+        "cpu",
+        "",
+        "0"
+      ]
+    },
+    {
+      "name": "bad_numeric_string_2",
+      "passed": true,
+      "expected_error": "ValueError",
+      "returncode": 1,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/bad_numeric_string_2.pkl",
+        "-",
+        "joblib_collection_regression_build4/bad_numeric_string_2.npz",
+        "cpu",
+        "",
+        "0"
+      ]
+    },
+    {
+      "name": "recursive_pose",
+      "passed": true,
+      "expected_error": "ValueError",
+      "returncode": 1,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/recursive_pose.pkl",
+        "-",
+        "joblib_collection_regression_build4/recursive_pose.npz",
+        "cpu",
+        "",
+        "0"
+      ]
+    },
+    {
+      "name": "shared_rows",
+      "passed": true,
+      "expected_error": null,
+      "returncode": 0,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/shared_rows.pkl",
+        "-",
+        "joblib_collection_regression_build4/shared_rows.npz",
+        "cpu",
+        "",
+        "0"
+      ]
+    },
+    {
+      "name": "valid_num_frames_0",
+      "passed": true,
+      "expected_error": null,
+      "returncode": 0,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/valid_num_frames_0.pkl",
+        "-",
+        "joblib_collection_regression_build4/valid_num_frames_0.npz",
+        "cpu",
+        "",
+        "0"
+      ]
+    },
+    {
+      "name": "valid_num_frames_1",
+      "passed": true,
+      "expected_error": null,
+      "returncode": 0,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/valid_num_frames_1.pkl",
+        "-",
+        "joblib_collection_regression_build4/valid_num_frames_1.npz",
+        "cpu",
+        "",
+        "0"
+      ]
+    },
+    {
+      "name": "valid_num_frames_2",
+      "passed": true,
+      "expected_error": null,
+      "returncode": 0,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/valid_num_frames_2.pkl",
+        "-",
+        "joblib_collection_regression_build4/valid_num_frames_2.npz",
+        "cpu",
+        "",
+        "0"
+      ]
+    },
+    {
+      "name": "valid_num_frames_3",
+      "passed": true,
+      "expected_error": null,
+      "returncode": 0,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/valid_num_frames_3.pkl",
+        "-",
+        "joblib_collection_regression_build4/valid_num_frames_3.npz",
+        "cpu",
+        "",
+        "0"
+      ]
+    },
+    {
+      "name": "valid_num_frames_4",
+      "passed": true,
+      "expected_error": null,
+      "returncode": 0,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/valid_num_frames_4.pkl",
+        "-",
+        "joblib_collection_regression_build4/valid_num_frames_4.npz",
+        "cpu",
+        "",
+        "0"
+      ]
+    },
+    {
+      "name": "bad_num_frames_0",
+      "passed": true,
+      "expected_error": "ValueError",
+      "returncode": 1,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/bad_num_frames_0.pkl",
+        "-",
+        "joblib_collection_regression_build4/bad_num_frames_0.npz",
+        "cpu",
+        "",
+        "0"
+      ]
+    },
+    {
+      "name": "bad_num_frames_1",
+      "passed": true,
+      "expected_error": "ValueError",
+      "returncode": 1,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/bad_num_frames_1.pkl",
+        "-",
+        "joblib_collection_regression_build4/bad_num_frames_1.npz",
+        "cpu",
+        "",
+        "0"
+      ]
+    },
+    {
+      "name": "bad_num_frames_2",
+      "passed": true,
+      "expected_error": "OverflowError",
+      "returncode": 1,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/bad_num_frames_2.pkl",
+        "-",
+        "joblib_collection_regression_build4/bad_num_frames_2.npz",
+        "cpu",
+        "",
+        "0"
+      ]
+    },
+    {
+      "name": "bad_num_frames_3",
+      "passed": true,
+      "expected_error": "TypeError",
+      "returncode": 1,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/bad_num_frames_3.pkl",
+        "-",
+        "joblib_collection_regression_build4/bad_num_frames_3.npz",
+        "cpu",
+        "",
+        "0"
+      ]
+    },
+    {
+      "name": "explicit_num_frames",
+      "passed": true,
+      "expected_error": null,
+      "returncode": 0,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/explicit_num_frames.pkl",
+        "-",
+        "joblib_collection_regression_build4/explicit_num_frames.npz",
+        "cpu",
+        "",
+        "0"
+      ]
+    },
+    {
+      "name": "list_numeric",
+      "passed": true,
+      "expected_error": null,
+      "returncode": 0,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/list_numeric.pkl",
+        "-",
+        "joblib_collection_regression_build4/list_numeric.npz",
+        "cpu",
+        "",
+        "0"
+      ]
+    },
+    {
+      "name": "unselected_invalid",
+      "passed": true,
+      "expected_error": null,
+      "returncode": 0,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/unselected_invalid.pkl",
+        "-",
+        "joblib_collection_regression_build4/unselected_invalid.npz",
+        "cpu",
+        "valid",
+        "0"
+      ]
+    },
+    {
+      "name": "missing_key",
+      "passed": true,
+      "expected_error": "KeyError",
+      "returncode": 1,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/missing_key.pkl",
+        "-",
+        "joblib_collection_regression_build4/missing_key.npz",
+        "cpu",
+        "missing",
+        "0"
+      ]
+    },
+    {
+      "name": "negative_index",
+      "passed": true,
+      "expected_error": "IndexError",
+      "returncode": 1,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/negative_index.pkl",
+        "-",
+        "joblib_collection_regression_build4/negative_index.npz",
+        "cpu",
+        "",
+        "-1"
+      ]
+    },
+    {
+      "name": "large_index",
+      "passed": true,
+      "expected_error": "IndexError",
+      "returncode": 1,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/large_index.pkl",
+        "-",
+        "joblib_collection_regression_build4/large_index.npz",
+        "cpu",
+        "",
+        "2"
+      ]
+    },
+    {
+      "name": "empty",
+      "passed": true,
+      "expected_error": "IndexError",
+      "returncode": 1,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/empty.pkl",
+        "-",
+        "joblib_collection_regression_build4/empty.npz",
+        "cpu",
+        "",
+        "0"
+      ]
+    },
+    {
+      "name": "not_mapping",
+      "passed": true,
+      "expected_error": "AttributeError",
+      "returncode": 1,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/not_mapping.pkl",
+        "-",
+        "joblib_collection_regression_build4/not_mapping.npz",
+        "cpu",
+        "",
+        "0"
+      ]
+    },
+    {
+      "name": "canonical_pose_required",
+      "passed": true,
+      "expected_error": "KeyError",
+      "returncode": 1,
+      "command": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-motion",
+        "joblib_collection_regression_build4/canonical_pose_required.pkl",
+        "-",
+        "joblib_collection_regression_build4/canonical_pose_required.npz",
+        "cpu",
+        "",
+        "0"
+      ]
+    }
+  ],
+  "passed": 83
+}

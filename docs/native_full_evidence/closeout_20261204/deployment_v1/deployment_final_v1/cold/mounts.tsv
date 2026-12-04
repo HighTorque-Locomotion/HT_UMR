@@ -1,0 +1,7 @@
+ro	/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/robot_configs	/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/robot_configs
+ro	/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/assets	/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/assets
+ro	/home/sunteng/HPXLoco_ht/native_full_20261201/bundle8_cold/config.json	/home/sunteng/HPXLoco_ht/native_full_20261201/bundle8_cold/config.json
+rw	/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/deployment_final_v1/cold/payload	/home/sunteng/HPXLoco_ht/native_full_20261201/bundle8_cold/payload
+rw	/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/deployment_final_v1/cold/robot_assets	/home/sunteng/HPXLoco_ht/native_full_20261201/bundle8_cold/robot_assets
+ro	/home/sunteng/HPXLoco_ht/UMR/smpl/SMPLX_NEUTRAL.npz	/home/sunteng/HPXLoco_ht/UMR/smpl/SMPLX_NEUTRAL.npz
+ro	/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/inputs/clip_a.npz	/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/inputs/clip_a.npz

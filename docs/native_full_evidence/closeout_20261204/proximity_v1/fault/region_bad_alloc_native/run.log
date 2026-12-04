@@ -1,0 +1,3 @@
+[FaultProbe] arm_cpp_new candidate_buffer_growth
+[FaultProbe] cpp_new_bad_alloc candidate_buffer_growth
+PREPARED 2368 of 4096

@@ -1,0 +1,2 @@
+__UMR_STAGE_PROFILE__{"status":"failed","stages":{},"note":"Nested stages overlap; do not sum them as wall time.","call_seconds":0.005433738}
+{"error":"FileNotFoundError","message":"Complete SOMA bind/T-pose assets not found."}

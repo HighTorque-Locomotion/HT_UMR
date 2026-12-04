@@ -6,6 +6,7 @@ import numpy as np
 p=argparse.ArgumentParser()
 for key in ('binary','root','config','prepared','assets','wrap','runtime_share','work'):
     p.add_argument('--'+key.replace('_','-'),required=True)
+p.add_argument('--expect-joint-names', choices=('present','none'), default='present')
 a=p.parse_args();w=Path(a.work);w.mkdir(parents=True,exist_ok=False)
 cfg=json.loads(Path(a.config).read_text());result=w/'result.npz';cfg['retarget']['out']=str(result)
 cf=w/'config.json';cf.write_text(json.dumps(cfg,indent=2))
@@ -36,9 +37,17 @@ def compare(x,y):
     return fields
 report['output']=compare(w/'reference.npz',w/'native.npz')
 report['mapping']=compare(w/'audit_reference/mapping.npz',w/'audit_native/mapping.npz')
+report['joint_name_contract'] = {}
+for kind in ('reference', 'native'):
+    with np.load(w/('audit_'+kind)/'mapping.npz',allow_pickle=True) as values:
+        names=values['source_joint_names']
+        valid=(names.dtype.kind=='U' and names.ndim==1 and len(names)>0) if a.expect_joint_names=='present' else (names.dtype.kind=='O' and names.shape==() and names.item() is None)
+        report['joint_name_contract'][kind]=dict(valid=bool(valid),shape=list(names.shape),dtype=names.dtype.str)
+report['retarget_outputs_exact']=all(v['exact'] for v in report['output'].values())
+report['audit_metadata_exact']=all(v['exact'] for v in report['mapping'].values())
 report['audits']={name:json.loads((w/'audit_reference'/name).read_text())==json.loads((w/'audit_native'/name).read_text()) for name in ('mapping.json','source_binding_audit.json')}
 report['dependencies_unchanged']=all(sha(path)==h for path,h in report['provenance'].items())
-report['accepted']=all(v['exact'] for group in ('output','mapping') for v in report[group].values()) and all(report['audits'].values()) and report['dependencies_unchanged']
+report['accepted']=all(v['exact'] for group in ('output','mapping') for v in report[group].values()) and all(report['audits'].values()) and report['dependencies_unchanged'] and all(v['valid'] for v in report['joint_name_contract'].values())
 report['frames']=report['output']['qpos']['shape'][0]
 save();print(json.dumps(dict(accepted=report['accepted'],frames=report['frames'],work=str(w))),flush=True)
 if not report['accepted']:raise RuntimeError('retarget parity failed')

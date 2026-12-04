@@ -1,0 +1,7 @@
+[
+  {
+    "name": "independent_thread8",
+    "executor": "thread",
+    "workers": 8
+  }
+]

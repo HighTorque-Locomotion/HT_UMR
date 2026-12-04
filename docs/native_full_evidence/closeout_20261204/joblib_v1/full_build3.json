@@ -1,0 +1,118 @@
+{
+  "frames": 3945,
+  "binary_sha256": "1a92c9cbd6f8f45863df140614cba5f668b8f5e698fa1596aa4564e342154de4",
+  "commands": [
+    {
+      "kind": "reference",
+      "argv": [
+        "/home/sunteng/HPXLoco_ht/UMR/.venv/bin/python",
+        "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/scripts/retarget_smpl_to_humanoid_surface_vector.py",
+        "--config",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/joblib_collection_full_build2/config.json",
+        "--seq-index",
+        "1",
+        "--slots",
+        "/home/sunteng/HPXLoco_ht/UMR/output/correspondence_unitree_g1_smplx_neutral_betas_c4eb7419e9/correspondence_slots_final.npz"
+      ],
+      "returncode": 0,
+      "seconds": 114.32299409306142
+    },
+    {
+      "kind": "native",
+      "argv": [
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-native",
+        "retarget",
+        "--root",
+        "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo",
+        "--config",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/joblib_collection_full_build2/config.json",
+        "--reference-full-source",
+        "--seq-index",
+        "1",
+        "--slots",
+        "/home/sunteng/HPXLoco_ht/UMR/output/correspondence_unitree_g1_smplx_neutral_betas_c4eb7419e9/correspondence_slots_final.npz"
+      ],
+      "returncode": 0,
+      "seconds": 34.2926051649265
+    }
+  ],
+  "keys_equal": true,
+  "fields": {
+    "qpos": {
+      "exact": true,
+      "shape": [
+        3945,
+        36
+      ],
+      "dtype": "<f4"
+    },
+    "fps": {
+      "exact": true,
+      "shape": [
+        1
+      ],
+      "dtype": "<f4"
+    },
+    "frame_ids": {
+      "exact": true,
+      "shape": [
+        3945
+      ],
+      "dtype": "<i4"
+    },
+    "robot_xml": {
+      "exact": true,
+      "shape": [],
+      "dtype": "<U71"
+    },
+    "robot_name": {
+      "exact": true,
+      "shape": [],
+      "dtype": "<U10"
+    },
+    "robot_joint_names": {
+      "exact": true,
+      "shape": [
+        29
+      ],
+      "dtype": "|O"
+    },
+    "source_data": {
+      "exact": true,
+      "shape": [],
+      "dtype": "<U87"
+    },
+    "source_sequence_key": {
+      "exact": true,
+      "shape": [],
+      "dtype": "<i8"
+    },
+    "source_format": {
+      "exact": true,
+      "shape": [],
+      "dtype": "<U9"
+    },
+    "smpl_scale": {
+      "exact": true,
+      "shape": [
+        1
+      ],
+      "dtype": "<f4"
+    },
+    "ground_z": {
+      "exact": true,
+      "shape": [
+        1
+      ],
+      "dtype": "<f4"
+    },
+    "zero_source_finger_pose": {
+      "exact": true,
+      "shape": [
+        1
+      ],
+      "dtype": "|b1"
+    }
+  },
+  "exact": true
+}

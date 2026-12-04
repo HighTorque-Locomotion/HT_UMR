@@ -1,0 +1,7 @@
+[
+  {
+    "name": "independent_process8",
+    "executor": "process",
+    "workers": 8
+  }
+]

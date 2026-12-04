@@ -1,0 +1,293 @@
+{
+  "lafan_full": {
+    "binary_sha256": "64a7ad35705f25ab52aa3962e424b930e247a78d24493a3d5746ce93a0ed5d45",
+    "reference_npz_sha256": "dd922610a27eb6c855900427c23ea2ebc63d22e1c05e190cbdce694332a3bc48",
+    "argv": [
+      "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-native",
+      "retarget",
+      "--root",
+      "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo",
+      "--config",
+      "/home/sunteng/HPXLoco_ht/native_full_20261201/joblib_collection_full_build2/config.json",
+      "--reference-full-source",
+      "--slots",
+      "/home/sunteng/HPXLoco_ht/UMR/output/correspondence_unitree_g1_smplx_neutral_betas_c4eb7419e9/correspondence_slots_final.npz",
+      "--seq-index",
+      "1"
+    ],
+    "returncode": 0,
+    "seconds": 34.05864487099461,
+    "fields": {
+      "qpos": {
+        "exact": true,
+        "shape": [
+          3945,
+          36
+        ],
+        "dtype": "<f4"
+      },
+      "fps": {
+        "exact": true,
+        "shape": [
+          1
+        ],
+        "dtype": "<f4"
+      },
+      "frame_ids": {
+        "exact": true,
+        "shape": [
+          3945
+        ],
+        "dtype": "<i4"
+      },
+      "robot_xml": {
+        "exact": true,
+        "shape": [],
+        "dtype": "<U71"
+      },
+      "robot_name": {
+        "exact": true,
+        "shape": [],
+        "dtype": "<U10"
+      },
+      "robot_joint_names": {
+        "exact": true,
+        "shape": [
+          29
+        ],
+        "dtype": "|O"
+      },
+      "source_data": {
+        "exact": true,
+        "shape": [],
+        "dtype": "<U87"
+      },
+      "source_sequence_key": {
+        "exact": true,
+        "shape": [],
+        "dtype": "<i8"
+      },
+      "source_format": {
+        "exact": true,
+        "shape": [],
+        "dtype": "<U9"
+      },
+      "smpl_scale": {
+        "exact": true,
+        "shape": [
+          1
+        ],
+        "dtype": "<f4"
+      },
+      "ground_z": {
+        "exact": true,
+        "shape": [
+          1
+        ],
+        "dtype": "<f4"
+      },
+      "zero_source_finger_pose": {
+        "exact": true,
+        "shape": [
+          1
+        ],
+        "dtype": "|b1"
+      }
+    },
+    "exact": true
+  },
+  "soma": {
+    "binary_sha256": "64a7ad35705f25ab52aa3962e424b930e247a78d24493a3d5746ce93a0ed5d45",
+    "reference_npz_sha256": "ba4587bcb491bcf254e9203be0dd89cc5353f23750d2f554a9267a9e67cb1bcb",
+    "argv": [
+      "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-native",
+      "retarget",
+      "--root",
+      "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo",
+      "--config",
+      "/home/sunteng/HPXLoco_ht/native_full_20261201/joblib_serialized_sources_build3/soma/config.json",
+      "--reference-full-source",
+      "--slots",
+      "/home/sunteng/HPXLoco_ht/native_full_20261201/soma_workflow_capture_3/slots.npz",
+      "--seq-key",
+      "motion"
+    ],
+    "returncode": 0,
+    "seconds": 1.6305904160253704,
+    "fields": {
+      "qpos": {
+        "exact": true,
+        "shape": [
+          37,
+          36
+        ],
+        "dtype": "<f4"
+      },
+      "fps": {
+        "exact": true,
+        "shape": [
+          1
+        ],
+        "dtype": "<f4"
+      },
+      "frame_ids": {
+        "exact": true,
+        "shape": [
+          37
+        ],
+        "dtype": "<i4"
+      },
+      "robot_xml": {
+        "exact": true,
+        "shape": [],
+        "dtype": "<U71"
+      },
+      "robot_name": {
+        "exact": true,
+        "shape": [],
+        "dtype": "<U10"
+      },
+      "robot_joint_names": {
+        "exact": true,
+        "shape": [
+          29
+        ],
+        "dtype": "|O"
+      },
+      "source_data": {
+        "exact": true,
+        "shape": [],
+        "dtype": "<U95"
+      },
+      "source_sequence_key": {
+        "exact": true,
+        "shape": [],
+        "dtype": "<U6"
+      },
+      "source_format": {
+        "exact": true,
+        "shape": [],
+        "dtype": "<U8"
+      },
+      "smpl_scale": {
+        "exact": true,
+        "shape": [
+          1
+        ],
+        "dtype": "<f4"
+      },
+      "ground_z": {
+        "exact": true,
+        "shape": [
+          1
+        ],
+        "dtype": "<f4"
+      },
+      "zero_source_finger_pose": {
+        "exact": true,
+        "shape": [
+          1
+        ],
+        "dtype": "|b1"
+      }
+    },
+    "exact": true
+  },
+  "nr": {
+    "binary_sha256": "64a7ad35705f25ab52aa3962e424b930e247a78d24493a3d5746ce93a0ed5d45",
+    "reference_npz_sha256": "d16c433679d75128d1e63b01525002e7caadc087b74c1c1adc101068e2f56473",
+    "argv": [
+      "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-native",
+      "retarget",
+      "--root",
+      "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo",
+      "--config",
+      "/home/sunteng/HPXLoco_ht/native_full_20261201/joblib_serialized_sources_build3/nr/config.json",
+      "--reference-full-source",
+      "--slots",
+      "/home/sunteng/HPXLoco_ht/native_full_20261201/nr_retarget13b/slots.npz",
+      "--seq-key",
+      "motion"
+    ],
+    "returncode": 0,
+    "seconds": 1.1444939689245075,
+    "fields": {
+      "qpos": {
+        "exact": true,
+        "shape": [
+          13,
+          36
+        ],
+        "dtype": "<f4"
+      },
+      "fps": {
+        "exact": true,
+        "shape": [
+          1
+        ],
+        "dtype": "<f4"
+      },
+      "frame_ids": {
+        "exact": true,
+        "shape": [
+          13
+        ],
+        "dtype": "<i4"
+      },
+      "robot_xml": {
+        "exact": true,
+        "shape": [],
+        "dtype": "<U71"
+      },
+      "robot_name": {
+        "exact": true,
+        "shape": [],
+        "dtype": "<U10"
+      },
+      "robot_joint_names": {
+        "exact": true,
+        "shape": [
+          29
+        ],
+        "dtype": "|O"
+      },
+      "source_data": {
+        "exact": true,
+        "shape": [],
+        "dtype": "<U93"
+      },
+      "source_sequence_key": {
+        "exact": true,
+        "shape": [],
+        "dtype": "<U6"
+      },
+      "source_format": {
+        "exact": true,
+        "shape": [],
+        "dtype": "<U10"
+      },
+      "smpl_scale": {
+        "exact": true,
+        "shape": [
+          1
+        ],
+        "dtype": "<f4"
+      },
+      "ground_z": {
+        "exact": true,
+        "shape": [
+          1
+        ],
+        "dtype": "<f4"
+      },
+      "zero_source_finger_pose": {
+        "exact": true,
+        "shape": [
+          1
+        ],
+        "dtype": "|b1"
+      }
+    },
+    "exact": true
+  }
+}

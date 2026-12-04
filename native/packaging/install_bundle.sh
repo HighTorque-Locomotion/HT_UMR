@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 # Developer packaging only. The installed entrypoint is an ELF executable.
-# Usage: install_bundle.sh BINARY NATIVE_SOURCE WARP_ROOT COACD_SO USD_PREFIX FFMPEG DEST
+# Usage: install_bundle.sh BINARY NATIVE_SOURCE WARP_ROOT COACD_SO USD_PREFIX FFMPEG DEST [GPU_CUBIN]
 set -euo pipefail
-[[ $# == 7 ]] || { echo 'Expected BINARY NATIVE_SOURCE WARP_ROOT COACD_SO USD_PREFIX FFMPEG DEST' >&2; exit 2; }
+[[ $# == 7 || $# == 8 ]] || { echo 'Expected BINARY NATIVE_SOURCE WARP_ROOT COACD_SO USD_PREFIX FFMPEG DEST [GPU_CUBIN]' >&2; exit 2; }
 binary=$(realpath "$1"); source=$(realpath "$2"); warp=$(realpath "$3")
 coacd=$(realpath "$4"); usd=$(realpath "$5"); ffmpeg=$(realpath "$6"); dest=$(realpath -m "$7")
 patch=${PATCHELF:-patchelf}
@@ -13,6 +13,13 @@ cp -L "$binary" "$dest/bin/umr-native"
 cp -L "$ffmpeg" "$dest/bin/ffmpeg"
 cp -a "$source/assets/viser-1.1.1" "$dest/share/umr/"
 cp -a "$source/reference/soma_warp" "$dest/share/umr/"
+if [[ $# == 8 ]]; then
+ cubin=$(realpath "$8")
+ readelf -h "$cubin" >/dev/null
+ mkdir -p "$dest/share/umr/cuda"
+ cp -L "$cubin" "$dest/share/umr/cuda/normal_jacobian.cubin"
+ printf '%s\t%s\n' "$(sha256sum "$cubin" | cut -d' ' -f1)" "$cubin" > "$dest/audit/cubin-source.tsv"
+fi
 mkdir -p "$dest/share/umr/warp/bin"
 cp -L "$warp/bin/warp.so" "$warp/bin/warp-clang.so" "$dest/share/umr/warp/bin/"
 cp -a "$warp/native" "$dest/share/umr/warp/"
@@ -27,6 +34,11 @@ declare -A copied
 copy_library() {
  local lib=$1 base
  base=$(basename "$lib")
+ case "$base" in
+  libcuda.so*|libnvidia-*.so*|libGLX_nvidia.so*|libEGL_nvidia.so*)
+   printf '%s\t%s\t%s\n' "$base" "$(sha256sum "$lib" | cut -d' ' -f1)" "$lib" >> "$dest/audit/host-driver-requirements.tsv"
+   return;;
+ esac
  case "$base" in libpython*|*_C.cpython*|*.cpython-*) echo "Python module dependency: $lib" >&2; exit 1;; esac
  readelf -h "$lib" >/dev/null
  if [[ -n ${copied[$base]:-} ]]; then
@@ -63,7 +75,7 @@ for lib in "$dest"/lib/*.so*; do
 done
 for lib in "$dest"/share/umr/warp/bin/*.so; do "$patch" --force-rpath --set-rpath '$ORIGIN/../../../../lib' "$lib"; done
 "$patch" --force-rpath --set-rpath '$ORIGIN/../lib' "$dest/bin/umr-native"
-# The pinned imageio FFmpeg is static; patch only if it has a dynamic section.
+# Imageio FFmpeg builds vary; patch only when this binary has dynamic dependencies.
 if readelf -d "$dest/bin/ffmpeg" | grep -q '(NEEDED)'; then "$patch" --force-rpath --set-rpath '$ORIGIN/../lib' "$dest/bin/ffmpeg"; fi
 ldd "$dest/bin/umr-native" > "$dest/audit/installed-ldd.txt"
 if grep -E 'not found|/\.venv/|site-packages|libpython' "$dest/audit/installed-ldd.txt"; then echo 'Invalid runtime closure' >&2; exit 1; fi

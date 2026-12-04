@@ -1,0 +1,22 @@
+{
+  "accepted": true,
+  "production_source_files_unchanged": 348,
+  "native_binary_sha256": "64a7ad35705f25ab52aa3962e424b930e247a78d24493a3d5746ce93a0ed5d45",
+  "ctest_passed": 19,
+  "collection_cases_passed": 83,
+  "isolated_workflows_passed": [
+    "cold",
+    "collection",
+    "egl",
+    "g1",
+    "gpu8",
+    "piplus",
+    "soma37",
+    "viser"
+  ],
+  "parallel_acceptance_stages": 3,
+  "formal_timing_stages": 4,
+  "resource_diagnostics": 3,
+  "report_links_valid": true,
+  "note": "Aggregates actual reports; original failed attempts and historic checkpoints remain separately archived."
+}

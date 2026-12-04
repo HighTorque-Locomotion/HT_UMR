@@ -15,7 +15,7 @@ import sys
 import time
 
 
-def install_python_fault(mode):
+def install_python_fault(mode, memory_limit=32768):
     import numpy as np
     import rtree.index
     import trimesh.proximity
@@ -43,8 +43,8 @@ def install_python_fault(mode):
     elif mode == 'reduced_limit':
         if stats['original_memory_limit'] is None:
             raise RuntimeError('Frozen Trimesh has no candidate memory limit')
-        trimesh.proximity._MEMORY_LIMIT = 32768
-        stats['test_memory_limit'] = 32768
+        trimesh.proximity._MEMORY_LIMIT = memory_limit
+        stats['test_memory_limit'] = memory_limit
     vector_impl = rtree.index.Index.intersection_v
     def observed_vector(*args, **kwargs):
         stats['vector_calls'] += 1
@@ -60,7 +60,7 @@ def install_python_fault(mode):
 def oracle(args):
     import numpy as np
     import trimesh
-    stats = install_python_fault(args.mode)
+    stats = install_python_fault(args.mode, args.memory_limit)
     try:
         with np.load(args.input) as source:
             mesh = trimesh.Trimesh(vertices=source['vertices'], faces=source['faces'], process=False)
@@ -157,7 +157,6 @@ def audit(args):
     report['synthetic']={'faces':n,'queries':q,'expected_candidate_count':n*q,'estimated_candidate_work_bytes':n*q*400}
     for mode in ('normal','rtree_error','bad_alloc','reduced_limit'):
         for kind in ('python','native'):
-            if kind=='native' and mode=='reduced_limit':continue
             directory=args.out/f'{mode}_{kind}';directory.mkdir()
             output=directory/'output.npz'
             env=dict(environment)
@@ -165,15 +164,33 @@ def audit(args):
                 command=[sys.executable,__file__,'oracle','--input',source,'--output',output,'--stats',directory/'stats.json','--mode',mode]
             else:
                 command=[args.binary,source,output]
-                if mode!='normal':env.update(LD_PRELOAD=str(args.injector),UMR_PROXIMITY_FAULT=mode)
+                if mode=='reduced_limit':command += ['--memory-limit','32768']
+                elif mode!='normal':env.update(LD_PRELOAD=str(args.injector),UMR_PROXIMITY_FAULT=mode)
             result=run(command,directory,env);result['output_exists']=output.exists()
             if (directory/'stats.json').exists():result['fault_stats']=json.loads((directory/'stats.json').read_text())
             result['injection_markers']=[line for line in (directory/'run.log').read_text().splitlines()if '[FaultProbe]'in line]
             report['runs'][f'{mode}_{kind}']=result
     baseline=args.out/'normal_python/output.npz'
-    for name in ('normal_native','rtree_error_python','bad_alloc_python'):
+    for name in ('normal_native','rtree_error_python','bad_alloc_python','rtree_error_native','bad_alloc_native'):
         output=args.out/name/'output.npz'
         if baseline.exists()and output.exists():report['runs'][name]['baseline_parity']=exact_npz(baseline,output)
+    # Sparse large mesh: limit24576 creates query chunks3,3,3,3,3,2,
+    # while just17 total candidates remain below the cumulative guard.
+    sparse = args.out/'sparse_input.npz'
+    sv=np.tile(np.array([[-1.,-1.,0.],[1.,-1.,0.],[0.,1.,0.]]),(512,1))
+    sv[:,0]+=np.repeat(np.arange(512)*4.,3)
+    sq=np.column_stack([np.arange(17)*4.,np.zeros(17),np.full(17,.2)])
+    np.savez(sparse,vertices=sv,faces=faces,queries=sq,lo=np.full(3,-np.inf),hi=np.full(3,np.inf),geom=np.array([7],np.int64))
+    report['sparse_chunk_tail']={}
+    for kind in ('python','native'):
+        directory=args.out/f'sparse_{kind}';directory.mkdir();output=directory/'output.npz'
+        if kind=='python':command=[sys.executable,__file__,'oracle','--input',sparse,'--output',output,'--stats',directory/'stats.json','--mode','reduced_limit','--memory-limit','24576']
+        else:command=[args.binary,sparse,output,'--memory-limit','24576']
+        result=run(command,directory,environment)
+        if (directory/'stats.json').exists():result['fault_stats']=json.loads((directory/'stats.json').read_text())
+        report['sparse_chunk_tail'][kind]=result
+    if (args.out/'sparse_python/output.npz').exists()and(args.out/'sparse_native/output.npz').exists():
+        report['sparse_chunk_tail']['parity']=exact_npz(args.out/'sparse_python/output.npz',args.out/'sparse_native/output.npz')
     if args.mapping:
         common=['--mapping',args.mapping,'--mapping-report',args.mapping_report,'--slots',args.slots,'--profile',args.profile]
         for mode in ('normal','rtree_error','bad_alloc'):
@@ -189,7 +206,7 @@ def audit(args):
                 result['injection_markers']=[line for line in (directory/'run.log').read_text().splitlines()if '[FaultProbe]'in line]
                 report['regions'][f'{mode}_{kind}']=result
         baseline=args.out/'region_normal_python/prepared'
-        for name in ('normal_native','rtree_error_python','bad_alloc_python'):
+        for name in ('normal_native','rtree_error_python','bad_alloc_python','rtree_error_native','bad_alloc_native'):
             output=args.out/f'region_{name}/prepared';checks={}
             for file in ('regions.npz','constrained_slots.npz'):
                 if (baseline/file).exists()and(output/file).exists():checks[file]=exact_npz(baseline/file,output/file)
@@ -197,6 +214,10 @@ def audit(args):
     report['native_unchanged']=report['native_sha256']==hashlib.sha256(args.binary.read_bytes()).hexdigest() and report['cli_sha256']==hashlib.sha256(args.native.read_bytes()).hexdigest()
     report['input_hashes_after'] = {str(p): hashlib.sha256(p.read_bytes()).hexdigest() for p in tracked}
     report['inputs_unchanged'] = report['input_hashes_before'] == report['input_hashes_after']
+    report['recovery_parity_exact']=all(
+        report['runs'][name]['code']==0 and report['runs'][name].get('baseline_parity',{}).get('exact')
+        for name in ('normal_native','rtree_error_python','bad_alloc_python','rtree_error_native','bad_alloc_native'))
+    report['memory_rejection_parity']=all(report['runs'][f'reduced_limit_{kind}']['code']==1 and not report['runs'][f'reduced_limit_{kind}']['output_exists'] for kind in ('python','native'))
     report['experiment_completed']=True
     (args.out/'report.json').write_text(json.dumps(report,indent=2)+'\n')
     print(json.dumps(report,indent=2))
@@ -208,7 +229,9 @@ def main():
         p=commands.add_parser(name)
         for key in ('output','stats'):p.add_argument('--'+key,required=True,type=Path)
         p.add_argument('--mode',required=True)
-        if name=='oracle':p.add_argument('--input',required=True,type=Path)
+        if name=='oracle':
+            p.add_argument('--input',required=True,type=Path)
+            p.add_argument('--memory-limit',type=int,default=32768)
         else:
             for key in ('reference-root','mapping','mapping-report','slots','profile'):p.add_argument('--'+key,required=True,type=Path)
     p=commands.add_parser('audit')

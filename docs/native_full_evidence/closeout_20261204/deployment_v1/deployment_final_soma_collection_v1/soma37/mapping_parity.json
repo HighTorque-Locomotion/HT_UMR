@@ -1,0 +1,134 @@
+{
+  "reference": "/home/sunteng/HPXLoco_ht/native_full_20261201/boneseed_piplus_real_retarget37_cpu_20261204/audit_reference/mapping.npz",
+  "native": "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/deployment_final_soma_collection_v1/soma37/audit/mapping/mapping.npz",
+  "exact": true,
+  "fields": {
+    "source_points": {
+      "exact": true,
+      "shape": [
+        4096,
+        3
+      ],
+      "dtype": "float32",
+      "reference_sha256": "e6e50cf76e044912f613de2161fb92e6ef8b3a797523ce606c52211996d9a34f",
+      "native_sha256": "e6e50cf76e044912f613de2161fb92e6ef8b3a797523ce606c52211996d9a34f",
+      "max_abs": 0.0
+    },
+    "source_joints": {
+      "exact": true,
+      "shape": [
+        78,
+        3
+      ],
+      "dtype": "float32",
+      "reference_sha256": "6f0b95913c7818c5eaf391f08b9a49e6a41dbdcb36f8178abc8f4b52c97fb4a7",
+      "native_sha256": "6f0b95913c7818c5eaf391f08b9a49e6a41dbdcb36f8178abc8f4b52c97fb4a7",
+      "max_abs": 0.0
+    },
+    "source_joint_names": {
+      "exact": true,
+      "shape": [
+        78
+      ],
+      "dtype": "<U18",
+      "reference_sha256": "170ee0a8c73a1f66310c83dfe8c084c21db0945b20254d89254b1618fdf8e884",
+      "native_sha256": "170ee0a8c73a1f66310c83dfe8c084c21db0945b20254d89254b1618fdf8e884"
+    },
+    "source_vertices": {
+      "exact": true,
+      "shape": [
+        18056,
+        3
+      ],
+      "dtype": "float32",
+      "reference_sha256": "3227fabe8e31cd3bf45cc8cdf428106231e674d75aa95d83febbdfb81cfc1818",
+      "native_sha256": "3227fabe8e31cd3bf45cc8cdf428106231e674d75aa95d83febbdfb81cfc1818",
+      "max_abs": 0.0
+    },
+    "source_faces": {
+      "exact": true,
+      "shape": [
+        36108,
+        3
+      ],
+      "dtype": "int32",
+      "reference_sha256": "e99397c57b8e2dfd69af95b81f99d8db307a682816220982848d35316689b339",
+      "native_sha256": "e99397c57b8e2dfd69af95b81f99d8db307a682816220982848d35316689b339",
+      "max_abs": 0.0
+    },
+    "source_part_ids": {
+      "exact": true,
+      "shape": [
+        4096
+      ],
+      "dtype": "int32",
+      "reference_sha256": "2cd600bc06ae101d2d47797b7de41487c154a12362ea52e1e86acede06ba04a2",
+      "native_sha256": "2cd600bc06ae101d2d47797b7de41487c154a12362ea52e1e86acede06ba04a2",
+      "max_abs": 0.0
+    },
+    "robot_points": {
+      "exact": true,
+      "shape": [
+        4096,
+        3
+      ],
+      "dtype": "float64",
+      "reference_sha256": "20129ce718e3f7bd03e355b180348b17dbddc7d6416f5b4d47c609f7a4ba1f6c",
+      "native_sha256": "20129ce718e3f7bd03e355b180348b17dbddc7d6416f5b4d47c609f7a4ba1f6c",
+      "max_abs": 0.0
+    },
+    "robot_geom_ids": {
+      "exact": true,
+      "shape": [
+        4096
+      ],
+      "dtype": "int32",
+      "reference_sha256": "12a3d292d95ac0c6a1738040b86f4026450cbce5f4bfe68115b6b085a55908e0",
+      "native_sha256": "12a3d292d95ac0c6a1738040b86f4026450cbce5f4bfe68115b6b085a55908e0",
+      "max_abs": 0.0
+    },
+    "robot_body_names": {
+      "exact": true,
+      "shape": [
+        4096
+      ],
+      "dtype": "<U21",
+      "reference_sha256": "ef5b5710be57a2e6a482d04091d9b63902bdaa2c10e6092ce2454f03474240eb",
+      "native_sha256": "ef5b5710be57a2e6a482d04091d9b63902bdaa2c10e6092ce2454f03474240eb"
+    },
+    "robot_qpos": {
+      "exact": true,
+      "shape": [
+        29
+      ],
+      "dtype": "float64",
+      "reference_sha256": "8a93302cc0f328c4678eca532c402213845cd642e4b6a7a9e218cd301527bd63",
+      "native_sha256": "8a93302cc0f328c4678eca532c402213845cd642e4b6a7a9e218cd301527bd63",
+      "max_abs": 0.0
+    },
+    "robot_xml": {
+      "exact": true,
+      "shape": [],
+      "dtype": "<U110",
+      "reference_sha256": "88f034f1c897f12075718063a779ed8cfff67f8e13fd8e951e61e48d014bec40",
+      "native_sha256": "88f034f1c897f12075718063a779ed8cfff67f8e13fd8e951e61e48d014bec40"
+    },
+    "selected": {
+      "exact": true,
+      "shape": [
+        4096
+      ],
+      "dtype": "bool",
+      "reference_sha256": "d92ae0d265f6aa366099268d078274032ad308767d0095caa4b992b71eb14566",
+      "native_sha256": "d92ae0d265f6aa366099268d078274032ad308767d0095caa4b992b71eb14566"
+    },
+    "source_scale": {
+      "exact": true,
+      "shape": [],
+      "dtype": "float64",
+      "reference_sha256": "c0d32f7db574c67eb922e3632c485e8442454c31ad25cdd92a647b15de3fcdce",
+      "native_sha256": "c0d32f7db574c67eb922e3632c485e8442454c31ad25cdd92a647b15de3fcdce",
+      "max_abs": 0.0
+    }
+  }
+}

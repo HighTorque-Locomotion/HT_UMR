@@ -1,0 +1,14 @@
+#!/usr/bin/env bash
+set -euo pipefail
+exec 9>/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/formal_machine.lock
+flock -n 9
+[[ ! -e /home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/resources_diagnostic_v1 ]] || { echo "Output already exists" >&2; exit 1; }
+mkdir -p /home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/resources_diagnostic_v1
+/home/sunteng/HPXLoco_ht/UMR/.venv/bin/python /home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/resources_prepared/tools/check_workload.py > /home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/resources_diagnostic_v1/workload.json
+mkdir -p /home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/resources_diagnostic_v1/independent_process8
+/home/sunteng/HPXLoco_ht/UMR/.venv/bin/python /home/sunteng/HPXLoco_ht/native_full_20261201/scripts/benchmarks/native_workflow/measure_parallel_resources.py --command-json /home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/resources_prepared/independent_process8_command.json --out /home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/resources_diagnostic_v1/independent_process8/resources.json --interval 0.5 > /home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/resources_diagnostic_v1/independent_process8/monitor.log 2>&1
+mkdir -p /home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/resources_diagnostic_v1/independent_thread8
+/home/sunteng/HPXLoco_ht/UMR/.venv/bin/python /home/sunteng/HPXLoco_ht/native_full_20261201/scripts/benchmarks/native_workflow/measure_parallel_resources.py --command-json /home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/resources_prepared/independent_thread8_command.json --out /home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/resources_diagnostic_v1/independent_thread8/resources.json --interval 0.5 > /home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/resources_diagnostic_v1/independent_thread8/monitor.log 2>&1
+mkdir -p /home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/resources_diagnostic_v1/raw_gpu8
+/home/sunteng/HPXLoco_ht/UMR/.venv/bin/python /home/sunteng/HPXLoco_ht/native_full_20261201/scripts/benchmarks/native_workflow/measure_parallel_resources.py --command-json /home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/resources_prepared/raw_gpu8_command.json --out /home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/resources_diagnostic_v1/raw_gpu8/resources.json --interval 0.5 > /home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/resources_diagnostic_v1/raw_gpu8/monitor.log 2>&1
+/home/sunteng/HPXLoco_ht/UMR/.venv/bin/python /home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/resources_prepared/tools/validate_resources.py /home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/resources_diagnostic_v1

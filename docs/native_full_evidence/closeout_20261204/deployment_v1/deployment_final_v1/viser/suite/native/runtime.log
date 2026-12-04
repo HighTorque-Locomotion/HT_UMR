@@ -1,0 +1,10 @@
+[RetargetVis][Viser] Network: http://127.0.0.1:42021
+[RetargetVis][Viser] Websocket: ws://127.0.0.1:42021
+[RetargetVis][Viser][WARN] 1.5x snapshot failed: Render request failed: the client could not capture a frame.
+[RetargetVis][Viser][WARN] 1.25x snapshot failed: Render request failed: the client could not capture a frame.
+[RetargetVis][Viser][WARN] 1.5x snapshot failed: Render request failed: the client could not capture a frame.
+[RetargetVis][Viser][WARN] 1.25x snapshot failed: Render request failed: the client could not capture a frame.
+[RetargetVis][Viser][WARN] 1x snapshot failed: Render request failed: the client could not capture a frame.
+[RetargetVis][Viser][WARN] 1.5x snapshot failed: Render request failed: the client disconnected before returning a frame.
+[RetargetVis][Viser][WARN] 1.25x snapshot failed: Render request failed: the client disconnected before returning a frame.
+[RetargetVis][Viser][WARN] 1x snapshot failed: Render request failed: the client disconnected before returning a frame.

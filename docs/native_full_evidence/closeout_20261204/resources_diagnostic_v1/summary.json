@@ -1,0 +1,38 @@
+{
+  "independent_process8": {
+    "output_parity_accepted": true,
+    "resources": {
+      "sampled_peak_rss_bytes": 29741174784,
+      "sampled_peak_complete_pss_bytes": 27483084800,
+      "sampled_peak_gpu_memory_mib": 3508,
+      "cpu_seconds_observed": 351.39,
+      "process_lifetimes_observed": 10
+    },
+    "sample_count": 154,
+    "scope": "offline helper and native descendants; sampled, not speed timing"
+  },
+  "independent_thread8": {
+    "output_parity_accepted": true,
+    "resources": {
+      "sampled_peak_rss_bytes": 18127523840,
+      "sampled_peak_complete_pss_bytes": 18111016960,
+      "sampled_peak_gpu_memory_mib": 2088,
+      "cpu_seconds_observed": 661.46,
+      "process_lifetimes_observed": 2
+    },
+    "sample_count": 260,
+    "scope": "offline helper and native descendants; sampled, not speed timing"
+  },
+  "raw_gpu8": {
+    "output_parity_accepted": true,
+    "resources": {
+      "sampled_peak_rss_bytes": 14722121728,
+      "sampled_peak_complete_pss_bytes": 14633713664,
+      "sampled_peak_gpu_memory_mib": 1270,
+      "cpu_seconds_observed": 449.06,
+      "process_lifetimes_observed": 2
+    },
+    "sample_count": 245,
+    "scope": "offline helper and native descendants; sampled, not speed timing"
+  }
+}

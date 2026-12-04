@@ -1,0 +1,11 @@
+{
+  "mode": "reduced_limit",
+  "allocation_injections": 0,
+  "vector_error_injections": 0,
+  "scalar_calls": 0,
+  "vector_calls": 12,
+  "vector_failures": [],
+  "original_memory_limit": 17179869184,
+  "test_memory_limit": 24576,
+  "success": true
+}

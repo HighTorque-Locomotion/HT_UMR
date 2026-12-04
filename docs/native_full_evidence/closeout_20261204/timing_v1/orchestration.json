@@ -1,0 +1,141 @@
+{
+  "mode": "timing",
+  "affinity": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14
+  ],
+  "openblas_coretype": "Haswell",
+  "hashes_before": {
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-native": "64a7ad35705f25ab52aa3962e424b930e247a78d24493a3d5746ce93a0ed5d45",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-unified-retarget": "71c78b78438a30d2f43e4c60046cf221243af3c08a43729245416c4de3817f8b",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-parallel-retarget": "7928ecd5f9d6219c574f6d69bd7c319121e4e29c024cb7254b11ada222698d53",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/final_artifacts_audit.y7dnepn0/normal_jacobian.cubin": "0ae01b1458fbc043e02460e2d248c8694a7893c08eef28012dcae1f5bf85b454"
+  },
+  "tasks": [
+    {
+      "name": "four_backends",
+      "command": [
+        "/home/sunteng/HPXLoco_ht/UMR/.venv/bin/python",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/runner/measure_unified_backends.py",
+        "--root",
+        "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo",
+        "--native",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-unified-retarget",
+        "--worker",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/unified_reference_worker.py",
+        "--python",
+        "/home/sunteng/HPXLoco_ht/UMR/.venv/bin/python",
+        "--config",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/unified_protocol1/config.json",
+        "--slots",
+        "/home/sunteng/HPXLoco_ht/UMR/output/correspondence_unitree_g1_smplx_neutral_betas_c4eb7419e9/correspondence_slots_final.npz",
+        "--acceleration-scripts",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/legacy_oracle",
+        "--rounds",
+        "3",
+        "--out",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/timing_v1/four_backends"
+      ],
+      "started": 1796350386.9696386,
+      "status": "passed",
+      "returncode": 0,
+      "finished": 1796351307.9714038
+    },
+    {
+      "name": "independent_cpu",
+      "command": [
+        "/home/sunteng/HPXLoco_ht/UMR/.venv/bin/python",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/runner/measure_independent_pipelines.py",
+        "--work",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/independent_pipeline_20261203/work8",
+        "--native",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-native",
+        "--root",
+        "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo",
+        "--cases",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/timing_v1/cpu_cases.json",
+        "--baseline",
+        "process_1",
+        "--rounds",
+        "3",
+        "--out",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/timing_v1/independent_cpu"
+      ],
+      "started": 1796351307.9945462,
+      "status": "passed",
+      "returncode": 0,
+      "finished": 1796353184.6777782
+    },
+    {
+      "name": "cached_cpu_gpu",
+      "command": [
+        "/home/sunteng/HPXLoco_ht/UMR/.venv/bin/python",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/runner/measure_parallel_backends.py",
+        "--binary",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-parallel-retarget",
+        "--cubin",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/final_artifacts_audit.y7dnepn0/normal_jacobian.cubin",
+        "--root",
+        "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo",
+        "--cases",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/timing_v1/gpu_cases.json",
+        "--baseline",
+        "cpu_thread_8",
+        "--timeout",
+        "1200",
+        "--manifest",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/final_artifacts_audit.y7dnepn0/manifest_full_source.json",
+        "--rounds",
+        "3",
+        "--out",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/timing_v1/cached_cpu_gpu"
+      ],
+      "started": 1796353184.6897528,
+      "status": "passed",
+      "returncode": 0,
+      "finished": 1796353661.7589753
+    },
+    {
+      "name": "raw_cpu_gpu",
+      "command": [
+        "/home/sunteng/HPXLoco_ht/UMR/.venv/bin/python",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/runner/measure_production_parallel.py",
+        "--work",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/raw_production_source_thread_8",
+        "--native",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-native",
+        "--root",
+        "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo",
+        "--cases",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/timing_v1/raw_cases.json",
+        "--cubin",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/final_artifacts_audit.y7dnepn0/normal_jacobian.cubin",
+        "--baseline",
+        "thread_8",
+        "--rounds",
+        "3",
+        "--timeout",
+        "1200",
+        "--out",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/timing_v1/raw_cpu_gpu"
+      ],
+      "started": 1796353661.767283,
+      "status": "passed",
+      "returncode": 0,
+      "finished": 1796354604.2136662
+    }
+  ],
+  "complete": true,
+  "hashes_after": {
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-native": "64a7ad35705f25ab52aa3962e424b930e247a78d24493a3d5746ce93a0ed5d45",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-unified-retarget": "71c78b78438a30d2f43e4c60046cf221243af3c08a43729245416c4de3817f8b",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-test-parallel-retarget": "7928ecd5f9d6219c574f6d69bd7c319121e4e29c024cb7254b11ada222698d53",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/final_artifacts_audit.y7dnepn0/normal_jacobian.cubin": "0ae01b1458fbc043e02460e2d248c8694a7893c08eef28012dcae1f5bf85b454"
+  }
+}

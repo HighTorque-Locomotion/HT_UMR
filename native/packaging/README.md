@@ -1,5 +1,9 @@
 # Native runtime packaging
 
+Latest accepted bundle: [2026-12-04 closeout](../../docs/native_delivery_closeout_20261204.md)
+and [eight isolated workflow cases](../../docs/native_full_evidence/closeout_20261204/deployment_v1/README.md).
+These include the repaired motion-collection input and the packaged RTX4060 CUBIN.
+
 Build `umr-native` with all required CMake features first. Packaging runs on the
 pinned Linux host and uses Bash, binutils, rsync and patchelf (tested 0.14.3).
 The installed program itself is the C++ ELF executable, not a shell/Python wrapper.
@@ -18,6 +22,13 @@ CoACD, Warp, USD plugin resources and Viser. It rejects Python payloads and miss
 linked libraries, detects colliding library basenames, rewrites development RPATHs
 to relative paths, and writes source hashes and installed file hashes under `audit`.
 `READY` means packaging finished; it is not a full-workflow acceptance certificate.
+Supply the original FFmpeg binary, not one whose RPATH was already rewritten by
+an older bundle. Otherwise its dependency closure can resolve old, patched system
+libraries and correctly trigger the duplicate-basename conflict check.
+An optional eighth installer argument supplies the pinned GPU normal-Jacobian
+CUBIN. It is copied to `share/umr/cuda/normal_jacobian.cubin` and included in the
+hash manifest. Set `batch.normal_jacobian_cubin` to that path under the relocated
+bundle when selecting the CUDA backend; the CUBIN must match the target GPU.
 Never rewrite the ELF interpreter's own RPATH: an initial packaging experiment
 segfaulted before strace startup; preserving the interpreter bytes fixed it.
 
@@ -32,6 +43,9 @@ and mounts only an explicit TSV allowlist of input/output assets. It exposes the
 host's native GPU driver closure and strace tooling, not a Python installation.
 Its trace rejects successful Python/venv file access. `check_bundle_viser.sh`
 uses this environment for the public folder capture differential suite.
+The isolation runner explicitly preserves SOMA model/wrap/device selectors and
+`CUDA_VISIBLE_DEVICES`, including an empty selector for CPU-only checks. Referenced
+assets still require explicit mounts; development Python directories are not exposed.
 
 Measured deployment checks (correctness, not performance):
 

@@ -1,0 +1,67 @@
+{
+  "mode": "rtree_error",
+  "allocation_injections": 0,
+  "vector_error_injections": 14,
+  "scalar_calls": 2368,
+  "vector_calls": 14,
+  "vector_failures": [
+    {
+      "category": "RTreeError",
+      "error": "controlled vector query error"
+    },
+    {
+      "category": "RTreeError",
+      "error": "controlled vector query error"
+    },
+    {
+      "category": "RTreeError",
+      "error": "controlled vector query error"
+    },
+    {
+      "category": "RTreeError",
+      "error": "controlled vector query error"
+    },
+    {
+      "category": "RTreeError",
+      "error": "controlled vector query error"
+    },
+    {
+      "category": "RTreeError",
+      "error": "controlled vector query error"
+    },
+    {
+      "category": "RTreeError",
+      "error": "controlled vector query error"
+    },
+    {
+      "category": "RTreeError",
+      "error": "controlled vector query error"
+    },
+    {
+      "category": "RTreeError",
+      "error": "controlled vector query error"
+    },
+    {
+      "category": "RTreeError",
+      "error": "controlled vector query error"
+    },
+    {
+      "category": "RTreeError",
+      "error": "controlled vector query error"
+    },
+    {
+      "category": "RTreeError",
+      "error": "controlled vector query error"
+    },
+    {
+      "category": "RTreeError",
+      "error": "controlled vector query error"
+    },
+    {
+      "category": "RTreeError",
+      "error": "controlled vector query error"
+    }
+  ],
+  "original_memory_limit": 17179869184,
+  "success": true
+}

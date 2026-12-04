@@ -1,19 +1,29 @@
 {
   "latest_compatibility_audit": {
-    "report": "docs/native_compatibility_audit_20261203.md",
-    "audited_native_commit": "7cdc118",
-    "confirmed_missing_implementations": [
+    "report": "docs/native_delivery_closeout_20261204.md",
+    "native_binary_sha256": "64a7ad35705f25ab52aa3962e424b930e247a78d24493a3d5746ce93a0ed5d45",
+    "confirmed_missing_implementations": [],
+    "fixed_implementations": [
       "general SMPL/SMPL-X Pickle/Joblib motion collection loader and sequence selection",
       "proximity scalar fallback after vector-query errors or allocation failure",
       "proximity candidate-memory chunk/limit policy",
       "SOMA local-region retarget audit mapping loses source_joint_names (motion output unchanged in tested case)"
     ],
+    "fix_evidence": {
+      "joblib_v1/final_build4.json": "docs/native_full_evidence/closeout_20261204/joblib_v1/final_build4.json",
+      "proximity_v1/README.md": "docs/native_full_evidence/closeout_20261204/proximity_v1/README.md",
+      "audit_names_v1/README.md": "docs/native_full_evidence/closeout_20261204/audit_names_v1/README.md"
+    },
     "yaml_compatibility": "deferred by user",
     "soma_gpu": "quantified small differences on 37-frame identity fixture; not a universal bitwise equality gate",
-    "piplus_identity_regions": "capture and preparation exact with jointly trained slots and required wrap assets; 37-frame motion output exact but retarget audit joint-name metadata fails"
+    "piplus_identity_regions": "capture/preparation and 37-frame final/mapping/audit artifacts exact; null-name full 5771-frame SMPL fixture exact",
+    "final_deployment_and_benchmark": "Eight isolated bundle workflows, all four matched three-round timing matrices, and three independent resource diagnostics passed.",
+    "timing_evidence": "docs/native_full_evidence/closeout_20261204/timing_v1/orchestration.json",
+    "parallel_acceptance": "docs/native_full_evidence/closeout_20261204/acceptance_v1/orchestration.json",
+    "resources_evidence": "docs/native_full_evidence/closeout_20261204/resources_diagnostic_v1/summary.json"
   },
   "baseline_commit": "66441b7",
-  "inventory_status": "2026-12-02 source/evidence audit: 22 owners exist; option declarations distinguished from value parsing and execution. No blanket completion claim.",
+  "inventory_status": "2026-12-04: 22 primary entrypoints and 12 auxiliary commands inspected; existing scoped execution evidence retained, modified common paths revalidated. Per-option attribution gaps are not implementation omissions.",
   "completion_policy": "No unimplemented paths; no Python in runtime dependency closure; counts are verified paths, never source-line percentages",
   "entrypoints": [
     {
@@ -10541,7 +10551,7 @@
       "status": "implemented_scoped_evidence_not_whole_path_acceptance",
       "fixture": "docs/native_full_evidence/isolated_pipeline_cold_parity.json",
       "native_owner": "native/src/pipeline.cpp",
-      "remaining": "Default GPU SOMA self-variation remains open; current final-bundle and clean-timing acceptance pending archived reports. Existing isolated CPU/G1 cold chain is not absent."
+      "remaining": "SOMA GPU small differences are accepted for the quantified 37-frame identity fixture, without bitwise equality. Final bundle passed eight scoped isolated workflows; matched timing is tracked separately in the 2026-12-04 closeout."
     },
     {
       "id": "nr",
@@ -10699,7 +10709,7 @@
     }
   },
   "piplus_preparation_checkpoint": {
-    "status": "partial_not_full_group_acceptance",
+    "status": "accepted_for_documented_fixtures_20261204",
     "native_sources": [
       "native/src/region_prepare.cpp",
       "native/src/proximity.cpp"
@@ -10709,10 +10719,7 @@
     "chain": "29 arrays and2reports exact",
     "isolated": "capture and prepare independently passed ELF-only no-Python runs",
     "failure_cases": "6 malformed mapping cases match categories;8CLI cases match failure order;native audit ENOSPC reports failure",
-    "remaining": [
-      "PiPlus local-region capture with BONES-SEED identity is not established by the generic MHR source wrapper reports; retain as unverified.",
-      "Large-proximity allocation/chunk fallback has no named execution report in this audit; six region error fixtures do not establish ENOSPC/full-message/dtype coverage."
-    ],
+    "remaining": [],
     "resolved_stale_items": [
       {
         "scope": "BONES-SEED identity/template helpers implemented; this does not establish PiPlus local-region identity capture",
@@ -10721,17 +10728,23 @@
           "docs/native_full_evidence/soma_mhr/umr_boneseed_template_selection.txt"
         ]
       }
-    ]
+    ],
+    "historical_remaining_20261202": [
+      "PiPlus local-region capture with BONES-SEED identity is not established by the generic MHR source wrapper reports; retain as unverified.",
+      "Large-proximity allocation/chunk fallback has no named execution report in this audit; six region error fixtures do not establish ENOSPC/full-message/dtype coverage."
+    ],
+    "current_evidence": [
+      "docs/native_full_evidence/closeout_20261204/proximity_v1/README.md",
+      "docs/native_full_evidence/closeout_20261204/audit_names_v1/README.md"
+    ],
+    "historical_status": "partial_not_full_group_acceptance"
   },
   "soma_shared_checkpoint": {
-    "status": "partial_not_full_group_acceptance",
+    "status": "accepted_for_documented_fixtures_20261204",
     "evidence": "docs/native_full_evidence/soma_shared_checkpoint.json",
     "fixed_soma": "native BVH/USD, bind/Tpose, FK/LBS, nearest and wrap labels, cold dataset/train/retarget, cache and batch",
     "shared_smplx": "native cold/warm transfer and 3945-frame final fields exact",
-    "remaining": [
-      "Default GPU SOMA repeatability/equivalence remains blocked by original index_add and CSR self-variation (soma_mhr_native.json).",
-      "The archived five-pair batch matrix is observed profiling, not clean wall-only timing; clean matrix not yet archived."
-    ],
+    "remaining": [],
     "resolved_stale_items": [
       {
         "scope": "BONES-SEED MHR identity/procedural implementation and CPU source chain exist",
@@ -10749,19 +10762,21 @@
           "docs/native_full_evidence/viser/folder_capture.json"
         ]
       }
-    ]
+    ],
+    "historical_remaining_20261202": [
+      "Default GPU SOMA repeatability/equivalence remains blocked by original index_add and CSR self-variation (soma_mhr_native.json).",
+      "The archived five-pair batch matrix is observed profiling, not clean wall-only timing; clean matrix not yet archived."
+    ],
+    "gpu_gate": "37-frame nonzero-identity fixture quantified: max joint difference 0.022097 degrees and body-origin distance 0.063973 mm; accepted as small for this fixture, not universal bitwise equivalence.",
+    "historical_status": "partial_not_full_group_acceptance"
   },
   "soma_mhr_checkpoint": {
-    "status": "partial_not_full_group_acceptance",
+    "status": "accepted_for_documented_fixtures_20261204",
     "evidence": "docs/native_full_evidence/soma_mhr_native.json",
     "implemented": "C++ MHR TorchScript loader, tetra/Laplacian, rig, sparse regressor, native Warp compile/cache/launch, skeleton, procedural, skinning, mid/low/xlo, source template/motion integration",
     "cpu_validation": "37-frame source wrappers, G1 final output, 31-field dataset and isolated raw retarget exact",
-    "gpu_gate": "original index_add and sparse CSR operations self-vary; unchanged production semantics retained, full GPU equivalence not accepted",
-    "remaining": [
-      "Default GPU SOMA index_add/CSR self-variation remains open; CPU exact cases do not close it.",
-      "A current final release bundle covering all newly added legacy/metadata paths is not evidenced by older isolated CPU MHR report.",
-      "Clean full matrix not archived at audit time."
-    ],
+    "gpu_gate": "37-frame nonzero-identity fixture quantified: max joint difference 0.022097 degrees and body-origin distance 0.063973 mm; accepted as small for this fixture, not universal bitwise equivalence.",
+    "remaining": [],
     "resolved_stale_items": [
       {
         "scope": "Native-only MHR raw workflow isolation is verified for the reported CPU fixture",
@@ -10778,7 +10793,13 @@
           "docs/native_full_evidence/viser/folder_capture.json"
         ]
       }
-    ]
+    ],
+    "historical_remaining_20261202": [
+      "Default GPU SOMA index_add/CSR self-variation remains open; CPU exact cases do not close it.",
+      "A current final release bundle covering all newly added legacy/metadata paths is not evidenced by older isolated CPU MHR report.",
+      "Clean full matrix not archived at audit time."
+    ],
+    "historical_status": "partial_not_full_group_acceptance"
   },
   "adapt_checkpoint": {
     "status": "partial_not_full_group_acceptance",
@@ -10829,7 +10850,23 @@
     "historical_bundle8_cold": "docs/native_full_evidence/deployment_continuation/cold_bundle8.json",
     "historical_bundle8_g1_cached": "docs/native_full_evidence/deployment_continuation/g1_cached_bundle8.json",
     "historical_bundle8_hashes": "docs/native_full_evidence/deployment_continuation/bundle8_hashes.txt",
-    "current_bundle": "docs/native_full_evidence/deployment_optimized/identity.json",
+    "historical_optimized_bundle": "docs/native_full_evidence/deployment_optimized/identity.json",
+    "current_bundle": "docs/native_full_evidence/closeout_20261204/freeze.json",
+    "current_bundle_acceptance": "docs/native_full_evidence/closeout_20261204/deployment_v1/README.md",
     "prepared_contacts_profile_schema": "docs/native_full_evidence/prepared_source_contacts/profile_schema.json"
-  }
+  },
+  "compatibility_audit_history_20261203": {
+    "report": "docs/native_compatibility_audit_20261203.md",
+    "audited_native_commit": "7cdc118",
+    "confirmed_missing_implementations": [
+      "general SMPL/SMPL-X Pickle/Joblib motion collection loader and sequence selection",
+      "proximity scalar fallback after vector-query errors or allocation failure",
+      "proximity candidate-memory chunk/limit policy",
+      "SOMA local-region retarget audit mapping loses source_joint_names (motion output unchanged in tested case)"
+    ],
+    "yaml_compatibility": "deferred by user",
+    "soma_gpu": "quantified small differences on 37-frame identity fixture; not a universal bitwise equality gate",
+    "piplus_identity_regions": "capture and preparation exact with jointly trained slots and required wrap assets; 37-frame motion output exact but retarget audit joint-name metadata fails"
+  },
+  "checkpoint_scope_note": "Historical checkpoint evidence is scoped to named inputs and original limitations, not a current missing-implementation list. Current implementation defects and explicit deferrals are recorded in latest_compatibility_audit."
 }

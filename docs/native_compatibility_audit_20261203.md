@@ -1,5 +1,7 @@
 # 原 Python 工作流与当前 native 的补充核查
 
+> 本文保留 2026-12-03 的缺陷复现状态。四项实现问题现已修复，最新验收见[2026-12-04 收尾报告](native_delivery_closeout_20261204.md)。
+
 核查对象：原 Python 冻结提交 `66441b7`，当前 native 分支 `codex/independent-pipeline-workers` 的 `7cdc118`。目标机当前生产二进制 SHA256：`44965794c32bf67c3c9eded83a55bcd27fae4e852a4fa7a066a39a946a73acb6`。本次不修改生产算法；补测试、记录实际缺陷。用户已明确暂缓 YAML 边界兼容。
 
 ## 已确认需要修复的功能缺失

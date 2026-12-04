@@ -1,0 +1,1911 @@
+{
+  "status": "complete",
+  "accepted": true,
+  "cases": [
+    {
+      "name": "independent_thread8",
+      "executor": "thread",
+      "workers": 8
+    }
+  ],
+  "baseline": "independent_thread8",
+  "rounds": 0,
+  "warmup": {
+    "independent_thread8": {
+      "seconds": 115.3724675939884,
+      "code": 0,
+      "failure": null,
+      "exact": true,
+      "timing_valid": true,
+      "parity": {
+        "dance1_subject2": {
+          "exact": true,
+          "fields": {
+            "fps": {
+              "exact": true,
+              "dtype": "float32",
+              "shape": [
+                1
+              ]
+            },
+            "frame_ids": {
+              "exact": true,
+              "dtype": "int32",
+              "shape": [
+                3945
+              ]
+            },
+            "ground_z": {
+              "exact": true,
+              "dtype": "float32",
+              "shape": [
+                1
+              ]
+            },
+            "qpos": {
+              "exact": true,
+              "dtype": "float32",
+              "shape": [
+                3945,
+                36
+              ]
+            },
+            "robot_joint_names": {
+              "exact": true,
+              "dtype": "object",
+              "shape": [
+                29
+              ]
+            },
+            "robot_name": {
+              "exact": true,
+              "dtype": "<U10",
+              "shape": []
+            },
+            "robot_xml": {
+              "exact": true,
+              "dtype": "<U82",
+              "shape": []
+            },
+            "smpl_scale": {
+              "exact": true,
+              "dtype": "float32",
+              "shape": [
+                1
+              ]
+            },
+            "source_data": {
+              "exact": true,
+              "dtype": "<U66",
+              "shape": []
+            },
+            "source_format": {
+              "exact": true,
+              "dtype": "<U9",
+              "shape": []
+            },
+            "source_sequence_key": {
+              "exact": true,
+              "dtype": "<U6",
+              "shape": []
+            },
+            "zero_source_finger_pose": {
+              "exact": true,
+              "dtype": "bool",
+              "shape": [
+                1
+              ]
+            }
+          },
+          "output_sha256": "844ff128e7830f2ead0c7faafa2803def616ccaadcf7b5781380a0e0eeaf1c13"
+        },
+        "push1_subject2": {
+          "exact": true,
+          "fields": {
+            "fps": {
+              "exact": true,
+              "dtype": "float32",
+              "shape": [
+                1
+              ]
+            },
+            "frame_ids": {
+              "exact": true,
+              "dtype": "int32",
+              "shape": [
+                3066
+              ]
+            },
+            "ground_z": {
+              "exact": true,
+              "dtype": "float32",
+              "shape": [
+                1
+              ]
+            },
+            "qpos": {
+              "exact": true,
+              "dtype": "float32",
+              "shape": [
+                3066,
+                36
+              ]
+            },
+            "robot_joint_names": {
+              "exact": true,
+              "dtype": "object",
+              "shape": [
+                29
+              ]
+            },
+            "robot_name": {
+              "exact": true,
+              "dtype": "<U10",
+              "shape": []
+            },
+            "robot_xml": {
+              "exact": true,
+              "dtype": "<U90",
+              "shape": []
+            },
+            "smpl_scale": {
+              "exact": true,
+              "dtype": "float32",
+              "shape": [
+                1
+              ]
+            },
+            "source_data": {
+              "exact": true,
+              "dtype": "<U100",
+              "shape": []
+            },
+            "source_format": {
+              "exact": true,
+              "dtype": "<U9",
+              "shape": []
+            },
+            "source_sequence_key": {
+              "exact": true,
+              "dtype": "<U14",
+              "shape": []
+            },
+            "zero_source_finger_pose": {
+              "exact": true,
+              "dtype": "bool",
+              "shape": [
+                1
+              ]
+            }
+          },
+          "output_sha256": "6a4846101610e8e4c8888c32a0ade9d504736a8d0d4c8c792e14c1d293e6a26a"
+        },
+        "fallAndGetUp3_subject1": {
+          "exact": true,
+          "fields": {
+            "fps": {
+              "exact": true,
+              "dtype": "float32",
+              "shape": [
+                1
+              ]
+            },
+            "frame_ids": {
+              "exact": true,
+              "dtype": "int32",
+              "shape": [
+                3066
+              ]
+            },
+            "ground_z": {
+              "exact": true,
+              "dtype": "float32",
+              "shape": [
+                1
+              ]
+            },
+            "qpos": {
+              "exact": true,
+              "dtype": "float32",
+              "shape": [
+                3066,
+                36
+              ]
+            },
+            "robot_joint_names": {
+              "exact": true,
+              "dtype": "object",
+              "shape": [
+                29
+              ]
+            },
+            "robot_name": {
+              "exact": true,
+              "dtype": "<U10",
+              "shape": []
+            },
+            "robot_xml": {
+              "exact": true,
+              "dtype": "<U98",
+              "shape": []
+            },
+            "smpl_scale": {
+              "exact": true,
+              "dtype": "float32",
+              "shape": [
+                1
+              ]
+            },
+            "source_data": {
+              "exact": true,
+              "dtype": "<U108",
+              "shape": []
+            },
+            "source_format": {
+              "exact": true,
+              "dtype": "<U9",
+              "shape": []
+            },
+            "source_sequence_key": {
+              "exact": true,
+              "dtype": "<U22",
+              "shape": []
+            },
+            "zero_source_finger_pose": {
+              "exact": true,
+              "dtype": "bool",
+              "shape": [
+                1
+              ]
+            }
+          },
+          "output_sha256": "b29ca8a3215069298691279b8ed641ddef91a10578c5c9747c78dfb8fc2dbfcd"
+        },
+        "multipleActions1_subject4": {
+          "exact": true,
+          "fields": {
+            "fps": {
+              "exact": true,
+              "dtype": "float32",
+              "shape": [
+                1
+              ]
+            },
+            "frame_ids": {
+              "exact": true,
+              "dtype": "int32",
+              "shape": [
+                4587
+              ]
+            },
+            "ground_z": {
+              "exact": true,
+              "dtype": "float32",
+              "shape": [
+                1
+              ]
+            },
+            "qpos": {
+              "exact": true,
+              "dtype": "float32",
+              "shape": [
+                4587,
+                36
+              ]
+            },
+            "robot_joint_names": {
+              "exact": true,
+              "dtype": "object",
+              "shape": [
+                29
+              ]
+            },
+            "robot_name": {
+              "exact": true,
+              "dtype": "<U10",
+              "shape": []
+            },
+            "robot_xml": {
+              "exact": true,
+              "dtype": "<U101",
+              "shape": []
+            },
+            "smpl_scale": {
+              "exact": true,
+              "dtype": "float32",
+              "shape": [
+                1
+              ]
+            },
+            "source_data": {
+              "exact": true,
+              "dtype": "<U111",
+              "shape": []
+            },
+            "source_format": {
+              "exact": true,
+              "dtype": "<U9",
+              "shape": []
+            },
+            "source_sequence_key": {
+              "exact": true,
+              "dtype": "<U25",
+              "shape": []
+            },
+            "zero_source_finger_pose": {
+              "exact": true,
+              "dtype": "bool",
+              "shape": [
+                1
+              ]
+            }
+          },
+          "output_sha256": "95f05bd3eab6f93ab1c7140fe438c8874ea0b2c30ed4899f3cfc9809ae82fcd6"
+        },
+        "ground1_subject1": {
+          "exact": true,
+          "fields": {
+            "fps": {
+              "exact": true,
+              "dtype": "float32",
+              "shape": [
+                1
+              ]
+            },
+            "frame_ids": {
+              "exact": true,
+              "dtype": "int32",
+              "shape": [
+                4742
+              ]
+            },
+            "ground_z": {
+              "exact": true,
+              "dtype": "float32",
+              "shape": [
+                1
+              ]
+            },
+            "qpos": {
+              "exact": true,
+              "dtype": "float32",
+              "shape": [
+                4742,
+                36
+              ]
+            },
+            "robot_joint_names": {
+              "exact": true,
+              "dtype": "object",
+              "shape": [
+                29
+              ]
+            },
+            "robot_name": {
+              "exact": true,
+              "dtype": "<U10",
+              "shape": []
+            },
+            "robot_xml": {
+              "exact": true,
+              "dtype": "<U92",
+              "shape": []
+            },
+            "smpl_scale": {
+              "exact": true,
+              "dtype": "float32",
+              "shape": [
+                1
+              ]
+            },
+            "source_data": {
+              "exact": true,
+              "dtype": "<U102",
+              "shape": []
+            },
+            "source_format": {
+              "exact": true,
+              "dtype": "<U9",
+              "shape": []
+            },
+            "source_sequence_key": {
+              "exact": true,
+              "dtype": "<U16",
+              "shape": []
+            },
+            "zero_source_finger_pose": {
+              "exact": true,
+              "dtype": "bool",
+              "shape": [
+                1
+              ]
+            }
+          },
+          "output_sha256": "af1cfadbf14d5f5c7f0d35a847d57bd5261d97551b7bfb5b9ea8a9d1754b558b"
+        },
+        "walk4_subject1": {
+          "exact": true,
+          "fields": {
+            "fps": {
+              "exact": true,
+              "dtype": "float32",
+              "shape": [
+                1
+              ]
+            },
+            "frame_ids": {
+              "exact": true,
+              "dtype": "int32",
+              "shape": [
+                4918
+              ]
+            },
+            "ground_z": {
+              "exact": true,
+              "dtype": "float32",
+              "shape": [
+                1
+              ]
+            },
+            "qpos": {
+              "exact": true,
+              "dtype": "float32",
+              "shape": [
+                4918,
+                36
+              ]
+            },
+            "robot_joint_names": {
+              "exact": true,
+              "dtype": "object",
+              "shape": [
+                29
+              ]
+            },
+            "robot_name": {
+              "exact": true,
+              "dtype": "<U10",
+              "shape": []
+            },
+            "robot_xml": {
+              "exact": true,
+              "dtype": "<U90",
+              "shape": []
+            },
+            "smpl_scale": {
+              "exact": true,
+              "dtype": "float32",
+              "shape": [
+                1
+              ]
+            },
+            "source_data": {
+              "exact": true,
+              "dtype": "<U100",
+              "shape": []
+            },
+            "source_format": {
+              "exact": true,
+              "dtype": "<U9",
+              "shape": []
+            },
+            "source_sequence_key": {
+              "exact": true,
+              "dtype": "<U14",
+              "shape": []
+            },
+            "zero_source_finger_pose": {
+              "exact": true,
+              "dtype": "bool",
+              "shape": [
+                1
+              ]
+            }
+          },
+          "output_sha256": "aa01329c68023a36257ee7968e65c1fbaaadc7b60a628f30750c076d463833f4"
+        },
+        "run1_subject2": {
+          "exact": true,
+          "fields": {
+            "fps": {
+              "exact": true,
+              "dtype": "float32",
+              "shape": [
+                1
+              ]
+            },
+            "frame_ids": {
+              "exact": true,
+              "dtype": "int32",
+              "shape": [
+                7135
+              ]
+            },
+            "ground_z": {
+              "exact": true,
+              "dtype": "float32",
+              "shape": [
+                1
+              ]
+            },
+            "qpos": {
+              "exact": true,
+              "dtype": "float32",
+              "shape": [
+                7135,
+                36
+              ]
+            },
+            "robot_joint_names": {
+              "exact": true,
+              "dtype": "object",
+              "shape": [
+                29
+              ]
+            },
+            "robot_name": {
+              "exact": true,
+              "dtype": "<U10",
+              "shape": []
+            },
+            "robot_xml": {
+              "exact": true,
+              "dtype": "<U89",
+              "shape": []
+            },
+            "smpl_scale": {
+              "exact": true,
+              "dtype": "float32",
+              "shape": [
+                1
+              ]
+            },
+            "source_data": {
+              "exact": true,
+              "dtype": "<U99",
+              "shape": []
+            },
+            "source_format": {
+              "exact": true,
+              "dtype": "<U9",
+              "shape": []
+            },
+            "source_sequence_key": {
+              "exact": true,
+              "dtype": "<U13",
+              "shape": []
+            },
+            "zero_source_finger_pose": {
+              "exact": true,
+              "dtype": "bool",
+              "shape": [
+                1
+              ]
+            }
+          },
+          "output_sha256": "44362a6171fad9ca65b5b1693f98383eb23cf1e8b39bc16d71ef41ff38936a0f"
+        },
+        "jumps1_subject2": {
+          "exact": true,
+          "fields": {
+            "fps": {
+              "exact": true,
+              "dtype": "float32",
+              "shape": [
+                1
+              ]
+            },
+            "frame_ids": {
+              "exact": true,
+              "dtype": "int32",
+              "shape": [
+                7334
+              ]
+            },
+            "ground_z": {
+              "exact": true,
+              "dtype": "float32",
+              "shape": [
+                1
+              ]
+            },
+            "qpos": {
+              "exact": true,
+              "dtype": "float32",
+              "shape": [
+                7334,
+                36
+              ]
+            },
+            "robot_joint_names": {
+              "exact": true,
+              "dtype": "object",
+              "shape": [
+                29
+              ]
+            },
+            "robot_name": {
+              "exact": true,
+              "dtype": "<U10",
+              "shape": []
+            },
+            "robot_xml": {
+              "exact": true,
+              "dtype": "<U91",
+              "shape": []
+            },
+            "smpl_scale": {
+              "exact": true,
+              "dtype": "float32",
+              "shape": [
+                1
+              ]
+            },
+            "source_data": {
+              "exact": true,
+              "dtype": "<U101",
+              "shape": []
+            },
+            "source_format": {
+              "exact": true,
+              "dtype": "<U9",
+              "shape": []
+            },
+            "source_sequence_key": {
+              "exact": true,
+              "dtype": "<U15",
+              "shape": []
+            },
+            "zero_source_finger_pose": {
+              "exact": true,
+              "dtype": "bool",
+              "shape": [
+                1
+              ]
+            }
+          },
+          "output_sha256": "9d8a07571bac4128539603b0f443ba745b45cabf2febe0a186d21e1edcea3976"
+        }
+      },
+      "output_set_exact": true,
+      "ownership": {
+        "exact": true,
+        "errors": [],
+        "assignments": [
+          {
+            "worker_id": 0,
+            "task_ids": [
+              1
+            ],
+            "motions": [
+              "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/inputs/clip_a.npz"
+            ],
+            "wall_seconds": 81.347856583
+          },
+          {
+            "worker_id": 1,
+            "task_ids": [
+              2
+            ],
+            "motions": [
+              "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/motions/push1_subject2.npz"
+            ],
+            "wall_seconds": 69.107790444
+          },
+          {
+            "worker_id": 2,
+            "task_ids": [
+              3
+            ],
+            "motions": [
+              "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/motions/fallAndGetUp3_subject1.npz"
+            ],
+            "wall_seconds": 54.291595669
+          },
+          {
+            "worker_id": 3,
+            "task_ids": [
+              4
+            ],
+            "motions": [
+              "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/motions/multipleActions1_subject4.npz"
+            ],
+            "wall_seconds": 91.232256858
+          },
+          {
+            "worker_id": 4,
+            "task_ids": [
+              5
+            ],
+            "motions": [
+              "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/motions/ground1_subject1.npz"
+            ],
+            "wall_seconds": 93.622188119
+          },
+          {
+            "worker_id": 5,
+            "task_ids": [
+              6
+            ],
+            "motions": [
+              "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/motions/walk4_subject1.npz"
+            ],
+            "wall_seconds": 95.516825056
+          },
+          {
+            "worker_id": 6,
+            "task_ids": [
+              7
+            ],
+            "motions": [
+              "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/motions/run1_subject2.npz"
+            ],
+            "wall_seconds": 113.748935539
+          },
+          {
+            "worker_id": 7,
+            "task_ids": [
+              8
+            ],
+            "motions": [
+              "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/motions/jumps1_subject2.npz"
+            ],
+            "wall_seconds": 114.789625409
+          }
+        ],
+        "minimum_tasks_per_worker": 1
+      },
+      "assignment_manifest_exact": true,
+      "assignment_manifest": {
+        "policy": "static_contiguous_equal_count",
+        "requested_workers": 8,
+        "workers": [
+          {
+            "worker_id": 0,
+            "task_ids": [
+              1
+            ],
+            "motions": [
+              "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/inputs/clip_a.npz"
+            ]
+          },
+          {
+            "worker_id": 1,
+            "task_ids": [
+              2
+            ],
+            "motions": [
+              "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/motions/push1_subject2.npz"
+            ]
+          },
+          {
+            "worker_id": 2,
+            "task_ids": [
+              3
+            ],
+            "motions": [
+              "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/motions/fallAndGetUp3_subject1.npz"
+            ]
+          },
+          {
+            "worker_id": 3,
+            "task_ids": [
+              4
+            ],
+            "motions": [
+              "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/motions/multipleActions1_subject4.npz"
+            ]
+          },
+          {
+            "worker_id": 4,
+            "task_ids": [
+              5
+            ],
+            "motions": [
+              "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/motions/ground1_subject1.npz"
+            ]
+          },
+          {
+            "worker_id": 5,
+            "task_ids": [
+              6
+            ],
+            "motions": [
+              "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/motions/walk4_subject1.npz"
+            ]
+          },
+          {
+            "worker_id": 6,
+            "task_ids": [
+              7
+            ],
+            "motions": [
+              "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/motions/run1_subject2.npz"
+            ]
+          },
+          {
+            "worker_id": 7,
+            "task_ids": [
+              8
+            ],
+            "motions": [
+              "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/motions/jumps1_subject2.npz"
+            ]
+          }
+        ]
+      },
+      "source_batch_audit": {
+        "exact": true,
+        "errors": [],
+        "motions": {
+          "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/inputs/clip_a.npz": {
+            "exact": true,
+            "begin": {
+              "device": "cuda:0",
+              "frames": 3945,
+              "requested": 120,
+              "max": 120,
+              "base": 32,
+              "effective_initial": 120,
+              "cached_limit": 0,
+              "probe_used": 0,
+              "probe_maximum": 0,
+              "probe_tested_limit": 0,
+              "probe_limit_oom": 0
+            },
+            "end": {
+              "batch_count": 33,
+              "min": 105,
+              "max": 120,
+              "final": 120,
+              "oom_count": 0
+            },
+            "expected_begin": {
+              "device": "cuda:0",
+              "frames": 3945,
+              "requested": 120,
+              "max": 120,
+              "base": 32,
+              "effective_initial": 120,
+              "cached_limit": 0,
+              "probe_used": 0,
+              "probe_maximum": 0,
+              "probe_tested_limit": 0,
+              "probe_limit_oom": 0
+            },
+            "expected_end": {
+              "batch_count": 33,
+              "min": 105,
+              "max": 120,
+              "final": 120,
+              "oom_count": 0
+            }
+          },
+          "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/motions/push1_subject2.npz": {
+            "exact": true,
+            "begin": {
+              "device": "cuda:0",
+              "frames": 3066,
+              "requested": 120,
+              "max": 120,
+              "base": 32,
+              "effective_initial": 120,
+              "cached_limit": 0,
+              "probe_used": 0,
+              "probe_maximum": 0,
+              "probe_tested_limit": 0,
+              "probe_limit_oom": 0
+            },
+            "end": {
+              "batch_count": 26,
+              "min": 66,
+              "max": 120,
+              "final": 120,
+              "oom_count": 0
+            },
+            "expected_begin": {
+              "device": "cuda:0",
+              "frames": 3066,
+              "requested": 120,
+              "max": 120,
+              "base": 32,
+              "effective_initial": 120,
+              "cached_limit": 0,
+              "probe_used": 0,
+              "probe_maximum": 0,
+              "probe_tested_limit": 0,
+              "probe_limit_oom": 0
+            },
+            "expected_end": {
+              "batch_count": 26,
+              "min": 66,
+              "max": 120,
+              "final": 120,
+              "oom_count": 0
+            }
+          },
+          "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/motions/fallAndGetUp3_subject1.npz": {
+            "exact": true,
+            "begin": {
+              "device": "cuda:0",
+              "frames": 3066,
+              "requested": 120,
+              "max": 120,
+              "base": 32,
+              "effective_initial": 120,
+              "cached_limit": 0,
+              "probe_used": 0,
+              "probe_maximum": 0,
+              "probe_tested_limit": 0,
+              "probe_limit_oom": 0
+            },
+            "end": {
+              "batch_count": 26,
+              "min": 66,
+              "max": 120,
+              "final": 120,
+              "oom_count": 0
+            },
+            "expected_begin": {
+              "device": "cuda:0",
+              "frames": 3066,
+              "requested": 120,
+              "max": 120,
+              "base": 32,
+              "effective_initial": 120,
+              "cached_limit": 0,
+              "probe_used": 0,
+              "probe_maximum": 0,
+              "probe_tested_limit": 0,
+              "probe_limit_oom": 0
+            },
+            "expected_end": {
+              "batch_count": 26,
+              "min": 66,
+              "max": 120,
+              "final": 120,
+              "oom_count": 0
+            }
+          },
+          "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/motions/multipleActions1_subject4.npz": {
+            "exact": true,
+            "begin": {
+              "device": "cuda:0",
+              "frames": 4587,
+              "requested": 120,
+              "max": 120,
+              "base": 32,
+              "effective_initial": 120,
+              "cached_limit": 0,
+              "probe_used": 0,
+              "probe_maximum": 0,
+              "probe_tested_limit": 0,
+              "probe_limit_oom": 0
+            },
+            "end": {
+              "batch_count": 39,
+              "min": 27,
+              "max": 120,
+              "final": 120,
+              "oom_count": 0
+            },
+            "expected_begin": {
+              "device": "cuda:0",
+              "frames": 4587,
+              "requested": 120,
+              "max": 120,
+              "base": 32,
+              "effective_initial": 120,
+              "cached_limit": 0,
+              "probe_used": 0,
+              "probe_maximum": 0,
+              "probe_tested_limit": 0,
+              "probe_limit_oom": 0
+            },
+            "expected_end": {
+              "batch_count": 39,
+              "min": 27,
+              "max": 120,
+              "final": 120,
+              "oom_count": 0
+            }
+          },
+          "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/motions/ground1_subject1.npz": {
+            "exact": true,
+            "begin": {
+              "device": "cuda:0",
+              "frames": 4742,
+              "requested": 120,
+              "max": 120,
+              "base": 32,
+              "effective_initial": 120,
+              "cached_limit": 0,
+              "probe_used": 0,
+              "probe_maximum": 0,
+              "probe_tested_limit": 0,
+              "probe_limit_oom": 0
+            },
+            "end": {
+              "batch_count": 40,
+              "min": 62,
+              "max": 120,
+              "final": 120,
+              "oom_count": 0
+            },
+            "expected_begin": {
+              "device": "cuda:0",
+              "frames": 4742,
+              "requested": 120,
+              "max": 120,
+              "base": 32,
+              "effective_initial": 120,
+              "cached_limit": 0,
+              "probe_used": 0,
+              "probe_maximum": 0,
+              "probe_tested_limit": 0,
+              "probe_limit_oom": 0
+            },
+            "expected_end": {
+              "batch_count": 40,
+              "min": 62,
+              "max": 120,
+              "final": 120,
+              "oom_count": 0
+            }
+          },
+          "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/motions/walk4_subject1.npz": {
+            "exact": true,
+            "begin": {
+              "device": "cuda:0",
+              "frames": 4918,
+              "requested": 120,
+              "max": 120,
+              "base": 32,
+              "effective_initial": 120,
+              "cached_limit": 0,
+              "probe_used": 0,
+              "probe_maximum": 0,
+              "probe_tested_limit": 0,
+              "probe_limit_oom": 0
+            },
+            "end": {
+              "batch_count": 41,
+              "min": 118,
+              "max": 120,
+              "final": 120,
+              "oom_count": 0
+            },
+            "expected_begin": {
+              "device": "cuda:0",
+              "frames": 4918,
+              "requested": 120,
+              "max": 120,
+              "base": 32,
+              "effective_initial": 120,
+              "cached_limit": 0,
+              "probe_used": 0,
+              "probe_maximum": 0,
+              "probe_tested_limit": 0,
+              "probe_limit_oom": 0
+            },
+            "expected_end": {
+              "batch_count": 41,
+              "min": 118,
+              "max": 120,
+              "final": 120,
+              "oom_count": 0
+            }
+          },
+          "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/motions/run1_subject2.npz": {
+            "exact": true,
+            "begin": {
+              "device": "cuda:0",
+              "frames": 7135,
+              "requested": 120,
+              "max": 120,
+              "base": 32,
+              "effective_initial": 120,
+              "cached_limit": 0,
+              "probe_used": 0,
+              "probe_maximum": 0,
+              "probe_tested_limit": 0,
+              "probe_limit_oom": 0
+            },
+            "end": {
+              "batch_count": 60,
+              "min": 55,
+              "max": 120,
+              "final": 120,
+              "oom_count": 0
+            },
+            "expected_begin": {
+              "device": "cuda:0",
+              "frames": 7135,
+              "requested": 120,
+              "max": 120,
+              "base": 32,
+              "effective_initial": 120,
+              "cached_limit": 0,
+              "probe_used": 0,
+              "probe_maximum": 0,
+              "probe_tested_limit": 0,
+              "probe_limit_oom": 0
+            },
+            "expected_end": {
+              "batch_count": 60,
+              "min": 55,
+              "max": 120,
+              "final": 120,
+              "oom_count": 0
+            }
+          },
+          "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/motions/jumps1_subject2.npz": {
+            "exact": true,
+            "begin": {
+              "device": "cuda:0",
+              "frames": 7334,
+              "requested": 120,
+              "max": 120,
+              "base": 32,
+              "effective_initial": 120,
+              "cached_limit": 0,
+              "probe_used": 0,
+              "probe_maximum": 0,
+              "probe_tested_limit": 0,
+              "probe_limit_oom": 0
+            },
+            "end": {
+              "batch_count": 62,
+              "min": 14,
+              "max": 120,
+              "final": 120,
+              "oom_count": 0
+            },
+            "expected_begin": {
+              "device": "cuda:0",
+              "frames": 7334,
+              "requested": 120,
+              "max": 120,
+              "base": 32,
+              "effective_initial": 120,
+              "cached_limit": 0,
+              "probe_used": 0,
+              "probe_maximum": 0,
+              "probe_tested_limit": 0,
+              "probe_limit_oom": 0
+            },
+            "expected_end": {
+              "batch_count": 62,
+              "min": 14,
+              "max": 120,
+              "final": 120,
+              "oom_count": 0
+            }
+          }
+        }
+      },
+      "production_summary": {
+        "execution_architecture": "independent",
+        "cpu_executor": "thread",
+        "assignment_policy": "static_contiguous_equal_count",
+        "workers": 8,
+        "requested_workers": 8,
+        "pending_task_count": 8,
+        "planned_task_count": 8,
+        "skipped_task_count": 0,
+        "source_feature_feeders": 0,
+        "decoupled_source_preprocess": false,
+        "reference_source_cache": false,
+        "setup_seconds": 0.078950024,
+        "execution_seconds": 114.791562107,
+        "persistent_workers": false,
+        "retarget_cpu_threads": 1,
+        "retarget_gpus": [
+          "0"
+        ],
+        "source_batch_audit": [
+          {
+            "motion": "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/inputs/clip_a.npz",
+            "lines": [
+              "[SurfaceRetarget][SMPLXBatch] begin device=cuda:0 frames=3945 requested=120 max=120 base=32 effective_initial=120 cached_limit=0 probe_used=0 probe_maximum=0 probe_tested_limit=0 probe_limit_oom=0",
+              "[SurfaceRetarget][SMPLXBatch] end batch_count=33 min=105 max=120 final=120 oom_count=0"
+            ]
+          },
+          {
+            "motion": "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/motions/push1_subject2.npz",
+            "lines": [
+              "[SurfaceRetarget][SMPLXBatch] begin device=cuda:0 frames=3066 requested=120 max=120 base=32 effective_initial=120 cached_limit=0 probe_used=0 probe_maximum=0 probe_tested_limit=0 probe_limit_oom=0",
+              "[SurfaceRetarget][SMPLXBatch] end batch_count=26 min=66 max=120 final=120 oom_count=0"
+            ]
+          },
+          {
+            "motion": "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/motions/fallAndGetUp3_subject1.npz",
+            "lines": [
+              "[SurfaceRetarget][SMPLXBatch] begin device=cuda:0 frames=3066 requested=120 max=120 base=32 effective_initial=120 cached_limit=0 probe_used=0 probe_maximum=0 probe_tested_limit=0 probe_limit_oom=0",
+              "[SurfaceRetarget][SMPLXBatch] end batch_count=26 min=66 max=120 final=120 oom_count=0"
+            ]
+          },
+          {
+            "motion": "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/motions/multipleActions1_subject4.npz",
+            "lines": [
+              "[SurfaceRetarget][SMPLXBatch] begin device=cuda:0 frames=4587 requested=120 max=120 base=32 effective_initial=120 cached_limit=0 probe_used=0 probe_maximum=0 probe_tested_limit=0 probe_limit_oom=0",
+              "[SurfaceRetarget][SMPLXBatch] end batch_count=39 min=27 max=120 final=120 oom_count=0"
+            ]
+          },
+          {
+            "motion": "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/motions/ground1_subject1.npz",
+            "lines": [
+              "[SurfaceRetarget][SMPLXBatch] begin device=cuda:0 frames=4742 requested=120 max=120 base=32 effective_initial=120 cached_limit=0 probe_used=0 probe_maximum=0 probe_tested_limit=0 probe_limit_oom=0",
+              "[SurfaceRetarget][SMPLXBatch] end batch_count=40 min=62 max=120 final=120 oom_count=0"
+            ]
+          },
+          {
+            "motion": "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/motions/walk4_subject1.npz",
+            "lines": [
+              "[SurfaceRetarget][SMPLXBatch] begin device=cuda:0 frames=4918 requested=120 max=120 base=32 effective_initial=120 cached_limit=0 probe_used=0 probe_maximum=0 probe_tested_limit=0 probe_limit_oom=0",
+              "[SurfaceRetarget][SMPLXBatch] end batch_count=41 min=118 max=120 final=120 oom_count=0"
+            ]
+          },
+          {
+            "motion": "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/motions/run1_subject2.npz",
+            "lines": [
+              "[SurfaceRetarget][SMPLXBatch] begin device=cuda:0 frames=7135 requested=120 max=120 base=32 effective_initial=120 cached_limit=0 probe_used=0 probe_maximum=0 probe_tested_limit=0 probe_limit_oom=0",
+              "[SurfaceRetarget][SMPLXBatch] end batch_count=60 min=55 max=120 final=120 oom_count=0"
+            ]
+          },
+          {
+            "motion": "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/motions/jumps1_subject2.npz",
+            "lines": [
+              "[SurfaceRetarget][SMPLXBatch] begin device=cuda:0 frames=7334 requested=120 max=120 base=32 effective_initial=120 cached_limit=0 probe_used=0 probe_maximum=0 probe_tested_limit=0 probe_limit_oom=0",
+              "[SurfaceRetarget][SMPLXBatch] end batch_count=62 min=14 max=120 final=120 oom_count=0"
+            ]
+          }
+        ],
+        "results": [
+          {
+            "task_id": 1,
+            "worker_id": 0,
+            "worker_task_order": 0,
+            "motion": "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/inputs/clip_a.npz",
+            "out": "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/resources_diagnostic_v1/independent_thread8/benchmark/warmup-independent_thread8/output/unitree_g1/clip_a_unitree_g1.npz",
+            "supervisor_pid": 672114,
+            "supervisor_thread": "140618378506240",
+            "execution_pid": 672114,
+            "execution_thread": "140618378506240",
+            "status": "ok",
+            "code": 0,
+            "profile": null,
+            "wall_seconds": 81.347807844,
+            "started_after_seconds": 0.000238808,
+            "source_batch_audit": [
+              "[SurfaceRetarget][SMPLXBatch] begin device=cuda:0 frames=3945 requested=120 max=120 base=32 effective_initial=120 cached_limit=0 probe_used=0 probe_maximum=0 probe_tested_limit=0 probe_limit_oom=0",
+              "[SurfaceRetarget][SMPLXBatch] end batch_count=33 min=105 max=120 final=120 oom_count=0"
+            ],
+            "worker_identity": [
+              "[PipelineWorker] pid=672114 thread=140618378506240 task=1 start"
+            ]
+          },
+          {
+            "task_id": 2,
+            "worker_id": 1,
+            "worker_task_order": 0,
+            "motion": "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/motions/push1_subject2.npz",
+            "out": "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/resources_diagnostic_v1/independent_thread8/benchmark/warmup-independent_thread8/output/unitree_g1/push1_subject2_unitree_g1.npz",
+            "supervisor_pid": 672114,
+            "supervisor_thread": "140618370113536",
+            "execution_pid": 672114,
+            "execution_thread": "140618370113536",
+            "status": "ok",
+            "code": 0,
+            "profile": null,
+            "wall_seconds": 69.107748438,
+            "started_after_seconds": 0.000474813,
+            "source_batch_audit": [
+              "[SurfaceRetarget][SMPLXBatch] begin device=cuda:0 frames=3066 requested=120 max=120 base=32 effective_initial=120 cached_limit=0 probe_used=0 probe_maximum=0 probe_tested_limit=0 probe_limit_oom=0",
+              "[SurfaceRetarget][SMPLXBatch] end batch_count=26 min=66 max=120 final=120 oom_count=0"
+            ],
+            "worker_identity": [
+              "[PipelineWorker] pid=672114 thread=140618370113536 task=2 start"
+            ]
+          },
+          {
+            "task_id": 3,
+            "worker_id": 2,
+            "worker_task_order": 0,
+            "motion": "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/motions/fallAndGetUp3_subject1.npz",
+            "out": "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/resources_diagnostic_v1/independent_thread8/benchmark/warmup-independent_thread8/output/unitree_g1/fallAndGetUp3_subject1_unitree_g1.npz",
+            "supervisor_pid": 672114,
+            "supervisor_thread": "140618361720832",
+            "execution_pid": 672114,
+            "execution_thread": "140618361720832",
+            "status": "ok",
+            "code": 0,
+            "profile": null,
+            "wall_seconds": 54.291543769,
+            "started_after_seconds": 0.000681187,
+            "source_batch_audit": [
+              "[SurfaceRetarget][SMPLXBatch] begin device=cuda:0 frames=3066 requested=120 max=120 base=32 effective_initial=120 cached_limit=0 probe_used=0 probe_maximum=0 probe_tested_limit=0 probe_limit_oom=0",
+              "[SurfaceRetarget][SMPLXBatch] end batch_count=26 min=66 max=120 final=120 oom_count=0"
+            ],
+            "worker_identity": [
+              "[PipelineWorker] pid=672114 thread=140618361720832 task=3 start"
+            ]
+          },
+          {
+            "task_id": 4,
+            "worker_id": 3,
+            "worker_task_order": 0,
+            "motion": "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/motions/multipleActions1_subject4.npz",
+            "out": "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/resources_diagnostic_v1/independent_thread8/benchmark/warmup-independent_thread8/output/unitree_g1/multipleActions1_subject4_unitree_g1.npz",
+            "supervisor_pid": 672114,
+            "supervisor_thread": "140618353328128",
+            "execution_pid": 672114,
+            "execution_thread": "140618353328128",
+            "status": "ok",
+            "code": 0,
+            "profile": null,
+            "wall_seconds": 91.23221639,
+            "started_after_seconds": 0.000786775,
+            "source_batch_audit": [
+              "[SurfaceRetarget][SMPLXBatch] begin device=cuda:0 frames=4587 requested=120 max=120 base=32 effective_initial=120 cached_limit=0 probe_used=0 probe_maximum=0 probe_tested_limit=0 probe_limit_oom=0",
+              "[SurfaceRetarget][SMPLXBatch] end batch_count=39 min=27 max=120 final=120 oom_count=0"
+            ],
+            "worker_identity": [
+              "[PipelineWorker] pid=672114 thread=140618353328128 task=4 start"
+            ]
+          },
+          {
+            "task_id": 5,
+            "worker_id": 4,
+            "worker_task_order": 0,
+            "motion": "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/motions/ground1_subject1.npz",
+            "out": "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/resources_diagnostic_v1/independent_thread8/benchmark/warmup-independent_thread8/output/unitree_g1/ground1_subject1_unitree_g1.npz",
+            "supervisor_pid": 672114,
+            "supervisor_thread": "140618344935424",
+            "execution_pid": 672114,
+            "execution_thread": "140618344935424",
+            "status": "ok",
+            "code": 0,
+            "profile": null,
+            "wall_seconds": 93.62214066,
+            "started_after_seconds": 0.001008364,
+            "source_batch_audit": [
+              "[SurfaceRetarget][SMPLXBatch] begin device=cuda:0 frames=4742 requested=120 max=120 base=32 effective_initial=120 cached_limit=0 probe_used=0 probe_maximum=0 probe_tested_limit=0 probe_limit_oom=0",
+              "[SurfaceRetarget][SMPLXBatch] end batch_count=40 min=62 max=120 final=120 oom_count=0"
+            ],
+            "worker_identity": [
+              "[PipelineWorker] pid=672114 thread=140618344935424 task=5 start"
+            ]
+          },
+          {
+            "task_id": 6,
+            "worker_id": 5,
+            "worker_task_order": 0,
+            "motion": "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/motions/walk4_subject1.npz",
+            "out": "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/resources_diagnostic_v1/independent_thread8/benchmark/warmup-independent_thread8/output/unitree_g1/walk4_subject1_unitree_g1.npz",
+            "supervisor_pid": 672114,
+            "supervisor_thread": "140618336542720",
+            "execution_pid": 672114,
+            "execution_thread": "140618336542720",
+            "status": "ok",
+            "code": 0,
+            "profile": null,
+            "wall_seconds": 95.516778835,
+            "started_after_seconds": 0.001250791,
+            "source_batch_audit": [
+              "[SurfaceRetarget][SMPLXBatch] begin device=cuda:0 frames=4918 requested=120 max=120 base=32 effective_initial=120 cached_limit=0 probe_used=0 probe_maximum=0 probe_tested_limit=0 probe_limit_oom=0",
+              "[SurfaceRetarget][SMPLXBatch] end batch_count=41 min=118 max=120 final=120 oom_count=0"
+            ],
+            "worker_identity": [
+              "[PipelineWorker] pid=672114 thread=140618336542720 task=6 start"
+            ]
+          },
+          {
+            "task_id": 7,
+            "worker_id": 6,
+            "worker_task_order": 0,
+            "motion": "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/motions/run1_subject2.npz",
+            "out": "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/resources_diagnostic_v1/independent_thread8/benchmark/warmup-independent_thread8/output/unitree_g1/run1_subject2_unitree_g1.npz",
+            "supervisor_pid": 672114,
+            "supervisor_thread": "140618328150016",
+            "execution_pid": 672114,
+            "execution_thread": "140618328150016",
+            "status": "ok",
+            "code": 0,
+            "profile": null,
+            "wall_seconds": 113.748894743,
+            "started_after_seconds": 0.001361527,
+            "source_batch_audit": [
+              "[SurfaceRetarget][SMPLXBatch] begin device=cuda:0 frames=7135 requested=120 max=120 base=32 effective_initial=120 cached_limit=0 probe_used=0 probe_maximum=0 probe_tested_limit=0 probe_limit_oom=0",
+              "[SurfaceRetarget][SMPLXBatch] end batch_count=60 min=55 max=120 final=120 oom_count=0"
+            ],
+            "worker_identity": [
+              "[PipelineWorker] pid=672114 thread=140618328150016 task=7 start"
+            ]
+          },
+          {
+            "task_id": 8,
+            "worker_id": 7,
+            "worker_task_order": 0,
+            "motion": "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/motions/jumps1_subject2.npz",
+            "out": "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/resources_diagnostic_v1/independent_thread8/benchmark/warmup-independent_thread8/output/unitree_g1/jumps1_subject2_unitree_g1.npz",
+            "supervisor_pid": 672114,
+            "supervisor_thread": "140618319757312",
+            "execution_pid": 672114,
+            "execution_thread": "140618319757312",
+            "status": "ok",
+            "code": 0,
+            "profile": null,
+            "wall_seconds": 114.789553005,
+            "started_after_seconds": 0.001603482,
+            "source_batch_audit": [
+              "[SurfaceRetarget][SMPLXBatch] begin device=cuda:0 frames=7334 requested=120 max=120 base=32 effective_initial=120 cached_limit=0 probe_used=0 probe_maximum=0 probe_tested_limit=0 probe_limit_oom=0",
+              "[SurfaceRetarget][SMPLXBatch] end batch_count=62 min=14 max=120 final=120 oom_count=0"
+            ],
+            "worker_identity": [
+              "[PipelineWorker] pid=672114 thread=140618319757312 task=8 start"
+            ]
+          }
+        ],
+        "worker_results": [
+          {
+            "worker_id": 0,
+            "task_ids": [
+              1
+            ],
+            "motions": [
+              "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/inputs/clip_a.npz"
+            ],
+            "wall_seconds": 81.347856583
+          },
+          {
+            "worker_id": 1,
+            "task_ids": [
+              2
+            ],
+            "motions": [
+              "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/motions/push1_subject2.npz"
+            ],
+            "wall_seconds": 69.107790444
+          },
+          {
+            "worker_id": 2,
+            "task_ids": [
+              3
+            ],
+            "motions": [
+              "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/motions/fallAndGetUp3_subject1.npz"
+            ],
+            "wall_seconds": 54.291595669
+          },
+          {
+            "worker_id": 3,
+            "task_ids": [
+              4
+            ],
+            "motions": [
+              "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/motions/multipleActions1_subject4.npz"
+            ],
+            "wall_seconds": 91.232256858
+          },
+          {
+            "worker_id": 4,
+            "task_ids": [
+              5
+            ],
+            "motions": [
+              "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/motions/ground1_subject1.npz"
+            ],
+            "wall_seconds": 93.622188119
+          },
+          {
+            "worker_id": 5,
+            "task_ids": [
+              6
+            ],
+            "motions": [
+              "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/motions/walk4_subject1.npz"
+            ],
+            "wall_seconds": 95.516825056
+          },
+          {
+            "worker_id": 6,
+            "task_ids": [
+              7
+            ],
+            "motions": [
+              "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/motions/run1_subject2.npz"
+            ],
+            "wall_seconds": 113.748935539
+          },
+          {
+            "worker_id": 7,
+            "task_ids": [
+              8
+            ],
+            "motions": [
+              "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/motions/jumps1_subject2.npz"
+            ],
+            "wall_seconds": 114.789625409
+          }
+        ]
+      },
+      "frames_per_second": 336.2413997810804,
+      "amortized_ms_per_frame": 2.9740537621217333
+    }
+  },
+  "trials": [],
+  "cpu_affinity": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14
+  ],
+  "thread_environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "CUDA_VISIBLE_DEVICES": null
+  },
+  "source": {
+    "jobs": [
+      {
+        "id": "dance1_subject2",
+        "frames": 3945,
+        "golden": "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/raw_production_golden_8/golden/clip_a_unitree_g1.npz",
+        "sha256": "227edb577fddc3dcb8191c70e89c88fe3e694efed606eafd22c996520744c04c",
+        "production_output": "unitree_g1/clip_a_unitree_g1.npz"
+      },
+      {
+        "id": "push1_subject2",
+        "frames": 3066,
+        "golden": "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/raw_production_golden_8/golden/push1_subject2_unitree_g1.npz",
+        "sha256": "0fb50395c07044f9d9c8d1cef58db8c25b8db54209601d811e54c32b155d709b",
+        "production_output": "unitree_g1/push1_subject2_unitree_g1.npz"
+      },
+      {
+        "id": "fallAndGetUp3_subject1",
+        "frames": 3066,
+        "golden": "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/raw_production_golden_8/golden/fallAndGetUp3_subject1_unitree_g1.npz",
+        "sha256": "25e8edc164dde590ce9294c1d8ea2becc2b532d7b8a8c1909830f6f933c35e24",
+        "production_output": "unitree_g1/fallAndGetUp3_subject1_unitree_g1.npz"
+      },
+      {
+        "id": "multipleActions1_subject4",
+        "frames": 4587,
+        "golden": "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/raw_production_golden_8/golden/multipleActions1_subject4_unitree_g1.npz",
+        "sha256": "1cf1724c55d972488503a4fc1b8cb398b5502f4d5bd8afd5d1458d3ecf845589",
+        "production_output": "unitree_g1/multipleActions1_subject4_unitree_g1.npz"
+      },
+      {
+        "id": "ground1_subject1",
+        "frames": 4742,
+        "golden": "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/raw_production_golden_8/golden/ground1_subject1_unitree_g1.npz",
+        "sha256": "7063daa68345754d5d83f542005b514379bf4e27dfda2ebadc6c653e0437e21f",
+        "production_output": "unitree_g1/ground1_subject1_unitree_g1.npz"
+      },
+      {
+        "id": "walk4_subject1",
+        "frames": 4918,
+        "golden": "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/raw_production_golden_8/golden/walk4_subject1_unitree_g1.npz",
+        "sha256": "826d9e500b6ce2d2b0d1f01159cfa826e809e8bc5c84272508d8a70187a92eea",
+        "production_output": "unitree_g1/walk4_subject1_unitree_g1.npz"
+      },
+      {
+        "id": "run1_subject2",
+        "frames": 7135,
+        "golden": "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/raw_production_golden_8/golden/run1_subject2_unitree_g1.npz",
+        "sha256": "56797c4f83e57d9ac89efeb0ff36aff6a98d8dabb2a5e1e851b317c49ffc62f5",
+        "production_output": "unitree_g1/run1_subject2_unitree_g1.npz"
+      },
+      {
+        "id": "jumps1_subject2",
+        "frames": 7334,
+        "golden": "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/raw_production_golden_8/golden/jumps1_subject2_unitree_g1.npz",
+        "sha256": "5d1eff30bcefb3f1ef2c0069363d8ff837157379b98b6ce46825f9cb94b40d31",
+        "production_output": "unitree_g1/jumps1_subject2_unitree_g1.npz"
+      }
+    ],
+    "source_manifest": "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/formal_artifacts.5rieHw/manifest_full_source.json",
+    "source_manifest_sha256": "ef10675808c226f2882a3a05eb8158561bb11de21f3c5ad5e3ba4b58d5c4793f"
+  },
+  "trajectory_count": 8,
+  "frames": 38793,
+  "inputs_before": {
+    "/home/sunteng/HPXLoco_ht/GMR/assets/unitree_g1/g1_mocap_29dof.xml": "85a25128d42ad3cc8dd071c089806a2773a59ee0689edcc646aeb0201ae8f4c8",
+    "/home/sunteng/HPXLoco_ht/UMR/output/correspondence_unitree_g1_smplx_neutral_betas_c4eb7419e9/correspondence_slots_final.npz": "13e4ed2add366056c71063ca74bc021129408d1a435a93ea9cce0f489a89563e",
+    "/home/sunteng/HPXLoco_ht/UMR/smpl/SMPLX_NEUTRAL.npz": "376021446ddc86e99acacd795182bbef903e61d33b76b9d8b359c2b0865bd992",
+    "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/inputs/clip_a.npz": "5abee53b15bd34723353d67b229fdd736bbea9355eb4d68f0a9647e4dffa35b3",
+    "/home/sunteng/HPXLoco_ht/datasets/lafan1/raw/dance1_subject2.bvh": "4f15d0b1caac72f9e58745f5ab9183d7dc051dd6fcdc4e1bd90af128b8cfab4d",
+    "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/scripts/retarget_smpl_to_humanoid_surface_vector.py": "d767f5ca84866ed17efac811545a7e6603c9dd678a68e3a6e14f0e86a0753a6f",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/build/umr-native": "d9cb6cb25c18c184cd8b6844b5befbf2f88871f895cf534fd7f09232e12cd87d",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/resources_prepared/independent_thread8_cases.json": "92a1ae12b7162164e3e0c9e662e686cd612d0a19c900fb648d199cbc3fe37a27",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/deps/lafan-model-root/smplx/SMPLX_NEUTRAL.npz": "376021446ddc86e99acacd795182bbef903e61d33b76b9d8b359c2b0865bd992",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/independent_pipeline_20261203/work8/batch_base.json": "be4e68e3934e88e028455d19f6ff0f22c777bdc5cd188763f7312486d0e211e4",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/independent_pipeline_20261203/work8/golden_manifest.json": "0ecce1e80fca52a22bdc7588819232ae1f9a0c1464a9ea1a1db9415cf0e92d8f",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/independent_pipeline_20261203/work8/motion_inventory.json": "51b0c72bad265a6f5a69859d4158262aae0bc369c16780f6f1f51de1f20172ae",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/independent_pipeline_20261203/work8/robot_config.json": "7b1dcdb1a20a545ff6381e30279b90f1a23d477eb43e9edeeaafd104e7adaf49",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/configs/fallAndGetUp3_subject1.json": "38e58a299280c3c6a77fdeb71e83c2635b634a33fce3f55da12aac8dd4e69a73",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/configs/ground1_subject1.json": "42a81fe73efca3cf964ffd84b9cc68cc8ad9256ab1aa6c49ffd718f139f62169",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/configs/jumps1_subject2.json": "2d717f9b806c14f4053b6788ea0c0d7fd5df52ea0716d327020ccc785480999b",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/configs/multipleActions1_subject4.json": "ac568841bee00db8a937b35317a0f2c65c9dc8342814cde217458eda359d452f",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/configs/push1_subject2.json": "75c1e45e610b6af12df72bef29378ee4a68c1caabc124d442809e231b283d509",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/configs/run1_subject2.json": "ed1683e1598734c008abc3e1c439779bb81b82f69b51f23653ed1352354761aa",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/configs/walk4_subject1.json": "506b2a91d5ec8db6a93bd8efb62f850bdba59ad5d8f0cb6fd46706896d9ce42c",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/formal_artifacts.5rieHw/manifest_full_source.json": "ef10675808c226f2882a3a05eb8158561bb11de21f3c5ad5e3ba4b58d5c4793f",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/full_source_caches/dance1_subject2.npycache": "fc1a464feff515c07d9279b4383866bd7f71865a00ce7a2d01fd26dfa88c802f",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/full_source_caches/fallAndGetUp3_subject1.npycache": "06c9c02592b12435f715a15dba3e83a54114cf04066dde62d75f0936adfb98fb",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/full_source_caches/ground1_subject1.npycache": "759b63a6974805bcf23a24bcb03494e4505b2dc5ced60cd11927c1567f00dc7f",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/full_source_caches/jumps1_subject2.npycache": "172116158df08de40b1e3deaf2bf85881ba770f9d3354e87916e4d5f46009430",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/full_source_caches/multipleActions1_subject4.npycache": "f957afd60b81e02f3f84956d1c4c0574a80c6eda272db252a858cade70539467",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/full_source_caches/push1_subject2.npycache": "b6f0386e80cd5c7dae21535b0d9e58fa9a8c2361f64b55a13d31b53365a6dee0",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/full_source_caches/run1_subject2.npycache": "679d1977381845409b2fc113c71b815fef76da71b9df8df2ad4f9b11fd19ddf6",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/full_source_caches/walk4_subject1.npycache": "116d3cfb70478617716d7798eaab80b5ebabc602847a28979e4ee99762ef178d",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/golden/fallAndGetUp3_subject1.npz": "95b695c205f83bac890423abf1db81b79e6ef6bb0fae6acf8857ff2e03f75029",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/golden/ground1_subject1.npz": "d9b2b3ca101903e5a661b958fe201658315af7ffc627cb6ca708cb480127d9f1",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/golden/jumps1_subject2.npz": "61abf2ea53ac29907390393b87cb793916bdd1e1f3e38037397fdbb00c7418fb",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/golden/multipleActions1_subject4.npz": "7e4a52e4fe5673a25f7137c9fd44841123a0ed541072a6dd0ddd569240e80f0d",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/golden/push1_subject2.npz": "9d86efbbcbd224c85d5d4f1e426feadd076d9eee4fffd47fedda58414e2e7065",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/golden/run1_subject2.npz": "095652962c446329b09db4f4f3258d1ea911fae1b1a719f4d78c33edfebef208",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/golden/walk4_subject1.npz": "e2a6b64407a4e94e80c11b455628032c84653189350a15e031a2a9d3bdd77354",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/motions/fallAndGetUp3_subject1.npz": "7ff477c34b719c4fab6d3ecf8de52af10fab322d674ff754454a8901270fefaa",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/motions/ground1_subject1.npz": "ad584b62df87fb93b98f2d710c5e5fff9238e34801f1f659148a23f99b10d232",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/motions/jumps1_subject2.npz": "13558516a73cdd76314b3751d6573707ccd5c534fbe390fa5cff657670120a73",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/motions/multipleActions1_subject4.npz": "6d6b3a131ba98a555a61ff7f2055ba0ea6a0f29a9e1ee1da953adc7a92f328e0",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/motions/push1_subject2.npz": "3b0c76b5d90f5df22151bb6c02ee85ad2f0b7a549f51c9e7a1b16be26f284893",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/motions/run1_subject2.npz": "a23ae43b75aa92cfcc16a4af470e720ca7d98de065bbbf53abd4b75c81ce079d",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/motions/walk4_subject1.npz": "da77ba4d025138ef873fc7ee146c92a9e19945972a8f1ba2edbc76ec72ca0f7d",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/raw/fallAndGetUp3_subject1.bvh": "4a67afdd0ae0aaa1034a59b327fe558a6c8381939a7ac4afca324f4913ba0128",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/raw/ground1_subject1.bvh": "74125060069440a0c038a1404ca685ace42735c77dfd31526b556f4a3c3ded4e",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/raw/jumps1_subject2.bvh": "e059d1449b83de0897c7379237bb5f92d67ce4f74fa39dcd56929547b4d49ea0",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/raw/multipleActions1_subject4.bvh": "f73d503584c1ba1566d85d2ca91f854d9278e9c4865fe697e69d0def3db223cb",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/raw/push1_subject2.bvh": "c41a108f028ba09ace1d7ba677d11ba57f0ad4bd567ecb023b1db913afeea19c",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/raw/run1_subject2.bvh": "823dbe4f386a8c4a471999381a16cd0bc4d93a39907098442ccda886dcec9c95",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/raw/walk4_subject1.bvh": "900a3b7806b6436d99b7725cef095c82418ee8521c7f1893530d173e21ab9900",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/raw_production_golden_8/golden/clip_a_unitree_g1.npz": "227edb577fddc3dcb8191c70e89c88fe3e694efed606eafd22c996520744c04c",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/raw_production_golden_8/golden/fallAndGetUp3_subject1_unitree_g1.npz": "25e8edc164dde590ce9294c1d8ea2becc2b532d7b8a8c1909830f6f933c35e24",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/raw_production_golden_8/golden/ground1_subject1_unitree_g1.npz": "7063daa68345754d5d83f542005b514379bf4e27dfda2ebadc6c653e0437e21f",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/raw_production_golden_8/golden/jumps1_subject2_unitree_g1.npz": "5d1eff30bcefb3f1ef2c0069363d8ff837157379b98b6ce46825f9cb94b40d31",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/raw_production_golden_8/golden/multipleActions1_subject4_unitree_g1.npz": "1cf1724c55d972488503a4fc1b8cb398b5502f4d5bd8afd5d1458d3ecf845589",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/raw_production_golden_8/golden/push1_subject2_unitree_g1.npz": "0fb50395c07044f9d9c8d1cef58db8c25b8db54209601d811e54c32b155d709b",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/raw_production_golden_8/golden/run1_subject2_unitree_g1.npz": "56797c4f83e57d9ac89efeb0ff36aff6a98d8dabb2a5e1e851b317c49ffc62f5",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/raw_production_golden_8/golden/walk4_subject1_unitree_g1.npz": "826d9e500b6ce2d2b0d1f01159cfa826e809e8bc5c84272508d8a70187a92eea",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/scripts/benchmarks/native_workflow/measure_independent_pipelines.py": "24f5a6f23af1b7b8f1d1edd296fabcdee2fa773c99f55532413d92b6dfae2ac1",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/scripts/benchmarks/native_workflow/measure_parallel_backends.py": "33bdff05a061841fda6807dfb2592eeea2d3f92e87e00f00ea009fba1d8dff74",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/scripts/benchmarks/native_workflow/measure_production_parallel.py": "bd96ed137262c7dfc3afcdc16552b53568db162d83a45e96537f743b8bb44edc",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/shared_full_config/binding.npz": "89960de75eb351f90ca874af11fb342879e9b5dff6ff7c3323d1b87f15eda34e",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/unified_four_backends3/python_golden.npz": "c14c6c78ba225e6092fae1e39e3779bc106889442951e64b3917802edb35ae48",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/unified_protocol1/config.json": "c77659d29c56efb7178e067dbfc663262d694588cd05a0f0b94373e70c69fccf"
+  },
+  "native_before": {
+    "binary": "64a7ad35705f25ab52aa3962e424b930e247a78d24493a3d5746ce93a0ed5d45",
+    "ldd": {
+      "code": 0,
+      "stdout": "\tlinux-vdso.so.1 (0x00007ffe883fd000)\n\tlibglfw.so.3 => /lib/x86_64-linux-gnu/libglfw.so.3 (0x000074fee4b99000)\n\tlibEGL.so.1 => /lib/x86_64-linux-gnu/libEGL.so.1 (0x000074fee53e8000)\n\tlibzstd.so.1 => /lib/x86_64-linux-gnu/libzstd.so.1 (0x000074fee4aca000)\n\tlibpng16.so.16 => /lib/x86_64-linux-gnu/libpng16.so.16 (0x000074fee4a8f000)\n\tlibjpeg-6dc8d115.so.62.4.0 => /home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/pillow.libs/libjpeg-6dc8d115.so.62.4.0 (0x000074fee49bd000)\n\tlibusd_ms.so => /home/sunteng/HPXLoco_ht/native_full_20261201/deps/openusd-native/lib/libusd_ms.so (0x000074fee1c00000)\n\tlibcuda.so.1 => /lib/x86_64-linux-gnu/libcuda.so.1 (0x000074fedbe00000)\n\tlibspatialindex-e5350069.so => /home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/rtree.libs/libspatialindex-e5350069.so (0x000074fee488a000)\n\tlibcrypto.so.3 => /lib/x86_64-linux-gnu/libcrypto.so.3 (0x000074fedb800000)\n\tlibscipy_openblas-6cdc3b4a.so => /home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/scipy.libs/libscipy_openblas-6cdc3b4a.so (0x000074feda000000)\n\tlibumr_clarabel_runtime.so => /home/sunteng/HPXLoco_ht/native_full_20261201/native/clarabel_runtime/target/release/libumr_clarabel_runtime.so (0x000074fee1a69000)\n\tlibhpx_clarabel_core.so => /home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/legacy_core/release/libhpx_clarabel_core.so (0x000074fedbd5c000)\n\tlibembree4-4aef3270.so.4 => /home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/embreex.libs/libembree4-4aef3270.so.4 (0x000074fed7600000)\n\tlibmujoco.so.3.3.7 => /home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/mujoco/libmujoco.so.3.3.7 (0x000074fed7000000)\n\tlibtorch_cpu.so => /home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so (0x000074fec1a00000)\n\tlibtorch_cuda.so => /home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so (0x000074fea6600000)\n\tlibc10.so => /home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/torch/lib/libc10.so (0x000074fed9eaf000)\n\tlibxml2.so.2 => /lib/x86_64-linux-gnu/libxml2.so.2 (0x000074fea641e000)\n\tlibyaml-0.so.2 => /lib/x86_64-linux-gnu/libyaml-0.so.2 (0x000074fee53c1000)\n\tlibminizip.so.1 => /lib/x86_64-linux-gnu/libminizip.so.1 (0x000074fea6200000)\n\tlibz.so.1 => /lib/x86_64-linux-gnu/libz.so.1 (0x000074fee486e000)\n\tlibbz2.so.1.0 => /lib/x86_64-linux-gnu/libbz2.so.1.0 (0x000074fee485b000)\n\tliblzma.so.5 => /lib/x86_64-linux-gnu/liblzma.so.5 (0x000074fedbd31000)\n\tliblz4.so.1 => /lib/x86_64-linux-gnu/liblz4.so.1 (0x000074fee483b000)\n\tlibopenblas64_p-r0-0cf96a72.3.23.dev.so => /home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/numpy.libs/libopenblas64_p-r0-0cf96a72.3.23.dev.so (0x000074fea4000000)\n\tlibstdc++.so.6 => /lib/x86_64-linux-gnu/libstdc++.so.6 (0x000074fea3c00000)\n\tlibm.so.6 => /lib/x86_64-linux-gnu/libm.so.6 (0x000074fedbc4a000)\n\tlibgcc_s.so.1 => /lib/x86_64-linux-gnu/libgcc_s.so.1 (0x000074fedb7e0000)\n\tlibc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x000074fea3800000)\n\tlibX11.so.6 => /lib/x86_64-linux-gnu/libX11.so.6 (0x000074fed74c0000)\n\tlibGLdispatch.so.0 => /lib/x86_64-linux-gnu/libGLdispatch.so.0 (0x000074fedb728000)\n\tlibtbb-091225fa.so.12.12 => /home/sunteng/HPXLoco_ht/native_full_20261201/deps/tbb-native/lib/libtbb-091225fa.so.12.12 (0x000074fed9e51000)\n\t/lib64/ld-linux-x86-64.so.2 (0x000074fee5435000)\n\tlibdl.so.2 => /lib/x86_64-linux-gnu/libdl.so.2 (0x000074fee4836000)\n\tlibpthread.so.0 => /lib/x86_64-linux-gnu/libpthread.so.0 (0x000074fee1a64000)\n\tlibrt.so.1 => /lib/x86_64-linux-gnu/librt.so.1 (0x000074fee1a5f000)\n\tlibgfortran-040039e1-0352e75f.so.5.0.0 => /home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/scipy.libs/libgfortran-040039e1-0352e75f.so.5.0.0 (0x000074fea3200000)\n\tlibtbb-dcf63f8c.so.12 => /home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/embreex.libs/libtbb-dcf63f8c.so.12 (0x000074fea2c00000)\n\tlibgomp.so.1 => /home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/torch/lib/libgomp.so.1 (0x000074fea2600000)\n\tlibcupti.so.13 => /home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/torch/lib/../../nvidia/cu13/lib/libcupti.so.13 (0x000074fea1e00000)\n\tlibcudart.so.13 => /home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/torch/lib/../../nvidia/cu13/lib/libcudart.so.13 (0x000074fea1a00000)\n\tlibtorch_nvshmem.so => /home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/torch/lib/libtorch_nvshmem.so (0x000074fea1400000)\n\tlibc10_cuda.so => /home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/torch/lib/libc10_cuda.so (0x000074fec194e000)\n\tlibcusparse.so.12 => /home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/torch/lib/../../nvidia/cu13/lib/libcusparse.so.12 (0x000074fe97200000)\n\tlibcufft.so.12 => /home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/torch/lib/../../nvidia/cu13/lib/libcufft.so.12 (0x000074fe85200000)\n\tlibcufile.so.0 => /home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/torch/lib/../../nvidia/cu13/lib/libcufile.so.0 (0x000074fe84e00000)\n\tlibcusparseLt.so.0 => /home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/torch/lib/../../nvidia/cusparselt/lib/libcusparseLt.so.0 (0x000074fe76c00000)\n\tlibnccl.so.2 => /home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/torch/lib/../../nvidia/nccl/lib/libnccl.so.2 (0x000074fe6a800000)\n\tlibcublas.so.13 => /home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/torch/lib/../../nvidia/cu13/lib/libcublas.so.13 (0x000074fe67200000)\n\tlibcublasLt.so.13 => /home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/torch/lib/../../nvidia/cu13/lib/libcublasLt.so.13 (0x000074fe42c00000)\n\tlibcudnn.so.9 => /home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/torch/lib/../../nvidia/cudnn/lib/libcudnn.so.9 (0x000074fe42800000)\n\tlibnvrtc.so.13 => /home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/torch/lib/../../nvidia/cu13/lib/libnvrtc.so.13 (0x000074fe3b600000)\n\tlibicuuc.so.70 => /lib/x86_64-linux-gnu/libicuuc.so.70 (0x000074fea3005000)\n\tlibgfortran-040039e1.so.5.0.0 => /home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/numpy.libs/libgfortran-040039e1.so.5.0.0 (0x000074fe3b000000)\n\tlibxcb.so.1 => /lib/x86_64-linux-gnu/libxcb.so.1 (0x000074fedb6fe000)\n\tlibquadmath-96973f99-934c22de.so.0.0.0 => /home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/scipy.libs/libquadmath-96973f99-934c22de.so.0.0.0 (0x000074fe3ac00000)\n\tlibutil.so.1 => /lib/x86_64-linux-gnu/libutil.so.1 (0x000074fee1a52000)\n\tlibnvshmem_host.so.3 => /home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/torch/lib/../../nvidia/nvshmem/lib/libnvshmem_host.so.3 (0x000074fe38000000)\n\tlibicudata.so.70 => /lib/x86_64-linux-gnu/libicudata.so.70 (0x000074fe36200000)\n\tlibquadmath-96973f99.so.0.0.0 => /home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/numpy.libs/libquadmath-96973f99.so.0.0.0 (0x000074fe35e00000)\n\tlibXau.so.6 => /lib/x86_64-linux-gnu/libXau.so.6 (0x000074fedbc44000)\n\tlibXdmcp.so.6 => /lib/x86_64-linux-gnu/libXdmcp.so.6 (0x000074fedb6f6000)\n\tlibbsd.so.0 => /lib/x86_64-linux-gnu/libbsd.so.0 (0x000074fed9e39000)\n\tlibmd.so.0 => /lib/x86_64-linux-gnu/libmd.so.0 (0x000074fedb6e9000)\n",
+      "stderr": ""
+    },
+    "libraries": {
+      "/home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/embreex.libs/libembree4-4aef3270.so.4": "aa4eb9d81e30237d032418832efd9caee19bead50f49939fb08347a053898c7a",
+      "/home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/embreex.libs/libtbb-dcf63f8c.so.12": "08d7ce01dcce5c49f874ee91ba8dad75ee3aa1838d5ce8a92f5b2ec98b9df2ed",
+      "/home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/mujoco/libmujoco.so.3.3.7": "23841520ecf60ad648405674a757f260949f7cf6b44deb284398b9851b3f061d",
+      "/home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/numpy.libs/libgfortran-040039e1.so.5.0.0": "14afb3129b1a8b50bc40a3b0820c7f1152ea9bc10121aab152943f7057472886",
+      "/home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/numpy.libs/libopenblas64_p-r0-0cf96a72.3.23.dev.so": "9254d0854dd7615e11de28d771ae408878ca8123a7ac204f21e4cc7a376cc2e5",
+      "/home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/numpy.libs/libquadmath-96973f99.so.0.0.0": "934c22ded0e7d169c4d4678876c96051adf3d94545da962f60b41659b075da3b",
+      "/home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/pillow.libs/libjpeg-6dc8d115.so.62.4.0": "cc04bc42fd6296e81d24d13955fb95bd829624f6c74105eaf4a7fcf2ce42e048",
+      "/home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/rtree.libs/libspatialindex-e5350069.so": "e4eec0695dee7d3864e5d6e6ec3b3ba80a5adf8e65e7586bf0d8ed4584b91449",
+      "/home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/scipy.libs/libgfortran-040039e1-0352e75f.so.5.0.0": "c6090048eccc763522c12ef016f81da6b627cb3a044f55cf0479a839c41c0980",
+      "/home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/scipy.libs/libquadmath-96973f99-934c22de.so.0.0.0": "6ed5137f412781ad7863439fb543613f620b43c32b63292a0029246162f5bbc6",
+      "/home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/scipy.libs/libscipy_openblas-6cdc3b4a.so": "8fb864c29cac4b25f6e2c139491ea96f2724dde42d51394f84e9c4a622e34790",
+      "/home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/torch/lib/../../nvidia/cu13/lib/libcublas.so.13": "d089edf0a70ba75f0f422927da121f59018247f491741a3bf0b20637ed7c7b61",
+      "/home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/torch/lib/../../nvidia/cu13/lib/libcublasLt.so.13": "8d702c94d90bd4bd0c032fd4207ae655b4a2d036bd31920c1fbf4ecaf3547c59",
+      "/home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/torch/lib/../../nvidia/cu13/lib/libcudart.so.13": "862020da24ec4db58470c8dfad08e8753b417c459c115326edf15e9f574c92e3",
+      "/home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/torch/lib/../../nvidia/cu13/lib/libcufft.so.12": "978b45f4704355216781beefa98e858af0eb6dcbc2f5688623c08968b32d6a55",
+      "/home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/torch/lib/../../nvidia/cu13/lib/libcufile.so.0": "41977110f93613f7005560a5796b9556506a8cdd9a8859d0ed05b9ac98293063",
+      "/home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/torch/lib/../../nvidia/cu13/lib/libcupti.so.13": "df23b4e21d11bfb2c86b3159def62cbd2e6e660c70a9bf75bd4612a17bd40043",
+      "/home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/torch/lib/../../nvidia/cu13/lib/libcusparse.so.12": "f365b1a71c245965800727484a138400b99a72ad54a368c5c4b057271b7cf4aa",
+      "/home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/torch/lib/../../nvidia/cu13/lib/libnvrtc.so.13": "3d646504d4595919a17884c4beaa9949a8ff12085387d8b4de2baa504d7fc023",
+      "/home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/torch/lib/../../nvidia/cudnn/lib/libcudnn.so.9": "08308aa4767b3395766de5884e97d404012efc2bd573c2c799f46161d2aded8a",
+      "/home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/torch/lib/../../nvidia/cusparselt/lib/libcusparseLt.so.0": "e2bcea98434bdfc6399b5e0d1db14178079df62f9527c183c835a7ae196d5685",
+      "/home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/torch/lib/../../nvidia/nccl/lib/libnccl.so.2": "618968ee277041751512e619190132a9bdf351c3ce7129c73484f6ef441ad692",
+      "/home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/torch/lib/../../nvidia/nvshmem/lib/libnvshmem_host.so.3": "22b3ade2e3b5eb0ba98d9a7d7400b502bb1b79b027d17688117b5ccc2e831cbf",
+      "/home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/torch/lib/libc10.so": "bb1fe5b9b16d125c2725891fd124ee50b6264691981f0e4aafb371549e2c6e59",
+      "/home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/torch/lib/libc10_cuda.so": "b3bfc48277fb6c1e451c1be9101bb3a214445b14819be470da124dca54ab68c0",
+      "/home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/torch/lib/libgomp.so.1": "d6e0f1bdcc3d69a3747f7a431318beebdc23fb9b26c391cceb18b5caf0dc4fd3",
+      "/home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so": "741526fd877afac10868c174dd0fcbe7bed03966d07ea3e429c49999593fd562",
+      "/home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so": "0d3cd4831095b64c764889ac93d502e1307358a4d431e27b9db305332e466f3d",
+      "/home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/torch/lib/libtorch_nvshmem.so": "065af45212af151cdcaba2bfa34ce622d73fb293b67ad5f2ad54b87d21cb3cd9",
+      "/home/sunteng/HPXLoco_ht/native_full_20261201/deps/openusd-native/lib/libusd_ms.so": "eb78f35555ae10f46b882ed4f0999025ed2636bd1f2cd814e42ad66118ef5876",
+      "/home/sunteng/HPXLoco_ht/native_full_20261201/deps/tbb-native/lib/libtbb-091225fa.so.12.12": "8460212fa964aefbec10bdbee3e59fcec84a3a8f232068868320b36d6d773067",
+      "/home/sunteng/HPXLoco_ht/native_full_20261201/native/clarabel_runtime/target/release/libumr_clarabel_runtime.so": "64a925ef4b454281ce4a44ef3d831ea63da2d9134d6f1219d370dc0aa68d208a",
+      "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/legacy_core/release/libhpx_clarabel_core.so": "c6422082a350a04b79b013fa60a64b2ffdd8160f58f8ffb29437ee00b25a33c3",
+      "/lib/x86_64-linux-gnu/libEGL.so.1": "69816a7062d7d624144472f5ef71f5b23732b9003df7472662920602e62805db",
+      "/lib/x86_64-linux-gnu/libGLdispatch.so.0": "a4f2642498fba54d2f39e90ca3daa94340cdd52198473185a5285608ae318cb6",
+      "/lib/x86_64-linux-gnu/libX11.so.6": "e23ed094eaf0a74a822a6d9d14eee628ab9f7ec08aecbf20ffd803f019ff6e98",
+      "/lib/x86_64-linux-gnu/libXau.so.6": "98343a8324ea62ed75a13c923ed5dea96b7a8ad41aeba9f18126c4cbf7178064",
+      "/lib/x86_64-linux-gnu/libXdmcp.so.6": "1dc3ff1269a5ede69ef9a8ec2436d73fccbcd10531055b359292e0bde4e29b46",
+      "/lib/x86_64-linux-gnu/libbsd.so.0": "e4ad21c203d8e8b9b7f49071311339af6b438026e1ad236403e3b379b022f23d",
+      "/lib/x86_64-linux-gnu/libbz2.so.1.0": "54d16979912ab62282350dd2dc5dceb5b73b13e27bb02792087aff752d16f6e9",
+      "/lib/x86_64-linux-gnu/libc.so.6": "b2cf6c33b74d2f22543b7a469a75b538911e690f769d0b238843a49465b83793",
+      "/lib/x86_64-linux-gnu/libcrypto.so.3": "7cc817ff1841b59516d684f357bc0c3fc2cc52c3fa9b4ffb8ce8bdc215f02915",
+      "/lib/x86_64-linux-gnu/libcuda.so.1": "dcdf334aeb177c95b3385b797c9b871d03a287895713c6d107f79096b0985aa9",
+      "/lib/x86_64-linux-gnu/libdl.so.2": "3eaaa4aefd9c28f3867c96a427c3cbec9191cb61c4c9d0a2cb4a765d66064499",
+      "/lib/x86_64-linux-gnu/libgcc_s.so.1": "fc9d43b2f6c20e53b009238f767c5b949d202389e20de9e202ea684b4ba3729a",
+      "/lib/x86_64-linux-gnu/libglfw.so.3": "dd26d5740abe42d22bd086c5ec60233e22f95d15b0aa12ad5ab37ce956e6efa9",
+      "/lib/x86_64-linux-gnu/libicudata.so.70": "c1404396288e178c8db2f30203cb8150e4d2c14cacee9a2883e0092f45399cc8",
+      "/lib/x86_64-linux-gnu/libicuuc.so.70": "4683f3623dc47a92e862dc3c8770caff81c9f4c7e116bb672fc439737b06d88a",
+      "/lib/x86_64-linux-gnu/liblz4.so.1": "65f47a3dc2cec5f938379b7b625f0621657bf1254551895d22462c6a204cbad8",
+      "/lib/x86_64-linux-gnu/liblzma.so.5": "3147e2cb512d17a4064d34f61e69591b6473543db2ec63cd797f766cd3b09037",
+      "/lib/x86_64-linux-gnu/libm.so.6": "3dd5511ae94785c9f921429b0f2b2f7aabb461b6f0e6de6dfdbef15f24bdfee6",
+      "/lib/x86_64-linux-gnu/libmd.so.0": "bb376813876bb214535bbbdac70f2c0c4b00baecb81557dab78a79518248df06",
+      "/lib/x86_64-linux-gnu/libminizip.so.1": "fbdca10d7786e86eb94b341096b448a777a05b557ebafcf1ed2096bca8aa0ba0",
+      "/lib/x86_64-linux-gnu/libpng16.so.16": "0c55d5776d3382cb7859ff48fcf813e0c3b27f33c46f9364633748830246c723",
+      "/lib/x86_64-linux-gnu/libpthread.so.0": "fbed9505adacada2abb37c6b43be2df6de81e742712c6025694ba48de62c7e78",
+      "/lib/x86_64-linux-gnu/librt.so.1": "5f20d34fb3bb4d84b4edeb6ca11fa5b48c705207253741619acab7cc758185fb",
+      "/lib/x86_64-linux-gnu/libstdc++.so.6": "ff0825e113603c3866680d5d52216bc6d8eedf3a59f52a0aef67ff01994db128",
+      "/lib/x86_64-linux-gnu/libutil.so.1": "ee98a316fe33727cf23cc81d3a7f9628350d6ef75e905c7b713e5f5e68e177dc",
+      "/lib/x86_64-linux-gnu/libxcb.so.1": "aabc489094abd96c876d1c989a2da8a8aa6d28f5a676c4a84dd6d0a0c34aec5d",
+      "/lib/x86_64-linux-gnu/libxml2.so.2": "8c2a993fe42a16e94f9054f1b9cbeccea50b6ed377359e9d3da04cbb2470f225",
+      "/lib/x86_64-linux-gnu/libyaml-0.so.2": "b8a73ba01e86b12ca125d8bfa2c3efd9aae6d90f618b1bfa37b213e99c2e91d1",
+      "/lib/x86_64-linux-gnu/libz.so.1": "64c206f0146cc58bbddc4f22054436f4ff278f5a554aa3ce6921ddf7e9133370",
+      "/lib/x86_64-linux-gnu/libzstd.so.1": "5df4f4df42d76270bb6981fabc7c1fdccd8ad28a23d84d67f73203fb3f537667",
+      "/lib64/ld-linux-x86-64.so.2": "41daf7836f7fce21a40ca63a00c5caf21b05a35a76ccc075d86f1716212cdf01"
+    },
+    "preloads": {}
+  },
+  "source_batch_protocol": {
+    "requested": 120,
+    "maximum": 120,
+    "base": 32,
+    "device": "cuda:0",
+    "oom_allowed": false
+  },
+  "boundary": "Native batch process start through full pipeline export, cleanup and process exit; no rendering",
+  "warmup_scope": "Separate complete workload per case; primes system/file caches; each measured trial is a new process",
+  "native_after": {
+    "binary": "64a7ad35705f25ab52aa3962e424b930e247a78d24493a3d5746ce93a0ed5d45",
+    "ldd": {
+      "code": 0,
+      "stdout": "\tlinux-vdso.so.1 (0x00007ffd95752000)\n\tlibglfw.so.3 => /lib/x86_64-linux-gnu/libglfw.so.3 (0x00007b8ec8a59000)\n\tlibEGL.so.1 => /lib/x86_64-linux-gnu/libEGL.so.1 (0x00007b8ec8a46000)\n\tlibzstd.so.1 => /lib/x86_64-linux-gnu/libzstd.so.1 (0x00007b8ec8131000)\n\tlibpng16.so.16 => /lib/x86_64-linux-gnu/libpng16.so.16 (0x00007b8ec8a09000)\n\tlibjpeg-6dc8d115.so.62.4.0 => /home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/pillow.libs/libjpeg-6dc8d115.so.62.4.0 (0x00007b8ec805f000)\n\tlibusd_ms.so => /home/sunteng/HPXLoco_ht/native_full_20261201/deps/openusd-native/lib/libusd_ms.so (0x00007b8ec5400000)\n\tlibcuda.so.1 => /lib/x86_64-linux-gnu/libcuda.so.1 (0x00007b8ebf600000)\n\tlibspatialindex-e5350069.so => /home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/rtree.libs/libspatialindex-e5350069.so (0x00007b8ec52cd000)\n\tlibcrypto.so.3 => /lib/x86_64-linux-gnu/libcrypto.so.3 (0x00007b8ebf000000)\n\tlibscipy_openblas-6cdc3b4a.so => /home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/scipy.libs/libscipy_openblas-6cdc3b4a.so (0x00007b8ebd800000)\n\tlibumr_clarabel_runtime.so => /home/sunteng/HPXLoco_ht/native_full_20261201/native/clarabel_runtime/target/release/libumr_clarabel_runtime.so (0x00007b8ebf469000)\n\tlibhpx_clarabel_core.so => /home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/legacy_core/release/libhpx_clarabel_core.so (0x00007b8ebef5c000)\n\tlibembree4-4aef3270.so.4 => /home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/embreex.libs/libembree4-4aef3270.so.4 (0x00007b8ebae00000)\n\tlibmujoco.so.3.3.7 => /home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/mujoco/libmujoco.so.3.3.7 (0x00007b8eba800000)\n\tlibtorch_cpu.so => /home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so (0x00007b8ea5200000)\n\tlibtorch_cuda.so => /home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so (0x00007b8e89e00000)\n\tlibc10.so => /home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/torch/lib/libc10.so (0x00007b8ebd6af000)\n\tlibxml2.so.2 => /lib/x86_64-linux-gnu/libxml2.so.2 (0x00007b8e89c1e000)\n\tlibyaml-0.so.2 => /lib/x86_64-linux-gnu/libyaml-0.so.2 (0x00007b8ec89e4000)\n\tlibminizip.so.1 => /lib/x86_64-linux-gnu/libminizip.so.1 (0x00007b8e89a00000)\n\tlibz.so.1 => /lib/x86_64-linux-gnu/libz.so.1 (0x00007b8ec89c6000)\n\tlibbz2.so.1.0 => /lib/x86_64-linux-gnu/libbz2.so.1.0 (0x00007b8ec804c000)\n\tliblzma.so.5 => /lib/x86_64-linux-gnu/liblzma.so.5 (0x00007b8ec52a2000)\n\tliblz4.so.1 => /lib/x86_64-linux-gnu/liblz4.so.1 (0x00007b8ec5282000)\n\tlibopenblas64_p-r0-0cf96a72.3.23.dev.so => /home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/numpy.libs/libopenblas64_p-r0-0cf96a72.3.23.dev.so (0x00007b8e87800000)\n\tlibstdc++.so.6 => /lib/x86_64-linux-gnu/libstdc++.so.6 (0x00007b8e87400000)\n\tlibm.so.6 => /lib/x86_64-linux-gnu/libm.so.6 (0x00007b8ebad19000)\n\tlibgcc_s.so.1 => /lib/x86_64-linux-gnu/libgcc_s.so.1 (0x00007b8ec5262000)\n\tlibc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x00007b8e87000000)\n\tlibX11.so.6 => /lib/x86_64-linux-gnu/libX11.so.6 (0x00007b8ea50c0000)\n\tlibGLdispatch.so.0 => /lib/x86_64-linux-gnu/libGLdispatch.so.0 (0x00007b8e89948000)\n\tlibtbb-091225fa.so.12.12 => /home/sunteng/HPXLoco_ht/native_full_20261201/deps/tbb-native/lib/libtbb-091225fa.so.12.12 (0x00007b8ebeefe000)\n\t/lib64/ld-linux-x86-64.so.2 (0x00007b8ec8afa000)\n\tlibdl.so.2 => /lib/x86_64-linux-gnu/libdl.so.2 (0x00007b8ec89bd000)\n\tlibpthread.so.0 => /lib/x86_64-linux-gnu/libpthread.so.0 (0x00007b8ec8047000)\n\tlibrt.so.1 => /lib/x86_64-linux-gnu/librt.so.1 (0x00007b8ec8042000)\n\tlibgfortran-040039e1-0352e75f.so.5.0.0 => /home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/scipy.libs/libgfortran-040039e1-0352e75f.so.5.0.0 (0x00007b8e86a00000)\n\tlibtbb-dcf63f8c.so.12 => /home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/embreex.libs/libtbb-dcf63f8c.so.12 (0x00007b8e86400000)\n\tlibgomp.so.1 => /home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/torch/lib/libgomp.so.1 (0x00007b8e85e00000)\n\tlibcupti.so.13 => /home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/torch/lib/../../nvidia/cu13/lib/libcupti.so.13 (0x00007b8e85600000)\n\tlibcudart.so.13 => /home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/torch/lib/../../nvidia/cu13/lib/libcudart.so.13 (0x00007b8e85200000)\n\tlibtorch_nvshmem.so => /home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/torch/lib/libtorch_nvshmem.so (0x00007b8e84c00000)\n\tlibc10_cuda.so => /home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/torch/lib/libc10_cuda.so (0x00007b8e89896000)\n\tlibcusparse.so.12 => /home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/torch/lib/../../nvidia/cu13/lib/libcusparse.so.12 (0x00007b8e7aa00000)\n\tlibcufft.so.12 => /home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/torch/lib/../../nvidia/cu13/lib/libcufft.so.12 (0x00007b8e68a00000)\n\tlibcufile.so.0 => /home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/torch/lib/../../nvidia/cu13/lib/libcufile.so.0 (0x00007b8e68600000)\n\tlibcusparseLt.so.0 => /home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/torch/lib/../../nvidia/cusparselt/lib/libcusparseLt.so.0 (0x00007b8e5a400000)\n\tlibnccl.so.2 => /home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/torch/lib/../../nvidia/nccl/lib/libnccl.so.2 (0x00007b8e4e000000)\n\tlibcublas.so.13 => /home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/torch/lib/../../nvidia/cu13/lib/libcublas.so.13 (0x00007b8e4aa00000)\n\tlibcublasLt.so.13 => /home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/torch/lib/../../nvidia/cu13/lib/libcublasLt.so.13 (0x00007b8e26400000)\n\tlibcudnn.so.9 => /home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/torch/lib/../../nvidia/cudnn/lib/libcudnn.so.9 (0x00007b8e26000000)\n\tlibnvrtc.so.13 => /home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/torch/lib/../../nvidia/cu13/lib/libnvrtc.so.13 (0x00007b8e1ee00000)\n\tlibicuuc.so.70 => /lib/x86_64-linux-gnu/libicuuc.so.70 (0x00007b8e86805000)\n\tlibgfortran-040039e1.so.5.0.0 => /home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/numpy.libs/libgfortran-040039e1.so.5.0.0 (0x00007b8e1e800000)\n\tlibxcb.so.1 => /lib/x86_64-linux-gnu/libxcb.so.1 (0x00007b8ebd685000)\n\tlibquadmath-96973f99-934c22de.so.0.0.0 => /home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/scipy.libs/libquadmath-96973f99-934c22de.so.0.0.0 (0x00007b8e1e400000)\n\tlibutil.so.1 => /lib/x86_64-linux-gnu/libutil.so.1 (0x00007b8ec8035000)\n\tlibnvshmem_host.so.3 => /home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/torch/lib/../../nvidia/nvshmem/lib/libnvshmem_host.so.3 (0x00007b8e1b800000)\n\tlibicudata.so.70 => /lib/x86_64-linux-gnu/libicudata.so.70 (0x00007b8e19a00000)\n\tlibquadmath-96973f99.so.0.0.0 => /home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/numpy.libs/libquadmath-96973f99.so.0.0.0 (0x00007b8e19600000)\n\tlibXau.so.6 => /lib/x86_64-linux-gnu/libXau.so.6 (0x00007b8ec525a000)\n\tlibXdmcp.so.6 => /lib/x86_64-linux-gnu/libXdmcp.so.6 (0x00007b8ec5252000)\n\tlibbsd.so.0 => /lib/x86_64-linux-gnu/libbsd.so.0 (0x00007b8ebf451000)\n\tlibmd.so.0 => /lib/x86_64-linux-gnu/libmd.so.0 (0x00007b8ebf444000)\n",
+      "stderr": ""
+    },
+    "libraries": {
+      "/home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/embreex.libs/libembree4-4aef3270.so.4": "aa4eb9d81e30237d032418832efd9caee19bead50f49939fb08347a053898c7a",
+      "/home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/embreex.libs/libtbb-dcf63f8c.so.12": "08d7ce01dcce5c49f874ee91ba8dad75ee3aa1838d5ce8a92f5b2ec98b9df2ed",
+      "/home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/mujoco/libmujoco.so.3.3.7": "23841520ecf60ad648405674a757f260949f7cf6b44deb284398b9851b3f061d",
+      "/home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/numpy.libs/libgfortran-040039e1.so.5.0.0": "14afb3129b1a8b50bc40a3b0820c7f1152ea9bc10121aab152943f7057472886",
+      "/home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/numpy.libs/libopenblas64_p-r0-0cf96a72.3.23.dev.so": "9254d0854dd7615e11de28d771ae408878ca8123a7ac204f21e4cc7a376cc2e5",
+      "/home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/numpy.libs/libquadmath-96973f99.so.0.0.0": "934c22ded0e7d169c4d4678876c96051adf3d94545da962f60b41659b075da3b",
+      "/home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/pillow.libs/libjpeg-6dc8d115.so.62.4.0": "cc04bc42fd6296e81d24d13955fb95bd829624f6c74105eaf4a7fcf2ce42e048",
+      "/home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/rtree.libs/libspatialindex-e5350069.so": "e4eec0695dee7d3864e5d6e6ec3b3ba80a5adf8e65e7586bf0d8ed4584b91449",
+      "/home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/scipy.libs/libgfortran-040039e1-0352e75f.so.5.0.0": "c6090048eccc763522c12ef016f81da6b627cb3a044f55cf0479a839c41c0980",
+      "/home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/scipy.libs/libquadmath-96973f99-934c22de.so.0.0.0": "6ed5137f412781ad7863439fb543613f620b43c32b63292a0029246162f5bbc6",
+      "/home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/scipy.libs/libscipy_openblas-6cdc3b4a.so": "8fb864c29cac4b25f6e2c139491ea96f2724dde42d51394f84e9c4a622e34790",
+      "/home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/torch/lib/../../nvidia/cu13/lib/libcublas.so.13": "d089edf0a70ba75f0f422927da121f59018247f491741a3bf0b20637ed7c7b61",
+      "/home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/torch/lib/../../nvidia/cu13/lib/libcublasLt.so.13": "8d702c94d90bd4bd0c032fd4207ae655b4a2d036bd31920c1fbf4ecaf3547c59",
+      "/home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/torch/lib/../../nvidia/cu13/lib/libcudart.so.13": "862020da24ec4db58470c8dfad08e8753b417c459c115326edf15e9f574c92e3",
+      "/home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/torch/lib/../../nvidia/cu13/lib/libcufft.so.12": "978b45f4704355216781beefa98e858af0eb6dcbc2f5688623c08968b32d6a55",
+      "/home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/torch/lib/../../nvidia/cu13/lib/libcufile.so.0": "41977110f93613f7005560a5796b9556506a8cdd9a8859d0ed05b9ac98293063",
+      "/home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/torch/lib/../../nvidia/cu13/lib/libcupti.so.13": "df23b4e21d11bfb2c86b3159def62cbd2e6e660c70a9bf75bd4612a17bd40043",
+      "/home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/torch/lib/../../nvidia/cu13/lib/libcusparse.so.12": "f365b1a71c245965800727484a138400b99a72ad54a368c5c4b057271b7cf4aa",
+      "/home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/torch/lib/../../nvidia/cu13/lib/libnvrtc.so.13": "3d646504d4595919a17884c4beaa9949a8ff12085387d8b4de2baa504d7fc023",
+      "/home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/torch/lib/../../nvidia/cudnn/lib/libcudnn.so.9": "08308aa4767b3395766de5884e97d404012efc2bd573c2c799f46161d2aded8a",
+      "/home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/torch/lib/../../nvidia/cusparselt/lib/libcusparseLt.so.0": "e2bcea98434bdfc6399b5e0d1db14178079df62f9527c183c835a7ae196d5685",
+      "/home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/torch/lib/../../nvidia/nccl/lib/libnccl.so.2": "618968ee277041751512e619190132a9bdf351c3ce7129c73484f6ef441ad692",
+      "/home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/torch/lib/../../nvidia/nvshmem/lib/libnvshmem_host.so.3": "22b3ade2e3b5eb0ba98d9a7d7400b502bb1b79b027d17688117b5ccc2e831cbf",
+      "/home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/torch/lib/libc10.so": "bb1fe5b9b16d125c2725891fd124ee50b6264691981f0e4aafb371549e2c6e59",
+      "/home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/torch/lib/libc10_cuda.so": "b3bfc48277fb6c1e451c1be9101bb3a214445b14819be470da124dca54ab68c0",
+      "/home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/torch/lib/libgomp.so.1": "d6e0f1bdcc3d69a3747f7a431318beebdc23fb9b26c391cceb18b5caf0dc4fd3",
+      "/home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so": "741526fd877afac10868c174dd0fcbe7bed03966d07ea3e429c49999593fd562",
+      "/home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so": "0d3cd4831095b64c764889ac93d502e1307358a4d431e27b9db305332e466f3d",
+      "/home/sunteng/HPXLoco_ht/UMR/.venv/lib/python3.12/site-packages/torch/lib/libtorch_nvshmem.so": "065af45212af151cdcaba2bfa34ce622d73fb293b67ad5f2ad54b87d21cb3cd9",
+      "/home/sunteng/HPXLoco_ht/native_full_20261201/deps/openusd-native/lib/libusd_ms.so": "eb78f35555ae10f46b882ed4f0999025ed2636bd1f2cd814e42ad66118ef5876",
+      "/home/sunteng/HPXLoco_ht/native_full_20261201/deps/tbb-native/lib/libtbb-091225fa.so.12.12": "8460212fa964aefbec10bdbee3e59fcec84a3a8f232068868320b36d6d773067",
+      "/home/sunteng/HPXLoco_ht/native_full_20261201/native/clarabel_runtime/target/release/libumr_clarabel_runtime.so": "64a925ef4b454281ce4a44ef3d831ea63da2d9134d6f1219d370dc0aa68d208a",
+      "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/legacy_core/release/libhpx_clarabel_core.so": "c6422082a350a04b79b013fa60a64b2ffdd8160f58f8ffb29437ee00b25a33c3",
+      "/lib/x86_64-linux-gnu/libEGL.so.1": "69816a7062d7d624144472f5ef71f5b23732b9003df7472662920602e62805db",
+      "/lib/x86_64-linux-gnu/libGLdispatch.so.0": "a4f2642498fba54d2f39e90ca3daa94340cdd52198473185a5285608ae318cb6",
+      "/lib/x86_64-linux-gnu/libX11.so.6": "e23ed094eaf0a74a822a6d9d14eee628ab9f7ec08aecbf20ffd803f019ff6e98",
+      "/lib/x86_64-linux-gnu/libXau.so.6": "98343a8324ea62ed75a13c923ed5dea96b7a8ad41aeba9f18126c4cbf7178064",
+      "/lib/x86_64-linux-gnu/libXdmcp.so.6": "1dc3ff1269a5ede69ef9a8ec2436d73fccbcd10531055b359292e0bde4e29b46",
+      "/lib/x86_64-linux-gnu/libbsd.so.0": "e4ad21c203d8e8b9b7f49071311339af6b438026e1ad236403e3b379b022f23d",
+      "/lib/x86_64-linux-gnu/libbz2.so.1.0": "54d16979912ab62282350dd2dc5dceb5b73b13e27bb02792087aff752d16f6e9",
+      "/lib/x86_64-linux-gnu/libc.so.6": "b2cf6c33b74d2f22543b7a469a75b538911e690f769d0b238843a49465b83793",
+      "/lib/x86_64-linux-gnu/libcrypto.so.3": "7cc817ff1841b59516d684f357bc0c3fc2cc52c3fa9b4ffb8ce8bdc215f02915",
+      "/lib/x86_64-linux-gnu/libcuda.so.1": "dcdf334aeb177c95b3385b797c9b871d03a287895713c6d107f79096b0985aa9",
+      "/lib/x86_64-linux-gnu/libdl.so.2": "3eaaa4aefd9c28f3867c96a427c3cbec9191cb61c4c9d0a2cb4a765d66064499",
+      "/lib/x86_64-linux-gnu/libgcc_s.so.1": "fc9d43b2f6c20e53b009238f767c5b949d202389e20de9e202ea684b4ba3729a",
+      "/lib/x86_64-linux-gnu/libglfw.so.3": "dd26d5740abe42d22bd086c5ec60233e22f95d15b0aa12ad5ab37ce956e6efa9",
+      "/lib/x86_64-linux-gnu/libicudata.so.70": "c1404396288e178c8db2f30203cb8150e4d2c14cacee9a2883e0092f45399cc8",
+      "/lib/x86_64-linux-gnu/libicuuc.so.70": "4683f3623dc47a92e862dc3c8770caff81c9f4c7e116bb672fc439737b06d88a",
+      "/lib/x86_64-linux-gnu/liblz4.so.1": "65f47a3dc2cec5f938379b7b625f0621657bf1254551895d22462c6a204cbad8",
+      "/lib/x86_64-linux-gnu/liblzma.so.5": "3147e2cb512d17a4064d34f61e69591b6473543db2ec63cd797f766cd3b09037",
+      "/lib/x86_64-linux-gnu/libm.so.6": "3dd5511ae94785c9f921429b0f2b2f7aabb461b6f0e6de6dfdbef15f24bdfee6",
+      "/lib/x86_64-linux-gnu/libmd.so.0": "bb376813876bb214535bbbdac70f2c0c4b00baecb81557dab78a79518248df06",
+      "/lib/x86_64-linux-gnu/libminizip.so.1": "fbdca10d7786e86eb94b341096b448a777a05b557ebafcf1ed2096bca8aa0ba0",
+      "/lib/x86_64-linux-gnu/libpng16.so.16": "0c55d5776d3382cb7859ff48fcf813e0c3b27f33c46f9364633748830246c723",
+      "/lib/x86_64-linux-gnu/libpthread.so.0": "fbed9505adacada2abb37c6b43be2df6de81e742712c6025694ba48de62c7e78",
+      "/lib/x86_64-linux-gnu/librt.so.1": "5f20d34fb3bb4d84b4edeb6ca11fa5b48c705207253741619acab7cc758185fb",
+      "/lib/x86_64-linux-gnu/libstdc++.so.6": "ff0825e113603c3866680d5d52216bc6d8eedf3a59f52a0aef67ff01994db128",
+      "/lib/x86_64-linux-gnu/libutil.so.1": "ee98a316fe33727cf23cc81d3a7f9628350d6ef75e905c7b713e5f5e68e177dc",
+      "/lib/x86_64-linux-gnu/libxcb.so.1": "aabc489094abd96c876d1c989a2da8a8aa6d28f5a676c4a84dd6d0a0c34aec5d",
+      "/lib/x86_64-linux-gnu/libxml2.so.2": "8c2a993fe42a16e94f9054f1b9cbeccea50b6ed377359e9d3da04cbb2470f225",
+      "/lib/x86_64-linux-gnu/libyaml-0.so.2": "b8a73ba01e86b12ca125d8bfa2c3efd9aae6d90f618b1bfa37b213e99c2e91d1",
+      "/lib/x86_64-linux-gnu/libz.so.1": "64c206f0146cc58bbddc4f22054436f4ff278f5a554aa3ce6921ddf7e9133370",
+      "/lib/x86_64-linux-gnu/libzstd.so.1": "5df4f4df42d76270bb6981fabc7c1fdccd8ad28a23d84d67f73203fb3f537667",
+      "/lib64/ld-linux-x86-64.so.2": "41daf7836f7fce21a40ca63a00c5caf21b05a35a76ccc075d86f1716212cdf01"
+    },
+    "preloads": {}
+  },
+  "inputs_after": {
+    "/home/sunteng/HPXLoco_ht/GMR/assets/unitree_g1/g1_mocap_29dof.xml": "85a25128d42ad3cc8dd071c089806a2773a59ee0689edcc646aeb0201ae8f4c8",
+    "/home/sunteng/HPXLoco_ht/UMR/output/correspondence_unitree_g1_smplx_neutral_betas_c4eb7419e9/correspondence_slots_final.npz": "13e4ed2add366056c71063ca74bc021129408d1a435a93ea9cce0f489a89563e",
+    "/home/sunteng/HPXLoco_ht/UMR/smpl/SMPLX_NEUTRAL.npz": "376021446ddc86e99acacd795182bbef903e61d33b76b9d8b359c2b0865bd992",
+    "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/inputs/clip_a.npz": "5abee53b15bd34723353d67b229fdd736bbea9355eb4d68f0a9647e4dffa35b3",
+    "/home/sunteng/HPXLoco_ht/datasets/lafan1/raw/dance1_subject2.bvh": "4f15d0b1caac72f9e58745f5ab9183d7dc051dd6fcdc4e1bd90af128b8cfab4d",
+    "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/scripts/retarget_smpl_to_humanoid_surface_vector.py": "d767f5ca84866ed17efac811545a7e6603c9dd678a68e3a6e14f0e86a0753a6f",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/build/umr-native": "d9cb6cb25c18c184cd8b6844b5befbf2f88871f895cf534fd7f09232e12cd87d",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/resources_prepared/independent_thread8_cases.json": "92a1ae12b7162164e3e0c9e662e686cd612d0a19c900fb648d199cbc3fe37a27",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/deps/lafan-model-root/smplx/SMPLX_NEUTRAL.npz": "376021446ddc86e99acacd795182bbef903e61d33b76b9d8b359c2b0865bd992",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/independent_pipeline_20261203/work8/batch_base.json": "be4e68e3934e88e028455d19f6ff0f22c777bdc5cd188763f7312486d0e211e4",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/independent_pipeline_20261203/work8/golden_manifest.json": "0ecce1e80fca52a22bdc7588819232ae1f9a0c1464a9ea1a1db9415cf0e92d8f",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/independent_pipeline_20261203/work8/motion_inventory.json": "51b0c72bad265a6f5a69859d4158262aae0bc369c16780f6f1f51de1f20172ae",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/independent_pipeline_20261203/work8/robot_config.json": "7b1dcdb1a20a545ff6381e30279b90f1a23d477eb43e9edeeaafd104e7adaf49",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/configs/fallAndGetUp3_subject1.json": "38e58a299280c3c6a77fdeb71e83c2635b634a33fce3f55da12aac8dd4e69a73",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/configs/ground1_subject1.json": "42a81fe73efca3cf964ffd84b9cc68cc8ad9256ab1aa6c49ffd718f139f62169",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/configs/jumps1_subject2.json": "2d717f9b806c14f4053b6788ea0c0d7fd5df52ea0716d327020ccc785480999b",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/configs/multipleActions1_subject4.json": "ac568841bee00db8a937b35317a0f2c65c9dc8342814cde217458eda359d452f",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/configs/push1_subject2.json": "75c1e45e610b6af12df72bef29378ee4a68c1caabc124d442809e231b283d509",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/configs/run1_subject2.json": "ed1683e1598734c008abc3e1c439779bb81b82f69b51f23653ed1352354761aa",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/configs/walk4_subject1.json": "506b2a91d5ec8db6a93bd8efb62f850bdba59ad5d8f0cb6fd46706896d9ce42c",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/formal_artifacts.5rieHw/manifest_full_source.json": "ef10675808c226f2882a3a05eb8158561bb11de21f3c5ad5e3ba4b58d5c4793f",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/full_source_caches/dance1_subject2.npycache": "fc1a464feff515c07d9279b4383866bd7f71865a00ce7a2d01fd26dfa88c802f",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/full_source_caches/fallAndGetUp3_subject1.npycache": "06c9c02592b12435f715a15dba3e83a54114cf04066dde62d75f0936adfb98fb",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/full_source_caches/ground1_subject1.npycache": "759b63a6974805bcf23a24bcb03494e4505b2dc5ced60cd11927c1567f00dc7f",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/full_source_caches/jumps1_subject2.npycache": "172116158df08de40b1e3deaf2bf85881ba770f9d3354e87916e4d5f46009430",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/full_source_caches/multipleActions1_subject4.npycache": "f957afd60b81e02f3f84956d1c4c0574a80c6eda272db252a858cade70539467",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/full_source_caches/push1_subject2.npycache": "b6f0386e80cd5c7dae21535b0d9e58fa9a8c2361f64b55a13d31b53365a6dee0",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/full_source_caches/run1_subject2.npycache": "679d1977381845409b2fc113c71b815fef76da71b9df8df2ad4f9b11fd19ddf6",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/full_source_caches/walk4_subject1.npycache": "116d3cfb70478617716d7798eaab80b5ebabc602847a28979e4ee99762ef178d",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/golden/fallAndGetUp3_subject1.npz": "95b695c205f83bac890423abf1db81b79e6ef6bb0fae6acf8857ff2e03f75029",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/golden/ground1_subject1.npz": "d9b2b3ca101903e5a661b958fe201658315af7ffc627cb6ca708cb480127d9f1",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/golden/jumps1_subject2.npz": "61abf2ea53ac29907390393b87cb793916bdd1e1f3e38037397fdbb00c7418fb",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/golden/multipleActions1_subject4.npz": "7e4a52e4fe5673a25f7137c9fd44841123a0ed541072a6dd0ddd569240e80f0d",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/golden/push1_subject2.npz": "9d86efbbcbd224c85d5d4f1e426feadd076d9eee4fffd47fedda58414e2e7065",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/golden/run1_subject2.npz": "095652962c446329b09db4f4f3258d1ea911fae1b1a719f4d78c33edfebef208",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/golden/walk4_subject1.npz": "e2a6b64407a4e94e80c11b455628032c84653189350a15e031a2a9d3bdd77354",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/motions/fallAndGetUp3_subject1.npz": "7ff477c34b719c4fab6d3ecf8de52af10fab322d674ff754454a8901270fefaa",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/motions/ground1_subject1.npz": "ad584b62df87fb93b98f2d710c5e5fff9238e34801f1f659148a23f99b10d232",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/motions/jumps1_subject2.npz": "13558516a73cdd76314b3751d6573707ccd5c534fbe390fa5cff657670120a73",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/motions/multipleActions1_subject4.npz": "6d6b3a131ba98a555a61ff7f2055ba0ea6a0f29a9e1ee1da953adc7a92f328e0",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/motions/push1_subject2.npz": "3b0c76b5d90f5df22151bb6c02ee85ad2f0b7a549f51c9e7a1b16be26f284893",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/motions/run1_subject2.npz": "a23ae43b75aa92cfcc16a4af470e720ca7d98de065bbbf53abd4b75c81ce079d",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/motions/walk4_subject1.npz": "da77ba4d025138ef873fc7ee146c92a9e19945972a8f1ba2edbc76ec72ca0f7d",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/raw/fallAndGetUp3_subject1.bvh": "4a67afdd0ae0aaa1034a59b327fe558a6c8381939a7ac4afca324f4913ba0128",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/raw/ground1_subject1.bvh": "74125060069440a0c038a1404ca685ace42735c77dfd31526b556f4a3c3ded4e",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/raw/jumps1_subject2.bvh": "e059d1449b83de0897c7379237bb5f92d67ce4f74fa39dcd56929547b4d49ea0",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/raw/multipleActions1_subject4.bvh": "f73d503584c1ba1566d85d2ca91f854d9278e9c4865fe697e69d0def3db223cb",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/raw/push1_subject2.bvh": "c41a108f028ba09ace1d7ba677d11ba57f0ad4bd567ecb023b1db913afeea19c",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/raw/run1_subject2.bvh": "823dbe4f386a8c4a471999381a16cd0bc4d93a39907098442ccda886dcec9c95",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/raw/walk4_subject1.bvh": "900a3b7806b6436d99b7725cef095c82418ee8521c7f1893530d173e21ab9900",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/raw_production_golden_8/golden/clip_a_unitree_g1.npz": "227edb577fddc3dcb8191c70e89c88fe3e694efed606eafd22c996520744c04c",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/raw_production_golden_8/golden/fallAndGetUp3_subject1_unitree_g1.npz": "25e8edc164dde590ce9294c1d8ea2becc2b532d7b8a8c1909830f6f933c35e24",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/raw_production_golden_8/golden/ground1_subject1_unitree_g1.npz": "7063daa68345754d5d83f542005b514379bf4e27dfda2ebadc6c653e0437e21f",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/raw_production_golden_8/golden/jumps1_subject2_unitree_g1.npz": "5d1eff30bcefb3f1ef2c0069363d8ff837157379b98b6ce46825f9cb94b40d31",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/raw_production_golden_8/golden/multipleActions1_subject4_unitree_g1.npz": "1cf1724c55d972488503a4fc1b8cb398b5502f4d5bd8afd5d1458d3ecf845589",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/raw_production_golden_8/golden/push1_subject2_unitree_g1.npz": "0fb50395c07044f9d9c8d1cef58db8c25b8db54209601d811e54c32b155d709b",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/raw_production_golden_8/golden/run1_subject2_unitree_g1.npz": "56797c4f83e57d9ac89efeb0ff36aff6a98d8dabb2a5e1e851b317c49ffc62f5",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_execution_20261203/raw_production_golden_8/golden/walk4_subject1_unitree_g1.npz": "826d9e500b6ce2d2b0d1f01159cfa826e809e8bc5c84272508d8a70187a92eea",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/scripts/benchmarks/native_workflow/measure_independent_pipelines.py": "24f5a6f23af1b7b8f1d1edd296fabcdee2fa773c99f55532413d92b6dfae2ac1",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/scripts/benchmarks/native_workflow/measure_parallel_backends.py": "33bdff05a061841fda6807dfb2592eeea2d3f92e87e00f00ea009fba1d8dff74",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/scripts/benchmarks/native_workflow/measure_production_parallel.py": "bd96ed137262c7dfc3afcdc16552b53568db162d83a45e96537f743b8bb44edc",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/shared_full_config/binding.npz": "89960de75eb351f90ca874af11fb342879e9b5dff6ff7c3323d1b87f15eda34e",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/unified_four_backends3/python_golden.npz": "c14c6c78ba225e6092fae1e39e3779bc106889442951e64b3917802edb35ae48",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/unified_protocol1/config.json": "c77659d29c56efb7178e067dbfc663262d694588cd05a0f0b94373e70c69fccf"
+  },
+  "unchanged": true,
+  "summary": {}
+}

@@ -1,0 +1,202 @@
+{
+  "accepted": true,
+  "scope": "complete existing 5771-frame SMPL-X PiPlus motion, frozen Python oracle, original CUDA source batch60",
+  "provenance": {
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-native": "9610b169cc4afc296106a10ab594468ede4a1a6f9464171ee94b468c4ae1b47f",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/piplus_soccer/config.json": "a839c1203a72fd8ee222201212569cfe9bf556362cb5c67711107db6f66d2719",
+    "/home/sunteng/HPXLoco_ht/HT_UMR_cpp_integration/output/piplus_validation/prepared/regions.npz": "53cc86095954b91231e8ad761d39dab812ae11cf0af6ffafc1c2a6772d4fc809",
+    "/home/sunteng/HPXLoco_ht/HT_UMR_cpp_integration/output/piplus_validation/prepared/constrained_slots.npz": "e30096aac39c31b14f87c3a77cb23d4ad1b10e327d2b90131433afb01766e7d8",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/piplus_soccer/trajectory_oracle_repeat/result.npz": "6a7393586adc9b6c10d143dcc0f8388e507baddc62ad9a7717461fdff93014b7"
+  },
+  "command": [
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-native",
+    "retarget",
+    "--root",
+    "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo",
+    "--config",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/piplus_soccer/config.json",
+    "--local-region-prepared",
+    "/home/sunteng/HPXLoco_ht/HT_UMR_cpp_integration/output/piplus_validation/prepared",
+    "--local-region-audit-dir",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/audit_names_v1/smpl_piplus5771/audit",
+    "--out",
+    "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/audit_names_v1/smpl_piplus5771/result.npz"
+  ],
+  "returncode": 0,
+  "diagnostic_seconds": 54.78314479801338,
+  "output": {
+    "qpos": {
+      "exact": true,
+      "shape": [
+        5771,
+        29
+      ],
+      "dtype": "<f4"
+    },
+    "fps": {
+      "exact": true,
+      "shape": [
+        1
+      ],
+      "dtype": "<f4"
+    },
+    "frame_ids": {
+      "exact": true,
+      "shape": [
+        5771
+      ],
+      "dtype": "<i4"
+    },
+    "robot_xml": {
+      "exact": true,
+      "shape": [],
+      "dtype": "<U95"
+    },
+    "robot_name": {
+      "exact": true,
+      "shape": [],
+      "dtype": "<U12"
+    },
+    "robot_joint_names": {
+      "exact": true,
+      "shape": [
+        22
+      ],
+      "dtype": "|O"
+    },
+    "source_data": {
+      "exact": true,
+      "shape": [],
+      "dtype": "<U144"
+    },
+    "source_sequence_key": {
+      "exact": true,
+      "shape": [],
+      "dtype": "<U12"
+    },
+    "source_format": {
+      "exact": true,
+      "shape": [],
+      "dtype": "<U9"
+    },
+    "smpl_scale": {
+      "exact": true,
+      "shape": [
+        1
+      ],
+      "dtype": "<f4"
+    },
+    "ground_z": {
+      "exact": true,
+      "shape": [
+        1
+      ],
+      "dtype": "<f4"
+    },
+    "zero_source_finger_pose": {
+      "exact": true,
+      "shape": [
+        1
+      ],
+      "dtype": "|b1"
+    }
+  },
+  "mapping": {
+    "source_points": {
+      "exact": true,
+      "shape": [
+        4096,
+        3
+      ],
+      "dtype": "<f4"
+    },
+    "source_joints": {
+      "exact": true,
+      "shape": [
+        127,
+        3
+      ],
+      "dtype": "<f4"
+    },
+    "source_joint_names": {
+      "exact": true,
+      "shape": [],
+      "dtype": "|O"
+    },
+    "source_vertices": {
+      "exact": true,
+      "shape": [
+        10475,
+        3
+      ],
+      "dtype": "<f4"
+    },
+    "source_faces": {
+      "exact": true,
+      "shape": [
+        20908,
+        3
+      ],
+      "dtype": "<i4"
+    },
+    "source_part_ids": {
+      "exact": true,
+      "shape": [
+        4096
+      ],
+      "dtype": "<i4"
+    },
+    "robot_points": {
+      "exact": true,
+      "shape": [
+        4096,
+        3
+      ],
+      "dtype": "<f8"
+    },
+    "robot_geom_ids": {
+      "exact": true,
+      "shape": [
+        4096
+      ],
+      "dtype": "<i4"
+    },
+    "robot_body_names": {
+      "exact": true,
+      "shape": [
+        4096
+      ],
+      "dtype": "<U21"
+    },
+    "robot_qpos": {
+      "exact": true,
+      "shape": [
+        29
+      ],
+      "dtype": "<f8"
+    },
+    "robot_xml": {
+      "exact": true,
+      "shape": [],
+      "dtype": "<U110"
+    },
+    "selected": {
+      "exact": true,
+      "shape": [
+        4096
+      ],
+      "dtype": "|b1"
+    },
+    "source_scale": {
+      "exact": true,
+      "shape": [],
+      "dtype": "<f8"
+    }
+  },
+  "audit_json": {
+    "mapping.json": true,
+    "source_binding_audit.json": true
+  },
+  "none_contract": true,
+  "dependencies_unchanged": true
+}

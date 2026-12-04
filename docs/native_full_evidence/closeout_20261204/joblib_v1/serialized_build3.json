@@ -1,0 +1,236 @@
+{
+  "soma": {
+    "available_frames": 37,
+    "max_frames": 0,
+    "commands": [
+      {
+        "kind": "reference",
+        "argv": [
+          "/home/sunteng/HPXLoco_ht/UMR/.venv/bin/python",
+          "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/scripts/retarget_smpl_to_humanoid_surface_vector.py",
+          "--config",
+          "/home/sunteng/HPXLoco_ht/native_full_20261201/joblib_serialized_sources_build3/soma/config.json",
+          "--slots",
+          "/home/sunteng/HPXLoco_ht/native_full_20261201/soma_workflow_capture_3/slots.npz",
+          "--seq-key",
+          "motion"
+        ],
+        "returncode": 0,
+        "seconds": 4.875311863957904
+      },
+      {
+        "kind": "native",
+        "argv": [
+          "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-native",
+          "retarget",
+          "--root",
+          "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo",
+          "--config",
+          "/home/sunteng/HPXLoco_ht/native_full_20261201/joblib_serialized_sources_build3/soma/config.json",
+          "--slots",
+          "/home/sunteng/HPXLoco_ht/native_full_20261201/soma_workflow_capture_3/slots.npz",
+          "--seq-key",
+          "motion",
+          "--reference-full-source"
+        ],
+        "returncode": 0,
+        "seconds": 1.6124444010201842
+      }
+    ],
+    "fields": {
+      "qpos": {
+        "exact": true,
+        "shape": [
+          37,
+          36
+        ],
+        "dtype": "<f4"
+      },
+      "fps": {
+        "exact": true,
+        "shape": [
+          1
+        ],
+        "dtype": "<f4"
+      },
+      "frame_ids": {
+        "exact": true,
+        "shape": [
+          37
+        ],
+        "dtype": "<i4"
+      },
+      "robot_xml": {
+        "exact": true,
+        "shape": [],
+        "dtype": "<U71"
+      },
+      "robot_name": {
+        "exact": true,
+        "shape": [],
+        "dtype": "<U10"
+      },
+      "robot_joint_names": {
+        "exact": true,
+        "shape": [
+          29
+        ],
+        "dtype": "|O"
+      },
+      "source_data": {
+        "exact": true,
+        "shape": [],
+        "dtype": "<U95"
+      },
+      "source_sequence_key": {
+        "exact": true,
+        "shape": [],
+        "dtype": "<U6"
+      },
+      "source_format": {
+        "exact": true,
+        "shape": [],
+        "dtype": "<U8"
+      },
+      "smpl_scale": {
+        "exact": true,
+        "shape": [
+          1
+        ],
+        "dtype": "<f4"
+      },
+      "ground_z": {
+        "exact": true,
+        "shape": [
+          1
+        ],
+        "dtype": "<f4"
+      },
+      "zero_source_finger_pose": {
+        "exact": true,
+        "shape": [
+          1
+        ],
+        "dtype": "|b1"
+      }
+    },
+    "exact": true
+  },
+  "nr": {
+    "available_frames": 5509,
+    "max_frames": 13,
+    "commands": [
+      {
+        "kind": "reference",
+        "argv": [
+          "/home/sunteng/HPXLoco_ht/UMR/.venv/bin/python",
+          "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo/scripts/retarget_smpl_to_humanoid_surface_vector.py",
+          "--config",
+          "/home/sunteng/HPXLoco_ht/native_full_20261201/joblib_serialized_sources_build3/nr/config.json",
+          "--slots",
+          "/home/sunteng/HPXLoco_ht/native_full_20261201/nr_retarget13b/slots.npz",
+          "--seq-key",
+          "motion"
+        ],
+        "returncode": 0,
+        "seconds": 3.37227620894555
+      },
+      {
+        "kind": "native",
+        "argv": [
+          "/home/sunteng/HPXLoco_ht/native_full_20261201/parallel_build/umr-native",
+          "retarget",
+          "--root",
+          "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo",
+          "--config",
+          "/home/sunteng/HPXLoco_ht/native_full_20261201/joblib_serialized_sources_build3/nr/config.json",
+          "--slots",
+          "/home/sunteng/HPXLoco_ht/native_full_20261201/nr_retarget13b/slots.npz",
+          "--seq-key",
+          "motion",
+          "--reference-full-source"
+        ],
+        "returncode": 0,
+        "seconds": 1.0898778790142387
+      }
+    ],
+    "fields": {
+      "qpos": {
+        "exact": true,
+        "shape": [
+          13,
+          36
+        ],
+        "dtype": "<f4"
+      },
+      "fps": {
+        "exact": true,
+        "shape": [
+          1
+        ],
+        "dtype": "<f4"
+      },
+      "frame_ids": {
+        "exact": true,
+        "shape": [
+          13
+        ],
+        "dtype": "<i4"
+      },
+      "robot_xml": {
+        "exact": true,
+        "shape": [],
+        "dtype": "<U71"
+      },
+      "robot_name": {
+        "exact": true,
+        "shape": [],
+        "dtype": "<U10"
+      },
+      "robot_joint_names": {
+        "exact": true,
+        "shape": [
+          29
+        ],
+        "dtype": "|O"
+      },
+      "source_data": {
+        "exact": true,
+        "shape": [],
+        "dtype": "<U93"
+      },
+      "source_sequence_key": {
+        "exact": true,
+        "shape": [],
+        "dtype": "<U6"
+      },
+      "source_format": {
+        "exact": true,
+        "shape": [],
+        "dtype": "<U10"
+      },
+      "smpl_scale": {
+        "exact": true,
+        "shape": [
+          1
+        ],
+        "dtype": "<f4"
+      },
+      "ground_z": {
+        "exact": true,
+        "shape": [
+          1
+        ],
+        "dtype": "<f4"
+      },
+      "zero_source_finger_pose": {
+        "exact": true,
+        "shape": [
+          1
+        ],
+        "dtype": "|b1"
+      }
+    },
+    "exact": true
+  }
+}

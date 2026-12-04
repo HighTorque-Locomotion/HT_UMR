@@ -1,0 +1,62 @@
+{
+  "scope": "correctness only; Python offline orchestration outside isolated native runtime",
+  "bundle": "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/bundle",
+  "binary_sha256": "8bdb8d26b0b8e94a5660fc992aa1b5a072c163bc505a1de2bfba9e9a4178e2f4",
+  "cases": {
+    "soma37": {
+      "accepted": true,
+      "command": [
+        "bash",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/deployment_tools/run_isolated_bundle.sh",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/bundle",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/deployment_final_soma_collection_v1/soma37/audit",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/deployment_final_soma_collection_v1/soma37/mounts.tsv",
+        "--",
+        "retarget",
+        "--root",
+        "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo",
+        "--config",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/boneseed_piplus_real_retarget37_cpu_20261204/config.json",
+        "--local-region-prepared",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/boneseed_piplus_real_regions_wrap_cpu_20261203/prepare_reference",
+        "--local-region-audit-dir",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/deployment_final_soma_collection_v1/soma37/audit/mapping",
+        "--out",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/deployment_final_soma_collection_v1/soma37/audit/result.npz"
+      ],
+      "returncode": 0,
+      "diagnostic_seconds": 18.3586471559247,
+      "audit_json_exact": {
+        "mapping.json": true,
+        "source_binding_audit.json": true
+      },
+      "binary_unchanged": true
+    },
+    "collection": {
+      "accepted": true,
+      "command": [
+        "bash",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/deployment_tools/run_isolated_bundle.sh",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/bundle",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/deployment_final_soma_collection_v1/collection/audit",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/deployment_final_soma_collection_v1/collection/mounts.tsv",
+        "--",
+        "retarget",
+        "--root",
+        "/home/sunteng/HPXLoco_ht/native_exact_20261201/repo",
+        "--config",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/joblib_collection_full_build2/config.json",
+        "--slots",
+        "/home/sunteng/HPXLoco_ht/UMR/output/correspondence_unitree_g1_smplx_neutral_betas_c4eb7419e9/correspondence_slots_final.npz",
+        "--seq-index",
+        "1",
+        "--out",
+        "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/deployment_final_soma_collection_v1/collection/audit/result.npz"
+      ],
+      "returncode": 0,
+      "diagnostic_seconds": 35.52169332304038,
+      "binary_unchanged": true
+    }
+  },
+  "accepted": true
+}

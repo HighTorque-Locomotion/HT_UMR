@@ -1,0 +1,67 @@
+{
+  "mode": "normal",
+  "allocation_injections": 0,
+  "vector_error_injections": 0,
+  "scalar_calls": 2368,
+  "vector_calls": 14,
+  "vector_failures": [
+    {
+      "category": "TypeError",
+      "error": "expected a sequence of integers or a single integer, got '344.0'"
+    },
+    {
+      "category": "TypeError",
+      "error": "expected a sequence of integers or a single integer, got '1572.0'"
+    },
+    {
+      "category": "TypeError",
+      "error": "expected a sequence of integers or a single integer, got '473.0'"
+    },
+    {
+      "category": "TypeError",
+      "error": "expected a sequence of integers or a single integer, got '1132.0'"
+    },
+    {
+      "category": "TypeError",
+      "error": "expected a sequence of integers or a single integer, got '517.0'"
+    },
+    {
+      "category": "TypeError",
+      "error": "expected a sequence of integers or a single integer, got '494.0'"
+    },
+    {
+      "category": "TypeError",
+      "error": "expected a sequence of integers or a single integer, got '434.0'"
+    },
+    {
+      "category": "TypeError",
+      "error": "expected a sequence of integers or a single integer, got '462.0'"
+    },
+    {
+      "category": "TypeError",
+      "error": "expected a sequence of integers or a single integer, got '1307.0'"
+    },
+    {
+      "category": "TypeError",
+      "error": "expected a sequence of integers or a single integer, got '739.0'"
+    },
+    {
+      "category": "TypeError",
+      "error": "expected a sequence of integers or a single integer, got '696.0'"
+    },
+    {
+      "category": "TypeError",
+      "error": "expected a sequence of integers or a single integer, got '2089.0'"
+    },
+    {
+      "category": "TypeError",
+      "error": "expected a sequence of integers or a single integer, got '269.0'"
+    },
+    {
+      "category": "TypeError",
+      "error": "expected a sequence of integers or a single integer, got '294.0'"
+    }
+  ],
+  "original_memory_limit": 17179869184,
+  "success": true
+}

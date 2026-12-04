@@ -1,0 +1,10 @@
+Relocated native bundle completed in isolated filesystem
+{"exact": true, "fields": 12}
+{"exact": true, "fields": 12}
+{"exact": true, "fields": 12}
+{"exact": true, "fields": 12}
+{"exact": true, "fields": 12}
+{"exact": true, "fields": 12}
+{"exact": true, "fields": 12}
+{"exact": true, "fields": 12}
+{"accepted": true, "frames": 38793, "gpu": {"requests": 77810, "batches": 67744, "slots": 32368960, "device": 0, "max_requests_per_batch": 4, "per_stream_requests": [77810], "per_stream_batches": [67744]}}

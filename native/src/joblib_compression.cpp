@@ -15,7 +15,12 @@ std::vector<std::byte> decompress_joblib(std::vector<std::byte> data) {
   };
   enum class Codec { None, Zlib, Bzip, Lzma, Lz4 };
   Codec codec = Codec::None;
-  if (prefix("\x78", 1) || prefix("\x1f\x8b", 2))
+  const bool zlib_header = data.size() >= 2 &&
+      (std::to_integer<unsigned>(data[0]) & 15) == 8 &&
+      (std::to_integer<unsigned>(data[0]) >> 4) <= 7 &&
+      ((std::to_integer<unsigned>(data[0]) << 8) +
+       std::to_integer<unsigned>(data[1])) % 31 == 0;
+  if (zlib_header || prefix("\x78", 1) || prefix("\x1f\x8b", 2))
     codec = Codec::Zlib;
   else if (prefix("BZ", 2))
     codec = Codec::Bzip;

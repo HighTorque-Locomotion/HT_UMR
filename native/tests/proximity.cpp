@@ -10,9 +10,18 @@ umr::Array array(const std::vector<T> &v, const char *d,
   return umr::make_array(d, shape, false, std::move(b));
 }
 int main(int argc, char **argv) {
-  if (argc != 3)
+  if (argc != 3 && argc != 5)
     return 2;
   try {
+    umr::ProximityOptions options;
+    if (argc == 5) {
+      if (std::string(argv[3]) != "--memory-limit")
+        throw std::invalid_argument("Expected explicit test-only --memory-limit");
+      const std::string value = argv[4];
+      if (value.empty() || value.find_first_not_of("0123456789") != std::string::npos)
+        throw std::invalid_argument("Memory limit must be an unsigned integer");
+      options.candidate_memory_limit = std::stoull(value);
+    }
     std::map<std::string, at::Tensor> a;
     for (auto &[key, v] : umr::load_cache(argv[1]))
       a[key] = umr::array_tensor(v);
@@ -38,7 +47,7 @@ int main(int argc, char **argv) {
         {"geoms", array(c.geoms, "<i8", {c.geoms.size()})}};
     auto query = vectors("queries");
     if (!c.faces.empty() && !query.empty()) {
-      auto p = umr::project_surface(c.vertices, c.faces, query);
+      auto p = umr::project_surface(c.vertices, c.faces, query, options);
       result.emplace_back("points",
                           array(p.points, "<f8", {p.points.size(), 3}));
       result.emplace_back("distance",

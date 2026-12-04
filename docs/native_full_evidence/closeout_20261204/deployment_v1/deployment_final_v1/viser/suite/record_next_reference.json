@@ -1,0 +1,49 @@
+[
+  {
+    "name": "/world/clips/clip_000001/mujoco/bodies/0001",
+    "position": [
+      0.07000000029802322,
+      0.0,
+      1.0
+    ],
+    "owner": "",
+    "type": "SetPositionMessage"
+  },
+  {
+    "name": "/world",
+    "position": [
+      -0.010499999858438969,
+      0.0,
+      0.0
+    ],
+    "owner": "",
+    "type": "SetPositionMessage"
+  },
+  {
+    "uuid": "Frame",
+    "updates": {
+      "value": 1
+    },
+    "type": "GuiUpdateMessage"
+  },
+  {
+    "format": "image/jpeg",
+    "height": 64,
+    "width": 96,
+    "quality": 80,
+    "wxyz": [
+      -0.543042764104999,
+      0.7474342425568127,
+      -0.3095974002490934,
+      0.22493567784086388
+    ],
+    "position": [
+      -1.4794967263207062,
+      -1.4794967263207064,
+      1.6798373876248842
+    ],
+    "fov": 1.2,
+    "render_uuid": "RENDER_UUID",
+    "type": "GetRenderRequestMessage"
+  }
+]
