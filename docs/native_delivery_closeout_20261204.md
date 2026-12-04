@@ -117,3 +117,5 @@ BUNDLE=/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/bundle
 可复现的8项隔离命令和资源清单见验收目录。完整CPU批量运行配置见[独立流水线文档](independent_pipeline_execution.md)；GPU配置需要指定包内 `share/umr/cuda/normal_jacobian.cubin`，该算子文件对应本次RTX4060架构。
 
 交付分支：`codex/independent-pipeline-workers`。本次保持原顺序求解和约束，不合并到main。
+
+实现与评测证据提交：[`8cb957a`](https://github.com/HighTorque-Locomotion/HT_UMR/commit/8cb957af5be67b40cf59ed7144e262d334d3278e)，已推送并核对远端分支。最终[验收汇总](native_full_evidence/closeout_20261204/final_validation.json)通过。

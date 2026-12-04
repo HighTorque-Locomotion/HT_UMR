@@ -74,7 +74,7 @@ Files: existing measure_unified_backends.py, measure_independent_pipelines.py, m
 ## Task 7: Deliver
 
 - [x] Publish one final Chinese report: implemented behavior, changes, actual limits, matched results, deployment/usage commands, evidence links and exact artifact identity.
-- [ ] Update stale completion/defect claims, commit explicit scope, push current branch and verify remote HEAD.
+- [x] Update stale completion/defect claims, commit explicit scope, push current branch and verify remote HEAD.
 
 ## Self-review / rulings
 
@@ -96,3 +96,5 @@ Files: existing measure_unified_backends.py, measure_independent_pipelines.py, m
 - Four-backend three-round timing completed: Python79.9545s, cpp26.0118s, cpp_core25.7070s, native12.8771s pure medians. Independent CPU and CPU/GPU timing matrices are running serially.
 
 - All four timing stages completed with unchanged artifacts. Independent CPU median totals: 288.525s/59.340s/116.699s (1process/8process/8thread). Cached GPU slower; full-source GPU paired0.983x. Three resource runs completed with exact outputs. Final report and evidence are ready for commit/push.
+
+- Published implementation/evidence commit `8cb957af5be67b40cf59ed7144e262d334d3278e`; origin branch HEAD independently queried and matched. Final aggregate validation is `docs/native_full_evidence/closeout_20261204/final_validation.json`. Only the user-deferred YAML compatibility item remains outside this closeout.
