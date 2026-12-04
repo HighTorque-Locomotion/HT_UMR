@@ -1,0 +1,68 @@
+{
+  "passed": 13,
+  "tests": [
+    {
+      "name": "valid_physical_replicas",
+      "passed": true
+    },
+    {
+      "name": "generic_duplicate_rejection",
+      "passed": true,
+      "rejection": "Duplicate bvh content in replica_0 and replica_1"
+    },
+    {
+      "name": "undeclared_duplicate_rejection",
+      "passed": true,
+      "rejection": "Expected explicitly declared eight full 3945-frame replicas"
+    },
+    {
+      "name": "changed_content_even_with_updated_hash",
+      "passed": true,
+      "rejection": "Replica content differs from original"
+    },
+    {
+      "name": "hardlink_inputs",
+      "passed": true,
+      "rejection": "Replica input aliases another file"
+    },
+    {
+      "name": "changed_numerical_config",
+      "passed": true,
+      "rejection": "Replica numerical config differs from frozen base"
+    },
+    {
+      "name": "wrong_source_metadata",
+      "passed": true,
+      "rejection": "Reference source identity does not match replica"
+    },
+    {
+      "name": "wrong_sequence_metadata",
+      "passed": true,
+      "rejection": "Reference sequence identity does not match replica"
+    },
+    {
+      "name": "different_numerical_output",
+      "passed": true,
+      "rejection": "Original Python motion results differ between replicas"
+    },
+    {
+      "name": "reference_failure",
+      "passed": true,
+      "rejection": "Original Python reference execution does not match replica"
+    },
+    {
+      "name": "reference_command_tamper",
+      "passed": true,
+      "rejection": "Original Python reference execution does not match replica"
+    },
+    {
+      "name": "paired_summary_and_task_clocks",
+      "passed": true
+    },
+    {
+      "name": "wrong_reference_field_names",
+      "passed": true,
+      "rejection": "Original Python reference execution does not match replica"
+    }
+  ]
+}

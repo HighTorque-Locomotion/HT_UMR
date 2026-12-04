@@ -1,0 +1,41 @@
+{
+  "templates": {
+    "smplx_neutral_betas_c4eb7419e9": {
+      "example_motion": "/home/sunteng/HPXLoco_ht/native_full_20261201/equal_scaling_20261204/motions/replica_01.npz"
+    }
+  },
+  "motion_templates": [
+    {
+      "motion": "/home/sunteng/HPXLoco_ht/native_full_20261201/equal_scaling_20261204/motions/replica_01.npz",
+      "template": "smplx_neutral_betas_c4eb7419e9"
+    },
+    {
+      "motion": "/home/sunteng/HPXLoco_ht/native_full_20261201/equal_scaling_20261204/motions/replica_02.npz",
+      "template": "smplx_neutral_betas_c4eb7419e9"
+    },
+    {
+      "motion": "/home/sunteng/HPXLoco_ht/native_full_20261201/equal_scaling_20261204/motions/replica_03.npz",
+      "template": "smplx_neutral_betas_c4eb7419e9"
+    },
+    {
+      "motion": "/home/sunteng/HPXLoco_ht/native_full_20261201/equal_scaling_20261204/motions/replica_04.npz",
+      "template": "smplx_neutral_betas_c4eb7419e9"
+    },
+    {
+      "motion": "/home/sunteng/HPXLoco_ht/native_full_20261201/equal_scaling_20261204/motions/replica_05.npz",
+      "template": "smplx_neutral_betas_c4eb7419e9"
+    },
+    {
+      "motion": "/home/sunteng/HPXLoco_ht/native_full_20261201/equal_scaling_20261204/motions/replica_06.npz",
+      "template": "smplx_neutral_betas_c4eb7419e9"
+    },
+    {
+      "motion": "/home/sunteng/HPXLoco_ht/native_full_20261201/equal_scaling_20261204/motions/replica_07.npz",
+      "template": "smplx_neutral_betas_c4eb7419e9"
+    },
+    {
+      "motion": "/home/sunteng/HPXLoco_ht/native_full_20261201/equal_scaling_20261204/motions/replica_08.npz",
+      "template": "smplx_neutral_betas_c4eb7419e9"
+    }
+  ]
+}

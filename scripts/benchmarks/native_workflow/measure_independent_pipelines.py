@@ -192,13 +192,13 @@ def trial(args, case, directory, jobs, base):
             'amortized_ms_per_frame': elapsed * 1000 / sum(job['frames'] for job in jobs)}
 
 
-def load_workload(args):
+def load_workload(args, workload_validator=validate_jobs):
     data = json.loads((args.work / 'golden_manifest.json').read_text())
     jobs = copy.deepcopy(data['jobs'])
     if not jobs or sha256(data['source_manifest']) != data['source_manifest_sha256']:
         raise ValueError('Empty or changed source workload')
     source = json.loads(Path(data['source_manifest']).read_text())
-    validate_jobs(source, len(jobs))
+    workload_validator(source, len(jobs))
     source_by_id = {job['id']: job for job in source['jobs']}
     if len(jobs) != len({job['id'] for job in jobs}) or set(source_by_id) != {job['id'] for job in jobs}:
         raise ValueError('Production and original source workloads differ')
@@ -242,8 +242,9 @@ def load_workload(args):
     return data, jobs, base, artifacts
 
 
-def run(args):
-    data, jobs, base, artifacts = load_workload(args)
+def run(args, *, workload_validator=validate_jobs, extra_artifacts=()):
+    data, jobs, base, artifacts = load_workload(args, workload_validator)
+    artifacts.update(Path(path) for path in extra_artifacts)
     cases = json.loads(args.cases.read_text()) if args.cases else [
         {'name': f'{executor}_{workers}', 'executor': executor, 'workers': workers}
         for workers in (1, 8) for executor in ('process', 'thread')]

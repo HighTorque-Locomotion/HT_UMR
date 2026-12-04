@@ -1,0 +1,94 @@
+{
+  "jobs": [
+    {
+      "id": "replica_01",
+      "frames": 3945,
+      "golden": "/home/sunteng/HPXLoco_ht/native_full_20261201/equal_scaling_20261204/golden/replica_01_unitree_g1.npz",
+      "sha256": "41f380bc7f98badebda10dab70882cb407b46ad6945019978e1620f1ab696d4d",
+      "production_output": "unitree_g1/replica_01_unitree_g1.npz"
+    },
+    {
+      "id": "replica_02",
+      "frames": 3945,
+      "golden": "/home/sunteng/HPXLoco_ht/native_full_20261201/equal_scaling_20261204/golden/replica_02_unitree_g1.npz",
+      "sha256": "83f7e18c3e2bfa7a085bc31d78bb7c46c9473d2eeb91facf35ed73368dfd433f",
+      "production_output": "unitree_g1/replica_02_unitree_g1.npz"
+    },
+    {
+      "id": "replica_03",
+      "frames": 3945,
+      "golden": "/home/sunteng/HPXLoco_ht/native_full_20261201/equal_scaling_20261204/golden/replica_03_unitree_g1.npz",
+      "sha256": "5b9aa04c9c9cc688f53090e4e73a9ecfede813a5ee38d9edf1ca6f58e626b0a4",
+      "production_output": "unitree_g1/replica_03_unitree_g1.npz"
+    },
+    {
+      "id": "replica_04",
+      "frames": 3945,
+      "golden": "/home/sunteng/HPXLoco_ht/native_full_20261201/equal_scaling_20261204/golden/replica_04_unitree_g1.npz",
+      "sha256": "559e6b989e7e97325f09ed7a61cab147ae591bafd28869b4736640a3137849b3",
+      "production_output": "unitree_g1/replica_04_unitree_g1.npz"
+    },
+    {
+      "id": "replica_05",
+      "frames": 3945,
+      "golden": "/home/sunteng/HPXLoco_ht/native_full_20261201/equal_scaling_20261204/golden/replica_05_unitree_g1.npz",
+      "sha256": "8299c3ee243c0474d1b1ddccbe8c15821e8aa6f99712d4f5f5b5c44787d895b4",
+      "production_output": "unitree_g1/replica_05_unitree_g1.npz"
+    },
+    {
+      "id": "replica_06",
+      "frames": 3945,
+      "golden": "/home/sunteng/HPXLoco_ht/native_full_20261201/equal_scaling_20261204/golden/replica_06_unitree_g1.npz",
+      "sha256": "65820b92406c02597ab014d966a1d900a6e0a2b79f5e0bedb9c509616980f955",
+      "production_output": "unitree_g1/replica_06_unitree_g1.npz"
+    },
+    {
+      "id": "replica_07",
+      "frames": 3945,
+      "golden": "/home/sunteng/HPXLoco_ht/native_full_20261201/equal_scaling_20261204/golden/replica_07_unitree_g1.npz",
+      "sha256": "7b162b544c609669940e3722554cdac68632d9bcb7d0c4d6194ae7e631068a92",
+      "production_output": "unitree_g1/replica_07_unitree_g1.npz"
+    },
+    {
+      "id": "replica_08",
+      "frames": 3945,
+      "golden": "/home/sunteng/HPXLoco_ht/native_full_20261201/equal_scaling_20261204/golden/replica_08_unitree_g1.npz",
+      "sha256": "84d28ca22bba937ff13065203be7a6030bd623a890c26b5454540d85b44eca11",
+      "production_output": "unitree_g1/replica_08_unitree_g1.npz"
+    }
+  ],
+  "source_manifest": "/home/sunteng/HPXLoco_ht/native_full_20261201/equal_scaling_20261204/source_manifest.json",
+  "source_manifest_sha256": "2f9c9782f3e6d42c289bff55c7a3b3699d2acbd2efdc73f89a498edb7eb930bf",
+  "replica_protocol": {
+    "purpose": "equal-workload-scaling",
+    "copies": 8,
+    "frames_per_copy": 3945,
+    "total_frames": 31560,
+    "original_motion": {
+      "path": "/home/sunteng/HPXLoco_ht/batch_pipeline_20261201/inputs/clip_a.npz",
+      "sha256": "5abee53b15bd34723353d67b229fdd736bbea9355eb4d68f0a9647e4dffa35b3"
+    },
+    "original_bvh": {
+      "path": "/home/sunteng/HPXLoco_ht/datasets/lafan1/raw/dance1_subject2.bvh",
+      "sha256": "4f15d0b1caac72f9e58745f5ab9183d7dc051dd6fcdc4e1bd90af128b8cfab4d"
+    },
+    "copy_method": "shutil.copy2; distinct inodes; byte-identical files",
+    "golden_method": "eight separate public original Python retarget invocations; no native golden",
+    "base_config": {
+      "path": "/home/sunteng/HPXLoco_ht/native_full_20261201/independent_pipeline_20261203/work8/robot_config.json",
+      "sha256": "7b1dcdb1a20a545ff6381e30279b90f1a23d477eb43e9edeeaafd104e7adaf49"
+    },
+    "base_batch": {
+      "path": "/home/sunteng/HPXLoco_ht/native_full_20261201/independent_pipeline_20261203/work8/batch_base.json",
+      "sha256": "be4e68e3934e88e028455d19f6ff0f22c777bdc5cd188763f7312486d0e211e4"
+    },
+    "preparation_script": {
+      "path": "/home/sunteng/HPXLoco_ht/native_full_20261201/closeout_20261204/runner/prepare_equal_pipeline_workload.py",
+      "sha256": "75597b6a1414456c787aff7f1a496df94add1ba6586243b753e8e920b8411f8c"
+    },
+    "reference_execution": {
+      "path": "/home/sunteng/HPXLoco_ht/native_full_20261201/equal_scaling_20261204/golden_commands.json",
+      "sha256": "1245a216dfa67799dcf6daf33328028298fa3b3aeebf52558c7793181b09e191"
+    }
+  }
+}

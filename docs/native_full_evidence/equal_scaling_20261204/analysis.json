@@ -1,0 +1,764 @@
+{
+  "accepted": true,
+  "interpretation": "Eight byte-identical complete inputs; homogeneous cache-friendly full-pipeline scaling, not diverse-workload throughput or pure CPU solve scaling",
+  "frames_per_copy": 3945,
+  "copies": 8,
+  "total_frames": 31560,
+  "summary_medians": {
+    "process_1": {
+      "batch_seconds": 235.63786365103442,
+      "paired_speedup": 1.0,
+      "efficiency": 1.0,
+      "min_task_seconds": 29.071317158,
+      "max_task_seconds": 30.054875668,
+      "mean_task_seconds": 29.385680606375,
+      "mean_task_slowdown": 1.0,
+      "completion_spread_seconds": 205.030714969,
+      "amortized_ms_per_frame": 7.4663454895765025
+    },
+    "process_8": {
+      "batch_seconds": 38.951415354036726,
+      "paired_speedup": 6.049532770742158,
+      "efficiency": 0.7561915963427698,
+      "min_task_seconds": 37.067327273,
+      "max_task_seconds": 38.49398521,
+      "mean_task_seconds": 38.128560337875,
+      "mean_task_slowdown": 1.2976575606282177,
+      "completion_spread_seconds": 1.130087593000006,
+      "amortized_ms_per_frame": 1.2342020074156124
+    },
+    "thread_8": {
+      "batch_seconds": 91.42560641397722,
+      "paired_speedup": 2.577372717486399,
+      "efficiency": 0.3221715896857999,
+      "min_task_seconds": 86.325042262,
+      "max_task_seconds": 90.881174795,
+      "mean_task_seconds": 89.613439755125,
+      "mean_task_slowdown": 3.0498122014438276,
+      "completion_spread_seconds": 4.555011059000009,
+      "amortized_ms_per_frame": 2.896882332508784
+    }
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "case": "process_1",
+      "batch_seconds": 235.13218932808377,
+      "paired_speedup": 1.0,
+      "efficiency": 1.0,
+      "min_task_seconds": 29.013354498,
+      "max_task_seconds": 30.116477889,
+      "mean_task_seconds": 29.321222483875,
+      "completion_spread_seconds": 204.45345283400002,
+      "mean_task_slowdown": 1.0,
+      "serial_equal_split_seconds": 29.39152366601047,
+      "serial_longest_task_seconds": 30.116477889,
+      "tasks": [
+        {
+          "task_id": 1,
+          "seconds": 30.116477889,
+          "serial_seconds": 30.116477889,
+          "slowdown_ratio": 1.0,
+          "started_after_seconds": 0.000132067,
+          "finished_after_seconds": 30.116609955999998
+        },
+        {
+          "task_id": 2,
+          "seconds": 29.138678634,
+          "serial_seconds": 29.138678634,
+          "slowdown_ratio": 1.0,
+          "started_after_seconds": 30.116634512,
+          "finished_after_seconds": 59.255313146000006
+        },
+        {
+          "task_id": 3,
+          "seconds": 29.013354498,
+          "serial_seconds": 29.013354498,
+          "slowdown_ratio": 1.0,
+          "started_after_seconds": 59.255335281,
+          "finished_after_seconds": 88.268689779
+        },
+        {
+          "task_id": 4,
+          "seconds": 29.363209397,
+          "serial_seconds": 29.363209397,
+          "slowdown_ratio": 1.0,
+          "started_after_seconds": 88.268711784,
+          "finished_after_seconds": 117.631921181
+        },
+        {
+          "task_id": 5,
+          "seconds": 29.411502102,
+          "serial_seconds": 29.411502102,
+          "slowdown_ratio": 1.0,
+          "started_after_seconds": 117.63194108,
+          "finished_after_seconds": 147.043443182
+        },
+        {
+          "task_id": 6,
+          "seconds": 29.288693242,
+          "serial_seconds": 29.288693242,
+          "slowdown_ratio": 1.0,
+          "started_after_seconds": 147.043463925,
+          "finished_after_seconds": 176.332157167
+        },
+        {
+          "task_id": 7,
+          "seconds": 29.111990382,
+          "serial_seconds": 29.111990382,
+          "slowdown_ratio": 1.0,
+          "started_after_seconds": 176.332177893,
+          "finished_after_seconds": 205.44416827499998
+        },
+        {
+          "task_id": 8,
+          "seconds": 29.125873727,
+          "serial_seconds": 29.125873727,
+          "slowdown_ratio": 1.0,
+          "started_after_seconds": 205.444189063,
+          "finished_after_seconds": 234.57006279
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "case": "process_8",
+      "batch_seconds": 41.676176800974645,
+      "paired_speedup": 5.641884821896258,
+      "efficiency": 0.7052356027370322,
+      "min_task_seconds": 40.727930066,
+      "max_task_seconds": 41.22936117,
+      "mean_task_seconds": 40.933953761,
+      "completion_spread_seconds": 0.5002264780000019,
+      "mean_task_slowdown": 1.3962291286984456,
+      "serial_equal_split_seconds": 29.39152366601047,
+      "serial_longest_task_seconds": 30.116477889,
+      "tasks": [
+        {
+          "task_id": 1,
+          "seconds": 40.870928672,
+          "serial_seconds": 30.116477889,
+          "slowdown_ratio": 1.3570952361241435,
+          "started_after_seconds": 0.000128679,
+          "finished_after_seconds": 40.871057351
+        },
+        {
+          "task_id": 2,
+          "seconds": 41.22936117,
+          "serial_seconds": 29.138678634,
+          "slowdown_ratio": 1.4149358551177464,
+          "started_after_seconds": 0.000436915,
+          "finished_after_seconds": 41.229798085
+        },
+        {
+          "task_id": 3,
+          "seconds": 41.016893547,
+          "serial_seconds": 29.013354498,
+          "slowdown_ratio": 1.4137246194619602,
+          "started_after_seconds": 0.000620726,
+          "finished_after_seconds": 41.017514273
+        },
+        {
+          "task_id": 4,
+          "seconds": 41.115840722,
+          "serial_seconds": 29.363209397,
+          "slowdown_ratio": 1.4002502303512079,
+          "started_after_seconds": 0.000795605,
+          "finished_after_seconds": 41.116636327
+        },
+        {
+          "task_id": 5,
+          "seconds": 40.88227623,
+          "serial_seconds": 29.411502102,
+          "slowdown_ratio": 1.3900098025670027,
+          "started_after_seconds": 0.001092331,
+          "finished_after_seconds": 40.883368561000005
+        },
+        {
+          "task_id": 6,
+          "seconds": 40.865534142,
+          "serial_seconds": 29.288693242,
+          "slowdown_ratio": 1.39526655574373,
+          "started_after_seconds": 0.00118516,
+          "finished_after_seconds": 40.866719302
+        },
+        {
+          "task_id": 7,
+          "seconds": 40.762865539,
+          "serial_seconds": 29.111990382,
+          "slowdown_ratio": 1.4002088144479383,
+          "started_after_seconds": 0.001424913,
+          "finished_after_seconds": 40.764290452000004
+        },
+        {
+          "task_id": 8,
+          "seconds": 40.727930066,
+          "serial_seconds": 29.125873727,
+          "slowdown_ratio": 1.3983419157738355,
+          "started_after_seconds": 0.001641541,
+          "finished_after_seconds": 40.729571607
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "case": "thread_8",
+      "batch_seconds": 91.4457949680509,
+      "paired_speedup": 2.571273937858309,
+      "efficiency": 0.3214092422322886,
+      "min_task_seconds": 86.86894381,
+      "max_task_seconds": 90.889465033,
+      "mean_task_seconds": 89.83357173087501,
+      "completion_spread_seconds": 4.021051448999984,
+      "mean_task_slowdown": 3.064295448217294,
+      "serial_equal_split_seconds": 29.39152366601047,
+      "serial_longest_task_seconds": 30.116477889,
+      "tasks": [
+        {
+          "task_id": 1,
+          "seconds": 88.192648004,
+          "serial_seconds": 30.116477889,
+          "slowdown_ratio": 2.928385195939936,
+          "started_after_seconds": 0.000275015,
+          "finished_after_seconds": 88.192923019
+        },
+        {
+          "task_id": 2,
+          "seconds": 86.86894381,
+          "serial_seconds": 29.138678634,
+          "slowdown_ratio": 2.98122454010795,
+          "started_after_seconds": 0.000460395,
+          "finished_after_seconds": 86.86940420500001
+        },
+        {
+          "task_id": 3,
+          "seconds": 90.435962408,
+          "serial_seconds": 29.013354498,
+          "slowdown_ratio": 3.1170460628478547,
+          "started_after_seconds": 0.000782267,
+          "finished_after_seconds": 90.436744675
+        },
+        {
+          "task_id": 4,
+          "seconds": 90.889465033,
+          "serial_seconds": 29.363209397,
+          "slowdown_ratio": 3.0953518671663343,
+          "started_after_seconds": 0.000990621,
+          "finished_after_seconds": 90.890455654
+        },
+        {
+          "task_id": 5,
+          "seconds": 90.798253513,
+          "serial_seconds": 29.411502102,
+          "slowdown_ratio": 3.0871681833219142,
+          "started_after_seconds": 0.001243876,
+          "finished_after_seconds": 90.79949738900001
+        },
+        {
+          "task_id": 6,
+          "seconds": 90.766554368,
+          "serial_seconds": 29.288693242,
+          "slowdown_ratio": 3.0990305241013867,
+          "started_after_seconds": 0.001483682,
+          "finished_after_seconds": 90.76803805
+        },
+        {
+          "task_id": 7,
+          "seconds": 90.176323242,
+          "serial_seconds": 29.111990382,
+          "slowdown_ratio": 3.097566399917341,
+          "started_after_seconds": 0.001722511,
+          "finished_after_seconds": 90.17804575299999
+        },
+        {
+          "task_id": 8,
+          "seconds": 90.540423469,
+          "serial_seconds": 29.125873727,
+          "slowdown_ratio": 3.1085908123356334,
+          "started_after_seconds": 0.001889045,
+          "finished_after_seconds": 90.542312514
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "case": "process_8",
+      "batch_seconds": 38.951415354036726,
+      "paired_speedup": 6.049532770742158,
+      "efficiency": 0.7561915963427698,
+      "min_task_seconds": 37.067327273,
+      "max_task_seconds": 38.49398521,
+      "mean_task_seconds": 38.128560337875,
+      "completion_spread_seconds": 1.4259601480000015,
+      "mean_task_slowdown": 1.2976575606282177,
+      "serial_equal_split_seconds": 29.454732956379303,
+      "serial_longest_task_seconds": 30.054875668,
+      "tasks": [
+        {
+          "task_id": 1,
+          "seconds": 38.203594544,
+          "serial_seconds": 30.054875668,
+          "slowdown_ratio": 1.271128018162993,
+          "started_after_seconds": 0.000131042,
+          "finished_after_seconds": 38.203725586
+        },
+        {
+          "task_id": 2,
+          "seconds": 38.49398521,
+          "serial_seconds": 29.303741107,
+          "slowdown_ratio": 1.313620164382515,
+          "started_after_seconds": 0.0004018,
+          "finished_after_seconds": 38.49438701
+        },
+        {
+          "task_id": 3,
+          "seconds": 38.390721419,
+          "serial_seconds": 29.161000781,
+          "slowdown_ratio": 1.3165090494429696,
+          "started_after_seconds": 0.00052159,
+          "finished_after_seconds": 38.391243009
+        },
+        {
+          "task_id": 4,
+          "seconds": 38.35693239,
+          "serial_seconds": 29.51668411,
+          "slowdown_ratio": 1.2995000470599947,
+          "started_after_seconds": 0.000800315,
+          "finished_after_seconds": 38.357732705
+        },
+        {
+          "task_id": 5,
+          "seconds": 38.316922631,
+          "serial_seconds": 29.362271365,
+          "slowdown_ratio": 1.304971340761941,
+          "started_after_seconds": 0.000907823,
+          "finished_after_seconds": 38.317830453999996
+        },
+        {
+          "task_id": 6,
+          "seconds": 37.067327273,
+          "serial_seconds": 29.443762301,
+          "slowdown_ratio": 1.258919525774771,
+          "started_after_seconds": 0.001099589,
+          "finished_after_seconds": 37.068426861999995
+        },
+        {
+          "task_id": 7,
+          "seconds": 38.27152526,
+          "serial_seconds": 29.071317158,
+          "slowdown_ratio": 1.316470287603334,
+          "started_after_seconds": 0.001327236,
+          "finished_after_seconds": 38.272852496
+        },
+        {
+          "task_id": 8,
+          "seconds": 37.927473976,
+          "serial_seconds": 29.171792361,
+          "slowdown_ratio": 1.3001420518372242,
+          "started_after_seconds": 0.00151573,
+          "finished_after_seconds": 37.928989706
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "case": "thread_8",
+      "batch_seconds": 91.42560641397722,
+      "paired_speedup": 2.577372717486399,
+      "efficiency": 0.3221715896857999,
+      "min_task_seconds": 86.325042262,
+      "max_task_seconds": 90.881174795,
+      "mean_task_seconds": 89.613439755125,
+      "completion_spread_seconds": 4.555011059000009,
+      "mean_task_slowdown": 3.0498122014438276,
+      "serial_equal_split_seconds": 29.454732956379303,
+      "serial_longest_task_seconds": 30.054875668,
+      "tasks": [
+        {
+          "task_id": 1,
+          "seconds": 89.714177834,
+          "serial_seconds": 30.054875668,
+          "slowdown_ratio": 2.985012442740543,
+          "started_after_seconds": 0.000311065,
+          "finished_after_seconds": 89.714488899
+        },
+        {
+          "task_id": 2,
+          "seconds": 90.881174795,
+          "serial_seconds": 29.303741107,
+          "slowdown_ratio": 3.1013505908053,
+          "started_after_seconds": 0.000516718,
+          "finished_after_seconds": 90.881691513
+        },
+        {
+          "task_id": 3,
+          "seconds": 90.692178571,
+          "serial_seconds": 29.161000781,
+          "slowdown_ratio": 3.110050277495653,
+          "started_after_seconds": 0.000668519,
+          "finished_after_seconds": 90.69284709
+        },
+        {
+          "task_id": 4,
+          "seconds": 90.391851893,
+          "serial_seconds": 29.51668411,
+          "slowdown_ratio": 3.062398593152813,
+          "started_after_seconds": 0.000877671,
+          "finished_after_seconds": 90.39272956399999
+        },
+        {
+          "task_id": 5,
+          "seconds": 87.545365719,
+          "serial_seconds": 29.362271365,
+          "slowdown_ratio": 2.9815597244072403,
+          "started_after_seconds": 0.001009187,
+          "finished_after_seconds": 87.546374906
+        },
+        {
+          "task_id": 6,
+          "seconds": 90.649424576,
+          "serial_seconds": 29.443762301,
+          "slowdown_ratio": 3.0787310279610995,
+          "started_after_seconds": 0.001279357,
+          "finished_after_seconds": 90.650703933
+        },
+        {
+          "task_id": 7,
+          "seconds": 90.708302391,
+          "serial_seconds": 29.071317158,
+          "slowdown_ratio": 3.120199263693782,
+          "started_after_seconds": 0.001477965,
+          "finished_after_seconds": 90.70978035600001
+        },
+        {
+          "task_id": 8,
+          "seconds": 86.325042262,
+          "serial_seconds": 29.171792361,
+          "slowdown_ratio": 2.959195691294191,
+          "started_after_seconds": 0.001638192,
+          "finished_after_seconds": 86.326680454
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "case": "process_1",
+      "batch_seconds": 235.63786365103442,
+      "paired_speedup": 1.0,
+      "efficiency": 1.0,
+      "min_task_seconds": 29.071317158,
+      "max_task_seconds": 30.054875668,
+      "mean_task_seconds": 29.385680606375,
+      "completion_spread_seconds": 205.030714969,
+      "mean_task_slowdown": 1.0,
+      "serial_equal_split_seconds": 29.454732956379303,
+      "serial_longest_task_seconds": 30.054875668,
+      "tasks": [
+        {
+          "task_id": 1,
+          "seconds": 30.054875668,
+          "serial_seconds": 30.054875668,
+          "slowdown_ratio": 1.0,
+          "started_after_seconds": 0.000119888,
+          "finished_after_seconds": 30.054995556
+        },
+        {
+          "task_id": 2,
+          "seconds": 29.303741107,
+          "serial_seconds": 29.303741107,
+          "slowdown_ratio": 1.0,
+          "started_after_seconds": 30.055021039,
+          "finished_after_seconds": 59.358762146000004
+        },
+        {
+          "task_id": 3,
+          "seconds": 29.161000781,
+          "serial_seconds": 29.161000781,
+          "slowdown_ratio": 1.0,
+          "started_after_seconds": 59.358782289,
+          "finished_after_seconds": 88.51978306999999
+        },
+        {
+          "task_id": 4,
+          "seconds": 29.51668411,
+          "serial_seconds": 29.51668411,
+          "slowdown_ratio": 1.0,
+          "started_after_seconds": 88.519802863,
+          "finished_after_seconds": 118.036486973
+        },
+        {
+          "task_id": 5,
+          "seconds": 29.362271365,
+          "serial_seconds": 29.362271365,
+          "slowdown_ratio": 1.0,
+          "started_after_seconds": 118.03650664,
+          "finished_after_seconds": 147.398778005
+        },
+        {
+          "task_id": 6,
+          "seconds": 29.443762301,
+          "serial_seconds": 29.443762301,
+          "slowdown_ratio": 1.0,
+          "started_after_seconds": 147.39879989,
+          "finished_after_seconds": 176.84256219099998
+        },
+        {
+          "task_id": 7,
+          "seconds": 29.071317158,
+          "serial_seconds": 29.071317158,
+          "slowdown_ratio": 1.0,
+          "started_after_seconds": 176.842581619,
+          "finished_after_seconds": 205.91389877699999
+        },
+        {
+          "task_id": 8,
+          "seconds": 29.171792361,
+          "serial_seconds": 29.171792361,
+          "slowdown_ratio": 1.0,
+          "started_after_seconds": 205.913918164,
+          "finished_after_seconds": 235.085710525
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "case": "thread_8",
+      "batch_seconds": 89.62821341399103,
+      "paired_speedup": 2.634167116736666,
+      "efficiency": 0.3292708895920832,
+      "min_task_seconds": 84.351456251,
+      "max_task_seconds": 89.052728797,
+      "mean_task_seconds": 87.8517647085,
+      "completion_spread_seconds": 4.701488769999997,
+      "mean_task_slowdown": 2.9836961008658216,
+      "serial_equal_split_seconds": 29.511961563373916,
+      "serial_longest_task_seconds": 30.053485058,
+      "tasks": [
+        {
+          "task_id": 1,
+          "seconds": 88.909177257,
+          "serial_seconds": 30.053485058,
+          "slowdown_ratio": 2.958364964509601,
+          "started_after_seconds": 0.000307394,
+          "finished_after_seconds": 88.909484651
+        },
+        {
+          "task_id": 2,
+          "seconds": 88.798978585,
+          "serial_seconds": 29.456859256,
+          "slowdown_ratio": 3.014543329731011,
+          "started_after_seconds": 0.000490084,
+          "finished_after_seconds": 88.799468669
+        },
+        {
+          "task_id": 3,
+          "seconds": 88.045298073,
+          "serial_seconds": 29.362480385,
+          "slowdown_ratio": 2.998564730177852,
+          "started_after_seconds": 0.000679855,
+          "finished_after_seconds": 88.045977928
+        },
+        {
+          "task_id": 4,
+          "seconds": 84.351456251,
+          "serial_seconds": 29.385496551,
+          "slowdown_ratio": 2.8705132174507866,
+          "started_after_seconds": 0.000883575,
+          "finished_after_seconds": 84.352339826
+        },
+        {
+          "task_id": 5,
+          "seconds": 89.052728797,
+          "serial_seconds": 29.136065885,
+          "slowdown_ratio": 3.0564431433018773,
+          "started_after_seconds": 0.001099799,
+          "finished_after_seconds": 89.053828596
+        },
+        {
+          "task_id": 6,
+          "seconds": 85.898714442,
+          "serial_seconds": 29.460264878,
+          "slowdown_ratio": 2.9157482051747086,
+          "started_after_seconds": 0.001307836,
+          "finished_after_seconds": 85.900022278
+        },
+        {
+          "task_id": 7,
+          "seconds": 88.903260465,
+          "serial_seconds": 29.308453044,
+          "slowdown_ratio": 3.0333658460762805,
+          "started_after_seconds": 0.001482655,
+          "finished_after_seconds": 88.90474312
+        },
+        {
+          "task_id": 8,
+          "seconds": 88.854503798,
+          "serial_seconds": 29.402302398,
+          "slowdown_ratio": 3.0220253705044557,
+          "started_after_seconds": 0.001599136,
+          "finished_after_seconds": 88.85610293399999
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "case": "process_1",
+      "batch_seconds": 236.09569250699133,
+      "paired_speedup": 1.0,
+      "efficiency": 1.0,
+      "min_task_seconds": 29.136065885,
+      "max_task_seconds": 30.053485058,
+      "mean_task_seconds": 29.445675931875,
+      "completion_spread_seconds": 205.51206696999998,
+      "mean_task_slowdown": 1.0,
+      "serial_equal_split_seconds": 29.511961563373916,
+      "serial_longest_task_seconds": 30.053485058,
+      "tasks": [
+        {
+          "task_id": 1,
+          "seconds": 30.053485058,
+          "serial_seconds": 30.053485058,
+          "slowdown_ratio": 1.0,
+          "started_after_seconds": 7.9672e-05,
+          "finished_after_seconds": 30.053564729999998
+        },
+        {
+          "task_id": 2,
+          "seconds": 29.456859256,
+          "serial_seconds": 29.456859256,
+          "slowdown_ratio": 1.0,
+          "started_after_seconds": 30.053589452,
+          "finished_after_seconds": 59.510448708
+        },
+        {
+          "task_id": 3,
+          "seconds": 29.362480385,
+          "serial_seconds": 29.362480385,
+          "slowdown_ratio": 1.0,
+          "started_after_seconds": 59.510468796,
+          "finished_after_seconds": 88.872949181
+        },
+        {
+          "task_id": 4,
+          "seconds": 29.385496551,
+          "serial_seconds": 29.385496551,
+          "slowdown_ratio": 1.0,
+          "started_after_seconds": 88.872969862,
+          "finished_after_seconds": 118.25846641300001
+        },
+        {
+          "task_id": 5,
+          "seconds": 29.136065885,
+          "serial_seconds": 29.136065885,
+          "slowdown_ratio": 1.0,
+          "started_after_seconds": 118.25848653,
+          "finished_after_seconds": 147.394552415
+        },
+        {
+          "task_id": 6,
+          "seconds": 29.460264878,
+          "serial_seconds": 29.460264878,
+          "slowdown_ratio": 1.0,
+          "started_after_seconds": 147.394572265,
+          "finished_after_seconds": 176.854837143
+        },
+        {
+          "task_id": 7,
+          "seconds": 29.308453044,
+          "serial_seconds": 29.308453044,
+          "slowdown_ratio": 1.0,
+          "started_after_seconds": 176.854856203,
+          "finished_after_seconds": 206.163309247
+        },
+        {
+          "task_id": 8,
+          "seconds": 29.402302398,
+          "serial_seconds": 29.402302398,
+          "slowdown_ratio": 1.0,
+          "started_after_seconds": 206.163329302,
+          "finished_after_seconds": 235.56563169999998
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "case": "process_8",
+      "batch_seconds": 38.60699163703248,
+      "paired_speedup": 6.115361039437332,
+      "efficiency": 0.7644201299296665,
+      "min_task_seconds": 37.028155328,
+      "max_task_seconds": 38.158842684,
+      "mean_task_seconds": 37.807902033,
+      "completion_spread_seconds": 1.130087593000006,
+      "mean_task_slowdown": 1.2840991524820942,
+      "serial_equal_split_seconds": 29.511961563373916,
+      "serial_longest_task_seconds": 30.053485058,
+      "tasks": [
+        {
+          "task_id": 1,
+          "seconds": 37.519374723,
+          "serial_seconds": 30.053485058,
+          "slowdown_ratio": 1.2484200967239452,
+          "started_after_seconds": 0.000130455,
+          "finished_after_seconds": 37.519505177999996
+        },
+        {
+          "task_id": 2,
+          "seconds": 37.787788077,
+          "serial_seconds": 29.456859256,
+          "slowdown_ratio": 1.2828179592603068,
+          "started_after_seconds": 0.000345448,
+          "finished_after_seconds": 37.788133525
+        },
+        {
+          "task_id": 3,
+          "seconds": 37.915099242,
+          "serial_seconds": 29.362480385,
+          "slowdown_ratio": 1.291277124577294,
+          "started_after_seconds": 0.000530286,
+          "finished_after_seconds": 37.915629528
+        },
+        {
+          "task_id": 4,
+          "seconds": 38.158842684,
+          "serial_seconds": 29.385496551,
+          "slowdown_ratio": 1.2985604179862478,
+          "started_after_seconds": 0.000636671,
+          "finished_after_seconds": 38.159479355
+        },
+        {
+          "task_id": 5,
+          "seconds": 37.941904594,
+          "serial_seconds": 29.136065885,
+          "slowdown_ratio": 1.302231562207356,
+          "started_after_seconds": 0.000869414,
+          "finished_after_seconds": 37.942774008
+        },
+        {
+          "task_id": 6,
+          "seconds": 38.131300886,
+          "serial_seconds": 29.460264878,
+          "slowdown_ratio": 1.294329872589681,
+          "started_after_seconds": 0.001009562,
+          "finished_after_seconds": 38.132310448
+        },
+        {
+          "task_id": 7,
+          "seconds": 37.028155328,
+          "serial_seconds": 29.308453044,
+          "slowdown_ratio": 1.2633950782871621,
+          "started_after_seconds": 0.001236434,
+          "finished_after_seconds": 37.029391761999996
+        },
+        {
+          "task_id": 8,
+          "seconds": 37.98075073,
+          "serial_seconds": 29.402302398,
+          "slowdown_ratio": 1.29176110822476,
+          "started_after_seconds": 0.001432666,
+          "finished_after_seconds": 37.982183395999996
+        }
+      ]
+    }
+  ]
+}
