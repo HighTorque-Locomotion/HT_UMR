@@ -1,0 +1,389 @@
+{
+  "machine": "Intel i7-14700, RTX 5060 Ti",
+  "threads": 4,
+  "clarabel": "0.11.1",
+  "rustc": "rustc 1.85.1 (4eb161250 2025-03-15)",
+  "rust_library_sha256": "55b1fb34c0d0ea82324c0f7c66c5ffbf025f522cd1d3eb87bae5c166feb0231c",
+  "entry_tree": "e5dd6ff53c9613f667f24ddf90f87b35d8b37560",
+  "acceleration_tree": "8c2581757ed5d13a2df0903aa78d97da89064d20",
+  "input_sha256": {
+    "constrained_slots.npz": "096357e9fee842a8e7a5602492607de587da6c13bbbbe5874f1b567307670652",
+    "regions.npz": "776bcd19e9cd620cb78449b980c1b332f040e09b0af3b29295c6399666e33bfd",
+    "piplus_40v_260908_no_hyperextension.xml": "505c5e469a5cf9190dcfc305b0634d1da82c595cdd29736e0ada393faa6ef0c0",
+    "dance1_subject2.npz": "5abee53b15bd34723353d67b229fdd736bbea9355eb4d68f0a9647e4dffa35b3"
+  },
+  "retarget_except_output": {
+    "smplx_device": "cuda",
+    "smplx_batch_size": 60,
+    "smplx_batch_size_max": 60
+  },
+  "records": [
+    {
+      "round": 0,
+      "backend": "cpp",
+      "seconds": 62.432360416976735,
+      "fields": {
+        "qpos": true,
+        "fps": true,
+        "frame_ids": true,
+        "robot_xml": true,
+        "robot_name": true,
+        "robot_joint_names": true,
+        "source_data": true,
+        "source_sequence_key": true,
+        "source_format": true,
+        "smpl_scale": true,
+        "ground_z": true,
+        "zero_source_finger_pose": true
+      },
+      "trajectory_sha256": "a61e0b0b14d8ab317f85eea141a706a9b6146801fc7617ae3782a13e5be7c738"
+    },
+    {
+      "round": 0,
+      "backend": "cpp_core",
+      "seconds": 59.6053415259812,
+      "fields": {
+        "qpos": true,
+        "fps": true,
+        "frame_ids": true,
+        "robot_xml": true,
+        "robot_name": true,
+        "robot_joint_names": true,
+        "source_data": true,
+        "source_sequence_key": true,
+        "source_format": true,
+        "smpl_scale": true,
+        "ground_z": true,
+        "zero_source_finger_pose": true
+      },
+      "trajectory_sha256": "a61e0b0b14d8ab317f85eea141a706a9b6146801fc7617ae3782a13e5be7c738"
+    },
+    {
+      "round": 1,
+      "backend": "cpp_core",
+      "seconds": 59.53026318497723,
+      "fields": {
+        "qpos": true,
+        "fps": true,
+        "frame_ids": true,
+        "robot_xml": true,
+        "robot_name": true,
+        "robot_joint_names": true,
+        "source_data": true,
+        "source_sequence_key": true,
+        "source_format": true,
+        "smpl_scale": true,
+        "ground_z": true,
+        "zero_source_finger_pose": true
+      },
+      "trajectory_sha256": "a61e0b0b14d8ab317f85eea141a706a9b6146801fc7617ae3782a13e5be7c738"
+    },
+    {
+      "round": 1,
+      "backend": "cpp",
+      "seconds": 60.40586796303978,
+      "fields": {
+        "qpos": true,
+        "fps": true,
+        "frame_ids": true,
+        "robot_xml": true,
+        "robot_name": true,
+        "robot_joint_names": true,
+        "source_data": true,
+        "source_sequence_key": true,
+        "source_format": true,
+        "smpl_scale": true,
+        "ground_z": true,
+        "zero_source_finger_pose": true
+      },
+      "trajectory_sha256": "a61e0b0b14d8ab317f85eea141a706a9b6146801fc7617ae3782a13e5be7c738"
+    },
+    {
+      "round": 2,
+      "backend": "cpp",
+      "seconds": 60.08513988199411,
+      "fields": {
+        "qpos": true,
+        "fps": true,
+        "frame_ids": true,
+        "robot_xml": true,
+        "robot_name": true,
+        "robot_joint_names": true,
+        "source_data": true,
+        "source_sequence_key": true,
+        "source_format": true,
+        "smpl_scale": true,
+        "ground_z": true,
+        "zero_source_finger_pose": true
+      },
+      "trajectory_sha256": "a61e0b0b14d8ab317f85eea141a706a9b6146801fc7617ae3782a13e5be7c738"
+    },
+    {
+      "round": 2,
+      "backend": "cpp_core",
+      "seconds": 59.293226394976955,
+      "fields": {
+        "qpos": true,
+        "fps": true,
+        "frame_ids": true,
+        "robot_xml": true,
+        "robot_name": true,
+        "robot_joint_names": true,
+        "source_data": true,
+        "source_sequence_key": true,
+        "source_format": true,
+        "smpl_scale": true,
+        "ground_z": true,
+        "zero_source_finger_pose": true
+      },
+      "trajectory_sha256": "a61e0b0b14d8ab317f85eea141a706a9b6146801fc7617ae3782a13e5be7c738"
+    },
+    {
+      "round": 3,
+      "backend": "cpp_core",
+      "seconds": 59.609697042033076,
+      "fields": {
+        "qpos": true,
+        "fps": true,
+        "frame_ids": true,
+        "robot_xml": true,
+        "robot_name": true,
+        "robot_joint_names": true,
+        "source_data": true,
+        "source_sequence_key": true,
+        "source_format": true,
+        "smpl_scale": true,
+        "ground_z": true,
+        "zero_source_finger_pose": true
+      },
+      "trajectory_sha256": "a61e0b0b14d8ab317f85eea141a706a9b6146801fc7617ae3782a13e5be7c738"
+    },
+    {
+      "round": 3,
+      "backend": "cpp",
+      "seconds": 59.886984199984,
+      "fields": {
+        "qpos": true,
+        "fps": true,
+        "frame_ids": true,
+        "robot_xml": true,
+        "robot_name": true,
+        "robot_joint_names": true,
+        "source_data": true,
+        "source_sequence_key": true,
+        "source_format": true,
+        "smpl_scale": true,
+        "ground_z": true,
+        "zero_source_finger_pose": true
+      },
+      "trajectory_sha256": "a61e0b0b14d8ab317f85eea141a706a9b6146801fc7617ae3782a13e5be7c738"
+    },
+    {
+      "round": 4,
+      "backend": "cpp",
+      "seconds": 60.38625463104108,
+      "fields": {
+        "qpos": true,
+        "fps": true,
+        "frame_ids": true,
+        "robot_xml": true,
+        "robot_name": true,
+        "robot_joint_names": true,
+        "source_data": true,
+        "source_sequence_key": true,
+        "source_format": true,
+        "smpl_scale": true,
+        "ground_z": true,
+        "zero_source_finger_pose": true
+      },
+      "trajectory_sha256": "a61e0b0b14d8ab317f85eea141a706a9b6146801fc7617ae3782a13e5be7c738"
+    },
+    {
+      "round": 4,
+      "backend": "cpp_core",
+      "seconds": 60.093803706986364,
+      "fields": {
+        "qpos": true,
+        "fps": true,
+        "frame_ids": true,
+        "robot_xml": true,
+        "robot_name": true,
+        "robot_joint_names": true,
+        "source_data": true,
+        "source_sequence_key": true,
+        "source_format": true,
+        "smpl_scale": true,
+        "ground_z": true,
+        "zero_source_finger_pose": true
+      },
+      "trajectory_sha256": "a61e0b0b14d8ab317f85eea141a706a9b6146801fc7617ae3782a13e5be7c738"
+    },
+    {
+      "round": 5,
+      "backend": "cpp_core",
+      "seconds": 59.64592082897434,
+      "fields": {
+        "qpos": true,
+        "fps": true,
+        "frame_ids": true,
+        "robot_xml": true,
+        "robot_name": true,
+        "robot_joint_names": true,
+        "source_data": true,
+        "source_sequence_key": true,
+        "source_format": true,
+        "smpl_scale": true,
+        "ground_z": true,
+        "zero_source_finger_pose": true
+      },
+      "trajectory_sha256": "a61e0b0b14d8ab317f85eea141a706a9b6146801fc7617ae3782a13e5be7c738"
+    },
+    {
+      "round": 5,
+      "backend": "cpp",
+      "seconds": 59.95614795997972,
+      "fields": {
+        "qpos": true,
+        "fps": true,
+        "frame_ids": true,
+        "robot_xml": true,
+        "robot_name": true,
+        "robot_joint_names": true,
+        "source_data": true,
+        "source_sequence_key": true,
+        "source_format": true,
+        "smpl_scale": true,
+        "ground_z": true,
+        "zero_source_finger_pose": true
+      },
+      "trajectory_sha256": "a61e0b0b14d8ab317f85eea141a706a9b6146801fc7617ae3782a13e5be7c738"
+    }
+  ],
+  "separate_solver_dispatch_count": {
+    "rust": 11892,
+    "wheel": 0
+  },
+  "fixture_config_sha256_without_out": "117285959a204d8fabfa0a68afc5ac5cddd8f1fa9bc3b36c019eaec55ea2ff89",
+  "full_native_commit": "ecc04e3a50863be47765280c2b1cbb9dd5e93772",
+  "local_binary_sha256": "adce58492725bc6d80dd1449562e1f7ccb7f83f7ec0798b09c667cc7cb24d1ee",
+  "local_full_native_comparison": [
+    {
+      "round": 0,
+      "backend": "full",
+      "seconds": 40.60237918898929,
+      "rss_kib": 5489192,
+      "fields": {
+        "qpos": false,
+        "fps": true,
+        "frame_ids": true,
+        "robot_xml": true,
+        "robot_name": true,
+        "robot_joint_names": true,
+        "source_data": true,
+        "source_sequence_key": true,
+        "source_format": true,
+        "smpl_scale": true,
+        "ground_z": true,
+        "zero_source_finger_pose": true
+      },
+      "joint_max_deg": 0.7662106210920304,
+      "root_max_mm": 0.11841361764734394
+    },
+    {
+      "round": 0,
+      "backend": "python",
+      "seconds": 130.5194624720025,
+      "rss_kib": 4628968,
+      "fields": {
+        "qpos": true,
+        "fps": true,
+        "frame_ids": true,
+        "robot_xml": true,
+        "robot_name": true,
+        "robot_joint_names": true,
+        "source_data": true,
+        "source_sequence_key": true,
+        "source_format": true,
+        "smpl_scale": true,
+        "ground_z": true,
+        "zero_source_finger_pose": true
+      },
+      "joint_max_deg": 0.0,
+      "root_max_mm": 0.0
+    }
+  ],
+  "matched_metrics": {
+    "frame_id": 3258,
+    "joint": "l_elbow_joint",
+    "joint_max_deg": 0.7662106210920304,
+    "joint_rms_deg": 0.03967153429898338,
+    "root_xyz_max_mm": 0.11841361764734394,
+    "root_rotation_max_deg": 0.13234151841613528
+  },
+  "initial_different_torch_probe": {
+    "round": 0,
+    "backend": "full",
+    "seconds": 41.25698209000984,
+    "rss_kib": 5473132,
+    "fields": {
+      "qpos": false,
+      "fps": true,
+      "frame_ids": true,
+      "robot_xml": true,
+      "robot_name": true,
+      "robot_joint_names": true,
+      "source_data": true,
+      "source_sequence_key": true,
+      "source_format": true,
+      "smpl_scale": true,
+      "ground_z": true,
+      "zero_source_finger_pose": true
+    },
+    "joint_max_deg": 0.7662857531729006,
+    "root_max_mm": 0.11841361764734394
+  },
+  "native_main_vs_candidate": {
+    "qpos": true,
+    "fps": true,
+    "frame_ids": true,
+    "robot_xml": true,
+    "robot_name": true,
+    "robot_joint_names": true,
+    "source_data": true,
+    "source_sequence_key": true,
+    "source_format": true,
+    "smpl_scale": true,
+    "ground_z": true,
+    "zero_source_finger_pose": true
+  },
+  "matched_quality": {
+    "0-python": {
+      "flags": [
+        "self_collision_detected",
+        "self_collision_over5mm",
+        "joint_jump",
+        "moving_clip_end"
+      ],
+      "ground_max_mm": 7.562529681812688,
+      "self_max_mm": 8.887161737076367,
+      "joint_step_max_deg": 38.028037845624375,
+      "self_gate_pass": false,
+      "ground_gate_pass": true,
+      "joint_limit_violation_rad": 6.675720198856538e-08
+    },
+    "0-full": {
+      "flags": [
+        "self_collision_detected",
+        "self_collision_over5mm",
+        "joint_jump",
+        "moving_clip_end"
+      ],
+      "ground_max_mm": 7.564165122623319,
+      "self_max_mm": 8.87428327005442,
+      "joint_step_max_deg": 38.03343369506869,
+      "self_gate_pass": false,
+      "ground_gate_pass": true,
+      "joint_limit_violation_rad": 6.675720198856538e-08
+    }
+  }
+}

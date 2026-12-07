@@ -1,5 +1,7 @@
 > PiPlus 40V 0908 的本机验证覆盖 BONES-SEED 和 LAFAN1 完整动作。局部分界入口默认使用原版，可通过 `--backend cpp` 启用 C++。[合并前后的一致性和速度](docs/dataset_quality/CPP_REVIEW_20261201.md)。
 
+> PiPlus 40V 0908 的全原生 C++/Rust 工作流与可选 Rust 求解器的计时口径、轨迹一致性和适用范围见 [PiPlus 端到端实测](docs/piplus_rust_end_to_end.md)。
+
 > **完整 C++/Rust 工作流（验收中）：** 本分支新增 `umr-native`，原生执行读取、对应点构建与训练、源运动预处理、逐帧 QP、后处理、批量导出和可视化。使用入口、依赖和验证边界见 [native/README.md](native/README.md)。仓库中的原 Python 实现保留作离线对照；继续运行旧 Python 命令仍会走旧工作流。
 
 > **PiPlus 状态须区分路径与输入：** 新原生精确路径已验证完整 5,771 帧 soccer 及全部 12 个输出字段；dance 在原实现第 2,080 帧的失败被保留。旧 `cpp/cpp_core` 的轨迹偏差与失败记录仍有效，不能用新路径结果替代它们的验证：[历史报告](docs/piplus_acceleration_validation.md)。完整迁移尚未通过最终发布验收。
